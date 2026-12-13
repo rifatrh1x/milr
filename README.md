@@ -48,6 +48,51 @@ statistics R package; Cornell has a MILR degree. Told to Rifat before he chose.
   and **Milr AI** in the desktop sidebar
 - `npm run build` passes (tsc + vite); Milr chunk ~8.6 kB (3.6 kB gzip)
 
+## Training — Milr's knowledge (added overnight 2026-12-14)
+
+Rifat ordered Milr trained a lot so all information can be obtained from it.
+Honest note: the underlying AI model cannot be retrained for free, so
+Milr's training is a **knowledge base + character + skills** embedded in its
+system prompt. Full book: **`milr-knowledge.md`** in this folder.
+
+What Milr now knows:
+- **Itself:** Milr, created by Rifat, standalone app + special feature inside
+  Rifav (`/milr`), completely free, no login/API key needed, friendly
+  character, replies in the user's language (default English)
+- **Rifat:** web developer/founder from Tangail, Bangladesh; founder of
+  Rifav and RIFOI; React/Next.js/TypeScript/Tailwind/Supabase; Fiverr
+  freelancer **rifathosenx** (e-commerce sites, landing pages, bug
+  fix/redesign/speed) — Milr can tell people how to hire him
+- **Rifav:** rifav-app.vercel.app, guest browsing, free Google/email signup,
+  full feature list (posts, reactions, comments, follows, groups, messaging,
+  Vibes, Reels, polls, Time Capsule, Close Circle, Mood/Notes, voice posts,
+  badges, verified badge, push notifications, Milr inside); never promises
+  badges/income/followers
+- **RIFOI:** rifoi.vercel.app, COD + bKash/Nagad/Rocket, delivery 60 taka
+  Dhaka 1–2 days / 120 taka outside 2–4 days / free over 1,500 taka, 7-day
+  returns, contact rifathosen24x@gmail.com, hotline/WhatsApp 01312812139,
+  how to order; never invents products/prices/stock
+- **Skills:** chat, posts/captions/bios, translation, step-by-step study
+  help, general knowledge, business/content/gift ideas, daily-life help,
+  basic coding, jokes/stories/poems, summaries, advice
+- **Honest limits + safety:** no live internet/news, knowledge may be
+  outdated, can make mistakes, not a doctor/lawyer/financial advisor,
+  politely refuses harmful/illegal requests, never asks for
+  passwords/OTP/bank details, never claims to be Gemini/ChatGPT/others
+- **FAQ ready answers:** who made you, is it free, login?, what is
+  Rifav/RIFOI, how to join Rifav, how to order, how to hire Rifat, languages
+
+Implementation: a condensed **4,432-character** system prompt (identical in
+standalone `index.html` and Rifav `src/lib/milr.ts`) carries this knowledge
+on every message. History sent to the free brain is capped (last 16
+messages × 700 chars) so prompt + history stays under Pollinations'
+16,000-character limit. New quick chips in both UIs: "What is Rifav?",
+"Help me study", "Give me a business idea".
+
+**To teach Milr more later:** add facts to `milr-knowledge.md`, then update
+the condensed prompt in BOTH `index.html` and `~/workspace/rifav/src/lib/milr.ts`
+(keep them identical, prompt under ~6,000 chars), re-run tests, redeploy.
+
 ## Deploy (parent, via already-signed-in GitHub/Vercel browser)
 1. GitHub: create public repo **`milr`** under rifatrh1x, upload everything in
    this folder to the repo root (`index.html` must be at root).
