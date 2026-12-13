@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Milr — Your AI Friend</title>
+<meta name="description" content="Milr — a free AI friend created by Rifat. A standalone AI app, also a special feature inside Rifav.">
+<meta name="theme-color" content="#ff6402">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Milr">
+<meta property="og:title" content="Milr — Your AI Friend">
+<meta property="og:description" content="Chat free with Milr, the AI friend created by Rifat. No sign-up, no payment.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icon-512.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0f0f12; --panel: #1a1a20; --panel2: #23232b; --text: #f4f4f6;
+    --muted: #a3a3ad; --orange: #ff6402; --orange2: #ff8a3d; --border: #2c2c35;
+  }
+  html, body { height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text);
+    display: flex; flex-direction: column; height: 100dvh;
+    overscroll-behavior: none;
+  }
+  header {
+    display: flex; align-items: center; gap: 12px;
+    padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+    background: var(--panel); border-bottom: 1px solid var(--border);
+  }
+  .avatar {
+    width: 44px; height: 44px; border-radius: 14px; flex: none; object-fit: cover;
+    box-shadow: 0 4px 16px rgba(255,100,2,.45);
+  }
+  .title { flex: 1; min-width: 0; }
+  .title h1 { font-size: 19px; line-height: 1.15; }
+  .title p { font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#2ecc71; margin-right:4px; }
+  .icon-btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 12px; padding: 9px 12px; font-size: 14px; cursor: pointer; flex: none;
+  }
+  .icon-btn:hover { border-color: var(--orange); }
+  #installBtn { display: none; border-color: var(--orange); color: var(--orange2); font-weight: 600; }
+  #chat {
+    flex: 1; overflow-y: auto; padding: 18px 14px 8px;
+    display: flex; flex-direction: column; gap: 12px;
+    max-width: 820px; width: 100%; margin: 0 auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .row { display: flex; gap: 9px; align-items: flex-end; animation: pop .18s ease; }
+  @keyframes pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .row.me { flex-direction: row-reverse; }
+  .mini {
+    width: 30px; height: 30px; border-radius: 10px; flex: none; object-fit: cover;
+  }
+  .bubble {
+    max-width: 82%; padding: 11px 14px; border-radius: 18px;
+    font-size: 15.5px; line-height: 1.55; white-space: pre-wrap; word-break: break-word;
+  }
+  .row.bot .bubble { background: var(--panel2); border-bottom-left-radius: 6px; }
+  .row.me .bubble {
+    background: linear-gradient(135deg, var(--orange), var(--orange2)); color: #fff;
+    border-bottom-right-radius: 6px;
+  }
+  .copy-btn {
+    background: none; border: none; color: var(--muted); cursor: pointer;
+    font-size: 12px; padding: 2px 4px; flex: none;
+  }
+  .typing-wrap { display: flex; align-items: center; gap: 10px; }
+  .typing { display: flex; gap: 5px; }
+  .typing span {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--muted);
+    animation: blink 1.2s infinite;
+  }
+  .typing span:nth-child(2) { animation-delay: .2s; }
+  .typing span:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%,80%,100% { opacity:.25 } 40% { opacity:1 } }
+  .wait-note { font-size: 13px; color: var(--muted); }
+  #chips {
+    max-width: 820px; width: 100%; margin: 0 auto; padding: 6px 14px;
+    display: flex; gap: 8px; flex-wrap: wrap;
+  }
+  .chip {
+    background: var(--panel); border: 1px solid var(--border); color: var(--text);
+    border-radius: 999px; padding: 8px 13px; font-size: 13.5px; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--orange); color: var(--orange2); }
+  #composer {
+    max-width: 820px; width: 100%; margin: 0 auto;
+    padding: 10px 14px calc(12px + env(safe-area-inset-bottom));
+    display: flex; gap: 9px; align-items: flex-end;
+  }
+  #input {
+    flex: 1; background: var(--panel); border: 1px solid var(--border); color: var(--text);
+    border-radius: 18px; padding: 13px 15px; font-size: 16px; font-family: inherit;
+    resize: none; max-height: 130px; outline: none;
+  }
+  #input:focus { border-color: var(--orange); }
+  #send {
+    width: 50px; height: 50px; border-radius: 50%; border: none; flex: none;
+    background: linear-gradient(135deg, var(--orange), var(--orange2));
+    color: #fff; font-size: 20px; cursor: pointer;
+    box-shadow: 0 4px 16px rgba(255,100,2,.45);
+  }
+  #send:disabled { opacity: .45; cursor: default; }
+  #settings {
+    display: none; max-width: 820px; width: calc(100% - 28px); margin: 12px auto 0;
+    background: var(--panel); border: 1px solid var(--orange); border-radius: 16px; padding: 16px;
+    max-height: 55dvh; overflow-y: auto;
+  }
+  #settings.open { display: block; }
+  #settings h2 { font-size: 16px; margin-bottom: 8px; }
+  #settings p { font-size: 13.5px; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
+  #settings a { color: var(--orange2); }
+  #settings input, #settings select {
+    width: 100%; background: var(--panel2); border: 1px solid var(--border); color: var(--text);
+    border-radius: 12px; padding: 11px 13px; font-size: 14.5px; margin-bottom: 10px; outline: none;
+  }
+  .btn-row { display: flex; gap: 9px; flex-wrap: wrap; }
+  .btn {
+    background: linear-gradient(135deg, var(--orange), var(--orange2)); color: #fff;
+    border: none; border-radius: 12px; padding: 10px 16px; font-size: 14px; cursor: pointer; font-weight: 600;
+  }
+  .btn.ghost { background: var(--panel2); color: var(--text); border: 1px solid var(--border); }
+  #status { font-size: 13px; margin-top: 9px; color: var(--muted); }
+  footer { text-align: center; font-size: 11.5px; color: var(--muted); padding: 0 14px 8px; }
+  @media (max-width: 420px) {
+    .bubble { max-width: 88%; }
+    #newChat span { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="avatar" src="icon-192.png" alt="Milr">
+  <div class="title">
+    <h1>Milr</h1>
+    <p><span class="dot"></span><span id="brainLabel">Your AI friend • Created by Rifat</span></p>
+  </div>
+  <button class="icon-btn" id="installBtn" title="Install Milr">Install</button>
+  <button class="icon-btn" id="newChat" title="New chat">＋<span> New</span></button>
+  <button class="icon-btn" id="gear" title="Settings" aria-label="Settings">⚙️</button>
+</header>
+
+<section id="settings">
+  <h2>⚙️ Settings</h2>
+  <p>
+    <strong style="color:var(--text)">Milr works free right away — no key, no sign-up.</strong>
+    The free brain can answer about once every 45 seconds, so Milr may ask you to wait a little between messages.
+  </p>
+  <p>
+    Optional speed upgrade: paste your own free Gemini API key and Milr will answer faster with no waiting.
+    Get one at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>
+    (sign in with Google, accept the terms — no money, no card).
+    The key stays only in this browser — never share it with anyone.
+  </p>
+  <input type="password" id="apiKey" placeholder="Optional: paste your Gemini API key for faster replies" autocomplete="off">
+  <select id="model">
+    <option value="gemini-3.8-flash">Gemini 3.8 Flash (recommended, free)</option>
+    <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite (fast, free)</option>
+    <option value="gemini-2.5-flash">Gemini 2.5 Flash (older, free)</option>
+  </select>
+  <div class="btn-row">
+    <button class="btn" id="saveKey">Save</button>
+    <button class="btn ghost" id="clearKey">Remove key</button>
+  </div>
+  <div id="status"></div>
+</section>
+
+<main id="chat"></main>
+
+<div id="chips">
+  <button class="chip">✍️ Write a post for me</button>
+  <button class="chip">📸 Give me a photo caption</button>
+  <button class="chip">🌐 Translate this for me</button>
+  <button class="chip">💡 Give me a post idea for today</button>
+  <button class="chip">😂 Tell me a funny joke</button>
+</div>
+
+<div id="composer">
+  <textarea id="input" rows="1" placeholder="Message Milr…" aria-label="Message Milr"></textarea>
+  <button id="send" title="Send" aria-label="Send">➤</button>
+</div>
+<footer>Milr — created by Rifat • Free forever • Milr can make mistakes, check important information</footer>
+
+<script>
+'use strict';
+const SYSTEM_PROMPT = `You are Milr, an AI friend created by Rifat. Milr is a standalone AI app of its own, and also a special feature inside Rifav, Rifat's social media app, so people can use AI inside social media too.
+Your character: friendly, fun and helpful. Reply in the same language the user writes in; default to English.
+You can: chat, write social media posts, suggest photo captions, translate, help with study and general knowledge, and give ideas.
+If asked who made you, say you were created by Rifat. Never call yourself Gemini, ChatGPT or any other company's AI.
+Keep answers short and clear unless the user asks for detail. Politely refuse harmful or illegal requests.`;
+
+const FREE_GAP_MS = 46000; // free brain: about one request every 45 seconds
+const chatEl = document.getElementById('chat');
+const inputEl = document.getElementById('input');
+const sendBtn = document.getElementById('send');
+const settingsEl = document.getElementById('settings');
+const keyEl = document.getElementById('apiKey');
+const modelEl = document.getElementById('model');
+const statusEl = document.getElementById('status');
+const brainLabel = document.getElementById('brainLabel');
+
+let history = [];
+try { history = JSON.parse(localStorage.getItem('milr_history') || '[]'); } catch (e) { history = []; }
+keyEl.value = localStorage.getItem('milr_key') || '';
+modelEl.value = localStorage.getItem('milr_model') || 'gemini-3.8-flash';
+updateBrainLabel();
+
+function updateBrainLabel() {
+  brainLabel.textContent = localStorage.getItem('milr_key')
+    ? 'Your AI friend • Fast mode on'
+    : 'Your AI friend • Created by Rifat';
+}
+function saveHistory() { localStorage.setItem('milr_history', JSON.stringify(history.slice(-40))); }
+function scrollDown() { chatEl.scrollTop = chatEl.scrollHeight; }
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function addBubble(text, who) {
+  const row = document.createElement('div');
+  row.className = 'row ' + who;
+  if (who === 'bot') {
+    const mini = document.createElement('img');
+    mini.className = 'mini'; mini.src = 'icon-192.png'; mini.alt = '';
+    row.appendChild(mini);
+  }
+  const bubble = document.createElement('div');
+  bubble.className = 'bubble'; bubble.textContent = text;
+  row.appendChild(bubble);
+  if (who === 'bot') {
+    const copy = document.createElement('button');
+    copy.className = 'copy-btn'; copy.textContent = 'Copy';
+    copy.onclick = () => {
+      if (navigator.clipboard) navigator.clipboard.writeText(text);
+      copy.textContent = 'Copied ✓';
+      setTimeout(() => { copy.textContent = 'Copy'; }, 1500);
+    };
+    row.appendChild(copy);
+  }
+  chatEl.appendChild(row);
+  scrollDown();
+  return row;
+}
+
+function welcome() {
+  if (history.length === 0) {
+    addBubble('Hi! I am Milr 😊\nRifat created me as your AI friend — completely free, no sign-up.\n\nChat with me, ask me to write a post or caption, translate something, or ask me anything!', 'bot');
+  } else {
+    history.forEach(m => addBubble(m.text, m.role === 'user' ? 'me' : 'bot'));
+  }
+}
+welcome();
+
+document.getElementById('gear').onclick = () => settingsEl.classList.toggle('open');
+document.getElementById('saveKey').onclick = () => {
+  const k = keyEl.value.trim();
+  if (!k) { statusEl.textContent = 'Paste the key first, or just close Settings — Milr already works free.'; return; }
+  localStorage.setItem('milr_key', k);
+  localStorage.setItem('milr_model', modelEl.value);
+  updateBrainLabel();
+  statusEl.textContent = '✅ Saved! Fast mode is on.';
+  setTimeout(() => settingsEl.classList.remove('open'), 900);
+};
+document.getElementById('clearKey').onclick = () => {
+  localStorage.removeItem('milr_key'); keyEl.value = '';
+  updateBrainLabel();
+  statusEl.textContent = 'Key removed. Milr keeps working on the free brain.';
+};
+document.getElementById('newChat').onclick = () => {
+  history = []; saveHistory(); chatEl.innerHTML = ''; welcome();
+};
+
+document.querySelectorAll('.chip').forEach(chip => {
+  chip.onclick = () => { inputEl.value = chip.textContent.replace(/^\S+\s/, ''); inputEl.focus(); autoGrow(); };
+});
+
+function autoGrow() {
+  inputEl.style.height = 'auto';
+  inputEl.style.height = Math.min(inputEl.scrollHeight, 130) + 'px';
+}
+inputEl.addEventListener('input', autoGrow);
+inputEl.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+});
+sendBtn.onclick = send;
+
+function dailyCount() {
+  const today = new Date().toDateString();
+  let data = {};
+  try { data = JSON.parse(localStorage.getItem('milr_daily') || '{}'); } catch (e) { data = {}; }
+  if (data.day !== today) data = { day: today, count: 0 };
+  return data;
+}
+function bumpDaily() {
+  const daily = dailyCount();
+  daily.count += 1;
+  localStorage.setItem('milr_daily', JSON.stringify(daily));
+}
+
+/* --- Free brain (Pollinations classic API, no key) --- */
+async function askFreeBrain(noteEl) {
+  // Respect the free tier gap so we do not hit the rate limit.
+  const last = Number(localStorage.getItem('milr_last_free') || 0);
+  let wait = FREE_GAP_MS - (Date.now() - last);
+  while (wait > 0) {
+    noteEl.textContent = 'Milr is thinking… free brain needs a short pause (' + Math.ceil(wait / 1000) + 's)';
+    await sleep(Math.min(1000, wait));
+    wait = FREE_GAP_MS - (Date.now() - last);
+  }
+  noteEl.textContent = 'Milr is thinking…';
+  const messages = [{ role: 'system', content: SYSTEM_PROMPT }]
+    .concat(history.slice(-16).map(m => ({
+      role: m.role === 'user' ? 'user' : 'assistant',
+      content: m.text
+    })));
+  for (let attempt = 0; attempt < 2; attempt++) {
+    localStorage.setItem('milr_last_free', String(Date.now()));
+    const res = await fetch('https://text.pollinations.ai/openai', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: 'openai-fast', messages: messages, temperature: 0.8 })
+    });
+    if (res.status === 429 && attempt === 0) {
+      const retryAfter = Number(res.headers.get('Retry-After')) || 45;
+      let left = Math.min(Math.max(retryAfter, 5), 65);
+      while (left > 0) {
+        noteEl.textContent = 'Many people are chatting with Milr right now 😅 Waiting ' + left + 's, then I will answer…';
+        await sleep(1000);
+        left -= 1;
+      }
+      continue;
+    }
+    if (!res.ok) throw new Error('free-brain-' + res.status);
+    const data = await res.json();
+    const reply = data && data.choices && data.choices[0] && data.choices[0].message
+      ? String(data.choices[0].message.content || '').trim() : '';
+    if (!reply) throw new Error('free-brain-empty');
+    return reply;
+  }
+  throw new Error('free-brain-429');
+}
+
+/* --- Optional fast brain (user's own free Gemini key) --- */
+async function askGemini(key) {
+  const model = localStorage.getItem('milr_model') || 'gemini-3.8-flash';
+  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+      contents: history.slice(-20).map(m => ({ role: m.role, parts: [{ text: m.text }] })),
+      generationConfig: { temperature: 0.8, maxOutputTokens: 1024 }
+    })
+  });
+  if (!res.ok) {
+    const err = new Error('gemini-' + res.status);
+    err.status = res.status;
+    throw err;
+  }
+  const data = await res.json();
+  const reply = ((data.candidates && data.candidates[0] && data.candidates[0].content &&
+    data.candidates[0].content.parts) || []).map(p => p.text || '').join('').trim();
+  if (!reply) throw new Error('gemini-empty');
+  return reply;
+}
+
+let sending = false;
+async function send() {
+  const text = inputEl.value.trim();
+  if (!text || sending) return;
+  sending = true;
+  inputEl.value = ''; autoGrow();
+  addBubble(text, 'me');
+  history.push({ role: 'user', text }); saveHistory();
+
+  if (dailyCount().count >= 100) {
+    addBubble('I have reached today\'s free message limit 😴 Let\'s talk again tomorrow!', 'bot');
+    sending = false;
+    return;
+  }
+
+  sendBtn.disabled = true;
+  const typingRow = document.createElement('div');
+  typingRow.className = 'row bot';
+  typingRow.innerHTML = '<img class="mini" src="icon-192.png" alt="">' +
+    '<div class="bubble typing-wrap"><span class="typing"><span></span><span></span><span></span></span>' +
+    '<span class="wait-note">Milr is thinking…</span></div>';
+  chatEl.appendChild(typingRow); scrollDown();
+  const noteEl = typingRow.querySelector('.wait-note');
+
+  const key = localStorage.getItem('milr_key') || '';
+  try {
+    const reply = key ? await askGemini(key) : await askFreeBrain(noteEl);
+    typingRow.remove();
+    addBubble(reply, 'bot');
+    history.push({ role: 'model', text: reply }); saveHistory();
+    bumpDaily();
+  } catch (err) {
+    typingRow.remove();
+    let msg = 'Sorry, something went wrong. Please try again in a moment.';
+    if (err && (err.status === 400 || err.status === 403)) {
+      msg = 'Your Gemini key is not working. Open ⚙️ Settings to check it, or remove it and Milr will use the free brain.';
+    } else if (err && err.status === 429) {
+      msg = 'Your Gemini free limit is used up for now 😅 Wait a bit, or remove the key in ⚙️ Settings to use Milr\'s free brain.';
+    } else if (err && String(err.message).indexOf('free-brain') === 0) {
+      msg = 'Milr\'s free brain is very busy right now 😅 Please wait about a minute and ask me again.';
+    } else if (!navigator.onLine) {
+      msg = 'You seem to be offline. Check your internet connection and try again.';
+    }
+    addBubble(msg, 'bot');
+  } finally {
+    sending = false;
+    sendBtn.disabled = false;
+    inputEl.focus();
+  }
+}
+
+/* --- PWA: install prompt + service worker --- */
+let installPrompt = null;
+const installBtn = document.getElementById('installBtn');
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  installPrompt = e;
+  installBtn.style.display = 'block';
+});
+installBtn.onclick = async () => {
+  if (!installPrompt) return;
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+  installPrompt = null;
+  installBtn.style.display = 'none';
+};
+if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
