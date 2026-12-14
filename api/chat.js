@@ -10,6 +10,24 @@
 // Rifat: paste the key in Vercel project "milr" > Settings > Environment
 // Variables as GEMINI_API_KEY, then redeploy. Never put it in code or chat.
 
+// Rifav calls this brain cross-origin so its Milr is fast without a second
+// GEMINI_API_KEY env in the Rifav project. Only Rifat's own Rifav origins.
+const ALLOWED_ORIGINS = new Set([
+  'https://rifav-app.vercel.app',
+  'https://rifav5-omega.vercel.app',
+]);
+
+function applyCors(req, res) {
+  const origin = req.headers && req.headers.origin;
+  if (origin && ALLOWED_ORIGINS.has(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    res.setHeader('Access-Control-Max-Age', '86400');
+  }
+}
+
 const MODELS = ['gemini-3.8-flash', 'gemini-2.5-flash'];
 const MAX_MESSAGES = 24;
 const MAX_MESSAGE_CHARS = 8000;
@@ -89,6 +107,11 @@ async function callGemini(model, key, body) {
 }
 
 module.exports = async function handler(req, res) {
+  applyCors(req, res);
+  if (req.method === 'OPTIONS') {
+    res.statusCode = 204;
+    return res.end();
+  }
   if (req.method !== 'POST') return sendJson(res, 405, { error: 'method_not_allowed' });
 
   const key = process.env.GEMINI_API_KEY;
