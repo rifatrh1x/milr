@@ -155,11 +155,17 @@ Rifat approved both speed fixes. Architecture, fastest first:
 2. Vercel dashboard -> project **`milr`** -> Settings -> Environment
    Variables -> add name **`GEMINI_API_KEY`**, paste the key as value
    (Production), Save.
-3. Same again in the **Rifav** Vercel project (same name, same key).
-4. Redeploy both projects (Deployments -> latest -> Redeploy, or push any
-   commit). After that, every visitor gets fast streamed replies with no
-   45-second wait; if Gemini quota/errors occur, Milr automatically falls
-   back to the free brain.
+3. ~~Same again in the Rifav project~~ — NOT needed (2026-12-14):
+   Rifav-side Milr calls the standalone brain cross-origin
+   (`https://milr-gamma.vercel.app/api/chat`, CORS allowed only for
+   `rifav-app.vercel.app` and `rifav5-omega.vercel.app`), so one env key
+   in the `milr` project makes BOTH fast. Rifav try order: `/api/milr`
+   (only if an env key is ever added there) -> standalone brain ->
+   Pollinations fallback. Adding the env to Rifav too stays optional.
+4. Redeploy the `milr` project (Deployments -> latest -> Redeploy, or push
+   any commit). After that, every visitor gets fast streamed replies with
+   no 45-second wait; if Gemini quota/errors occur, Milr automatically
+   falls back to the free brain.
 
 Honest notes: Gemini free-tier quota is shared by all visitors (project
 level), so very heavy use can hit 429s — fallback covers that. The
