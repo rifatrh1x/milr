@@ -1061,6 +1061,13 @@ function bubbleFor(msg, idx, isLast) {
         (/[\u0980-\u09FF]/.test(msg.text || '')
           ? 'আসল ছবি পাওয়া যায়নি, তাই এটি AI দিয়ে বানানো আনুমানিক ছবি — আসল জায়গার সঙ্গে পুরোপুরি নাও মিলতে পারে।'
           : 'No real photo was found, so this is an AI approximation and may not match the real place exactly.') + '</p>';
+    } else if (msg.imageWatermark) {
+      // Honest note only when the watermarked free fallback made the image
+      // (Gemini quota busy). Normal Gemini images have no visible mark.
+      creditHtml = '<p style="margin-top:7px;font-size:12.5px;opacity:.85">' +
+        (/[\\u0980-\\u09FF]/.test(msg.text || '')
+          ? 'দুঃখিত, এইবার ফ্রি ব্যাকআপ সার্ভিসে ছবিটা হয়েছে বলে কোণে ওদের ওয়াটারমার্ক থাকতে পারে। একটু পরে আবার বানালে সাধারণত ওয়াটারমার্ক ছাড়াই আসবে।'
+          : 'Sorry — this one came from the free backup service, so it may carry their watermark. Trying again a little later usually gives a clean image.') + '</p>';
     }
     bubble.innerHTML = '<span class="ai-label">' + esc(label) + '</span><br>' +
       '<img class="gen-img" alt="' + esc(msg.text || label) + '" src="' + esc(msg.imageUrl) + '">' +
@@ -1120,7 +1127,7 @@ function bubbleFor(msg, idx, isLast) {
       addBtn('👍', b => setFeedback(idx, 'up', b), msg.feedback === 'up' ? 'on' : '');
       addBtn('👎', b => setFeedback(idx, 'down', b), msg.feedback === 'down' ? 'on' : '');
       if (msg.type === 'image' && msg.imageUrl && msg.imageState !== 'loading') {
-        addBtn(t('download'), () => downloadImage(msg.imageUrl));
+        addBtn(t('download'), b => downloadImage(msg.imageUrl, b));
       }
       if (msg.type === 'image' && msg.imageState === 'error' && msg.imagePrompt) {
         addBtn('↻ ' + (settings.lang === 'bn' ? 'আবার চেষ্টা করুন' : 'Try again'),
@@ -2111,18 +2118,108 @@ $('imageSizeSeg').querySelectorAll('button').forEach(b => {
   };
 });
 $('imageGenBtn').onclick = () => openModal('imageModal');
-async function downloadImage(url) {
+/* Robust image download (Rifat, 2026-12-14: "ডাউনলোড করা যায় না কেন").
+   Old flow fetched the stored data: URL, clicked a blob anchor and gave
+   no feedback — on Android/PWA that can silently do nothing. Now:
+   mobile share sheet (Save to gallery/Files) when available, data: URL
+   direct anchor on desktop (synchronous, inside the tap), blob-URL
+   anchor as fallback, long-press hint if everything fails, and a toast
+   for every outcome. Filename carries a timestamp + real extension. */
+function imageFileName(type) {
+  const ext = /png/.test(type || '') ? 'png' : /webp/.test(type || '') ? 'webp' : 'jpg';
+  const d = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  return 'milr-image-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) +
+    '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds()) + '.' + ext;
+}
+function dataUrlToBlob(dataUrl) {
+  const m = /^data:([^;,]+)?(;base64)?,([\s\S]*)$/.exec(String(dataUrl || ''));
+  if (!m) return null;
+  const type = m[1] || 'image/jpeg';
   try {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error('dl');
-    const blob = await res.blob();
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'milr-image.jpg';
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    if (m[2]) {
+      const bin = atob(m[3]);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new Blob([bytes], { type });
+    }
+    return new Blob([decodeURIComponent(m[3])], { type });
+  } catch (e) { return null; }
+}
+function clickDownloadAnchor(href, filename) {
+  const a = document.createElement('a');
+  a.href = href;
+  a.download = filename;
+  a.rel = 'noopener';
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => a.remove(), 1000);
+}
+async function downloadImage(url, btn) {
+  const bn = settings.lang === 'bn';
+  const oldLabel = btn ? btn.textContent : '';
+  if (btn) { btn.disabled = true; btn.textContent = bn ? '⬇️ নামছে…' : '⬇️ Saving…'; }
+  const done = (msg) => {
+    if (btn) { btn.disabled = false; btn.textContent = oldLabel; }
+    toast(msg);
+  };
+  try {
+    if (!url) throw new Error('no-image');
+    const isData = String(url).indexOf('data:') === 0;
+    const blob = isData ? dataUrlToBlob(url) : null;
+    const type = (blob && blob.type) ||
+      (isData ? (String(url).slice(5).split(/[;,]/)[0] || 'image/jpeg') : 'image/jpeg');
+    const filename = imageFileName(type);
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '') ||
+      (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+
+    // 1) Mobile: native share sheet — the reliable way to save into the
+    //    gallery/Files from a PWA, where anchor downloads often vanish.
+    if (isMobile && blob && navigator.share && navigator.canShare) {
+      try {
+        const file = new File([blob], filename, { type: blob.type || type });
+        if (navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: 'Milr image' });
+          done(bn ? '✅ ছবি সেভ/শেয়ার হয়ে গেছে' : '✅ Image saved/shared');
+          return;
+        }
+      } catch (e) {
+        if (e && e.name === 'AbortError') { // user closed the sheet
+          done(bn ? 'সেভ করা হয়নি — আবার চাইলে Download চাপুন' : 'Not saved — tap Download to try again');
+          return;
+        }
+        // share failed: fall through to anchor download below
+      }
+    }
+
+    // 2) Desktop data: URL — direct anchor, synchronous inside the tap.
+    if (isData && !isMobile) {
+      clickDownloadAnchor(url, filename);
+      done(bn ? '✅ ছবি ডাউনলোড হচ্ছে — Downloads ফোল্ডারে দেখুন'
+              : '✅ Downloading — check your Downloads folder');
+      return;
+    }
+
+    // 3) Blob-URL anchor (mobile fallback + http/blob URLs).
+    let dlBlob = blob;
+    if (!dlBlob) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('dl-' + res.status);
+      dlBlob = await res.blob();
+    }
+    const objectUrl = URL.createObjectURL(dlBlob);
+    clickDownloadAnchor(objectUrl, imageFileName(dlBlob.type || type));
+    // Android can take a while to hand the blob to the download manager;
+    // revoking after a few seconds was another silent-failure cause.
+    setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
+    done(bn ? '✅ ছবি ডাউনলোড হচ্ছে — Downloads/গ্যালারিতে দেখুন'
+            : '✅ Downloading — check Downloads/gallery');
   } catch (e) {
-    window.open(url, '_blank', 'noopener');
+    // Last resort: open the picture so it can be long-pressed / saved.
+    try { window.open(url, '_blank', 'noopener'); } catch (e2) {}
+    done(bn ? '⚠️ সরাসরি ডাউনলোড হলো না — খোলা ছবিতে চাপ ধরে Save করুন'
+            : '⚠️ Direct download failed — long-press the opened image to save it');
   }
 }
 function imageBusyText() {
@@ -2351,7 +2448,11 @@ async function fetchImageAttempt(url, wantW, wantH, timeoutMs, init) {
         title: dec(res.headers.get('X-Milr-Image-Title')) };
     }
     if (!(await validateImageBlob(blob, wantW, wantH))) throw new Error('image-placeholder');
-    return { blob, kind: 'ai' };
+    // Server tells us which engine made it: Gemini = no visible watermark;
+    // Pollinations fallback (flux/turbo, or direct call) may carry one.
+    const model = res.headers.get('X-Milr-Image-Model') || '';
+    return { blob, kind: 'ai', model,
+      watermark: model ? !/gemini/i.test(model) : /pollinations/i.test(url) };
   } finally { clearTimeout(timer); }
 }
 async function generateImageBlob(englishPrompt, width, height, onProgress, originalPrompt) {
@@ -2444,6 +2545,7 @@ async function runImageGeneration(msg, prompt, sizeStr) {
     }, prompt);
     msg.imageUrl = await blobToStoredDataUrl(made.blob);
     msg.imageKind = made.kind || 'ai';
+    msg.imageWatermark = !!made.watermark;
     msg.imageApproximation = !!made.approximation;
     msg.imageCredit = made.credit || '';
     msg.imageLicense = made.license || '';

@@ -3,6 +3,26 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-14 — Image watermark + download fix
+
+- Rifat's screenshot: generated river picture carried a visible
+  "pollinations.ai" watermark and Download did nothing visible.
+- **Watermark**: anonymous Pollinations images are watermarked (nologo
+  needs an account), so `api/image.js` now tries **Gemini image
+  generation first** (`gemini-2.5-flash-image`, existing server-side
+  `GEMINI_API_KEY`, aspect ratio from requested size, bytes validated) —
+  no visible watermark. Real Wikimedia landmark photos keep priority.
+  Pollinations remains the fallback on Gemini quota/error; that fallback
+  may still be watermarked and the client now says so honestly under the
+  image. "AI-generated" label kept.
+- **Download**: mobile uses the native share sheet (save to
+  gallery/Files) when available, desktop uses a direct data:-URL anchor
+  inside the tap, blob-URL anchor is the fallback (revoke delayed to
+  60s), filename `milr-image-YYYYMMDD-HHMMSS.<ext>`, button shows
+  "নামছে…/Saving…" and every outcome toasts in Bengali/English; total
+  failure opens the image with a long-press-to-save hint.
+- Service-worker cache `milr-v8`.
+
 ## 2026-12-14 — Accuracy hardening (verified bank + real landmark photos)
 
 - Prompt training alone still hallucinated live (সাভার misspelled as
