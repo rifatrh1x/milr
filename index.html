@@ -302,6 +302,13 @@
     box-shadow: 0 10px 40px rgba(255,100,2,.55);
   }
   .voice-orb.listening { animation: pulse 1.4s infinite; }
+  .voice-orb.thinking { animation: pulse 2.2s infinite; filter: saturate(.75); }
+  .voice-orb.speaking { animation: pulse .8s infinite; }
+  #voiceHint { font-size: 13px; color: var(--muted); margin-top: 10px; line-height: 1.55; }
+  .img-loading { display: flex; align-items: center; gap: 10px; padding: 18px 6px; color: var(--muted); font-size: 14.5px; }
+  .img-loading .spin { width: 22px; height: 22px; border-radius: 50%; flex: none;
+    border: 3px solid var(--border, #ddd); border-top-color: var(--orange); animation: milrspin .8s linear infinite; }
+  @keyframes milrspin { to { transform: rotate(360deg); } }
   @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.09); } 100% { transform: scale(1); } }
   #voiceStatus { font-size: 15px; color: var(--muted); min-height: 44px; line-height: 1.55; }
   @media (max-width: 860px) {
@@ -666,8 +673,10 @@
   <div class="modal">
     <h2 style="justify-content:center" data-i18n="voiceChatTitle">🗣️ Voice chat with Milr</h2>
     <div class="voice-orb" id="voiceOrb">🎤</div>
-    <div id="voiceStatus"></div>
+    <div id="voiceStatus" role="status" aria-live="polite"></div>
+    <div id="voiceHint"></div>
     <div class="btn-row" style="justify-content:center">
+      <button class="btn" id="voiceRetry" style="display:none">↻ Try again</button>
       <button class="btn danger" id="voiceStop" data-i18n="stopVoice">■ Stop voice chat</button>
     </div>
   </div>
@@ -1028,7 +1037,12 @@ function bubbleFor(msg, idx, isLast) {
   col.className = 'msg-col';
   const bubble = document.createElement('div');
   bubble.className = 'bubble' + (who === 'bot' ? ' md' : '');
-  if (msg.type === 'image' && msg.imageUrl) {
+  if (msg.type === 'image' && msg.imageState === 'loading') {
+    bubble.innerHTML = '<div class="img-loading"><span class="spin"></span><span>' +
+      esc(msg.loadingText || '🎨 Milr is drawing your picture…') + '</span></div>';
+  } else if (msg.type === 'image' && msg.imageState === 'error') {
+    bubble.innerHTML = '<p>' + esc(msg.text || '') + '</p>';
+  } else if (msg.type === 'image' && msg.imageUrl) {
     bubble.innerHTML = '<span class="ai-label">AI-generated</span><br>' +
       '<img class="gen-img" alt="' + esc(msg.text || 'AI-generated image') + '" src="' + esc(msg.imageUrl) + '">' +
       '<p style="margin-top:7px">' + esc(msg.text || '') + '</p>';
@@ -1086,8 +1100,12 @@ function bubbleFor(msg, idx, isLast) {
       if (settings.voice) addBtn(t('speak'), b => toggleSpeak(msg.text || '', b));
       addBtn('👍', b => setFeedback(idx, 'up', b), msg.feedback === 'up' ? 'on' : '');
       addBtn('👎', b => setFeedback(idx, 'down', b), msg.feedback === 'down' ? 'on' : '');
-      if (msg.type === 'image' && msg.imageUrl) {
+      if (msg.type === 'image' && msg.imageUrl && msg.imageState !== 'loading') {
         addBtn(t('download'), () => downloadImage(msg.imageUrl));
+      }
+      if (msg.type === 'image' && msg.imageState === 'error' && msg.imagePrompt) {
+        addBtn('↻ ' + (settings.lang === 'bn' ? 'আবার চেষ্টা করুন' : 'Try again'),
+          () => retryImageMessage(idx));
       }
       if (isLast && !sending) {
         addBtn(t('regenerate'), () => regenerate());
@@ -1437,10 +1455,9 @@ async function askServerBrain(onToken, opts) {
   const body = { messages: buildMessages(20, 2000, null) };
   if (opts.image) body.image = { mime: opts.image.mime, data: opts.image.data };
   if (opts.searchContext) body.searchContext = opts.searchContext;
-  // No-token / idle guard: if the fast brain produces nothing for 20s
-  // (35s with a photo), abort it and fall back instead of hanging a minute.
-  // 20s balances a slow-but-working Gemini against the free brain's ~45s
-  // pause. The timer resets on every token; a stall after partial text
+  // No-token / idle guard: server race deadline is 12s (text); if nothing
+  // arrived by 13.5s (30s with a photo) abort and fall back instead of
+  // hanging. The timer resets on every token; a stall after partial text
   // keeps the partial reply rather than duplicating via the fallback.
   const controller = new AbortController();
   let timedOut = false, gotToken = false, partialText = '';
@@ -1448,7 +1465,7 @@ async function askServerBrain(onToken, opts) {
   const armIdle = () => {
     clearTimeout(idleTimer);
     idleTimer = setTimeout(() => { timedOut = true; controller.abort(); },
-      gotToken ? 25000 : (opts.image ? 35000 : 20000));
+      gotToken ? 25000 : (opts.image ? 30000 : 13500));
   };
   const onUserAbort = () => controller.abort();
   if (opts.signal) {
@@ -1790,6 +1807,13 @@ async function sendText(text, opts) {
       toast('🧠 Saved to memory: ' + note.slice(0, 60));
     }
   }
+  const imagePrompt = !image && !opts.skipAttach ? detectImageRequest(msg.text) : null;
+  if (imagePrompt) {
+    bumpDaily();
+    return startImageMessage(imagePrompt, imageSize).then(done => done
+      ? (settings.lang === 'bn' ? 'আপনার ছবি তৈরি হয়ে গেছে 🎨' : 'Your picture is ready 🎨')
+      : imageBusyText());
+  }
   return generateReply({ image: image });
 }
 function sendFromComposer() {
@@ -1899,7 +1923,15 @@ function compressImage(file) {
   });
 }
 
-/* ---------------- Image generation (Pollinations, free) ---------------- */
+/* ---------------- Image generation (free, validated, retried) ----------------
+   The free image service sometimes answers "busy" — as an error, or even
+   as a placeholder PICTURE. Milr must never present that as the result
+   (Rifat's screenshot, 2026-12-14). Flow: translate the prompt to English
+   if needed -> POST /api/image (server validates + retries across
+   models/seeds) -> only a validated image is shown, labelled AI-generated.
+   If the server route is unavailable (e.g. GitHub Pages copy), the client
+   does the same validation/retry directly. All fail -> friendly message
+   with a Try again button, never a fake picture. */
 const IMAGE_BLOCKLIST = ['nude', 'naked', 'porn', 'sexual', 'erotic', 'nsfw', 'gore', 'blood and guts',
   'child abuse', 'terrorist', 'bomb making', 'weapon instructions'];
 let imageSize = '1024x1024';
@@ -1924,6 +1956,198 @@ async function downloadImage(url) {
     window.open(url, '_blank', 'noopener');
   }
 }
+function imageBusyText() {
+  return settings.lang === 'bn'
+    ? 'দুঃখিত 😅 ছবি বানানোর ফ্রি সার্ভিসটা এখন খুব ব্যস্ত, তাই ছবিটা তৈরি করা যায়নি। একটু পরে আবার চেষ্টা করুন — নিচের বাটনে চাপ দিলেই হবে।'
+    : 'Sorry 😅 the free image service is very busy right now, so your picture could not be created. Please wait a little and tap Try again below.';
+}
+/* Bengali (or other non-English) prompt -> English image prompt.
+   Free MyMemory translation first; small built-in word map as fallback so
+   common requests still work offline of that service. */
+const BN_IMAGE_WORDS = {
+  'পাহাড়': 'mountain', 'পাহাড়': 'mountain', 'সুন্দর': 'beautiful', 'ছবি': 'picture',
+  'নদী': 'river', 'সমুদ্র': 'sea', 'সাগর': 'ocean', 'বন': 'forest', 'গাছ': 'tree',
+  'ফুল': 'flowers', 'আকাশ': 'sky', 'সূর্যাস্ত': 'sunset', 'সূর্যোদয়': 'sunrise',
+  'বিড়াল': 'cat', 'কুকুর': 'dog', 'পাখি': 'bird', 'ঘোড়া': 'horse', 'বাঘ': 'tiger',
+  'সিংহ': 'lion', 'হাতি': 'elephant', 'মাছ': 'fish', 'প্রজাপতি': 'butterfly',
+  'গ্রাম': 'village', 'শহর': 'city', 'বাড়ি': 'house', 'ঘর': 'house', 'বৃষ্টি': 'rain',
+  'চাঁদ': 'moon', 'তারা': 'stars', 'রাত': 'night', 'সকাল': 'morning', 'শিশু': 'child',
+  'মেয়ে': 'girl', 'ছেলে': 'boy', 'মানুষ': 'person', 'নৌকা': 'boat', 'ধানক্ষেত': 'rice field',
+  'ঝরনা': 'waterfall', 'হ্রদ': 'lake', 'মরুভূমি': 'desert', 'তুষার': 'snow',
+  'একটি': 'a', 'একটা': 'a', 'আমাকে': '', 'তৈরি': '', 'করে': '', 'দাও': '', 'দিন': '',
+  'বানাও': '', 'আঁকো': '', 'চাই': ''
+};
+async function toEnglishImagePrompt(prompt) {
+  const clean = String(prompt || '').trim();
+  const nonLatin = (clean.match(/[^\x00-\x7F]/g) || []).length;
+  if (!nonLatin) return clean;
+  const isBengali = /[\u0980-\u09FF]/.test(clean);
+  try {
+    const langpair = isBengali ? 'bn|en' : 'autodetect|en';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 7000);
+    const res = await fetch('https://api.mymemory.translated.net/get?q=' +
+      encodeURIComponent(clean.slice(0, 450)) + '&langpair=' + langpair,
+      { signal: controller.signal });
+    clearTimeout(timer);
+    if (res.ok) {
+      const data = await res.json();
+      const translated = data && data.responseData &&
+        String(data.responseData.translatedText || '').trim();
+      if (translated && !/QUERY LENGTH LIMIT|INVALID|MYMEMORY WARNING/i.test(translated)) {
+        return translated.replace(/^(please\s+)?(make|create|draw|give me)\s+(me\s+)?(a|an|the)?\s*(picture|image|photo)?\s*(of\s+)?/i, '').trim() || translated;
+      }
+    }
+  } catch (e) { /* fall through to word map */ }
+  const words = clean.split(/\s+/).map(w => {
+    const bare = w.replace(/[।,.!?]/g, '');
+    return BN_IMAGE_WORDS[bare] !== undefined ? BN_IMAGE_WORDS[bare] : (/^[\x00-\x7F]+$/.test(bare) ? bare : '');
+  }).filter(Boolean);
+  return words.length ? words.join(' ') : clean;
+}
+/* Client-side validation mirroring api/image.js: real image type, sane
+   size, aspect ratio close to what was asked (busy placeholder is a wide
+   banner, so a square/tall request returning wide = not our picture). */
+async function validateImageBlob(blob, wantW, wantH) {
+  if (!blob || !/^image\/(jpeg|png|webp)/.test(blob.type || '')) return false;
+  if (blob.size < 12000) return false;
+  try {
+    const bmp = await createImageBitmap(blob);
+    const ratioOk = Math.abs(Math.log((bmp.width / bmp.height) / (wantW / wantH))) <= Math.log(1.45);
+    const sizeOk = bmp.width >= 256 && bmp.height >= 256;
+    if (bmp.close) bmp.close();
+    return ratioOk && sizeOk;
+  } catch (e) {
+    return true; // cannot inspect: type+size already passed
+  }
+}
+async function fetchImageAttempt(url, wantW, wantH, timeoutMs, init) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, Object.assign({}, init || {}, { signal: controller.signal }));
+    if (!res.ok) {
+      let retryAfter = Number(res.headers.get('Retry-After')) || 0;
+      try {
+        const data = await res.json();
+        if (data && data.retryAfterSec) retryAfter = Number(data.retryAfterSec) || retryAfter;
+      } catch (e) {}
+      const err = new Error('image-http-' + res.status);
+      err.status = res.status; err.retryAfter = retryAfter;
+      throw err;
+    }
+    const blob = await res.blob();
+    if (!(await validateImageBlob(blob, wantW, wantH))) throw new Error('image-placeholder');
+    return blob;
+  } finally { clearTimeout(timer); }
+}
+async function generateImageBlob(englishPrompt, width, height, onProgress) {
+  const prompt = englishPrompt + ', detailed, beautiful lighting, high quality';
+  // 1) Server proxy (validates + retries server-side). 404/501 = no server
+  //    route on this copy -> direct attempts below. 503 = genuinely busy:
+  //    still try direct once or twice with different model/seed.
+  if (location.protocol.indexOf('http') === 0) {
+    try {
+      if (onProgress) onProgress(1);
+      return await fetchImageAttempt('/api/image', width, height, 65000, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prompt: prompt, width: width, height: height })
+      });
+    } catch (e) {
+      if (e && e.status === 400) throw e; // blocked/bad prompt: do not retry
+      if (onProgress) onProgress(2);
+    }
+  }
+  // 2) Direct free-service attempts, model+seed varied, backoff between.
+  const models = ['turbo', 'flux', 'turbo'];
+  let lastErr = null;
+  for (let attempt = 0; attempt < models.length; attempt++) {
+    if (attempt > 0) {
+      const hint = lastErr && lastErr.retryAfter ? Math.min(Math.max(lastErr.retryAfter, 4), 15) : 6;
+      if (onProgress) onProgress(2 + attempt);
+      await sleep(hint * 1000);
+    }
+    const seed = Math.floor(Math.random() * 1000000000);
+    const url = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(prompt) +
+      '?width=' + width + '&height=' + height + '&seed=' + seed +
+      '&model=' + models[attempt] + '&nologo=true&referrer=milr';
+    try {
+      return await fetchImageAttempt(url, width, height, 45000);
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error('image-busy');
+}
+function blobToStoredDataUrl(blob) {
+  // Compress to a storable JPEG data URL so the picture survives reload
+  // without filling localStorage. Falls back to an object URL (this
+  // session only) if canvas is unavailable.
+  return new Promise(resolve => {
+    const objectUrl = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = () => {
+      try {
+        const scale = Math.min(1, 1024 / Math.max(img.naturalWidth, img.naturalHeight));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+        canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', 0.82));
+      } catch (e) { resolve(objectUrl); }
+    };
+    img.onerror = () => resolve(objectUrl);
+    img.src = objectUrl;
+  });
+}
+async function runImageGeneration(msg, prompt, sizeStr) {
+  const parts = String(sizeStr || '1024x1024').split('x');
+  const width = Number(parts[0]) || 1024, height = Number(parts[1]) || 1024;
+  const bn = settings.lang === 'bn' || /[\u0980-\u09FF]/.test(prompt);
+  msg.imageState = 'loading';
+  msg.loadingText = bn ? '🎨 Milr আপনার ছবি আঁকছে… একটু অপেক্ষা করুন' : '🎨 Milr is drawing your picture… please wait';
+  saveChats(); renderChat(false); scrollDown();
+  try {
+    const english = await toEnglishImagePrompt(prompt);
+    const blob = await generateImageBlob(english, width, height, stage => {
+      msg.loadingText = bn
+        ? '🎨 ছবির সার্ভিসটা ব্যস্ত — আবার চেষ্টা করছি (' + stage + ')…'
+        : '🎨 Image service is busy — trying again (' + stage + ')…';
+      renderChat(false);
+    });
+    msg.imageUrl = await blobToStoredDataUrl(blob);
+    msg.imageState = 'done';
+    msg.text = prompt;
+    delete msg.loadingText;
+    saveChats(); renderChat(false); scrollDown();
+    addXp(10, 'imageMade');
+    return true;
+  } catch (e) {
+    msg.imageState = 'error';
+    msg.imagePrompt = prompt;
+    msg.imageSize = sizeStr;
+    msg.text = (e && e.status === 400)
+      ? (bn ? 'দুঃখিত, এই ধরনের ছবি Milr বানাতে পারে না। অন্য কিছু চেষ্টা করুন 😊'
+            : 'Sorry, Milr cannot create that kind of image. Please try a different idea 😊')
+      : imageBusyText();
+    delete msg.loadingText;
+    saveChats(); renderChat(false); scrollDown();
+    return false;
+  }
+}
+function startImageMessage(prompt, sizeStr) {
+  const c = currentChat();
+  const msg = { role: 'model', type: 'image', text: prompt, imageState: 'loading' };
+  c.messages.push(msg);
+  c.updated = Date.now();
+  saveChats(); renderAll();
+  return runImageGeneration(msg, prompt, sizeStr || imageSize);
+}
+function retryImageMessage(idx) {
+  const c = currentChat();
+  const msg = c && c.messages[idx];
+  if (!msg || msg.type !== 'image') return;
+  runImageGeneration(msg, msg.imagePrompt || msg.text, msg.imageSize || imageSize);
+}
 $('imageGenerate').onclick = () => {
   const prompt = $('imagePrompt').value.trim();
   const status = $('imageStatus');
@@ -1934,25 +2158,25 @@ $('imageGenerate').onclick = () => {
     return;
   }
   closeModal('imageModal');
-  const parts = imageSize.split('x');
-  const seed = Math.floor(Math.random() * 1000000000);
-  const url = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(prompt) +
-    '?width=' + parts[0] + '&height=' + parts[1] + '&seed=' + seed + '&nologo=true';
   const c = currentChat();
   c.messages.push({ role: 'user', text: '🎨 Create an image: ' + prompt });
   if (!c.title) c.title = '🎨 ' + prompt.slice(0, 38);
-  const imgMsg = { role: 'model', type: 'image', text: prompt, imageUrl: url };
-  c.messages.push(imgMsg);
   c.updated = Date.now();
   saveChats(); renderAll();
-  addXp(10, 'imageMade');
-  const lastImg = chatEl.querySelectorAll('.gen-img');
-  if (lastImg.length) {
-    const el = lastImg[lastImg.length - 1];
-    el.onload = () => scrollDown();
-    el.onerror = () => toast('Image service is busy — tap Regenerate or try again in a moment.');
-  }
+  startImageMessage(prompt, imageSize);
 };
+/* Chat-typed image requests ("draw a mountain", "আমাকে পাহাড়ের ছবি
+   তৈরি করে দাও") go to image generation, not the text brain. */
+function detectImageRequest(text) {
+  const t = String(text || '').trim();
+  if (!t || t.length > 300) return null;
+  const bn = /(ছবি|চিত্র|ইমেজ).{0,30}(তৈরি|বানাও|বানিয়ে|আঁকো|এঁকে|দাও|দিন|চাই)|(?:তৈরি|বানাও|আঁকো).{0,30}(ছবি|চিত্র|ইমেজ)/.test(t);
+  const en = /^(please\s+)?(draw|paint)\b/i.test(t) ||
+    /^(please\s+)?(create|make|generate|give me|show me)\b.{0,40}\b(image|picture|photo|painting|drawing|illustration)\b/i.test(t) ||
+    /\b(image|picture|photo)\s+of\b/i.test(t) && /^(please\s+)?(draw|paint|create|make|generate|give|show)\b/i.test(t);
+  if (!bn && !en) return null;
+  return t;
+}
 
 /* ---------------- Tools (client-side) ---------------- */
 const TOOLS = [
@@ -2281,102 +2505,267 @@ function toggleSpeak(text, btn) {
 }
 const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 let recogniser = null, listening = false;
-function listenOnce(onFinal, onState) {
+function voiceLang() { return settings.lang === 'bn' ? 'bn-BD' : 'en-US'; }
+function voiceText(en, bn) { return settings.lang === 'bn' ? bn : en; }
+/* Explicit mic permission first: without this, recognition on Android
+   Chrome often dies silently (not-allowed / service-not-allowed) and the
+   user just sees "nothing happens". getUserMedia gives a real prompt and
+   a real error we can explain. Tracks are stopped immediately — speech
+   recognition opens its own mic stream. */
+async function ensureMicPermission() {
+  if (!window.isSecureContext) {
+    const err = new Error('insecure-context'); err.code = 'insecure-context'; throw err;
+  }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return; // let recognition try
+  let stream = null;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) {
+    const err = new Error((e && e.name) || 'mic-error');
+    err.code = (e && e.name) || 'mic-error';
+    throw err;
+  } finally {
+    if (stream) stream.getTracks().forEach(tr => { try { tr.stop(); } catch (e) {} });
+  }
+}
+function micErrorMessage(code) {
+  const bn = settings.lang === 'bn';
+  if (code === 'NotAllowedError' || code === 'not-allowed' || code === 'service-not-allowed' ||
+      code === 'SecurityError') {
+    return bn
+      ? '🎤 মাইকের অনুমতি বন্ধ আছে। ব্রাউজারের ঠিকানার পাশের 🔒/ⓘ আইকনে চাপ দিয়ে Microphone → Allow করুন, তারপর আবার চেষ্টা করুন।'
+      : '🎤 Microphone permission is blocked. Tap the 🔒/ⓘ icon beside the address, set Microphone to Allow, then try again.';
+  }
+  if (code === 'NotFoundError' || code === 'audio-capture') {
+    return bn ? '🎤 কোনো মাইক পাওয়া যাচ্ছে না। হেডফোন/মাইক ঠিকমতো লাগানো আছে কিনা দেখুন।'
+              : '🎤 No microphone was found. Please check your mic or headset.';
+  }
+  if (code === 'insecure-context') {
+    return bn ? '🎤 ভয়েসের জন্য নিরাপদ (https) পেজ লাগবে। Milr-এর আসল লিংক থেকে খুলুন।'
+              : '🎤 Voice needs a secure (https) page. Please open Milr from its real link.';
+  }
+  if (code === 'unsupported' || code === 'language-not-supported') {
+    return bn ? '🎤 এই ব্রাউজারে ভয়েস চেনা যায় না। Chrome ব্রাউজারে Milr খুলে চেষ্টা করুন, অথবা লিখে পাঠান।'
+              : '🎤 Voice recognition is not supported in this browser. Please open Milr in Chrome, or type instead.';
+  }
+  if (code === 'network') {
+    return bn ? '🎤 ভয়েস সার্ভিসে পৌঁছানো যাচ্ছে না — ইন্টারনেট দেখে আবার চেষ্টা করুন।'
+              : '🎤 The voice service could not be reached — check your internet and try again.';
+  }
+  if (code === 'no-speech') {
+    return bn ? '🎤 কিছু শোনা যায়নি। মাইকের কাছে এসে আবার বলুন।'
+              : '🎤 I did not hear anything. Please speak closer to the mic and try again.';
+  }
+  return bn ? '🎤 শোনা যায়নি — আবার চেষ্টা করুন।' : '🎤 Could not hear you — please try again.';
+}
+function listenOnceWithLang(lang, onState) {
   return new Promise((resolve, reject) => {
-    if (!SpeechRec) { reject(new Error('unsupported')); return; }
+    if (!SpeechRec) { const e = new Error('unsupported'); e.code = 'unsupported'; reject(e); return; }
     const rec = new SpeechRec();
     recogniser = rec;
-    rec.lang = settings.lang === 'bn' ? 'bn-BD' : 'en-US';
+    rec.lang = lang;
     rec.interimResults = true;
+    rec.continuous = false;
     rec.maxAlternatives = 1;
-    let finalText = '';
+    let finalText = '', settled = false, heardAnything = false;
+    const fail = code => {
+      if (settled) return; settled = true;
+      const err = new Error(code); err.code = code; reject(err);
+    };
     rec.onresult = e => {
+      heardAnything = true;
       let interim = '';
       for (const result of e.results) {
         if (result.isFinal) finalText += result[0].transcript;
         else interim += result[0].transcript;
       }
-      if (onState) onState(finalText + interim);
+      if (onState) onState((finalText + interim).trim());
     };
-    rec.onerror = e => reject(new Error(e.error || 'mic-error'));
-    rec.onend = () => resolve(finalText.trim());
-    try { rec.start(); } catch (e) { reject(e); }
+    rec.onerror = e => {
+      // 'aborted' happens when we stop it ourselves (Stop button): resolve
+      // with whatever was heard instead of surfacing an error.
+      if (e.error === 'aborted') {
+        if (!settled) { settled = true; resolve(finalText.trim()); }
+        return;
+      }
+      fail(e.error || 'mic-error');
+    };
+    rec.onend = () => {
+      if (settled) return; settled = true;
+      const text = finalText.trim();
+      if (!text && !heardAnything) {
+        const err = new Error('no-speech'); err.code = 'no-speech'; reject(err);
+      } else resolve(text);
+    };
+    try { rec.start(); } catch (e) { fail('mic-error'); }
   });
+}
+async function listenOnce(onFinal, onState) {
+  const primary = voiceLang();
+  try {
+    return await listenOnceWithLang(primary, onState);
+  } catch (e) {
+    // Bengali recognition is missing on some Android builds: fall back to
+    // English recognition instead of failing the whole voice chat.
+    if (primary !== 'en-US' &&
+        (e.code === 'language-not-supported' || e.code === 'network' || e.code === 'service-not-allowed')) {
+      if (onState) onState(voiceText('Listening (English)…', 'শুনছি (ইংরেজি মোড)…'));
+      return listenOnceWithLang('en-US', onState);
+    }
+    throw e;
+  }
 }
 $('micBtn').onclick = async () => {
   if (!settings.voice) { toast('Voice is off — turn it on in ⚙️ Settings.'); return; }
-  if (!SpeechRec) { toast('🎤 Voice typing is not supported in this browser. Try Chrome.'); return; }
+  if (!SpeechRec) { toast(micErrorMessage('unsupported')); return; }
   if (listening) { if (recogniser) recogniser.stop(); return; }
+  try { await ensureMicPermission(); }
+  catch (e) { toast(micErrorMessage(e.code || e.message)); return; }
   listening = true;
   $('micBtn').classList.add('on');
-  $('micBtn').textContent = '🔴 Listening… tap to stop';
+  $('micBtn').textContent = voiceText('🔴 Listening… tap to stop', '🔴 শুনছি… থামাতে চাপ দিন');
   try {
     const text = await listenOnce(null, partial => { inputEl.value = partial; autoGrow(); });
     if (text) { inputEl.value = text; autoGrow(); inputEl.focus(); }
   } catch (e) {
-    toast(e.message === 'not-allowed'
-      ? 'Microphone permission was blocked. Allow it in your browser settings.'
-      : 'Could not hear you — please try again.');
+    toast(micErrorMessage(e.code || e.message));
   } finally {
     listening = false;
     $('micBtn').classList.remove('on');
     $('micBtn').textContent = t('voice');
   }
 };
+/* Speak a reply and resolve when done (or when stopped / timed out).
+   Handles: voices not loaded yet, Chrome pausing long speech, Android
+   requiring a user gesture (we unlock synthesis when voice chat opens). */
+function speakReply(text) {
+  return new Promise(resolve => {
+    if (!('speechSynthesis' in window)) { resolve(false); return; }
+    const clean = stripMarkdown(text);
+    if (!clean) { resolve(false); return; }
+    const lang = speechLangFor(clean);
+    const chunks = speechChunks(clean);
+    let done = false;
+    const finish = ok => { if (!done) { done = true; clearInterval(keepAlive); clearTimeout(hardStop); resolve(ok); } };
+    const keepAlive = setInterval(() => {
+      if (!voiceChatActive) { try { speechSynthesis.cancel(); } catch (e) {} finish(false); return; }
+      try { if (speechSynthesis.paused) speechSynthesis.resume(); } catch (e) {}
+    }, 400);
+    const hardStop = setTimeout(() => finish(true), Math.min(90000, 8000 + clean.length * 110));
+    const start = () => {
+      try { speechSynthesis.cancel(); } catch (e) {}
+      refreshVoices();
+      chunks.forEach((chunk, i) => {
+        const utter = makeUtterance(chunk, lang);
+        if (i === chunks.length - 1) {
+          utter.onend = () => finish(true);
+          utter.onerror = () => finish(false);
+        }
+        speechSynthesis.speak(utter);
+      });
+      try { speechSynthesis.resume(); } catch (e) {}
+    };
+    if (!cachedVoices.length) {
+      refreshVoices();
+      if (!cachedVoices.length) {
+        let waited = false;
+        const onVoices = () => { if (!waited) { waited = true; start(); } };
+        speechSynthesis.addEventListener('voiceschanged', onVoices, { once: true });
+        setTimeout(onVoices, 900); // do not wait forever for the voice list
+        return;
+      }
+    }
+    start();
+  });
+}
 let voiceChatActive = false;
-$('voiceChatBtn').onclick = async () => {
+function setVoiceState(state, statusText, hintText) {
+  const orb = $('voiceOrb'), status = $('voiceStatus'), hint = $('voiceHint');
+  orb.classList.remove('listening', 'thinking', 'speaking');
+  if (state) orb.classList.add(state);
+  orb.textContent = state === 'thinking' ? '💭' : state === 'speaking' ? '🔊' : '🎤';
+  if (statusText !== undefined) status.textContent = statusText;
+  if (hint) hint.textContent = hintText || '';
+}
+async function runVoiceChat() {
+  const retryBtn = $('voiceRetry');
+  retryBtn.style.display = 'none';
+  setVoiceState('thinking',
+    voiceText('Checking microphone…', 'মাইক পরীক্ষা করছি…'),
+    voiceText('Allow the microphone when your browser asks.', 'ব্রাউজার চাইলে মাইকের অনুমতি দিন (Allow)।'));
+  try { await ensureMicPermission(); }
+  catch (e) {
+    setVoiceState('', micErrorMessage(e.code || e.message),
+      voiceText('Fix the permission, then tap Try again.', 'অনুমতি ঠিক করে আবার চেষ্টা করুন।'));
+    retryBtn.style.display = '';
+    return;
+  }
+  // Unlock speech synthesis inside the user's tap gesture (Android Chrome
+  // otherwise silently refuses to speak replies that arrive later).
+  if ('speechSynthesis' in window) {
+    try {
+      const unlock = new SpeechSynthesisUtterance(' ');
+      unlock.volume = 0;
+      speechSynthesis.speak(unlock);
+      speechSynthesis.resume();
+    } catch (e) {}
+  }
+  let failures = 0;
+  while (voiceChatActive) {
+    setVoiceState('listening',
+      voiceText('Listening… speak now.', 'শুনছি… এখন বলুন।'),
+      voiceText('Speak in Bengali or English. Tap Stop to end.', 'বাংলা বা ইংরেজিতে বলুন। শেষ করতে Stop চাপুন।'));
+    let heard = '';
+    try {
+      heard = await listenOnce(null, partial => {
+        if (partial) $('voiceStatus').textContent = '“' + partial + '”';
+      });
+      failures = 0;
+    } catch (e) {
+      if (!voiceChatActive) break;
+      failures += 1;
+      const code = e.code || e.message;
+      const fatal = ['NotAllowedError', 'not-allowed', 'service-not-allowed',
+        'NotFoundError', 'audio-capture', 'insecure-context', 'unsupported'].includes(code);
+      setVoiceState('', micErrorMessage(code),
+        fatal ? voiceText('Tap Try again after fixing it.', 'ঠিক করে আবার চেষ্টা করুন।')
+              : voiceText('Listening again in a moment…', 'একটু পর আবার শুনছি…'));
+      if (fatal || failures >= 3) { retryBtn.style.display = ''; return; }
+      await sleep(1600);
+      continue;
+    }
+    if (!voiceChatActive) break;
+    if (!heard) continue;
+    setVoiceState('thinking',
+      voiceText('You: “' + heard + '”\nMilr is thinking…', 'আপনি: “' + heard + '”\nMilr ভাবছে…'), '');
+    const reply = await sendText(heard);
+    if (!voiceChatActive) break;
+    if (reply) {
+      setVoiceState('speaking',
+        'Milr: ' + stripMarkdown(reply).slice(0, 260),
+        voiceText('Milr is speaking…', 'Milr বলছে…'));
+      await speakReply(reply);
+    } else {
+      setVoiceState('', voiceText('Milr could not answer that. Listening again…',
+        'Milr উত্তর দিতে পারেনি। আবার শুনছি…'), '');
+      await sleep(1200);
+    }
+  }
+}
+$('voiceChatBtn').onclick = () => {
   if (!settings.voice) { toast('Voice is off — turn it on in ⚙️ Settings.'); return; }
   if (!SpeechRec || !('speechSynthesis' in window)) {
-    toast('🗣️ Voice chat needs a browser with speech support (try Chrome).');
+    toast(micErrorMessage('unsupported'));
     return;
   }
   voiceChatActive = true;
   openModal('voiceOverlay');
-  const status = $('voiceStatus'), orb = $('voiceOrb');
-  while (voiceChatActive) {
-    orb.classList.add('listening'); orb.textContent = '🎤';
-    status.textContent = 'Listening… speak now.';
-    let heard = '';
-    try {
-      heard = await listenOnce(null, partial => { status.textContent = '“' + partial + '”'; });
-    } catch (e) {
-      status.textContent = e.message === 'not-allowed'
-        ? 'Microphone permission was blocked. Allow it, then try again.'
-        : 'I could not hear that. Tap Stop, or wait and try again.';
-      await sleep(1800);
-      if (e.message === 'not-allowed') break;
-      continue;
-    }
-    if (!voiceChatActive) break;
-    if (!heard) { status.textContent = 'I did not hear anything — listening again…'; continue; }
-    orb.classList.remove('listening'); orb.textContent = '💭';
-    status.textContent = 'You: “' + heard + '”\nMilr is thinking…';
-    const reply = await sendText(heard);
-    if (!voiceChatActive) break;
-    if (reply) {
-      orb.textContent = '🔊';
-      status.textContent = 'Milr: ' + stripMarkdown(reply).slice(0, 220);
-      await new Promise(resolve => {
-        speechSynthesis.cancel();
-        const clean = stripMarkdown(reply);
-        const lang = speechLangFor(clean);
-        const chunks = speechChunks(clean);
-        const check = setInterval(() => {
-          if (!voiceChatActive) { speechSynthesis.cancel(); clearInterval(check); resolve(); }
-        }, 300);
-        chunks.forEach((chunk, i) => {
-          const utter = makeUtterance(chunk, lang);
-          if (i === chunks.length - 1) {
-            utter.onend = utter.onerror = () => { clearInterval(check); resolve(); };
-          }
-          speechSynthesis.speak(utter);
-        });
-        if (!chunks.length) { clearInterval(check); resolve(); }
-      });
-    }
-  }
-  orb.classList.remove('listening');
-  closeModal('voiceOverlay');
+  runVoiceChat();
+};
+$('voiceRetry').onclick = () => {
+  if (!voiceChatActive) voiceChatActive = true;
+  openModal('voiceOverlay');
+  runVoiceChat();
 };
 $('voiceStop').onclick = () => {
   voiceChatActive = false;
