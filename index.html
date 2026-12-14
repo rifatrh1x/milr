@@ -246,7 +246,7 @@ function addBubble(text, who) {
     const copy = document.createElement('button');
     copy.className = 'copy-btn'; copy.textContent = 'Copy';
     copy.onclick = () => {
-      if (navigator.clipboard) navigator.clipboard.writeText(text);
+      if (navigator.clipboard) navigator.clipboard.writeText(bubble.textContent);
       copy.textContent = 'Copied ✓';
       setTimeout(() => { copy.textContent = 'Copy'; }, 1500);
     };
@@ -254,6 +254,7 @@ function addBubble(text, who) {
   }
   chatEl.appendChild(row);
   scrollDown();
+  row.bubbleEl = bubble;
   return row;
 }
 
@@ -312,8 +313,64 @@ function bumpDaily() {
   localStorage.setItem('milr_daily', JSON.stringify(daily));
 }
 
+
+/* --- Streaming helper: read Server-Sent Events, call onToken per chunk --- */
+async function readSse(res, extract, onToken) {
+  if (!res.body || !res.body.getReader) throw new Error('no-stream');
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = '';
+  let full = '';
+  for (;;) {
+    const chunk = await reader.read();
+    if (chunk.done) break;
+    buffer += decoder.decode(chunk.value, { stream: true });
+    const lines = buffer.split('\n');
+    buffer = lines.pop() || '';
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed.startsWith('data:')) continue;
+      const data = trimmed.slice(5).trim();
+      if (!data || data === '[DONE]') continue;
+      try {
+        const text = extract(JSON.parse(data));
+        if (text) { full += text; if (onToken) onToken(text, full); }
+      } catch (e) { /* skip malformed line */ }
+    }
+  }
+  return full.trim();
+}
+
+function buildMessages(cap, chars) {
+  return [{ role: 'system', content: SYSTEM_PROMPT }]
+    .concat(history.slice(-cap).map(m => ({
+      role: m.role === 'user' ? 'user' : 'assistant',
+      content: String(m.text).slice(0, chars)
+    })));
+}
+
+/* --- Fast brain (server-side Gemini via /api/chat, when Rifat's env key is set).
+       Returns null silently when unavailable (no key 501, GitHub Pages 404,
+       file://, network error) so the caller falls back to the free brain. --- */
+async function askServerBrain(onToken) {
+  if (location.protocol.indexOf('http') !== 0) return null;
+  let res;
+  try {
+    res = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ messages: buildMessages(20, 2000) })
+    });
+  } catch (e) { return null; }
+  if (!res.ok) return null; // 501 no_key / 404 on GitHub Pages / 502 -> fallback
+  try {
+    const reply = await readSse(res, d => d.delta || '', onToken);
+    return reply || null;
+  } catch (e) { return null; }
+}
+
 /* --- Free brain (Pollinations classic API, no key) --- */
-async function askFreeBrain(noteEl) {
+async function askFreeBrain(noteEl, onToken) {
   // Respect the free tier gap so we do not hit the rate limit.
   const last = Number(localStorage.getItem('milr_last_free') || 0);
   let wait = FREE_GAP_MS - (Date.now() - last);
@@ -323,17 +380,13 @@ async function askFreeBrain(noteEl) {
     wait = FREE_GAP_MS - (Date.now() - last);
   }
   noteEl.textContent = 'Milr is thinking…';
-  const messages = [{ role: 'system', content: SYSTEM_PROMPT }]
-    .concat(history.slice(-16).map(m => ({
-      role: m.role === 'user' ? 'user' : 'assistant',
-      content: String(m.text).slice(0, 700) // keep total prompt under free-brain limit
-    })));
+  const messages = buildMessages(16, 700); // keep prompt under free-brain limit
   for (let attempt = 0; attempt < 2; attempt++) {
     localStorage.setItem('milr_last_free', String(Date.now()));
-    const res = await fetch('https://text.pollinations.ai/openai', {
+    let res = await fetch('https://text.pollinations.ai/openai', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'openai-fast', messages: messages, temperature: 0.8 })
+      body: JSON.stringify({ model: 'openai-fast', messages: messages, temperature: 0.8, stream: true })
     });
     if (res.status === 429 && attempt === 0) {
       const retryAfter = Number(res.headers.get('Retry-After')) || 45;
@@ -346,19 +399,37 @@ async function askFreeBrain(noteEl) {
       continue;
     }
     if (!res.ok) throw new Error('free-brain-' + res.status);
-    const data = await res.json();
-    const reply = data && data.choices && data.choices[0] && data.choices[0].message
-      ? String(data.choices[0].message.content || '').trim() : '';
-    if (!reply) throw new Error('free-brain-empty');
-    return reply;
+    // Stream tokens as they arrive; fall back to plain JSON if SSE fails.
+    try {
+      const reply = await readSse(res, d =>
+        (d.choices && d.choices[0] && d.choices[0].delta && d.choices[0].delta.content) || '', onToken);
+      if (reply) return reply;
+      throw new Error('free-brain-empty-stream');
+    } catch (streamErr) {
+      if (attempt === 1) throw new Error('free-brain-stream');
+      // One non-streaming retry (counts as a new free-brain request).
+      localStorage.setItem('milr_last_free', String(Date.now()));
+      res = await fetch('https://text.pollinations.ai/openai', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model: 'openai-fast', messages: messages, temperature: 0.8 })
+      });
+      if (!res.ok) throw new Error('free-brain-' + res.status);
+      const data = await res.json();
+      const reply = data && data.choices && data.choices[0] && data.choices[0].message
+        ? String(data.choices[0].message.content || '').trim() : '';
+      if (!reply) throw new Error('free-brain-empty');
+      if (onToken) onToken(reply, reply);
+      return reply;
+    }
   }
   throw new Error('free-brain-429');
 }
 
 /* --- Optional fast brain (user's own free Gemini key) --- */
-async function askGemini(key) {
+async function askGemini(key, onToken) {
   const model = localStorage.getItem('milr_model') || 'gemini-3.8-flash';
-  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':streamGenerateContent?alt=sse', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
     body: JSON.stringify({
@@ -372,9 +443,9 @@ async function askGemini(key) {
     err.status = res.status;
     throw err;
   }
-  const data = await res.json();
-  const reply = ((data.candidates && data.candidates[0] && data.candidates[0].content &&
-    data.candidates[0].content.parts) || []).map(p => p.text || '').join('').trim();
+  const reply = await readSse(res, d =>
+    ((d.candidates && d.candidates[0] && d.candidates[0].content &&
+      d.candidates[0].content.parts) || []).map(part => part.text || '').join(''), onToken);
   if (!reply) throw new Error('gemini-empty');
   return reply;
 }
@@ -404,14 +475,30 @@ async function send() {
   const noteEl = typingRow.querySelector('.wait-note');
 
   const key = localStorage.getItem('milr_key') || '';
+  let streamRow = null;
+  const onToken = (delta, full) => {
+    if (!streamRow) {
+      typingRow.remove();
+      streamRow = addBubble('', 'bot');
+    }
+    streamRow.bubbleEl.textContent = full;
+    scrollDown();
+  };
   try {
-    const reply = key ? await askGemini(key) : await askFreeBrain(noteEl);
-    typingRow.remove();
-    addBubble(reply, 'bot');
+    let reply = null;
+    if (key) {
+      reply = await askGemini(key, onToken);
+    } else {
+      reply = await askServerBrain(onToken); // fast for everyone once env key is set
+      if (!reply) reply = await askFreeBrain(noteEl, onToken);
+    }
+    if (!streamRow) { typingRow.remove(); addBubble(reply, 'bot'); }
+    else streamRow.bubbleEl.textContent = reply;
     history.push({ role: 'model', text: reply }); saveHistory();
     bumpDaily();
   } catch (err) {
     typingRow.remove();
+    if (streamRow) streamRow.remove();
     let msg = 'Sorry, something went wrong. Please try again in a moment.';
     if (err && (err.status === 400 || err.status === 403)) {
       msg = 'Your Gemini key is not working. Open ⚙️ Settings to check it, or remove it and Milr will use the free brain.';

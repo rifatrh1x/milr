@@ -121,3 +121,54 @@ the condensed prompt in BOTH `index.html` and `~/workspace/rifav/src/lib/milr.ts
 ## Later ideas (only with Rifat's approval)
 - Voice input/replies, image understanding, "@Milr" mentions in Rifav
   posts/comments, per-user chat history in Supabase, Play Store listing.
+
+## Speed upgrade (2026-12-14) — streaming + server-side Gemini
+
+Rifat approved both speed fixes. Architecture, fastest first:
+
+1. **Server-side Gemini (fast for EVERY visitor, once key is set)**
+   - Standalone: `api/chat.js` (Vercel function, POST `/api/chat`)
+   - Rifav: `api/milr.js` in the rifav codebase (POST `/api/milr`; the
+     existing SPA rewrite in `vercel.json` does not block `/api/*`
+     functions — same pattern as the existing `api/share-post.js`, so
+     `vercel.json` was NOT changed)
+   - Both read **`GEMINI_API_KEY`** from the Vercel environment, call
+     `gemini-3.8-flash` (fallback `gemini-2.5-flash`), and stream the reply
+     as SSE `data: {"delta":"..."}` … `data: [DONE]`. The key is never
+     logged or returned. Input is validated (max 24 messages, 8,000
+     chars/message, 30,000 total).
+   - **No key set -> `501 {"error":"no_key"}`** and the client silently
+     falls back to the free brain. On GitHub Pages `/api/chat` 404s and the
+     same silent fallback happens. Nothing breaks before the key is added.
+2. **Free Pollinations brain, now STREAMING** — answers appear word by word
+   (`stream: true`, SSE delta parsing) in both UIs; typing indicator shows
+   until the first token; 45-second pause countdown + one 429 retry kept;
+   if SSE fails before any token, one non-streaming retry.
+3. **Optional personal Gemini key in standalone Settings** — now also
+   streamed (`streamGenerateContent?alt=sse`). Still optional, still stored
+   only in that browser.
+
+### Rifat's one-time step to switch on fast replies for everyone
+1. Get a free key at https://aistudio.google.com/apikey (sign in with
+   Google, accept terms, "Create API key" — no money, no card).
+   **Never paste the key in chat, code or GitHub.**
+2. Vercel dashboard -> project **`milr`** -> Settings -> Environment
+   Variables -> add name **`GEMINI_API_KEY`**, paste the key as value
+   (Production), Save.
+3. Same again in the **Rifav** Vercel project (same name, same key).
+4. Redeploy both projects (Deployments -> latest -> Redeploy, or push any
+   commit). After that, every visitor gets fast streamed replies with no
+   45-second wait; if Gemini quota/errors occur, Milr automatically falls
+   back to the free brain.
+
+Honest notes: Gemini free-tier quota is shared by all visitors (project
+level), so very heavy use can hit 429s — fallback covers that. The
+`/api/*` endpoints accept the Milr system prompt from the client, so in
+theory someone could misuse the quota as a generic chat proxy; validation
+caps size, and the key itself stays secret. Tighten later if abused
+(server-side prompt / rate limit).
+
+### Re-upload list for this upgrade
+- milr repo: `index.html` (root), `api/chat.js` (new), `README.md` (root)
+- rifav5 repo: `src/lib/milr.ts`, `src/pages/Milr.tsx`, `api/milr.js` (new)
+  (`vercel.json` unchanged)
