@@ -1,7 +1,7 @@
 'use strict';
 /* Milr service worker: cache the app shell so Milr opens instantly and
    installable. Chat API calls always go to the network. */
-const CACHE = 'milr-v2';
+const CACHE = 'milr-v3';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', event => {
@@ -21,6 +21,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
+  if (url.pathname.indexOf('/api/') !== -1) return; // API always live, never cached
   event.respondWith(
     fetch(event.request)
       .then(response => {

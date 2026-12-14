@@ -1,0 +1,90 @@
+# Milr Changelog
+
+All notable changes to Milr, Rifat's own AI (standalone app + special
+feature inside Rifav). Dates are Asia/Dhaka.
+
+## 2026-12-14 — Big upgrade
+
+Milr grows from a chat app into a full free AI app. Still completely free,
+no login, no API key needed for users.
+
+### Added
+- **Fun modes** — one-tap playful modes that change how Milr answers
+  (funnier, more creative, story/joke style, focused study style).
+- **Personas** — selectable personas that adjust Milr's tone and role for
+  the conversation; identity and safety rules stay the same in every persona.
+- **Voice** — voice input (speak instead of typing, browser speech
+  recognition) and voice replies (Milr reads answers aloud, with stop).
+  Availability depends on browser/device.
+- **Image understanding** — attach a photo and ask Milr about it (describe,
+  read text, explain, caption ideas, homework help).
+- **Image generation** — create images from a description; every generated
+  image is clearly labelled **"AI-generated"**.
+- **Web search toggle** — when on, Milr can look up current information
+  (news, prices, weather, scores) via `api/search.js` + Tavily; when off,
+  Milr answers from its own knowledge only. Needs the optional
+  `TAVILY_API_KEY` server env var; without it, search reports unavailable
+  and chat continues normally.
+- **Tools** — quick tools/shortcuts for posts and captions, translation,
+  summarising, study help, ideas, daily-life help, and basic coding.
+- **Memory** — Milr can remember facts the user chooses to save (name,
+  preferences, projects). Stored locally on the device; viewable and
+  clearable in Settings; never required.
+- **Streaks** — daily-use streak stored locally to encourage coming back.
+  Friendly nudge only; no prizes or penalties.
+- **Share links** — share a conversation by link. The link contains the
+  chat text, so anyone with the link can read it (privacy note shown in
+  app and README).
+- **Settings with English/Bengali (EN/BN)** interface language (default
+  English), plus memory, voice, and search preferences. Milr's replies
+  still follow the language the user writes in.
+- **Info pages** — in-app pages about Milr, Rifat, how Milr works honestly
+  (built by Rifat on third-party AI models via free APIs, not trained from
+  scratch), privacy, and install help.
+- **`api/search.js`** — new Vercel function backing the search toggle
+  (optional `TAVILY_API_KEY` env var, key never exposed to clients).
+- **Docs** — README rewritten for the upgrade (features, architecture,
+  honest statement, free-services/limits table, env vars, privacy, install
+  instructions for Android/iPhone/Windows/Mac, TWA/Capacitor + Play $25 and
+  Tauri/Electron wrapper summary, troubleshooting, launch checklist,
+  growth/cost plan); this CHANGELOG added; `milr-knowledge.md` updated so
+  Milr describes its new abilities and honest limits accurately.
+
+### Changed
+- Knowledge book: Milr now knows it can search (only with the toggle on),
+  use voice, understand and generate (labelled) images, switch fun
+  modes/personas, use tools, remember locally, and share chats by link.
+  Honest limits updated accordingly (no live info with search off;
+  generated images can be wrong and must stay labelled).
+- Interface language is now a setting (EN/BN) instead of English-only.
+
+### Unchanged
+- Fast brain: server-side Gemini via `api/chat.js` (`GEMINI_API_KEY` env),
+  streaming replies, Pollinations free fallback, Rifav `/milr` powered
+  cross-origin via CORS from the same endpoint.
+- Free for everyone, guest access, PWA install, orange branding.
+
+## 2026-12-14 — Speed upgrade (streaming + server-side Gemini)
+
+- Server-side Gemini brain (`api/chat.js`, env `GEMINI_API_KEY`) so every
+  visitor gets fast replies; streaming word-by-word answers in standalone
+  and Rifav; Pollinations fallback also streaming with countdown + retry.
+- Rifav-side Milr calls the standalone brain cross-origin (CORS for
+  `rifav-app.vercel.app` and `rifav5-omega.vercel.app`) — one key powers both.
+- Optional personal Gemini key in Settings, also streamed, stored only in
+  that browser.
+
+## 2026-12-14 — Knowledge training
+
+- `milr-knowledge.md` knowledge book added (Milr, Rifat, Rifav, RIFOI,
+  skills, honest limits, FAQ); condensed system prompt embedded identically
+  in the standalone app and Rifav. Knowledge-base training, not model
+  retraining.
+
+## 2026-12-14 — Launch
+
+- Milr named by Rifat and launched: standalone PWA (chat history, copy
+  button, quick chips, installable, orange branding) at
+  https://milr-gamma.vercel.app and https://rifatrh1x.github.io/milr/,
+  plus Milr inside Rifav at https://rifav-app.vercel.app/milr.
+- Free Pollinations brain (no key needed) with honest rate-limit handling.

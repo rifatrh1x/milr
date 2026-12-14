@@ -3,178 +3,363 @@
 Milr is Rifat's own AI software: a **standalone AI app** of its own, and also a
 **special feature inside Rifav** (his social media app, route `/milr`).
 Name finalised 2026-12-14 by Rifat; pronunciation "Miller" is fine with him.
-**English-only UI** — no Bengali text in the app (verified: 0 Bengali
-characters). Milr replies in the user's language, default English.
-**Completely free, no login, no API key needed for users.**
+**Completely free for users — no login, no payment, no API key needed.**
 
-Name check: no AI company/app named Milr found. MILR is a registered US
-trademark of B.E. Meyers for a laser rangefinder (different field); milr is a
-statistics R package; Cornell has a MILR degree. Told to Rifat before he chose.
+- Standalone: https://milr-gamma.vercel.app
+  (static mirror: https://rifatrh1x.github.io/milr/)
+- Inside Rifav: https://rifav-app.vercel.app/milr (guests included)
 
-## Final state (built overnight 2026-12-14)
+Name check (done before Rifat chose the name): no AI company/app named Milr
+found. MILR is a registered US trademark of B.E. Meyers for a laser
+rangefinder (different field); `milr` is a statistics R package; Cornell has
+a MILR degree.
 
-### Standalone app — this folder, deploy-ready as-is
-- `index.html` — single-file chat app, mobile-first, orange Milr branding
-- `manifest.json` + `icon-192.png` / `icon-512.png` / `icon-maskable-512.png`
-  / `apple-touch-icon.png` + `sw.js` — installable PWA, opens instantly,
-  theme-color `#ff6402`
-- `milr-logo.svg` — source logo
-- Chat history + copy button + quick chips (post / caption / translate /
-  idea / joke), new-chat button, install button when the browser offers it
-- Settings: optional Gemini key for faster replies (see below)
+## Honest statement — what Milr is and is not
 
-### Brain — works immediately, no key
-- Default: **Pollinations classic API** (`POST https://text.pollinations.ai/openai`,
-  model `openai-fast`), free anonymous tier, verified live 2026-12-14.
-- Honest free-tier limits: about **one request every 45 seconds per IP** and
-  roughly **100 replies/day per IP**. The app waits out the gap with a
-  friendly countdown instead of failing, retries once automatically after a
-  429 (honouring `Retry-After`), and caps itself at 100 messages/day/device.
-  Because the limit is per user IP, each visitor gets their own allowance.
-- Optional upgrade: if a user pastes their own free Gemini API key in
-  Settings, Milr uses Gemini (`gemini-3.8-flash` default) with no waiting.
-  The key is stored only in that browser's localStorage, never sent anywhere
-  except Google. Nobody needs this — it is purely a speed option.
-- Character (system prompt, same in standalone + Rifav): friendly AI friend
-  created by Rifat; standalone app + special feature in Rifav; posts,
-  captions, translation, ideas, study help; never claims to be another
-  company's AI; politely refuses harmful/illegal requests.
+Milr was **built by Rifat**: the app, name, character, knowledge base,
+features and design are his. Milr is **not an AI model trained from scratch**
+— training a model from scratch is not possible for free. Under the hood,
+Milr connects to **third-party AI models through free APIs** (Google Gemini
+free tier as the fast brain, Pollinations free API as fallback). Milr's own
+"training" is its knowledge book (`milr-knowledge.md`) + character + skills,
+embedded in its system prompt. Milr never claims to be Gemini, ChatGPT, or
+any other company's AI; if asked how it works, it answers honestly in the
+terms above. A fine-tuned open model is a possible later step, only with
+Rifat's approval.
 
-### Inside Rifav (separate codebase `~/workspace/rifav/`)
-- `src/pages/Milr.tsx` — Milr chat page matching Rifav design (orange
-  `#FF6402` gradient), public route `/milr` (guests included, no login)
-- `src/lib/milr.ts` — shared brain + character prompt + limit handling
-- Entry points: orange **Milr** pill in the top header (mobile + desktop)
-  and **Milr AI** in the desktop sidebar
-- `npm run build` passes (tsc + vite); Milr chunk ~8.6 kB (3.6 kB gzip)
+## Features (big upgrade, 2026-12-14)
 
-## Training — Milr's knowledge (added overnight 2026-12-14)
+### Chat core
+- Streaming replies, word by word, with a typing indicator until the first
+  token arrives
+- Chat history saved on the device, new-chat button, copy button,
+  quick-start chips (post / caption / translate / idea / joke / study …)
+- Replies in the user's language (Bengali, English, others); default English
+- Installable PWA: home-screen icon, opens instantly, orange Milr branding
+  (theme colour `#ff6402`)
 
-Rifat ordered Milr trained a lot so all information can be obtained from it.
-Honest note: the underlying AI model cannot be retrained for free, so
-Milr's training is a **knowledge base + character + skills** embedded in its
-system prompt. Full book: **`milr-knowledge.md`** in this folder.
+### Fun modes
+- Playful one-tap modes that change how Milr answers — e.g. funnier, more
+  creative, story/joke style, or focused study style — without changing who
+  Milr is. Turn a mode off to return to normal friendly chat.
 
-What Milr now knows:
-- **Itself:** Milr, created by Rifat, standalone app + special feature inside
-  Rifav (`/milr`), completely free, no login/API key needed, friendly
-  character, replies in the user's language (default English)
-- **Rifat:** web developer/founder from Tangail, Bangladesh; founder of
-  Rifav and RIFOI; React/Next.js/TypeScript/Tailwind/Supabase; Fiverr
-  freelancer **rifathosenx** (e-commerce sites, landing pages, bug
-  fix/redesign/speed) — Milr can tell people how to hire him
-- **Rifav:** rifav-app.vercel.app, guest browsing, free Google/email signup,
-  full feature list (posts, reactions, comments, follows, groups, messaging,
-  Vibes, Reels, polls, Time Capsule, Close Circle, Mood/Notes, voice posts,
-  badges, verified badge, push notifications, Milr inside); never promises
-  badges/income/followers
-- **RIFOI:** rifoi.vercel.app, COD + bKash/Nagad/Rocket, delivery 60 taka
-  Dhaka 1–2 days / 120 taka outside 2–4 days / free over 1,500 taka, 7-day
-  returns, contact rifathosen24x@gmail.com, hotline/WhatsApp 01312812139,
-  how to order; never invents products/prices/stock
-- **Skills:** chat, posts/captions/bios, translation, step-by-step study
-  help, general knowledge, business/content/gift ideas, daily-life help,
-  basic coding, jokes/stories/poems, summaries, advice
-- **Honest limits + safety:** no live internet/news, knowledge may be
-  outdated, can make mistakes, not a doctor/lawyer/financial advisor,
-  politely refuses harmful/illegal requests, never asks for
-  passwords/OTP/bank details, never claims to be Gemini/ChatGPT/others
-- **FAQ ready answers:** who made you, is it free, login?, what is
-  Rifav/RIFOI, how to join Rifav, how to order, how to hire Rifat, languages
+### Personas
+- Selectable personas that adjust Milr's tone and role for the conversation
+  (for example a teacher-like helper, a writing coach, or a cheerful friend).
+  Personas change style only: Milr still says Rifat created it and keeps the
+  same safety rules in every persona.
 
-Implementation: a condensed **4,432-character** system prompt (identical in
-standalone `index.html` and Rifav `src/lib/milr.ts`) carries this knowledge
-on every message. History sent to the free brain is capped (last 16
-messages × 700 chars) so prompt + history stays under Pollinations'
-16,000-character limit. New quick chips in both UIs: "What is Rifav?",
-"Help me study", "Give me a business idea".
+### Voice
+- **Voice input:** tap the microphone and speak instead of typing
+  (browser speech recognition; availability depends on browser/device).
+- **Voice replies:** Milr can read its answers aloud (browser
+  text-to-speech), with the option to stop playback. Voice quality and
+  available languages depend on the device.
 
-**To teach Milr more later:** add facts to `milr-knowledge.md`, then update
-the condensed prompt in BOTH `index.html` and `~/workspace/rifav/src/lib/milr.ts`
-(keep them identical, prompt under ~6,000 chars), re-run tests, redeploy.
+### Images — understand and generate
+- **Image understanding:** attach or upload a photo and ask Milr about it —
+  describe it, read text in it, explain what's happening, help with a
+  homework photo, suggest a caption, and more.
+- **Image generation:** ask Milr to create an image from a description.
+  Every generated image is clearly labelled **"AI-generated"** in the app,
+  and users should keep that label when sharing. Generated images can be
+  wrong or strange in details (hands, text, logos) — check before use, and
+  never present a generated image as a real photo.
 
-## Deploy (parent, via already-signed-in GitHub/Vercel browser)
-1. GitHub: create public repo **`milr`** under rifatrh1x, upload everything in
-   this folder to the repo root (`index.html` must be at root).
-2. Vercel: Add New Project → import `milr` → framework "Other", no build
-   command, output directory = root → Deploy. Result: `milr-*.vercel.app`.
-3. Rifav: upload the 4 changed files (`src/pages/Milr.tsx`, `src/lib/milr.ts`,
-   `src/App.tsx`, `src/components/Layout.tsx`) to the `rifav5` repo; Vercel
-   auto-deploys. Then verify `rifav-app.vercel.app/milr` and the header pill.
-4. After deploy, send one real message on each to confirm the free brain
-   answers from a browser origin (CORS is documented as enabled by
-   Pollinations, but this could not be fully verified from the build machine).
+### Web search (toggle)
+- A **search toggle**: when it is **on**, Milr can look up current
+  information on the web (news, prices, weather, scores, recent events) and
+  answer using what it finds. When it is **off**, Milr answers only from its
+  own knowledge and says so for live questions. Search needs the optional
+  `TAVILY_API_KEY` on the server (see below); without it, chat keeps working
+  and search simply reports that it is unavailable.
 
-## Costs and limits — honest
-- Hosting: Vercel free tier. Brain: Pollinations free tier. Total: **$0**.
-- The free brain is slower than paid AI (45-second gap) and its limits/terms
-  can change; it is best-effort with no uptime guarantee.
-- If Milr grows: options are a free Gemini key server-side (higher limits),
-  a Pollinations key, or a fine-tuned open model — all later, with Rifat's
-  approval. None is needed to launch.
+### Tools
+- Built-in quick tools for common jobs — writing posts/captions/bios,
+  translation, summarising long text, study help step by step, business and
+  content ideas, daily-life help, and basic coding help — reachable from
+  quick chips / tool shortcuts instead of typing a long prompt.
+
+### Memory
+- Milr can remember helpful facts the user chooses to save (name,
+  preferences, ongoing projects) so later chats feel personal. Memory is
+  stored **locally on the user's device**, can be viewed and cleared in
+  Settings, and is never required — guest chat works fully without it.
+  Users should not save passwords, OTP codes, or bank details in memory;
+  Milr will never ask for them.
+
+### Streaks
+- A daily-use streak encourages coming back: chat with Milr on consecutive
+  days to grow the streak. Streaks are stored locally on the device; they
+  are a friendly nudge only — no prizes, payments, or penalties.
+
+### Share links
+- Share a conversation with a link: the recipient opens it and reads the
+  chat. **The link itself contains the chat text**, so anyone who has the
+  link can read that conversation — do not share chats containing private
+  information. There is no server copy to delete; a shared link keeps
+  working as long as someone has it.
+
+### Settings (English / Bengali)
+- Interface language: **English or Bengali (EN/BN)** setting; default
+  English. (Milr's replies always follow the language the user writes in,
+  whatever the interface language.)
+- Memory on/off and clear-memory, voice reply on/off, search default,
+  theme/display options where available, and the optional personal Gemini
+  key for faster replies (see Brain below).
+
+### Info pages
+- In-app info pages explaining what Milr is, who made it (Rifat), how it
+  works honestly (third-party models via free APIs), privacy in plain words,
+  and how to install the app.
+
+### Inside Rifav
+- Milr also lives inside Rifav at `/milr` (separate codebase
+  `~/workspace/rifav/`): public route, guests included, orange **Milr** pill
+  in the header and **Milr AI** in the desktop sidebar. Rifav-side Milr uses
+  the same brain (see Architecture), so one server key powers both.
+
+## Architecture
+
+Single-page app + two small Vercel serverless functions. No database, no
+user accounts, no build step for the standalone app.
+
+```
+Browser (index.html, PWA)
+  │
+  ├─ POST /api/chat    ──► api/chat.js ──► Google Gemini (fast brain)
+  │        ▲                    │            env: GEMINI_API_KEY
+  │        │                    └─ no key / quota / error ─► client fallback
+  │        │
+  │        └─ Rifav (/milr) calls this same endpoint cross-origin (CORS,
+  │           allowed origins: rifav-app.vercel.app, rifav5-omega.vercel.app)
+  │
+  ├─ POST /api/search  ──► api/search.js ──► Tavily web search (optional)
+  │                                         env: TAVILY_API_KEY
+  │
+  └─ Fallback brain (direct from browser): Pollinations classic free API
+     POST https://text.pollinations.ai/openai  (model: openai-fast)
+```
+
+- **`index.html`** — the whole standalone app (UI, fun modes, personas,
+  voice, images, tools, memory, streaks, share links, settings, info
+  pages). Plus `manifest.json`, icons, `sw.js` (PWA), `milr-logo.svg`.
+- **`api/chat.js`** — Vercel function. Reads `GEMINI_API_KEY` from the
+  environment (never logged or returned), calls Gemini (`gemini-3.8-flash`,
+  fallback `gemini-2.5-flash`), streams the reply as SSE
+  `data: {"delta":"..."}` … `data: [DONE]`. Input is validated (message
+  count and size caps). CORS is allowed only for the Rifav origins above,
+  so Rifav needs no second key. **No key set → `501 {"error":"no_key"}`**
+  and the client silently falls back to the free brain.
+- **`api/search.js`** — Vercel function for the web-search toggle. Reads the
+  optional `TAVILY_API_KEY`; when the toggle is on, the client sends the
+  query here and Milr answers using the returned results. No key → search
+  reports unavailable and normal chat continues.
+- **Pollinations fallback** — free anonymous tier, streaming. Honest limits:
+  about **one request every 45 seconds per IP** and roughly **100
+  replies/day per IP**. The app waits out the gap with a friendly countdown,
+  retries once after a 429 (honouring `Retry-After`), and caps itself at
+  100 messages/day/device. Because the limit is per user IP, each visitor
+  gets their own allowance. This is also what the GitHub Pages mirror uses
+  (no `/api/*` there — the fallback is automatic and silent).
+- **Optional personal Gemini key** — a user may paste their own free Gemini
+  key in Settings for faster replies on their own device. It is stored only
+  in that browser's localStorage and sent only to Google. Nobody needs this.
+- **Character/knowledge** — the system prompt (condensed from
+  `milr-knowledge.md`) is identical in the standalone app and Rifav
+  (`src/lib/milr.ts`); keep them in sync when teaching Milr new facts.
+  History sent to the free brain is capped so prompt + history stays under
+  Pollinations' character limit.
+
+Known honest weakness: the `/api/*` endpoints accept the Milr system prompt
+from the client, so in theory someone could misuse the quota as a generic
+chat proxy. Validation caps size and the key itself stays secret. Tighten
+later if abused (server-side prompt, rate limiting) — see Growth plan.
+
+## Free services and limits
+
+Total running cost today: **$0**. Every service is a free tier; limits are
+real and can change — the app is built to degrade gracefully (fallback
+brain, countdowns, clear messages) instead of breaking.
+
+| Service | Used for | Free-tier limit (honest) | If the limit is hit |
+|---|---|---|---|
+| Vercel (Hobby) | Hosting + `api/chat.js`, `api/search.js` | Free bandwidth/function quotas; non-commercial terms | Site/functions pause until quota resets; GitHub Pages mirror still serves the app with the fallback brain |
+| Google Gemini API (free tier) | Fast brain for every visitor | Project-level quota shared by **all** visitors; exact RPM/RPD depends on model — check AI Studio dashboard | 429s → Milr automatically falls back to Pollinations |
+| Pollinations classic API | Fallback brain (and GitHub Pages) | ~1 request / 45 s per IP, ~100 replies/day per IP | Friendly countdown, one automatic retry; slower replies |
+| Tavily (optional) | Web search toggle | Free-tier monthly search credits — check the Tavily dashboard for the current allowance | Falls back to DuckDuckGo/Wikipedia search; normal chat unaffected |
+| GitHub Pages | Static mirror of the app | Static hosting only, no server functions | Mirror always uses the Pollinations fallback |
+| Browser Web Speech API | Voice input + voice replies | Free, but browser/device dependent; recognition may use the browser vendor's service | Mic/speaker buttons hide or report unavailable; typing always works |
+| Free image provider | Image generation | Provider's free quota/queue; quality varies | Generation reports busy/unavailable; chat unaffected |
+
+### Environment variables (Vercel project `milr` → Settings → Environment Variables)
+
+| Name | Required? | Purpose |
+|---|---|---|
+| `GEMINI_API_KEY` | For fast replies for everyone | Server-side Gemini brain. Free key from https://aistudio.google.com/apikey (Google sign-in, no card). **Never paste it in chat, code, or GitHub.** Without it, Milr still works via the Pollinations fallback. One key here also powers Rifav's `/milr` via CORS — no second key needed there. |
+| `TAVILY_API_KEY` | Optional | Improves the web-search toggle (`api/search.js`): with it, Tavily is used first; without it, search still works free via DuckDuckGo/Wikipedia fallback (less reliable). Free key from Tavily's dashboard. Same secrecy rule: env only, never in code/chat. |
+
+After adding or changing an env var, redeploy the `milr` project
+(Deployments → latest → Redeploy, or push any commit).
+
+## Privacy notes
+
+- **No accounts, no tracking database.** Guest chat history, memory, streaks
+  and settings are stored **locally in the user's browser** (localStorage).
+  Clearing browser data or using Settings → clear removes them.
+- **Chat content** is sent to the AI provider that answers (Gemini via the
+  server function, or Pollinations directly from the browser) so it can
+  generate the reply. Do not send passwords, OTP codes, bank/card details,
+  or private keys to Milr — it will never ask for them.
+- **Share links contain the chat text inside the link itself.** Anyone with
+  the link can read that conversation. There is no server copy, so a link
+  cannot be revoked — share only what you are happy for others to read.
+- **Images** the user attaches are sent to the AI provider for
+  understanding; generated images come from the image provider and are
+  labelled "AI-generated".
+- **Voice input** uses the browser's speech recognition, which on some
+  browsers sends audio to the browser vendor's service to transcribe.
+  Voice replies are generated on-device by the browser.
+- **Web search** (only when the toggle is on) sends the search query to
+  Tavily. With the toggle off, nothing is searched.
+- **API keys** live only in Vercel environment variables (server) or, for
+  the optional personal key, only in that user's browser. Keys are never
+  logged, returned to clients, or committed to GitHub.
+
+## Install Milr like an app
+
+Milr is a PWA — installable from the browser, no app store needed.
+
+- **Android (Chrome):** open https://milr-gamma.vercel.app → tap the
+  install button in Milr if shown, or Chrome menu (⋮) → **Install app** /
+  **Add to Home screen** → Install. Milr appears on the home screen and
+  opens full-screen.
+- **iPhone/iPad (Safari):** open the site in Safari → Share button →
+  **Add to Home Screen** → Add. (Install only works from Safari on iOS,
+  not Chrome.)
+- **Windows (Chrome/Edge):** open the site → install icon in the address
+  bar (or menu → **Install Milr**) → Install. Milr gets its own window and
+  Start-menu entry.
+- **Mac (Chrome/Edge/Safari):** Chrome/Edge — install icon in the address
+  bar → Install. Safari — File → **Add to Dock**. Milr then opens like a
+  desktop app.
+
+Uninstalling is just removing the icon/app; chat history and memory live in
+the browser profile, so they survive uninstall/reinstall on the same browser
+until browser data is cleared.
+
+## Wrapper guide (summary) — real APK / desktop app later
+
+Only with Rifat's approval; the PWA already covers phones and desktops free.
+
+- **Android APK, free:** wrap the PWA with a **TWA** (Trusted Web Activity,
+  e.g. via PWABuilder/Bubblewrap) — a thin native shell around the live
+  site, so updates deploy by updating the website. **Capacitor** is the
+  alternative if native plugins (push, filesystem, etc.) are ever needed;
+  it bundles the web app inside the APK. Either produces an installable
+  APK for direct sharing at $0.
+- **Google Play:** publishing needs a Play developer account — **$25
+  one-time** fee plus identity verification, then store listing, privacy
+  policy, and (for new personal accounts) a closed test with testers before
+  production. Deferred until Rifat decides/earns it; do not pay without his
+  say-so.
+- **Desktop (Windows/Mac):** **Tauri** (small, fast, uses the system
+  webview) or **Electron** (bigger, bundles Chromium) can wrap the same
+  web app into installers. Tauri is the lighter default choice if this is
+  ever wanted; code-signing certificates are the main cost/complexity, and
+  unsigned builds show OS warnings.
+
+## Troubleshooting
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| Replies are slow, countdown shown | Gemini key not set, or Gemini quota hit → Pollinations fallback (45 s gap) | Check `GEMINI_API_KEY` exists in Vercel env (Production) and redeploy; check quota in AI Studio |
+| "Search unavailable" with toggle on | DuckDuckGo/Wikipedia fallback found nothing, or Tavily credits used up | Try again / rephrase; optionally add `TAVILY_API_KEY` env and redeploy |
+| Fast replies work on Vercel site but not GitHub Pages mirror | Expected: Pages has no `/api/*`, always uses fallback brain | Use https://milr-gamma.vercel.app for fast replies |
+| Milr inside Rifav is slow | Standalone brain unreachable/quota, or CORS origin changed | Verify `api/chat.js` CORS still lists `rifav-app.vercel.app` and `rifav5-omega.vercel.app`; test standalone first |
+| Voice button missing / does nothing | Browser doesn't support speech recognition (common on some browsers/iOS) | Use Chrome on Android/desktop for voice input; typing always works; check mic permission |
+| Image generation fails or queues | Free image provider busy/quota | Wait and retry; chat is unaffected |
+| Old version of the app after an update | PWA/service-worker cache | Close and reopen the tab/app, pull to refresh, or clear site data once |
+| History/memory/streak disappeared | Browser data cleared, private mode, or different browser/device | Expected — everything is local per browser; no account to restore from |
+| Share link opens empty/broken | Link was truncated when copied (long chats make long links) | Re-copy the full link; share shorter chats where possible |
+| Bengali interface text looks wrong | EN/BN setting or font rendering | Switch language in Settings and report the exact screen to Rifat |
+
+## Launch checklist (big upgrade)
+
+- [ ] Code for this upgrade merged in `index.html` + `api/chat.js` +
+      `api/search.js`; `README.md`, `CHANGELOG.md`, `milr-knowledge.md`
+      updated (this docs pass)
+- [ ] Condensed system prompt in `index.html` and Rifav `src/lib/milr.ts`
+      updated from `milr-knowledge.md` and kept identical
+- [ ] `GEMINI_API_KEY` set in Vercel `milr` project (Production); redeployed
+- [ ] Optional: `TAVILY_API_KEY` set; search toggle tested on and off
+- [ ] Push to GitHub repo `milr` (root `index.html`); Vercel auto-deploy green
+- [ ] Live test on https://milr-gamma.vercel.app: normal chat, fun mode,
+      persona, voice in/out, image understand, image generate (label
+      visible), search on/off, a tool, memory save + clear, streak,
+      share link opened in a private window, EN/BN switch, info pages
+- [ ] Live test inside Rifav: https://rifav-app.vercel.app/milr answers
+      fast (CORS path), header pill + sidebar entry work, guest access OK
+- [ ] Install test: Android Chrome install + iPhone Safari Add to Home
+      Screen; icon, name, theme colour correct
+- [ ] Fallback test: temporarily confirm behaviour with no Gemini key /
+      on the GitHub Pages mirror (countdown, still answers)
+- [ ] Privacy spot-check: no key in repo/chat/logs; share-link warning
+      visible; memory clear actually clears
+- [ ] Announce only after the above pass (Rifav post, LinkedIn) — with
+      Rifat's approval, honest wording, no income/user promises
+
+## Growth and cost plan (brief)
+
+- **Now ($0):** free tiers everywhere; fallback brain absorbs quota spikes.
+  Watch Gemini/Tavily dashboards weekly as usage grows.
+- **First pressure points:** shared Gemini quota (all visitors), Tavily
+  credits, Vercel function/bandwidth quotas, and abuse of `/api/*` as a
+  generic proxy. Mitigations before spending: server-side system prompt,
+  per-IP rate limiting, response caching for common questions, shorter
+  history caps, and keeping the Pollinations fallback.
+- **Spend only when earned:** if Milr/Rifav/RIFOI income exists and free
+  quotas are the bottleneck, options in order — a second free-tier project
+  key is **not** a loophole to abuse; instead consider paid Gemini/Tavily
+  tiers, Vercel Pro, or a fine-tuned open model on cheap hosting. Any
+  spending needs Rifat's explicit approval first.
+- **Growth levers (free):** Milr inside Rifav (every Rifav user sees it),
+  share links that bring new visitors, streaks for return visits, fun
+  modes/personas and image generation for shareable moments, EN/BN
+  interface for Bangladeshi users, and honest "built by Rifat, free for
+  everyone" positioning. No virality or income promises.
+
+## Training — Milr's knowledge
+
+Full book: **`milr-knowledge.md`** in this folder (identity, Rifat, Rifav,
+RIFOI, skills, new features, honest limits, FAQ). To teach Milr more: add
+facts there, then update the condensed system prompt in BOTH `index.html`
+and `~/workspace/rifav/src/lib/milr.ts` (keep identical, prompt under
+~6,000 chars), re-test, redeploy. This is knowledge-base training, not
+model retraining — say so plainly whenever asked.
+
+## Deploy
+
+1. GitHub: public repo **`milr`** under rifatrh1x; app files at repo root
+   (`index.html` must be at root, `api/` folder for the functions).
+2. Vercel: project `milr` imported from the repo, framework "Other", no
+   build command, output = root. Env vars as above. Result:
+   `milr-gamma.vercel.app`.
+3. Rifav: Milr page/lib in the `rifav5` repo; Vercel auto-deploys. Rifav
+   calls the standalone `/api/chat` cross-origin (CORS), so no Rifav-side
+   key is required.
+4. After every deploy, send one real message on standalone and inside
+   Rifav to confirm the brain answers from a browser origin.
 
 ## Rifat's steps
-- **None required.** Milr works with no login and no key.
-- Optional, any time later: paste a free Gemini key in Milr Settings for
-  faster replies (only for his own device).
+
+- **None required for users** — Milr works with no login and no key.
+- One-time, already done for fast replies: `GEMINI_API_KEY` in Vercel env
+  (see table above). Optional later: `TAVILY_API_KEY` for web search.
+- Optional, any time: paste a free Gemini key in Milr Settings for faster
+  replies on his own device only.
 
 ## Later ideas (only with Rifat's approval)
-- Voice input/replies, image understanding, "@Milr" mentions in Rifav
-  posts/comments, per-user chat history in Supabase, Play Store listing.
 
-## Speed upgrade (2026-12-14) — streaming + server-side Gemini
-
-Rifat approved both speed fixes. Architecture, fastest first:
-
-1. **Server-side Gemini (fast for EVERY visitor, once key is set)**
-   - Standalone: `api/chat.js` (Vercel function, POST `/api/chat`)
-   - Rifav: `api/milr.js` in the rifav codebase (POST `/api/milr`; the
-     existing SPA rewrite in `vercel.json` does not block `/api/*`
-     functions — same pattern as the existing `api/share-post.js`, so
-     `vercel.json` was NOT changed)
-   - Both read **`GEMINI_API_KEY`** from the Vercel environment, call
-     `gemini-3.8-flash` (fallback `gemini-2.5-flash`), and stream the reply
-     as SSE `data: {"delta":"..."}` … `data: [DONE]`. The key is never
-     logged or returned. Input is validated (max 24 messages, 8,000
-     chars/message, 30,000 total).
-   - **No key set -> `501 {"error":"no_key"}`** and the client silently
-     falls back to the free brain. On GitHub Pages `/api/chat` 404s and the
-     same silent fallback happens. Nothing breaks before the key is added.
-2. **Free Pollinations brain, now STREAMING** — answers appear word by word
-   (`stream: true`, SSE delta parsing) in both UIs; typing indicator shows
-   until the first token; 45-second pause countdown + one 429 retry kept;
-   if SSE fails before any token, one non-streaming retry.
-3. **Optional personal Gemini key in standalone Settings** — now also
-   streamed (`streamGenerateContent?alt=sse`). Still optional, still stored
-   only in that browser.
-
-### Rifat's one-time step to switch on fast replies for everyone
-1. Get a free key at https://aistudio.google.com/apikey (sign in with
-   Google, accept terms, "Create API key" — no money, no card).
-   **Never paste the key in chat, code or GitHub.**
-2. Vercel dashboard -> project **`milr`** -> Settings -> Environment
-   Variables -> add name **`GEMINI_API_KEY`**, paste the key as value
-   (Production), Save.
-3. ~~Same again in the Rifav project~~ — NOT needed (2026-12-14):
-   Rifav-side Milr calls the standalone brain cross-origin
-   (`https://milr-gamma.vercel.app/api/chat`, CORS allowed only for
-   `rifav-app.vercel.app` and `rifav5-omega.vercel.app`), so one env key
-   in the `milr` project makes BOTH fast. Rifav try order: `/api/milr`
-   (only if an env key is ever added there) -> standalone brain ->
-   Pollinations fallback. Adding the env to Rifav too stays optional.
-4. Redeploy the `milr` project (Deployments -> latest -> Redeploy, or push
-   any commit). After that, every visitor gets fast streamed replies with
-   no 45-second wait; if Gemini quota/errors occur, Milr automatically
-   falls back to the free brain.
-
-Honest notes: Gemini free-tier quota is shared by all visitors (project
-level), so very heavy use can hit 429s — fallback covers that. The
-`/api/*` endpoints accept the Milr system prompt from the client, so in
-theory someone could misuse the quota as a generic chat proxy; validation
-caps size, and the key itself stays secret. Tighten later if abused
-(server-side prompt / rate limit).
-
-### Re-upload list for this upgrade
-- milr repo: `index.html` (root), `api/chat.js` (new), `README.md` (root)
-- rifav5 repo: `src/lib/milr.ts`, `src/pages/Milr.tsx`, `api/milr.js` (new)
-  (`vercel.json` unchanged)
+- "@Milr" mentions in Rifav posts/comments, per-user chat history in
+  Supabase, Play Store listing (see Wrapper guide), fine-tuned open model.
