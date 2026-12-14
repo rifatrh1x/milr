@@ -169,7 +169,8 @@ function retryAfterSec(headers, bodyText) {
 // Uses the GEMINI_API_KEY already configured for chat/vision. The key is
 // read from the environment only and sent as a header, never logged.
 const GEMINI_IMAGE_MODEL = 'gemini-2.5-flash-image';
-const GEMINI_TIMEOUT_MS = 30000;
+const GEMINI_IMAGE_FALLBACK_MODEL = 'gemini-2.0-flash-preview-image-generation';
+const GEMINI_TIMEOUT_MS = 25000;
 const ASPECT_RATIOS = ['1:1', '2:3', '3:2', '3:4', '4:3', '4:5', '5:4', '9:16', '16:9', '21:9'];
 function aspectRatioFor(width, height) {
   const want = width / height;
@@ -199,7 +200,9 @@ function extractGeminiImage(data) {
   }
   return null;
 }
-async function attemptGeminiImage(prompt, width, height, timeoutMs) {
+async function attemptGeminiImage(prompt, width, height, timeoutMs, model, modalities) {
+  model = model || GEMINI_IMAGE_MODEL;
+  modalities = modalities || ['IMAGE'];
   const key = process.env.GEMINI_API_KEY;
   if (!key) return { ok: false, reason: 'no-key' };
   const controller = new AbortController();
@@ -207,7 +210,7 @@ async function attemptGeminiImage(prompt, width, height, timeoutMs) {
   try {
     const res = await fetch(
       'https://generativelanguage.googleapis.com/v1beta/models/' +
-        GEMINI_IMAGE_MODEL + ':generateContent',
+        model + ':generateContent',
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
@@ -215,7 +218,7 @@ async function attemptGeminiImage(prompt, width, height, timeoutMs) {
           contents: [{ parts: [{ text: prompt +
             '. No text, no letters, no watermark, no logo in the image.' }] }],
           generationConfig: {
-            responseModalities: ['IMAGE'],
+            responseModalities: modalities,
             imageConfig: { aspectRatio: aspectRatioFor(width, height) },
           },
         }),
@@ -224,19 +227,38 @@ async function attemptGeminiImage(prompt, width, height, timeoutMs) {
     if (!res.ok) {
       // 429 = free quota exhausted, 400/403 = model/key issue: either way
       // the Pollinations fallback below still serves the user.
-      return { ok: false, reason: 'gemini-http-' + res.status };
+      return { ok: false, reason: 'gemini-' + res.status };
     }
     const data = await res.json();
     const image = extractGeminiImage(data);
     if (!image) return { ok: false, reason: 'gemini-no-image' };
     const verdict = validateImageResponse(200, image.type, image.buf, width, height);
     if (!verdict.ok) return { ok: false, reason: 'gemini-' + verdict.reason };
-    return { ok: true, buf: image.buf, type: image.type, model: GEMINI_IMAGE_MODEL };
+    return { ok: true, buf: image.buf, type: image.type, model };
   } catch (e) {
     return { ok: false, reason: e && e.name === 'AbortError' ? 'gemini-timeout' : 'gemini-network' };
   } finally {
     clearTimeout(timer);
   }
+}
+
+// Max 2 Gemini attempts (quota care): primary IMAGE-only; on 400/no-image
+// retry TEXT+IMAGE (some tiers require it), on 404 try the preview model.
+// 429/403 = quota/tier: stop immediately, do not burn more calls.
+async function attemptGemini(prompt, width, height) {
+  const first = await attemptGeminiImage(prompt, width, height, GEMINI_TIMEOUT_MS);
+  if (first.ok) return first;
+  if (first.reason === 'gemini-400' || first.reason === 'gemini-no-image') {
+    const second = await attemptGeminiImage(prompt, width, height, 20000,
+      GEMINI_IMAGE_MODEL, ['TEXT', 'IMAGE']);
+    return second.ok ? second : { ok: false, reason: second.reason + '|after-' + first.reason };
+  }
+  if (first.reason === 'gemini-404') {
+    const second = await attemptGeminiImage(prompt, width, height, 20000,
+      GEMINI_IMAGE_FALLBACK_MODEL, ['TEXT', 'IMAGE']);
+    return second.ok ? second : { ok: false, reason: second.reason + '|after-gemini-404' };
+  }
+  return first;
 }
 
 async function attemptOnce(prompt, width, height, model, seed, timeoutMs) {
@@ -246,8 +268,14 @@ async function attemptOnce(prompt, width, height, model, seed, timeoutMs) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
+    const headers = { 'User-Agent': 'Milr/1.0 (+https://milr-gamma.vercel.app)' };
+    // Optional free Pollinations account key (sk_ secret, server env only):
+    // Bearer header (never URL) + nologo=true above = watermark-free backup.
+    if (process.env.POLLINATIONS_API_KEY) {
+      headers.Authorization = 'Bearer ' + process.env.POLLINATIONS_API_KEY;
+    }
     const res = await fetch(url, {
-      headers: { 'User-Agent': 'Milr/1.0 (+https://milr-gamma.vercel.app)' },
+      headers,
       signal: controller.signal,
     });
     const buf = Buffer.from(await res.arrayBuffer());
@@ -475,7 +503,7 @@ module.exports = async function handler(req, res) {
   // AI generation: Gemini first (no visible watermark). On quota/error/
   // no-key, fall through to the Pollinations retry flow below — that
   // fallback can carry a pollinations.ai watermark (anonymous tier).
-  const gemini = await attemptGeminiImage(prompt, width, height, GEMINI_TIMEOUT_MS);
+  const gemini = await attemptGemini(prompt, width, height);
   if (gemini.ok) {
     res.statusCode = 200;
     res.setHeader('Content-Type', gemini.type);
@@ -499,6 +527,9 @@ module.exports = async function handler(req, res) {
       res.setHeader('Cache-Control', 'no-store');
       res.setHeader('X-Milr-Image-Kind', 'ai');
       res.setHeader('X-Milr-Image-Model', result.model);
+      // Safe diagnostic: why Gemini did not serve (reason code only,
+      // never key or upstream error body) for parent curl checks.
+      res.setHeader('X-Milr-Image-Fallback', String(gemini.reason || 'unknown').slice(0, 80));
       return res.end(result.buf);
     }
     lastRetry = result.retryAfter || 8;
@@ -510,7 +541,8 @@ module.exports = async function handler(req, res) {
       await sleep(waitMs);
     }
   }
-  return sendJson(res, 503, { error: 'image_busy', retryAfterSec: lastRetry });
+  res.setHeader('X-Milr-Image-Fallback', String(gemini.reason || 'unknown').slice(0, 80));
+  return sendJson(res, 503, { error: 'image_busy', retryAfterSec: lastRetry, fallback: String(gemini.reason || 'unknown').slice(0, 80) });
 };
 
-module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS, REAL_LANDMARKS, detectRealLandmark, selectCommonsPhoto, stripHtmlText, aspectRatioFor, extractGeminiImage, GEMINI_IMAGE_MODEL };
+module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS, REAL_LANDMARKS, detectRealLandmark, selectCommonsPhoto, stripHtmlText, aspectRatioFor, extractGeminiImage, GEMINI_IMAGE_MODEL, GEMINI_IMAGE_FALLBACK_MODEL, attemptGemini };
