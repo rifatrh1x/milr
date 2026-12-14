@@ -551,6 +551,11 @@
       <label class="switch"><input type="checkbox" id="autoSpeakToggle"><span class="track"></span></label>
     </div>
     <div class="switch-row">
+      <div class="sw-text"><span>🔊 Test voice</span>
+        <small>Tap to hear Milr speak. If you hear nothing, your phone may need a Bengali voice installed.</small></div>
+      <button class="btn" id="voiceTestSettings" type="button">🔊 Test</button>
+    </div>
+    <div class="switch-row">
       <div class="sw-text"><span data-i18n="searchDefault">Web search on by default</span>
         <small data-i18n="searchDefaultHelp">Milr checks the web before answering (needs internet; sources are shown).</small></div>
       <label class="switch"><input type="checkbox" id="searchDefaultToggle"><span class="track"></span></label>
@@ -677,6 +682,7 @@
     <div id="voiceHint"></div>
     <div class="btn-row" style="justify-content:center">
       <button class="btn" id="voiceRetry" style="display:none">↻ Try again</button>
+      <button class="btn" id="voiceTest">🔊 Test voice</button>
       <button class="btn danger" id="voiceStop" data-i18n="stopVoice">■ Stop voice chat</button>
     </div>
   </div>
@@ -2890,13 +2896,25 @@ function pickVoice(lang) {
   cachedVoices.forEach(v => { const n = score(v); if (n > bestScore) { bestScore = n; best = v; } });
   return bestScore >= 0 ? best : null;
 }
-function makeUtterance(chunk, lang) {
+function hasVoiceFor(lang) { return !!pickVoice(lang); }
+function fallbackVoice() {
+  if (!cachedVoices.length) refreshVoices();
+  return pickVoice('en-US') || cachedVoices.find(v => v.default) || cachedVoices[0] || null;
+}
+function makeUtterance(chunk, lang, forceFallback) {
   const utter = new SpeechSynthesisUtterance(chunk);
   utter.lang = lang;
   utter.rate = 0.98;
   utter.pitch = 1;
-  const voice = pickVoice(lang);
-  if (voice) utter.voice = voice;
+  const voice = forceFallback ? fallbackVoice() : (pickVoice(lang) || fallbackVoice());
+  if (voice) {
+    utter.voice = voice;
+    /* No voice for the requested language (common: no Bengali TTS data on
+       the phone): an utterance with lang=bn-BD and no matching voice is
+       SILENT on many Android phones. Use the fallback voice's own lang so
+       something is at least attempted, and let the caller warn the user. */
+    if (!pickVoice(lang) && voice.lang) utter.lang = voice.lang.replace('_', '-');
+  }
   return utter;
 }
 function speechChunks(clean) {
@@ -2907,32 +2925,82 @@ function speechChunks(clean) {
   parts.forEach(part => {
     const piece = part.trim();
     if (!piece) return;
-    if ((cur + ' ' + piece).trim().length > 220 && cur) { chunks.push(cur); cur = piece; }
+    if ((cur + ' ' + piece).trim().length > 170 && cur) { chunks.push(cur); cur = piece; }
     else cur = (cur + ' ' + piece).trim();
-    while (cur.length > 260) { chunks.push(cur.slice(0, 260)); cur = cur.slice(260).trim(); }
+    while (cur.length > 180) { chunks.push(cur.slice(0, 180)); cur = cur.slice(180).trim(); }
   });
   if (cur) chunks.push(cur);
   return chunks.length ? chunks : [clean];
 }
 let speakingBtn = null;
+let speakSeq = 0; // increments to abort an in-flight queue
+/* Sequential chunk player. Queuing every chunk at once + cancel() in the
+   same tick silently drops speech on Chrome/Android, and errors were
+   swallowed so the user heard nothing with no explanation. This plays one
+   chunk at a time, waits briefly after cancel(), watches for onstart, and
+   retries once with a fallback voice before reporting failure. */
+function speakChunks(chunks, lang, onDone) {
+  const seq = ++speakSeq;
+  let i = 0, startedAny = false, retried = false;
+  const finish = ok => { if (seq === speakSeq && onDone) onDone(ok, startedAny); };
+  const playNext = () => {
+    if (seq !== speakSeq) return;
+    if (i >= chunks.length) { finish(true); return; }
+    const utter = makeUtterance(chunks[i], lang, retried);
+    let advanced = false;
+    const advance = ok => {
+      if (advanced || seq !== speakSeq) return;
+      advanced = true;
+      if (ok) { i += 1; playNext(); }
+      else if (!retried) { retried = true; playNext(); }
+      else finish(false);
+    };
+    utter.onstart = () => { startedAny = true; };
+    utter.onend = () => { startedAny = true; advance(true); };
+    utter.onerror = e => {
+      if (e && (e.error === 'canceled' || e.error === 'interrupted')) { advance(true); return; }
+      advance(false);
+    };
+    try { speechSynthesis.speak(utter); } catch (e) { advance(false); return; }
+    try { speechSynthesis.resume(); } catch (e) {}
+    /* Watchdog: if nothing started and nothing is speaking/pending after
+       1.4s, the utterance was silently dropped — retry/fail visibly. */
+    setTimeout(() => {
+      if (advanced || seq !== speakSeq) return;
+      if (!speechSynthesis.speaking && !speechSynthesis.pending) advance(false);
+    }, 1400);
+    /* Hard cap per chunk so a stuck utterance cannot hang voice chat. */
+    setTimeout(() => advance(true), 30000);
+  };
+  const wasBusy = speechSynthesis.speaking || speechSynthesis.pending;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  if (wasBusy) setTimeout(playNext, 90); else playNext();
+}
+function ttsFailMessage(lang) {
+  if (lang === 'bn-BD' && !hasVoiceFor('bn-BD')) {
+    return voiceText(
+      '🔇 No Bengali voice on this phone, so Milr cannot speak Bengali aloud. Install it: Settings → General management / Accessibility → Text-to-speech → Google Speech Services → Install voice data → Bengali. English answers will still be spoken.',
+      '🔇 এই ফোনে বাংলা ভয়েস নেই, তাই Milr বাংলায় কথা বলতে পারছে না। বসান: ফোনের Settings → Text-to-speech → Google Speech Services → Install voice data → Bengali। ইংরেজি উত্তর শোনা যাবে।');
+  }
+  return voiceText(
+    '🔇 Milr could not speak aloud. Check the phone volume / silent mode, then tap 🔊 Test voice.',
+    '🔇 Milr কথা বলতে পারল না। ফোনের ভলিউম / সাইলেন্ট মোড দেখুন, তারপর 🔊 Test voice চাপুন।');
+}
 function speakText(text, btn) {
   if (!('speechSynthesis' in window)) { toast('Voice is not supported in this browser.'); return; }
-  speechSynthesis.cancel();
   const clean = stripMarkdown(text);
   if (!clean) return;
   const lang = speechLangFor(clean);
-  const chunks = speechChunks(clean);
+  if (lang === 'bn-BD' && cachedVoices.length && !hasVoiceFor('bn-BD')) toast(ttsFailMessage(lang));
   if (btn) { speakingBtn = btn; btn.textContent = t('stopSpeak'); }
-  chunks.forEach((chunk, i) => {
-    const utter = makeUtterance(chunk, lang);
-    if (btn && i === chunks.length - 1) {
-      utter.onend = utter.onerror = () => { btn.textContent = t('speak'); speakingBtn = null; };
-    }
-    speechSynthesis.speak(utter);
+  speakChunks(speechChunks(clean), lang, ok => {
+    if (btn) { btn.textContent = t('speak'); if (speakingBtn === btn) speakingBtn = null; }
+    if (!ok) toast(ttsFailMessage(lang));
   });
 }
 function toggleSpeak(text, btn) {
-  if (speakingBtn === btn && speechSynthesis.speaking) {
+  if (speakingBtn === btn && (speechSynthesis.speaking || speechSynthesis.pending)) {
+    speakSeq += 1;
     speechSynthesis.cancel();
     btn.textContent = t('speak'); speakingBtn = null;
     return;
@@ -3076,38 +3144,25 @@ $('micBtn').onclick = async () => {
    requiring a user gesture (we unlock synthesis when voice chat opens). */
 function speakReply(text) {
   return new Promise(resolve => {
-    if (!('speechSynthesis' in window)) { resolve(false); return; }
+    if (!('speechSynthesis' in window)) { resolve({ ok: false, lang: 'en-US' }); return; }
     const clean = stripMarkdown(text);
-    if (!clean) { resolve(false); return; }
+    if (!clean) { resolve({ ok: false, lang: 'en-US' }); return; }
     const lang = speechLangFor(clean);
-    const chunks = speechChunks(clean);
     let done = false;
-    const finish = ok => { if (!done) { done = true; clearInterval(keepAlive); clearTimeout(hardStop); resolve(ok); } };
+    const finish = ok => { if (!done) { done = true; clearInterval(keepAlive); clearTimeout(hardStop); resolve({ ok, lang }); } };
     const keepAlive = setInterval(() => {
-      if (!voiceChatActive) { try { speechSynthesis.cancel(); } catch (e) {} finish(false); return; }
+      if (!voiceChatActive) { speakSeq += 1; try { speechSynthesis.cancel(); } catch (e) {} finish(false); return; }
       try { if (speechSynthesis.paused) speechSynthesis.resume(); } catch (e) {}
     }, 400);
     const hardStop = setTimeout(() => finish(true), Math.min(90000, 8000 + clean.length * 110));
-    const start = () => {
-      try { speechSynthesis.cancel(); } catch (e) {}
-      refreshVoices();
-      chunks.forEach((chunk, i) => {
-        const utter = makeUtterance(chunk, lang);
-        if (i === chunks.length - 1) {
-          utter.onend = () => finish(true);
-          utter.onerror = () => finish(false);
-        }
-        speechSynthesis.speak(utter);
-      });
-      try { speechSynthesis.resume(); } catch (e) {}
-    };
+    const start = () => speakChunks(speechChunks(clean), lang, ok => finish(ok));
     if (!cachedVoices.length) {
       refreshVoices();
       if (!cachedVoices.length) {
         let waited = false;
         const onVoices = () => { if (!waited) { waited = true; start(); } };
         speechSynthesis.addEventListener('voiceschanged', onVoices, { once: true });
-        setTimeout(onVoices, 900); // do not wait forever for the voice list
+        setTimeout(onVoices, 900);
         return;
       }
     }
@@ -3136,16 +3191,9 @@ async function runVoiceChat() {
     retryBtn.style.display = '';
     return;
   }
-  // Unlock speech synthesis inside the user's tap gesture (Android Chrome
-  // otherwise silently refuses to speak replies that arrive later).
-  if ('speechSynthesis' in window) {
-    try {
-      const unlock = new SpeechSynthesisUtterance(' ');
-      unlock.volume = 0;
-      speechSynthesis.speak(unlock);
-      speechSynthesis.resume();
-    } catch (e) {}
-  }
+  // NOTE: speech unlock happens synchronously in the tap handler
+  // (unlockSpeech) — after the await above the user gesture is gone and
+  // Android Chrome may silently refuse later speech.
   let failures = 0;
   while (voiceChatActive) {
     setVoiceState('listening',
@@ -3180,7 +3228,12 @@ async function runVoiceChat() {
       setVoiceState('speaking',
         'Milr: ' + stripMarkdown(reply).slice(0, 260),
         voiceText('Milr is speaking…', 'Milr বলছে…'));
-      await speakReply(reply);
+      const spoken = await speakReply(reply);
+      if (!spoken.ok && voiceChatActive) {
+        setVoiceState('', ttsFailMessage(spoken.lang),
+          voiceText('Milr will keep listening — or tap 🔊 Test voice.', 'Milr শুনতে থাকবে — অথবা 🔊 Test voice চাপুন।'));
+        await sleep(3500);
+      }
     } else {
       setVoiceState('', voiceText('Milr could not answer that. Listening again…',
         'Milr উত্তর দিতে পারেনি। আবার শুনছি…'), '');
@@ -3188,7 +3241,30 @@ async function runVoiceChat() {
     }
   }
 }
+function unlockSpeech() {
+  if (!('speechSynthesis' in window)) return;
+  try {
+    refreshVoices();
+    const unlock = new SpeechSynthesisUtterance('Milr');
+    unlock.volume = 0;
+    speechSynthesis.speak(unlock);
+    speechSynthesis.resume();
+  } catch (e) {}
+}
+function testVoice() {
+  unlockSpeech();
+  refreshVoices();
+  if (hasVoiceFor('bn-BD')) {
+    speakText('আসসালামু আলাইকুম! আমি Milr। আমার কথা শুনতে পাচ্ছেন?');
+  } else {
+    speakText('Hello! I am Milr. Can you hear me?');
+    if (cachedVoices.length) setTimeout(() => toast(ttsFailMessage('bn-BD')), 600);
+  }
+}
+$('voiceTest').onclick = testVoice;
+$('voiceTestSettings').onclick = testVoice;
 $('voiceChatBtn').onclick = () => {
+  unlockSpeech();
   if (!settings.voice) { toast('Voice is off — turn it on in ⚙️ Settings.'); return; }
   if (!SpeechRec || !('speechSynthesis' in window)) {
     toast(micErrorMessage('unsupported'));
@@ -3199,12 +3275,14 @@ $('voiceChatBtn').onclick = () => {
   runVoiceChat();
 };
 $('voiceRetry').onclick = () => {
+  unlockSpeech();
   if (!voiceChatActive) voiceChatActive = true;
   openModal('voiceOverlay');
   runVoiceChat();
 };
 $('voiceStop').onclick = () => {
   voiceChatActive = false;
+  speakSeq += 1;
   if (recogniser) { try { recogniser.stop(); } catch (e) {} }
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   if (currentAbort) currentAbort.abort();
