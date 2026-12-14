@@ -3,6 +3,22 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-14 — Deep training + accuracy pass
+
+- 40-question live evaluation (Bengali+English) found invented details
+  despite high keyword scores; added **accuracy-first rules** (never
+  invent dates/numbers/names/links, admit uncertainty, maths checked,
+  search toggle for fresh facts, correct Bengali).
+- **Bangladesh knowledge** taught in both prompts: history dates,
+  language movement, national symbols, 8 divisions, landmark facts
+  (Savar memorial, Parliament House, Lalbagh, Ahsan Manzil, Cox's
+  Bazar, Sundarbans, Padma Bridge).
+- **Rifav how-to deepened** in the standalone prompt (exact steps,
+  repost attribution, profile lock, groups, translate, voice messages).
+- **Image landmark map** (~19 Bangladeshi subjects, Bengali+English)
+  expands names into correct visual descriptions in the client and
+  `api/image.js`, so famous places are drawn with the right shape.
+
 ## 2026-12-14 — Speed race + premium polish
 
 - **Multi-provider racing** in `api/chat.js`: Gemini (2 models), Groq and

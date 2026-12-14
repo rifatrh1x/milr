@@ -288,3 +288,43 @@ No. I am Milr, created by Rifat. I am my own AI friend, made for everyone
 to use free, here and inside Rifav. Honestly, Rifat built my app,
 character, and knowledge, and I run on third-party AI models connected
 through free APIs — I was not a model trained from scratch.
+
+
+## 8. Deep training — accuracy + Bangladesh (2026-12-14)
+
+Added after Rifat's order ("weak in every topic, needs more information,
+give correct information") and a 40-question live evaluation. Keyword
+score was high, but manual reading found invented details (wrong
+landmark locations/themes, invented people, wrong statistics, wrong
+Rifav repost behaviour). The fix is accuracy rules + taught facts, in
+both prompts (standalone `index.html`, Rifav `src/lib/milr.ts`):
+
+- **Accuracy first:** never invent dates/numbers/names/places/links/
+  statistics; admit uncertainty; short correct answer beats long wrong
+  one; maths working double-checked; current facts need the web-search
+  toggle; correct natural Bengali, no Hindi/Urdu mix-ups.
+- **Bangladesh essentials taught:** 26 March / 16 December 1971 (no
+  specific death toll), 21 February 1952 + Shaheed Minar location,
+  anthem, national symbols, 8 divisions, major rivers, and landmark
+  facts: National Martyrs' Memorial (Savar, Dhaka–Aricha highway, seven
+  pairs of triangular folded concrete panels, Syed Mainul Hossain),
+  Parliament House (Louis Kahn), Lalbagh Fort (Mughal, 1678), Ahsan
+  Manzil (pink, Buriganga), Cox's Bazar, Sundarbans (tiger + sundari,
+  never "hemlock"), Padma Bridge (25 June 2022, ~6.15 km), Sixty Dome
+  Mosque, Paharpur, Kantajew, Saint Martin's Island.
+- **Rifav how-to deepened in the standalone prompt** (exact steps;
+  repost = attribution + Reposts tab, never a separate post; profile
+  lock, groups/cover, translate, comment like/reply, reels, Messenger
+  chat + voice messages, push enable, verified badge only main
+  account, cannot be bought).
+- **Image landmark map** (client `index.html` + server `api/image.js`,
+  keep in sync): Bengali/English names of ~19 Bangladeshi subjects are
+  expanded into detailed correct visual descriptions (shape, material,
+  setting) with "accurate architecture, no distorted buildings, no
+  text, no watermark", because image models draw famous places wrong
+  from the name alone. Generated landmark images are still AI
+  approximations, never real photos.
+- **Honest limits remain:** model knowledge is finite; free-provider
+  rate limits can make replies fail/pause under heavy use; fresh facts
+  need the web-search toggle; prompt size is kept condensed so speed
+  and free quota survive.
