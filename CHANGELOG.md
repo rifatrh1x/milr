@@ -3,6 +3,25 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-14 — Accuracy hardening (verified bank + real landmark photos)
+
+- Prompt training alone still hallucinated live (সাভার misspelled as
+  সাবার গ্রাম, invented height/inauguration year, memorial image drawn as
+  an obelisk). Rifat's rule now enforced in code: what Milr cannot answer
+  correctly, it says it does not know — never wrong information.
+- **Verified answer bank** (standalone client + Rifav `milr.ts`): clear
+  questions on Bangladesh landmarks, national facts and Rifav how-tos are
+  answered deterministically before any model call, in the user's
+  language. Detail questions outside the bank (exact heights/dates/counts
+  not verified there) get an honest "I don't know" + web-search suggestion.
+- **Real landmark photos**: known landmarks (National Martyrs' Memorial,
+  Shaheed Minar, Parliament House, Lalbagh Fort, Ahsan Manzil, Cox's
+  Bazar, Sundarbans, Padma Bridge) now fetch a real Wikimedia Commons
+  photo with artist/license credit and source link, labelled
+  "Real photo • Wikimedia Commons". AI generation is only the fallback,
+  labelled "AI-generated • AI approximation". Busy-placeholder protection
+  kept. Service-worker cache `milr-v7`.
+
 ## 2026-12-14 — Deep training + accuracy pass
 
 - 40-question live evaluation (Bengali+English) found invented details
