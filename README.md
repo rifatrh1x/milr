@@ -145,8 +145,9 @@ Browser (index.html, PWA)
   voice, images, tools, memory, streaks, share links, settings, info
   pages). Plus `manifest.json`, icons, `sw.js` (PWA), `milr-logo.svg`.
 - **`api/chat.js`** — Vercel function. Reads `GEMINI_API_KEY` from the
-  environment (never logged or returned), calls Gemini (`gemini-3.8-flash`,
-  fallback `gemini-2.5-flash`), streams the reply as SSE
+  environment (never logged or returned), calls Gemini (`gemini-2.5-flash`
+  first with thinking disabled for speed, fallback `gemini-3.8-flash`;
+  15s per-model timeout, 20s stream-idle timeout), streams the reply as SSE
   `data: {"delta":"..."}` … `data: [DONE]`. Input is validated (message
   count and size caps). CORS is allowed only for the Rifav origins above,
   so Rifav needs no second key. **No key set → `501 {"error":"no_key"}`**
