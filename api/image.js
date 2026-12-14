@@ -15,6 +15,11 @@
 // Failure:  400 bad_prompt/blocked · 429 rate_limited ·
 //           503 {"error":"image_busy","retryAfterSec":N}
 //
+// Known landmarks: a REAL Wikimedia Commons photo (free, no key) is tried
+// first and returned with credit/source/license headers — AI models draw
+// famous places wrong (memorial as an obelisk, 2026-12-14). AI generation
+// is only the fallback, and the client labels it an AI approximation.
+//
 // No API keys. Free-tier reality: Pollinations classic allows roughly
 // 1 image / 45s per IP; retries + model/seed variation mitigate, they
 // cannot guarantee. Total work is bounded well under the function limit.
@@ -237,6 +242,111 @@ function enrichPrompt(prompt) {
   return prompt;
 }
 
+
+// ---- Real landmark photos from Wikimedia Commons -------------------------
+const REAL_LANDMARKS = [
+  { keys: ['জাতীয় স্মৃতিসৌধ','জাতীয় স্মৃতিসৌধ','স্মৃতিসৌধ','national martyrs','martyrs memorial','smriti soudho','sriti soudho'],
+    commonsQuery: 'National Martyrs Memorial Savar',
+    titleMust: ['martyrs','smriti','স্মৃতি'],
+    titleExclude: ['wreath','tribute','laying','aerial','banner','map'] },
+  { keys: ['শহীদ মিনার','শহিদ মিনার','shaheed minar','shahid minar'],
+    commonsQuery: 'Shaheed Minar Dhaka',
+    titleMust: ['shaheed minar','shahid minar','শহিদ মিনার','শহীদ মিনার'],
+    titleExclude: ['সালথা','upazila','school','banner','map'] },
+  { keys: ['সংসদ ভবন','জাতীয় সংসদ','জাতীয় সংসদ','sangsad','parliament house','national parliament'],
+    commonsQuery: 'Jatiyo Sangsad Bhaban Dhaka',
+    titleMust: ['sangsad','parliament'],
+    titleExclude: ['banner','map','logo'] },
+  { keys: ['লালবাগ কেল্লা','লালবাগের কেল্লা','লালবাগ','lalbagh fort','lalbagh kella','lalabagh fort'],
+    commonsQuery: '"Lalbagh Fort"',
+    titleMust: ['lalbagh','lalabagh','লালবাগ'],
+    titleExclude: ['banner','drainage','market','bonsai','1875','1967','map'] },
+  { keys: ['আহসান মঞ্জিল','ahsan manzil'],
+    commonsQuery: 'Ahsan Manzil',
+    titleMust: ['ahsan manzil'],
+    titleExclude: ['banner','map'] },
+  { keys: ['কক্সবাজার','কক্স বাজার',"cox's bazar",'coxs bazar','cox bazar'],
+    commonsQuery: "Cox's Bazar sea beach",
+    titleMust: ['cox'],
+    titleExclude: ['lengurbill','hotel','airport','banner','map'] },
+  { keys: ['সুন্দরবন','sundarbans','sundarban'],
+    commonsQuery: 'Sundarban forest Bangladesh',
+    titleMust: ['sundarban'],
+    titleExclude: ['sunbird','kite','bee-eater','beekeepers','boat','tiger','tigress','banner','map'] },
+  { keys: ['পদ্মা সেতু','padma bridge','padma multipurpose bridge'],
+    commonsQuery: 'Padma Bridge Bangladesh',
+    titleMust: ['padma bridge','padma multipurpose bridge'],
+    titleExclude: ['banner','map','toll','construction'] },
+];
+function detectRealLandmark(text) {
+  const hay = String(text || '').toLowerCase();
+  for (const item of REAL_LANDMARKS) {
+    if (item.keys.some((k) => hay.includes(k.toLowerCase()))) return item;
+  }
+  return null;
+}
+function stripHtmlText(html) {
+  return String(html || '').replace(/<[^>]*>/g, ' ')
+    .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'")
+    .replace(/\s+/g, ' ').trim().slice(0, 160);
+}
+function selectCommonsPhoto(pages, landmark) {
+  const freeLicense = /^(cc|creative commons|public domain|cc0|gfdl|free art)/i;
+  const candidates = [];
+  for (const page of (pages || [])) {
+    const ii = page && page.imageinfo && page.imageinfo[0];
+    if (!ii || !/^image\/(jpeg|png|webp)$/.test(ii.mime || '')) continue;
+    if (!ii.thumburl || !ii.descriptionurl) continue;
+    if ((ii.width || 0) < 800 || (ii.height || 0) < 450) continue;
+    const title = String(page.title || '').toLowerCase();
+    if (landmark.titleMust && !landmark.titleMust.some((t) => title.includes(t))) continue;
+    if (landmark.titleExclude && landmark.titleExclude.some((t) => title.includes(t))) continue;
+    const md = ii.extmetadata || {};
+    const license = stripHtmlText(md.LicenseShortName && md.LicenseShortName.value);
+    if (!freeLicense.test(license)) continue;
+    const credit = stripHtmlText(md.Artist && md.Artist.value) ||
+      stripHtmlText(md.Credit && md.Credit.value);
+    let score = 0;
+    if (ii.width >= ii.height) score += 3;
+    if (ii.width >= 1600) score += 2;
+    if (/front|view|sea beach|bridge 0|memorial 0/.test(title)) score += 1;
+    candidates.push({ score, title: page.title, thumburl: ii.thumburl,
+      source: ii.descriptionurl, license, credit });
+  }
+  candidates.sort((a, b) => b.score - a.score);
+  return candidates[0] || null;
+}
+async function fetchCommonsPhoto(landmark) {
+  const params = new URLSearchParams({
+    action: 'query', generator: 'search', gsrsearch: landmark.commonsQuery,
+    gsrnamespace: '6', gsrlimit: '20', prop: 'imageinfo',
+    iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280',
+    format: 'json', formatversion: '2',
+  });
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 15000);
+  try {
+    const headers = { 'User-Agent': 'Milr/1.0 (+https://milr-gamma.vercel.app)' };
+    const res = await fetch('https://commons.wikimedia.org/w/api.php?' + params,
+      { headers, signal: controller.signal });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const photo = selectCommonsPhoto(data && data.query && data.query.pages, landmark);
+    if (!photo) return null;
+    const imgRes = await fetch(photo.thumburl, { headers, signal: controller.signal });
+    if (!imgRes.ok) return null;
+    const buf = Buffer.from(await imgRes.arrayBuffer());
+    const type = imgRes.headers.get('content-type') || '';
+    if (!/^image\/(jpeg|png|webp)/.test(type) || buf.length < 20000) return null;
+    return { buf, type, credit: photo.credit, license: photo.license,
+      source: photo.source, title: photo.title };
+  } catch (e) {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 module.exports = async function handler(req, res) {
   applyCors(req, res);
   if (req.method === 'OPTIONS') { res.statusCode = 204; return res.end(); }
@@ -247,6 +357,7 @@ module.exports = async function handler(req, res) {
   try { payload = await readBody(req); }
   catch (e) { return sendJson(res, 400, { error: 'bad_json' }); }
 
+  const originalPrompt = String((payload && payload.originalPrompt) || '').slice(0, 500);
   const prompt = enrichPrompt(String((payload && payload.prompt) || '').trim().slice(0, 500)).slice(0, 900);
   if (!prompt) return sendJson(res, 400, { error: 'bad_prompt' });
   const lower = prompt.toLowerCase();
@@ -259,6 +370,25 @@ module.exports = async function handler(req, res) {
   };
   const width = clamp(payload.width, 1024);
   const height = clamp(payload.height, 1024);
+
+  // Known landmark -> real Wikimedia Commons photo first, with credit.
+  const landmark = detectRealLandmark(originalPrompt + ' ' + prompt);
+  if (landmark) {
+    const real = await fetchCommonsPhoto(landmark);
+    if (real) {
+      res.statusCode = 200;
+      res.setHeader('Content-Type', real.type);
+      res.setHeader('Cache-Control', 'no-store');
+      res.setHeader('X-Milr-Image-Kind', 'real');
+      res.setHeader('X-Milr-Image-Credit', encodeURIComponent(real.credit || ''));
+      res.setHeader('X-Milr-Image-License', encodeURIComponent(real.license || ''));
+      res.setHeader('X-Milr-Image-Source', encodeURIComponent(real.source || ''));
+      res.setHeader('X-Milr-Image-Title', encodeURIComponent(real.title || ''));
+      return res.end(real.buf);
+    }
+    // No suitable real photo: fall through to AI generation; the client
+    // labels that result an AI approximation for landmarks.
+  }
 
   const started = Date.now();
   let lastRetry = 10;
@@ -288,4 +418,4 @@ module.exports = async function handler(req, res) {
   return sendJson(res, 503, { error: 'image_busy', retryAfterSec: lastRetry });
 };
 
-module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS };
+module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS, REAL_LANDMARKS, detectRealLandmark, selectCommonsPhoto, stripHtmlText };
