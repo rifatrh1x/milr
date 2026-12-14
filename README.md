@@ -145,8 +145,8 @@ Browser (index.html, PWA)
   voice, images, tools, memory, streaks, share links, settings, info
   pages). Plus `manifest.json`, icons, `sw.js` (PWA), `milr-logo.svg`.
 - **`api/chat.js`** — Vercel function, multi-provider **racing**: Gemini
-  (`gemini-2.5-flash` + `gemini-3.8-flash`), Groq (`llama-3.3-70b-versatile`
-  + `llama-3.1-8b-instant`) and OpenRouter free models are called **in
+  (`gemini-2.5-flash` + `gemini-3.8-flash`), Groq (`openai/gpt-oss-120b`
+  + `openai/gpt-oss-20b`) and OpenRouter free models are called **in
   parallel**; the first provider to produce a real token wins and the rest
   are aborted. This exists because a single model can hang for ~15s on the
   free tier while another answers in seconds — sequential fallback made
