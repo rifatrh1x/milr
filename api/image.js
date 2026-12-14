@@ -180,6 +180,63 @@ async function attemptOnce(prompt, width, height, model, seed, timeoutMs) {
   }
 }
 
+
+// Landmark enrichment (mirror of the client map in index.html): image
+// models draw famous places wrong from the name alone, so a known
+// Bengali/English subject name is expanded into a detailed, correct
+// visual description before generation. Keep in sync with index.html.
+const LANDMARK_PROMPTS = [
+  { keys: ['জাতীয় স্মৃতিসৌধ','জাতীয় স্মৃতিসৌধ','স্মৃতিসৌধ','national martyrs','martyrs memorial','smriti soudho','sriti soudho'],
+    desc: 'the National Martyrs Memorial in Savar Bangladesh: seven tall triangular folded concrete fins rising in increasing height like folded wings, pale concrete panels, long reflecting pool and green lawn in front, clear sky, photorealistic architectural photography, correct proportions, no extra towers' },
+  { keys: ['শহীদ মিনার','shaheed minar','shahid minar'],
+    desc: 'the Shaheed Minar in Dhaka Bangladesh: tall white marble central column flanked by shorter white columns, a large red circle disc behind the top like a rising sun, wide steps and plaza, green trees, photorealistic, correct architecture' },
+  { keys: ['সংসদ ভবন','জাতীয় সংসদ','sangsad','parliament house','national parliament'],
+    desc: 'the Jatiyo Sangsad Bhaban National Parliament House in Dhaka designed by Louis Kahn: massive geometric concrete building with large circular and triangular openings cut into the facade, beside a calm artificial lake with reflections, green lawns, photorealistic architectural photography' },
+  { keys: ['লালবাগ','lalbagh'],
+    desc: 'Lalbagh Fort in Old Dhaka Bangladesh: 17th century Mughal fort with red brick walls, arched gateways, a small white mosque and the tomb of Pari Bibi, manicured green gardens, photorealistic' },
+  { keys: ['আহসান মঞ্জিল','ahsan manzil'],
+    desc: 'Ahsan Manzil pink palace on the Buriganga riverbank in Old Dhaka Bangladesh: ornate pink colonial palace with a central dome, arched windows, wide staircase, river and boats in front, photorealistic' },
+  { keys: ['কক্সবাজার','cox'],
+    desc: 'Cox Bazar beach in Bangladesh: very long wide sandy sea beach curving to the horizon, gentle Bay of Bengal waves, colourful wooden fishing boats, green hills in the distance, golden light, photorealistic landscape' },
+  { keys: ['সুন্দরবন','sundarban'],
+    desc: 'the Sundarbans mangrove forest in Bangladesh: dense mangrove trees with roots in tidal river water, a Royal Bengal tiger on the muddy bank, morning mist, photorealistic wildlife photography' },
+  { keys: ['পদ্মা সেতু','padma bridge'],
+    desc: 'the Padma Bridge in Bangladesh: very long modern steel truss bridge with double deck crossing the wide Padma river, vehicles on the roadway, boats below, blue sky, photorealistic aerial view' },
+  { keys: ['ষাট গম্বুজ','sixty dome','shat gombuj'],
+    desc: 'the Sixty Dome Mosque in Bagerhat Bangladesh: ancient brick mosque with many small domes on the roof, arched doorways, green lawn and pond in front, photorealistic' },
+  { keys: ['পাহাড়পুর','paharpur','somapura'],
+    desc: 'Somapura Mahavihara at Paharpur Bangladesh: ancient red brick Buddhist monastery ruins with a large central stepped pyramid-like shrine and rows of small cells around a courtyard, green grass, photorealistic' },
+  { keys: ['কান্তজিউ','কান্তজীউ','kantajew','kantanagar'],
+    desc: 'Kantajew Temple in Dinajpur Bangladesh: ornate terracotta Hindu temple completely covered in detailed clay relief carvings, pyramidal towers, photorealistic' },
+  { keys: ['সেন্টমার্টিন','সেন্ট মার্টিন','saint martin','st martin'],
+    desc: 'Saint Martin island in Bangladesh: small coral island with clear turquoise sea, white sand, coconut palm trees, colourful boats, photorealistic tropical landscape' },
+  { keys: ['সাজেক','sajek'],
+    desc: 'Sajek Valley in Bangladesh: green hilltop village above a sea of white clouds at sunrise, wooden cottages, winding hill road, photorealistic landscape' },
+  { keys: ['জাফলং','jaflong'],
+    desc: 'Jaflong in Sylhet Bangladesh: clear shallow river with round stones, wooden boats, green hills and waterfalls in the distance, photorealistic landscape' },
+  { keys: ['রাতারগুল','ratargul'],
+    desc: 'Ratargul swamp forest in Bangladesh: flooded forest with trees standing in still water, a small wooden boat between the trunks, soft green light, photorealistic' },
+  { keys: ['টাঙ্গুয়ার','টাঙ্গুয়া','tanguar'],
+    desc: 'Tanguar Haor wetland in Bangladesh: vast calm lake at sunset, a traditional wooden boat, distant green hills, birds in the sky, photorealistic landscape' },
+  { keys: ['হাতিরঝিল','hatirjheel'],
+    desc: 'Hatirjheel lake in Dhaka Bangladesh at dusk: modern curved bridges over calm water, city lights reflecting, colourful illuminated walkways, photorealistic cityscape' },
+  { keys: ['বুড়িগঙ্গা','buriganga'],
+    desc: 'the Buriganga river in Dhaka Bangladesh: busy river with colourful wooden boats and launches, old city buildings on the bank, golden afternoon light, photorealistic' },
+  { keys: ['রিকশা','rickshaw'],
+    desc: 'a colourful cycle rickshaw in Dhaka Bangladesh with hand-painted art panels, rickshaw puller pedalling through a lively street, photorealistic street photography' }
+];
+function enrichPrompt(prompt) {
+  const hay = String(prompt || '').toLowerCase();
+  for (const item of LANDMARK_PROMPTS) {
+    if (item.keys.some((k) => hay.includes(k.toLowerCase()))) {
+      if (hay.includes('folded concrete') || hay.includes('photorealistic architectural') ||
+          hay.includes(item.desc.slice(0, 40).toLowerCase())) return prompt;
+      return item.desc + ', accurate architecture, no distorted buildings, no text, no watermark';
+    }
+  }
+  return prompt;
+}
+
 module.exports = async function handler(req, res) {
   applyCors(req, res);
   if (req.method === 'OPTIONS') { res.statusCode = 204; return res.end(); }
@@ -190,7 +247,7 @@ module.exports = async function handler(req, res) {
   try { payload = await readBody(req); }
   catch (e) { return sendJson(res, 400, { error: 'bad_json' }); }
 
-  const prompt = String((payload && payload.prompt) || '').trim().slice(0, 500);
+  const prompt = enrichPrompt(String((payload && payload.prompt) || '').trim().slice(0, 500)).slice(0, 900);
   if (!prompt) return sendJson(res, 400, { error: 'bad_prompt' });
   const lower = prompt.toLowerCase();
   if (BLOCKLIST.some((w) => lower.includes(w))) {
@@ -231,4 +288,4 @@ module.exports = async function handler(req, res) {
   return sendJson(res, 503, { error: 'image_busy', retryAfterSec: lastRetry });
 };
 
-module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES };
+module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS };
