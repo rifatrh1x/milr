@@ -20,9 +20,15 @@
 // famous places wrong (memorial as an obelisk, 2026-12-14). AI generation
 // is only the fallback, and the client labels it an AI approximation.
 //
-// No API keys. Free-tier reality: Pollinations classic allows roughly
-// 1 image / 45s per IP; retries + model/seed variation mitigate, they
-// cannot guarantee. Total work is bounded well under the function limit.
+// Watermark (Rifat's screenshot, 2026-12-14 20:28): anonymous Pollinations
+// images carry a visible "pollinations.ai" watermark (nologo needs an
+// account), so AI generation now tries Gemini image generation FIRST with
+// the existing server-side GEMINI_API_KEY (no visible watermark), and only
+// falls back to Pollinations on quota/error/no-key — that fallback may
+// still be watermarked, which the client label stays honest about.
+// Free-tier reality: Pollinations classic allows roughly 1 image / 45s
+// per IP; retries + model/seed variation mitigate, they cannot guarantee.
+// Total work is bounded well under the function limit.
 
 const ALLOWED_ORIGINS = new Set([
   'https://rifav-app.vercel.app',
@@ -157,6 +163,80 @@ function retryAfterSec(headers, bodyText) {
   const m = /retry after (\d+)s/i.exec(String(bodyText || ''));
   if (m) return Math.min(Number(m[1]) || 10, 45);
   return 8;
+}
+
+// ---- Gemini image generation (first choice: no visible watermark) --------
+// Uses the GEMINI_API_KEY already configured for chat/vision. The key is
+// read from the environment only and sent as a header, never logged.
+const GEMINI_IMAGE_MODEL = 'gemini-2.5-flash-image';
+const GEMINI_TIMEOUT_MS = 30000;
+const ASPECT_RATIOS = ['1:1', '2:3', '3:2', '3:4', '4:3', '4:5', '5:4', '9:16', '16:9', '21:9'];
+function aspectRatioFor(width, height) {
+  const want = width / height;
+  let best = '1:1', bestDiff = Infinity;
+  for (const ratio of ASPECT_RATIOS) {
+    const parts = ratio.split(':');
+    const diff = Math.abs(Math.log((Number(parts[0]) / Number(parts[1])) / want));
+    if (diff < bestDiff) { bestDiff = diff; best = ratio; }
+  }
+  return best;
+}
+// Pull the first inline image part out of a generateContent response.
+// Returns {buf, type} or null. Exported for tests.
+function extractGeminiImage(data) {
+  const candidates = (data && data.candidates) || [];
+  for (const candidate of candidates) {
+    const parts = (candidate && candidate.content && candidate.content.parts) || [];
+    for (const part of parts) {
+      const inline = part && (part.inlineData || part.inline_data);
+      if (!inline || !inline.data) continue;
+      const type = String(inline.mimeType || inline.mime_type || 'image/png').toLowerCase();
+      if (!/^image\/(jpeg|png|webp)/.test(type)) continue;
+      let buf;
+      try { buf = Buffer.from(String(inline.data), 'base64'); } catch (e) { continue; }
+      if (buf.length >= MIN_IMAGE_BYTES) return { buf, type };
+    }
+  }
+  return null;
+}
+async function attemptGeminiImage(prompt, width, height, timeoutMs) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) return { ok: false, reason: 'no-key' };
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(
+      'https://generativelanguage.googleapis.com/v1beta/models/' +
+        GEMINI_IMAGE_MODEL + ':generateContent',
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt +
+            '. No text, no letters, no watermark, no logo in the image.' }] }],
+          generationConfig: {
+            responseModalities: ['IMAGE'],
+            imageConfig: { aspectRatio: aspectRatioFor(width, height) },
+          },
+        }),
+        signal: controller.signal,
+      });
+    if (!res.ok) {
+      // 429 = free quota exhausted, 400/403 = model/key issue: either way
+      // the Pollinations fallback below still serves the user.
+      return { ok: false, reason: 'gemini-http-' + res.status };
+    }
+    const data = await res.json();
+    const image = extractGeminiImage(data);
+    if (!image) return { ok: false, reason: 'gemini-no-image' };
+    const verdict = validateImageResponse(200, image.type, image.buf, width, height);
+    if (!verdict.ok) return { ok: false, reason: 'gemini-' + verdict.reason };
+    return { ok: true, buf: image.buf, type: image.type, model: GEMINI_IMAGE_MODEL };
+  } catch (e) {
+    return { ok: false, reason: e && e.name === 'AbortError' ? 'gemini-timeout' : 'gemini-network' };
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 async function attemptOnce(prompt, width, height, model, seed, timeoutMs) {
@@ -391,6 +471,20 @@ module.exports = async function handler(req, res) {
   }
 
   const started = Date.now();
+
+  // AI generation: Gemini first (no visible watermark). On quota/error/
+  // no-key, fall through to the Pollinations retry flow below — that
+  // fallback can carry a pollinations.ai watermark (anonymous tier).
+  const gemini = await attemptGeminiImage(prompt, width, height, GEMINI_TIMEOUT_MS);
+  if (gemini.ok) {
+    res.statusCode = 200;
+    res.setHeader('Content-Type', gemini.type);
+    res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('X-Milr-Image-Kind', 'ai');
+    res.setHeader('X-Milr-Image-Model', gemini.model);
+    return res.end(gemini.buf);
+  }
+
   let lastRetry = 10;
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
     const elapsed = Date.now() - started;
@@ -403,6 +497,7 @@ module.exports = async function handler(req, res) {
       res.statusCode = 200;
       res.setHeader('Content-Type', result.type);
       res.setHeader('Cache-Control', 'no-store');
+      res.setHeader('X-Milr-Image-Kind', 'ai');
       res.setHeader('X-Milr-Image-Model', result.model);
       return res.end(result.buf);
     }
@@ -418,4 +513,4 @@ module.exports = async function handler(req, res) {
   return sendJson(res, 503, { error: 'image_busy', retryAfterSec: lastRetry });
 };
 
-module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS, REAL_LANDMARKS, detectRealLandmark, selectCommonsPhoto, stripHtmlText };
+module.exports._test = { validateImageResponse, imageDimensions, retryAfterSec, MIN_IMAGE_BYTES, enrichPrompt, LANDMARK_PROMPTS, REAL_LANDMARKS, detectRealLandmark, selectCommonsPhoto, stripHtmlText, aspectRatioFor, extractGeminiImage, GEMINI_IMAGE_MODEL };
