@@ -48,7 +48,15 @@ function applyCors(req, res) {
   }
 }
 
-const MODELS = ['gemini-3.8-flash', 'gemini-2.5-flash'];
+// Known-fast model first. gemini-3.8-flash was first and replies degraded
+// to 20-60s hangs (slow/quota/thinking) on 2026-12-14; it stays only as a
+// bounded fallback. Per-model header timeout keeps the total bounded:
+// worst case ~2 x MODEL_TIMEOUT_MS, and the client gives up to its free
+// fallback after ~20s with no token, so users never stare at a hang.
+const MODELS = ['gemini-2.5-flash', 'gemini-3.8-flash'];
+const MODEL_TIMEOUT_MS = 15000;      // wait for upstream response headers
+const MODEL_IMAGE_TIMEOUT_MS = 25000; // vision uploads can be slower
+const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between streamed chunks
 const MAX_MESSAGES = 24;
 const MAX_MESSAGE_CHARS = 8000;
 const MAX_TOTAL_CHARS = 30000;
@@ -235,7 +243,7 @@ function rateLimited(req) {
   return stamps.length > RATE_LIMIT;
 }
 
-function toGeminiBody(messages, image, searchContext) {
+function toGeminiBody(messages, image, searchContext, model) {
   let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n');
   if (searchContext) {
     const contextBlock =
@@ -265,15 +273,22 @@ function toGeminiBody(messages, image, searchContext) {
     contents,
     generationConfig: { temperature: 0.8, maxOutputTokens: 1024 },
   };
+  // Disable "thinking" on Gemini 2.5 Flash: it adds seconds of silent delay
+  // before the first token and Milr is a chat assistant, not a reasoner.
+  // Only sent for 2.5 models (documented support); other models get a plain
+  // body so an unknown-field rejection can never break the fallback.
+  if (model && model.indexOf('gemini-2.5') === 0) {
+    body.generationConfig.thinkingConfig = { thinkingBudget: 0 };
+  }
   if (system) body.systemInstruction = { parts: [{ text: system }] };
   return body;
 }
 
-async function callGemini(model, key, body) {
+async function callGemini(model, key, body, timeoutMs) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 55000);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    return await fetch(
+    const response = await fetch(
       'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':streamGenerateContent?alt=sse',
       {
         method: 'POST',
@@ -282,9 +297,23 @@ async function callGemini(model, key, body) {
         signal: controller.signal,
       }
     );
-  } finally {
+    // Headers arrived: stop the header timer, but hand the controller to the
+    // caller so a stalled stream body can still be aborted (previously the
+    // body read was unbounded and could hang for a minute or more).
     clearTimeout(timer);
+    return { response, controller };
+  } catch (e) {
+    clearTimeout(timer);
+    throw e;
   }
+}
+
+function readWithIdleTimeout(reader, idleMs) {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error('stream-idle-timeout')), idleMs);
+  });
+  return Promise.race([reader.read(), timeout]).finally(() => clearTimeout(timer));
 }
 
 module.exports = async function handler(req, res) {
@@ -316,26 +345,38 @@ module.exports = async function handler(req, res) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return sendJson(res, 501, { error: 'no_key' });
 
-  const body = toGeminiBody(messages, image, searchContext);
-  let upstream = null;
-  let lastStatus = 0;
-  for (const model of MODELS) {
-    try {
-      const r = await callGemini(model, key, body);
-      if (r.ok && r.body) { upstream = r; break; }
-      lastStatus = r.status;
-      try { await r.text(); } catch (e) { /* ignore */ }
-    } catch (e) {
-      lastStatus = 0;
-    }
-  }
-  if (!upstream) return sendJson(res, 502, { error: 'gemini_failed', status: lastStatus });
-
+  // Commit SSE headers + a ping immediately so the first byte is fast and
+  // proxies/clients see a live stream while the model warms up. All
+  // validation/moderation/no-key replies already happened above; if every
+  // model fails we send an error event and the client falls back silently.
   res.statusCode = 200;
   res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
   res.setHeader('Cache-Control', 'no-cache, no-transform');
   res.setHeader('Connection', 'keep-alive');
+  res.setHeader('X-Accel-Buffering', 'no');
   if (typeof res.flushHeaders === 'function') res.flushHeaders();
+  res.write(': connected\n\n');
+
+  let upstream = null;
+  let upstreamController = null;
+  let lastStatus = 0;
+  const modelTimeout = image ? MODEL_IMAGE_TIMEOUT_MS : MODEL_TIMEOUT_MS;
+  for (const model of MODELS) {
+    try {
+      const body = toGeminiBody(messages, image, searchContext, model);
+      const { response: r, controller } = await callGemini(model, key, body, modelTimeout);
+      if (r.ok && r.body) { upstream = r; upstreamController = controller; break; }
+      lastStatus = r.status;
+      try { await r.text(); } catch (e) { /* ignore */ }
+    } catch (e) {
+      lastStatus = 0; // timeout / network: try the next model, bounded
+    }
+  }
+  if (!upstream) {
+    res.write('data: ' + JSON.stringify({ error: 'gemini_failed', status: lastStatus }) + '\n\n');
+    res.write('data: [DONE]\n\n');
+    return res.end();
+  }
 
   const reader = upstream.body.getReader();
   const decoder = new TextDecoder();
@@ -343,7 +384,7 @@ module.exports = async function handler(req, res) {
   let sentAny = false;
   try {
     for (;;) {
-      const { done, value } = await reader.read();
+      const { done, value } = await readWithIdleTimeout(reader, STREAM_IDLE_TIMEOUT_MS);
       if (done) break;
       buffer += decoder.decode(value, { stream: true });
       const lines = buffer.split('\n');
@@ -366,7 +407,10 @@ module.exports = async function handler(req, res) {
       }
     }
   } catch (e) {
-    // Stream broke midway; client keeps whatever arrived.
+    // Stream broke or stalled midway; client keeps whatever arrived, or
+    // falls back if nothing did. Abort upstream so it stops billing time.
+    try { if (upstreamController) upstreamController.abort(); } catch (ignored) {}
+    try { await reader.cancel(); } catch (ignored) {}
   }
   if (!sentAny) res.write('data: ' + JSON.stringify({ error: 'empty' }) + '\n\n');
   res.write('data: [DONE]\n\n');

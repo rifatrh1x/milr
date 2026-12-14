@@ -5,9 +5,8 @@
 //      first (the key is read only from the environment, never logged and
 //      never returned to the client).
 //   2. Otherwise (or if Tavily fails/returns nothing): DuckDuckGo's HTML
-//      results page, parsed for the top 5 links + snippets.
-//   3. If DuckDuckGo fails or returns nothing: Wikipedia opensearch plus
-//      page summaries.
+//      results page AND Wikipedia opensearch+summaries run in parallel;
+//      the first non-empty result set wins (DDG capped at 4s, total ~7s).
 //
 // Response is always JSON: { "results": [{ "title", "url", "snippet" }] }
 // with at most 5 results, or { "results": [], "error": "<code>" }.
@@ -41,7 +40,10 @@ const MAX_QUERY_CHARS = 200;
 const MAX_RESULTS = 5;
 const MAX_TITLE_CHARS = 200;
 const MAX_SNIPPET_CHARS = 500;
-const TOTAL_TIMEOUT_MS = 8000;
+const TOTAL_TIMEOUT_MS = 7000;
+const DDG_TIMEOUT_MS = 4000;   // DDG HTML is often slow/bot-walled
+const WIKI_TIMEOUT_MS = 6000;  // opensearch + summaries, capped inside
+const TAVILY_TIMEOUT_MS = 3500;
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
   '(KHTML, like Gecko) Chrome/126.0 Safari/537.36';
@@ -184,11 +186,12 @@ async function searchDuckDuckGo(query, timeoutMs) {
 // --- Wikipedia fallback ----------------------------------------------------
 async function searchWikipedia(query, deadline) {
   const remaining = () => deadline - Date.now();
+  const opensearchTimeout = Math.min(3500, remaining());
   const res = await fetchWithTimeout(
     'https://en.wikipedia.org/w/api.php?action=opensearch&namespace=0&format=json&limit=' +
       MAX_RESULTS + '&search=' + encodeURIComponent(query),
     { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
-    remaining()
+    opensearchTimeout
   );
   if (!res.ok) throw new Error('wiki-' + res.status);
   const data = await res.json();
@@ -204,7 +207,7 @@ async function searchWikipedia(query, deadline) {
           'https://en.wikipedia.org/api/rest_v1/page/summary/' +
             encodeURIComponent(String(title).replace(/ /g, '_')),
           { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
-          remaining()
+          Math.min(2000, remaining())
         );
         if (summaryRes.ok) {
           const summary = await summaryRes.json();
@@ -217,6 +220,23 @@ async function searchWikipedia(query, deadline) {
     return validResult(title, urls[i], snippet);
   }));
   return dedupeAndCap(results);
+}
+
+// Resolves with the first promise that settles with a non-empty array;
+// resolves [] only when every promise settled empty/failed.
+function firstNonEmpty(promises) {
+  return new Promise((resolve) => {
+    let pending = promises.length;
+    if (!pending) return resolve([]);
+    for (const promise of promises) {
+      promise.then((r) => {
+        if (r && r.length) resolve(r);
+        else if (--pending === 0) resolve([]);
+      }, () => {
+        if (--pending === 0) resolve([]);
+      });
+    }
+  });
 }
 
 function readQuery(req) {
@@ -250,20 +270,27 @@ module.exports = async function handler(req, res) {
     const tavilyKey = process.env.TAVILY_API_KEY;
     if (tavilyKey && remaining() > 0) {
       try {
-        // Cap Tavily at 4s so the free fallbacks still have time if it hangs.
-        results = await searchTavily(query, tavilyKey, Math.min(4000, remaining()));
+        results = await searchTavily(query, tavilyKey, Math.min(TAVILY_TIMEOUT_MS, remaining()));
       } catch (e) { results = []; }
     }
     if (!results.length && remaining() > 0) {
-      try {
-        // Cap DDG at 5s so Wikipedia still has a chance within the budget.
-        results = await searchDuckDuckGo(query, Math.min(5000, remaining()));
-      } catch (e) { results = []; }
-    }
-    if (!results.length && remaining() > 0) {
-      try {
-        results = await searchWikipedia(query, deadline);
-      } catch (e) { results = []; }
+      // Run DDG and Wikipedia IN PARALLEL and take the first non-empty
+      // result set. Sequential tries meant a slow/bot-walled DDG burned
+      // 5s before Wikipedia (which answers in ~1-3s) even started, and the
+      // client showed "search unavailable". Losers keep running briefly in
+      // the background of this invocation; their errors are swallowed.
+      const attempt = (promise) => promise.then(
+        (r) => (Array.isArray(r) ? r : []),
+        () => []
+      );
+      const ddg = attempt(searchDuckDuckGo(query, Math.min(DDG_TIMEOUT_MS, remaining())));
+      const wiki = attempt(searchWikipedia(query, Math.min(deadline, Date.now() + WIKI_TIMEOUT_MS)));
+      results = await firstNonEmpty([ddg, wiki]);
+      if (!results.length) {
+        // First finisher was empty; give the other its remaining budget.
+        const settled = await Promise.all([ddg, wiki]);
+        results = settled.find((r) => r.length) || [];
+      }
     }
 
     if (!results.length) {

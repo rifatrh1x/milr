@@ -484,9 +484,9 @@
     <input type="password" id="apiKey" placeholder="Optional: paste your Gemini API key" autocomplete="off" aria-label="Gemini API key">
     <label for="model" data-i18n="model">Model</label>
     <select id="model">
-      <option value="gemini-3.8-flash">Gemini 3.8 Flash (recommended, free)</option>
+      <option value="gemini-3.8-flash">Gemini 3.8 Flash (free)</option>
       <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite (fast, free)</option>
-      <option value="gemini-2.5-flash">Gemini 2.5 Flash (older, free)</option>
+      <option value="gemini-2.5-flash">Gemini 2.5 Flash (recommended, fastest, free)</option>
     </select>
     <div class="btn-row">
       <button class="btn" id="saveKey" data-i18n="save">Save</button>
@@ -1349,19 +1349,46 @@ async function askServerBrain(onToken, opts) {
   const body = { messages: buildMessages(20, 2000, null) };
   if (opts.image) body.image = { mime: opts.image.mime, data: opts.image.data };
   if (opts.searchContext) body.searchContext = opts.searchContext;
+  // No-token / idle guard: if the fast brain produces nothing for 20s
+  // (35s with a photo), abort it and fall back instead of hanging a minute.
+  // 20s balances a slow-but-working Gemini against the free brain's ~45s
+  // pause. The timer resets on every token; a stall after partial text
+  // keeps the partial reply rather than duplicating via the fallback.
+  const controller = new AbortController();
+  let timedOut = false, gotToken = false, partialText = '';
+  let idleTimer = null;
+  const armIdle = () => {
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => { timedOut = true; controller.abort(); },
+      gotToken ? 25000 : (opts.image ? 35000 : 20000));
+  };
+  const onUserAbort = () => controller.abort();
+  if (opts.signal) {
+    if (opts.signal.aborted) controller.abort();
+    else opts.signal.addEventListener('abort', onUserAbort, { once: true });
+  }
+  const wrappedOnToken = (delta, full) => {
+    gotToken = true; partialText = full; armIdle();
+    if (onToken) onToken(delta, full);
+  };
+  armIdle();
   let res;
   try {
     res = await fetch('/api/chat', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
-      signal: opts.signal
+      signal: controller.signal
     });
   } catch (e) {
+    clearTimeout(idleTimer);
+    if (opts.signal) opts.signal.removeEventListener('abort', onUserAbort);
+    if (timedOut && !(opts.signal && opts.signal.aborted)) return null; // -> fallback
     if (e && e.name === 'AbortError') throw e;
     return null;
   }
   if (res.status === 400) {
+    clearTimeout(idleTimer);
     let data = {};
     try { data = await res.json(); } catch (e) {}
     if (data && data.error === 'blocked') {
@@ -1369,14 +1396,20 @@ async function askServerBrain(onToken, opts) {
     }
     return null;
   }
-  if (res.status === 429) return { rateLimited: true };
-  if (!res.ok) return null; // 501 no_key / 404 GitHub Pages / 502 -> fallback
+  if (res.status === 429) { clearTimeout(idleTimer); return { rateLimited: true }; }
+  if (!res.ok) { clearTimeout(idleTimer); return null; } // 501/404/502 -> fallback
   try {
-    const reply = await readSse(res, d => d.delta || '', onToken);
+    const reply = await readSse(res, d => d.delta || '', wrappedOnToken);
     return reply ? { reply } : null;
   } catch (e) {
+    if (timedOut && !(opts.signal && opts.signal.aborted)) {
+      return partialText.trim() ? { reply: partialText.trim() } : null;
+    }
     if (e && e.name === 'AbortError') throw e;
-    return null;
+    return partialText.trim() ? { reply: partialText.trim() } : null;
+  } finally {
+    clearTimeout(idleTimer);
+    if (opts.signal) opts.signal.removeEventListener('abort', onUserAbort);
   }
 }
 
@@ -1439,7 +1472,7 @@ async function askFreeBrain(noteEl, onToken, opts) {
 
 /* Optional personal Gemini key (supports image input) */
 async function askGemini(key, onToken, opts) {
-  const model = localStorage.getItem('milr_model') || 'gemini-3.8-flash';
+  const model = localStorage.getItem('milr_model') || 'gemini-2.5-flash';
   const c = currentChat();
   const contents = c.messages.slice(-20).map((m, i, arr) => {
     const parts = [{ text: messageContent(m, 4000) }];
@@ -1454,7 +1487,8 @@ async function askGemini(key, onToken, opts) {
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: buildSystemPrompt(opts.searchContext) }] },
       contents: contents,
-      generationConfig: { temperature: 0.8, maxOutputTokens: 2048 }
+      generationConfig: Object.assign({ temperature: 0.8, maxOutputTokens: 2048 },
+        model.indexOf('gemini-2.5') === 0 ? { thinkingConfig: { thinkingBudget: 0 } } : {})
     }),
     signal: opts.signal
   });
@@ -1482,14 +1516,38 @@ $('searchToggle').onclick = () => {
   toast(searchOn ? '🌐 Web search ON — Milr will check the web and show sources.' : 'Web search off.');
 };
 async function runWebSearch(query, signal) {
-  const res = await fetch('/api/search?q=' + encodeURIComponent(query.slice(0, 300)), { signal: signal });
-  if (!res.ok) throw new Error('search-' + res.status);
-  const data = await res.json();
-  const results = Array.isArray(data.results) ? data.results.slice(0, 5) : [];
-  if (!results.length) throw new Error('search-empty');
-  const context = results.map((r, i) =>
-    '[' + (i + 1) + '] ' + (r.title || '') + '\n' + (r.url || '') + '\n' + (r.snippet || '')).join('\n\n');
-  return { results: results, context: context.slice(0, 6000) };
+  // One retry: a single slow/empty upstream response used to surface as
+  // "Web search was unavailable" even though /api/search itself was fine
+  // seconds later. Each attempt is capped at 9s so search never stalls chat.
+  let lastError = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 9000);
+    const onAbort = () => controller.abort();
+    if (signal) {
+      if (signal.aborted) controller.abort();
+      else signal.addEventListener('abort', onAbort, { once: true });
+    }
+    try {
+      const res = await fetch('/api/search?q=' + encodeURIComponent(query.slice(0, 300)),
+        { signal: controller.signal });
+      if (!res.ok) throw new Error('search-' + res.status);
+      const data = await res.json();
+      const results = Array.isArray(data.results) ? data.results.slice(0, 5) : [];
+      if (!results.length) throw new Error('search-empty');
+      const context = results.map((r, i) =>
+        '[' + (i + 1) + '] ' + (r.title || '') + '\n' + (r.url || '') + '\n' + (r.snippet || '')).join('\n\n');
+      return { results: results, context: context.slice(0, 6000) };
+    } catch (e) {
+      if (signal && signal.aborted) throw e; // user pressed stop
+      lastError = e;
+      if (attempt === 0) await sleep(600, signal);
+    } finally {
+      clearTimeout(timer);
+      if (signal) signal.removeEventListener('abort', onAbort);
+    }
+  }
+  throw lastError || new Error('search-failed');
 }
 
 /* ---------------- Send / generate flow ---------------- */
@@ -2246,7 +2304,7 @@ function syncSettingsUI() {
   $('memoryToggle').checked = !!settings.memoryOn;
   $('memoryArea').style.display = settings.memoryOn ? 'block' : 'none';
   $('apiKey').value = localStorage.getItem('milr_key') || '';
-  $('model').value = localStorage.getItem('milr_model') || 'gemini-3.8-flash';
+  $('model').value = localStorage.getItem('milr_model') || 'gemini-2.5-flash';
   renderMemory(); updateUsage(); renderProfile();
 }
 $('gearBtn').onclick = () => { syncSettingsUI(); openModal('settingsModal'); };
