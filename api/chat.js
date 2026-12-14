@@ -68,9 +68,9 @@ function applyCors(req, res) {
 // Vision (image) requests race only providers with vision:true (Gemini).
 const PROVIDERS = [
   { id: 'gemini-2.5-flash', kind: 'gemini', model: 'gemini-2.5-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
-  { id: 'gemini-3.8-flash', kind: 'gemini', model: 'gemini-3.8-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
+  { id: 'gemini-3.8-flash', kind: 'gemini', model: 'gemini-3.8-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true, enabled: false }, // parked: racing two Gemini models burned the shared free quota twice as fast (2026-12-14); one Gemini + Groq + OpenRouter is the race now
   { id: 'groq-llama-3.3-70b-versatile', kind: 'openai', model: 'llama-3.3-70b-versatile', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
-  { id: 'groq-llama-3.1-8b-instant', kind: 'openai', model: 'llama-3.1-8b-instant', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+  { id: 'groq-llama-3.1-8b-instant', kind: 'openai', model: 'llama-3.1-8b-instant', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', enabled: false }, // parked: one racer per provider keeps quota use sane
   { id: 'openrouter-llama-3.3-70b-free', kind: 'openai', model: 'meta-llama/llama-3.3-70b-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' } },
   // Parked: R1 spends its first tokens reasoning (delta.reasoning, not
   // content), so it would rarely win a first-answer-token race and would
@@ -79,8 +79,8 @@ const PROVIDERS = [
 ];
 // Bounded wait for the FIRST token across the whole race; on expiry every
 // attempt is aborted and an error event is sent (client falls back).
-const RACE_TIMEOUT_MS = 25000;       // text
-const RACE_IMAGE_TIMEOUT_MS = 35000; // vision uploads can be slower
+const RACE_TIMEOUT_MS = 12000;       // text: fail over to the client fallback sooner instead of hanging
+const RACE_IMAGE_TIMEOUT_MS = 30000; // vision uploads can be slower
 const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between winner's chunks
 const TEMPERATURE = 0.8;
 const MAX_OUTPUT_TOKENS = 1024;
