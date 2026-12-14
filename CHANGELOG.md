@@ -3,6 +3,20 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-14 — Speed race + premium polish
+
+- **Multi-provider racing** in `api/chat.js`: Gemini (2 models), Groq and
+  OpenRouter free models (optional env keys) race in parallel; first real
+  token wins, losers aborted. Fixes ~15s hangs when one free model stalls.
+- **Web search fix**: keyword extraction + Wikipedia full-text search, so
+  full questions return source cards; DDG/Wikipedia merged in parallel.
+- **Premium polish**: no creator mentions in UI (only a short honest line
+  if directly asked), dot-free "m" logo/icons, calmer toasts, install only
+  from Settings/menu, frosted premium styling, better answer structure and
+  Bengali quality, natural TTS voice selection (bn-BD / en-US, rate 0.98).
+- **Rifav-embedded Milr** is now a Rifav expert: deep how-to knowledge for
+  every Rifav feature plus growth advice and new quick chips.
+
 ## 2026-12-14 — Big upgrade
 
 Milr grows from a chat app into a full free AI app. Still completely free,

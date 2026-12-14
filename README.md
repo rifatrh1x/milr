@@ -144,13 +144,20 @@ Browser (index.html, PWA)
 - **`index.html`** — the whole standalone app (UI, fun modes, personas,
   voice, images, tools, memory, streaks, share links, settings, info
   pages). Plus `manifest.json`, icons, `sw.js` (PWA), `milr-logo.svg`.
-- **`api/chat.js`** — Vercel function. Reads `GEMINI_API_KEY` from the
-  environment (never logged or returned), calls Gemini (`gemini-2.5-flash`
-  first with thinking disabled for speed, fallback `gemini-3.8-flash`;
-  15s per-model timeout, 20s stream-idle timeout), streams the reply as SSE
-  `data: {"delta":"..."}` … `data: [DONE]`. Input is validated (message
+- **`api/chat.js`** — Vercel function, multi-provider **racing**: Gemini
+  (`gemini-2.5-flash` + `gemini-3.8-flash`), Groq (`llama-3.3-70b-versatile`
+  + `llama-3.1-8b-instant`) and OpenRouter free models are called **in
+  parallel**; the first provider to produce a real token wins and the rest
+  are aborted. This exists because a single model can hang for ~15s on the
+  free tier while another answers in seconds — sequential fallback made
+  every reply wait for the slowest failure. Keys are read only from env
+  (`GEMINI_API_KEY`, optional `GROQ_API_KEY`, optional
+  `OPENROUTER_API_KEY`; never logged or returned); providers without a key
+  are skipped silently. Vision (image) requests go to Gemini only. Streams
+  SSE `data: {"delta":"..."}` … `data: [DONE]` with an immediate ping,
+  bounded total wait and stream-idle timeout. Input is validated (message
   count and size caps). CORS is allowed only for the Rifav origins above,
-  so Rifav needs no second key. **No key set → `501 {"error":"no_key"}`**
+  so Rifav needs no second key. **No keys at all → `501 {"error":"no_key"}`**
   and the client silently falls back to the free brain.
 - **`api/search.js`** — Vercel function for the web-search toggle. Reads the
   optional `TAVILY_API_KEY`; when the toggle is on, the client sends the
@@ -197,8 +204,19 @@ brain, countdowns, clear messages) instead of breaking.
 
 | Name | Required? | Purpose |
 |---|---|---|
-| `GEMINI_API_KEY` | For fast replies for everyone | Server-side Gemini brain. Free key from https://aistudio.google.com/apikey (Google sign-in, no card). **Never paste it in chat, code, or GitHub.** Without it, Milr still works via the Pollinations fallback. One key here also powers Rifav's `/milr` via CORS — no second key needed there. |
+| `GEMINI_API_KEY` | For fast replies for everyone | Server-side Gemini brain (also the only vision provider). Free key from https://aistudio.google.com/apikey (Google sign-in, no card). **Never paste it in chat, code, or GitHub.** Without it, Milr still works via Groq/OpenRouter if set, else the Pollinations fallback. One key here also powers Rifav's `/milr` via CORS — no second key needed there. |
+| `GROQ_API_KEY` | Optional, recommended | Adds Groq's very fast Llama models to the provider race in `api/chat.js`. Free key: sign in at https://console.groq.com → API Keys → Create API Key (no card). Paste it **only** into Vercel env, never in chat/code/GitHub. |
+| `OPENROUTER_API_KEY` | Optional, recommended | Adds OpenRouter free models to the race. Free key: sign in at https://openrouter.ai → Keys → Create Key (no card for free models). Paste it **only** into Vercel env, never in chat/code/GitHub. |
 | `TAVILY_API_KEY` | Optional | Improves the web-search toggle (`api/search.js`): with it, Tavily is used first; without it, search still works free via DuckDuckGo/Wikipedia fallback (less reliable). Free key from Tavily's dashboard. Same secrecy rule: env only, never in code/chat. |
+
+**Rifat's steps for the two optional keys (about 2 minutes each):**
+1. Open https://console.groq.com, sign in with Google, go to **API Keys**,
+   create a key and copy it. Then Vercel → project `milr` → **Settings →
+   Environment Variables** → add `GROQ_API_KEY` with that value → Save.
+2. Same at https://openrouter.ai (sign in → **Keys** → Create Key), add as
+   `OPENROUTER_API_KEY` in the same Vercel project.
+3. Redeploy the `milr` project. Milr immediately starts racing the new
+   models too — no code change needed. Never send either key in chat.
 
 After adding or changing an env var, redeploy the `milr` project
 (Deployments → latest → Redeploy, or push any commit).

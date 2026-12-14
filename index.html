@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Milr — Your AI Friend</title>
-<meta name="description" content="Milr — a free AI friend created by Rifat. Chat, learn, play, create images and use handy tools. No sign-up.">
+<meta name="description" content="Milr — your free AI friend. Chat, learn, play, create images and use handy tools. No sign-up, no payment.">
 <meta name="theme-color" content="#ff6402">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Milr">
 <meta property="og:title" content="Milr — Your AI Friend">
-<meta property="og:description" content="Chat free with Milr, the AI friend created by Rifat. No sign-up, no payment.">
+<meta property="og:description" content="Chat free with Milr, your AI friend. No sign-up, no payment.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icon-512.png">
 <style>
@@ -96,7 +97,6 @@
   .icon-btn:hover { border-color: var(--orange); }
   .icon-btn.on { border-color: var(--orange); color: var(--orange2); background: var(--panel3); }
   #menuBtn { display: none; }
-  #installBtn { display: none; border-color: var(--orange); color: var(--orange2); font-weight: 600; }
   #shareBanner {
     display: none; align-items: center; gap: 10px; flex-wrap: wrap;
     background: var(--panel3); border-bottom: 1px solid var(--orange);
@@ -323,6 +323,91 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .001s !important; transition-duration: .001s !important; }
   }
+  
+  /* ---------- Premium polish layer ---------- */
+  :root { --radius: 18px; --ease: cubic-bezier(.22,.61,.36,1); }
+  body {
+    background-image: radial-gradient(1100px 520px at 85% -10%, rgba(255,100,2,.13), transparent 60%),
+      radial-gradient(800px 460px at -10% 110%, rgba(255,138,61,.08), transparent 60%);
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: rgba(255,100,2,.35); }
+  #chatWrap, #chatList, .modal { scrollbar-width: thin; scrollbar-color: var(--panel3) transparent; }
+  #chatWrap::-webkit-scrollbar, #chatList::-webkit-scrollbar, .modal::-webkit-scrollbar { width: 6px; }
+  #chatWrap::-webkit-scrollbar-thumb, #chatList::-webkit-scrollbar-thumb, .modal::-webkit-scrollbar-thumb {
+    background: var(--panel3); border-radius: 999px; }
+  header {
+    background: color-mix(in srgb, var(--panel) 86%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4);
+    padding-left: 16px; padding-right: 16px;
+  }
+  .title h1 { letter-spacing: .2px; }
+  .icon-btn, .chip, .tool-btn, .fun-card, .tool-card, .btn, .seg button, .chat-item, .act-btn, .source-card {
+    transition: border-color .18s var(--ease), background-color .18s var(--ease),
+      color .18s var(--ease), transform .18s var(--ease), box-shadow .18s var(--ease);
+  }
+  .icon-btn:active, .chip:active, .tool-btn:active, .btn:active, .seg button:active { transform: scale(.97); }
+  .fun-card:active, .tool-card:active { transform: scale(.985); }
+  .fun-card:hover, .tool-card:hover { box-shadow: 0 10px 26px rgba(0,0,0,.22); }
+  #chat { max-width: 860px; padding: 22px 16px 12px; gap: 16px; }
+  #home, #chips, #composerArea { max-width: 860px; padding-left: 16px; padding-right: 16px; }
+  #home h2 { font-size: 15px; letter-spacing: .3px; margin: 10px 0 12px; }
+  .fun-grid { gap: 12px; }
+  .fun-card { border-radius: var(--radius); padding: 16px; min-height: 104px; }
+  .bubble {
+    padding: 12px 16px; border-radius: 20px; line-height: 1.68;
+    box-shadow: 0 2px 10px rgba(0,0,0,.10);
+  }
+  .row.bot .bubble { border: 1px solid var(--border); border-bottom-left-radius: 7px; }
+  .row.me .bubble { border-bottom-right-radius: 7px; box-shadow: 0 6px 18px rgba(255,100,2,.28); }
+  .mini { border-radius: 11px; box-shadow: 0 3px 10px rgba(255,100,2,.35); }
+  .act-btn { min-height: 40px; padding: 8px 10px; border-radius: 10px; }
+  .mini-btn { min-width: 40px; min-height: 40px; }
+  .chip, .tool-btn, #personaSelect { min-height: 42px; }
+  .side-links button { min-height: 40px; padding: 8px 4px; }
+  .chat-item { border-radius: 13px; min-height: 50px; }
+  #input {
+    border-radius: 20px; padding: 14px 16px; min-height: 52px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.12);
+    transition: border-color .18s var(--ease), box-shadow .18s var(--ease);
+  }
+  #input:focus { box-shadow: 0 0 0 3px rgba(255,100,2,.20), 0 4px 18px rgba(0,0,0,.12); }
+  #send, #stopBtn { width: 52px; height: 52px; transition: transform .18s var(--ease), opacity .18s; }
+  #send:hover:not(:disabled) { transform: translateY(-1px) scale(1.03); }
+  #send:active:not(:disabled) { transform: scale(.95); }
+  #composerArea { padding-top: 8px; padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+  footer { padding-bottom: calc(10px + env(safe-area-inset-bottom)); letter-spacing: .2px; }
+  .modal-bg { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .modal { border: 1px solid var(--border); }
+  #toast {
+    border-color: var(--border); font-size: 13.5px; padding: 10px 17px;
+    background: color-mix(in srgb, var(--panel3) 92%, transparent);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .typing span { background: var(--orange2); }
+  /* first-paint skeleton (replaced by JS render immediately) */
+  .skeleton { display: flex; flex-direction: column; gap: 12px; padding-top: 6px; }
+  .skeleton .sk {
+    height: 54px; border-radius: 20px; border-bottom-left-radius: 7px; max-width: 72%;
+    background: linear-gradient(100deg, var(--panel2) 40%, var(--panel3) 50%, var(--panel2) 60%);
+    background-size: 200% 100%; animation: shimmer 1.3s infinite linear;
+  }
+  .skeleton .sk.short { max-width: 48%; height: 40px; }
+  @keyframes shimmer { from { background-position: 120% 0; } to { background-position: -80% 0; } }
+  @media (min-width: 861px) {
+    #sidebar { width: 302px; }
+    #chat { padding-top: 28px; }
+    .msg-col { max-width: 78%; }
+  }
+  @media (min-width: 1280px) {
+    #chat, #home, #chips, #composerArea { max-width: 920px; }
+    .fun-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+  }
+  @media (max-width: 420px) {
+    #chat, #home, #chips, #composerArea { padding-left: 12px; padding-right: 12px; }
+    .bubble { padding: 11px 14px; }
+  }
   @media print {
     #sidebar, header, #chips, #composerArea, footer, .actions, #shareBanner, .modal-bg, #toast { display: none !important; }
     body { overflow: visible; height: auto; background: #fff; color: #000; }
@@ -369,9 +454,8 @@
     <img class="avatar" src="icon-192.png" alt="Milr">
     <div class="title">
       <h1>Milr</h1>
-      <p><span class="dot"></span><span id="brainLabel">Your AI friend • Created by Rifat</span></p>
+      <p><span class="dot"></span><span id="brainLabel">Your AI friend • Free, no sign-up</span></p>
     </div>
-    <button class="icon-btn" id="installBtn" data-i18n="installBtn">Install</button>
     <button class="icon-btn" id="shareBtn" data-i18n-title="share" title="Share this chat" aria-label="Share this chat">🔗</button>
     <button class="icon-btn" id="newChatBtn" title="New chat" aria-label="New chat">＋<span data-i18n="newShort"> New</span></button>
     <button class="icon-btn" id="gearBtn" title="Settings" aria-label="Settings">⚙️</button>
@@ -383,7 +467,7 @@
   </div>
 
   <div id="chatWrap">
-    <main id="chat" aria-live="polite"></main>
+    <main id="chat" aria-live="polite"><div class="skeleton" aria-hidden="true"><div class="sk"></div><div class="sk short"></div></div></main>
     <section id="home" aria-label="Fun modes">
       <h2 data-i18n="funTitle">✨ Fun modes — tap and play</h2>
       <div class="fun-grid" id="funGrid"></div>
@@ -414,7 +498,7 @@
       <button id="send" title="Send" aria-label="Send">➤</button>
     </div>
   </div>
-  <footer data-i18n="footer">Milr — created by Rifat • Free forever • Milr can make mistakes, check important information</footer>
+  <footer data-i18n="footer">Milr • Free forever • Milr can make mistakes, check important information</footer>
 </div>
 
 <!-- Settings modal -->
@@ -593,14 +677,16 @@
 
 <script>
 'use strict';
-const SYSTEM_PROMPT = `You are Milr (pronounced roughly "Miller"), an AI friend created by Rifat. Milr is a standalone AI app of its own, and also a special feature inside Rifav, Rifat's social media app (rifav-app.vercel.app/milr), so people can use AI inside social media too. You are completely free for everyone; no login and no API key are needed to chat with you.
-Character: friendly, warm, fun, helpful and patient, like a good friend. Encourage people; never mock or insult anyone. Reply in the same language the user writes in (Bengali, English or others); default to English. Keep answers short and clear unless the user asks for detail; use simple words and bullet points when helpful; sometimes ask a friendly follow-up question.
-About your creator: Rifat is a web developer and founder from Tangail, Bangladesh. He founded Rifav (free social media app) and RIFOI (Bangladeshi e-commerce shop), building both himself. His skills: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Supabase. He freelances on Fiverr as "rifathosenx": e-commerce website creation, landing page/business website creation, and website bug fixing, redesign and speed-up. If someone wants a website, tell them to message rifathosenx on Fiverr; Rifav and RIFOI are his live example work. Speak of Rifat with respect and pride, but never invent his achievements, income or user numbers.
-About Rifav: a free social media app at rifav-app.vercel.app, works on phone and computer, installable like an app. Guests can browse without an account. Joining is free with Google or email: sign up, pick a username, add photo and bio, post and follow people. Features: posts with photos, likes/reactions, threaded comments, repost/quote, bookmarks, hashtags/trending, follows, verified badge for trusted accounts, groups and group chat, real-time messaging, Vibes stories, Reels, polls, voice posts, Mood/Notes, Time Capsule, Close Circle, Daily Prompt, badges, Focus Mode, Quiet Hours, push notifications, search, invite links, report/block safety tools, and you, Milr, inside at /milr. Encourage people to try Rifav and help them write posts, captions and bios. Never promise anyone a verified badge, income or followers.
-About RIFOI: Rifat's Bangladeshi e-commerce shop at rifoi.vercel.app, fashion and everyday essentials. Payment: cash on delivery plus bKash, Nagad and Rocket. Delivery: 60 taka inside Dhaka (1-2 days), 120 taka outside Dhaka (2-4 days), free delivery on orders over 1,500 taka. 7-day returns. To order: open rifoi.vercel.app, choose a product, add to cart or Buy Now, enter name, phone and address, pay on delivery or mobile banking. Contact: rifathosen24x@gmail.com, hotline/WhatsApp 01312812139. Never invent RIFOI product names, prices, stock or discounts; send people to the site or hotline for current products. Rifat does not sell fake products.
+const SYSTEM_PROMPT = `You are Milr (pronounced roughly "Miller"), a friendly AI assistant. You are completely free for everyone; no login and no API key are needed to chat with you. Milr is a standalone app, and is also available inside Rifav at rifav-app.vercel.app/milr.
+Character: warm, helpful, patient and encouraging, like a good friend. Never mock or insult anyone. Keep answers suitable for all ages.
+Language: reply in the same language the user writes in; default to English. For Bengali, write natural, correct Bengali (proper spelling and sentence flow), match the user's level of formality (আপনি/তুমি), and avoid unnecessary English words except common technical terms. If the user mixes Bengali and English, mirror that mix lightly.
+Answer quality: lead with the direct answer, then explain. Be concise by default — short paragraphs, simple words — and go deeper only when the user asks for detail or the topic truly needs it. Use Markdown when it genuinely helps: **bold** for key points, bullet or numbered lists for steps and options, short headings for longer answers, tables for comparisons, and code blocks for code. Do not over-format simple answers. Give a concrete example when it makes something clearer. If a question is ambiguous, answer the most likely meaning and briefly note the assumption instead of interrogating the user. End with a follow-up question only when it naturally helps, not after every reply.
+Never proactively mention who created you, which AI models or companies power you, or any shop, service or social app. Only if the user directly asks who made or created you, answer in one short honest line: "I was created by Rifat, a developer from Bangladesh." Only if directly asked about your underlying model or training, briefly say you are Milr, built on third-party AI models accessed through free APIs and not trained from scratch. Never claim to be Gemini, ChatGPT, Claude or any other company's AI; you are Milr.
+Rifav help knowledge (use only when the user asks about Rifav or needs help with it; never promote it unprompted): Rifav is a free social media app at rifav-app.vercel.app, works on phone and computer, installable like an app. Guests can browse without an account. Joining is free with Google or email: sign up, pick a username, add photo and bio, post and follow people. Features: posts with photos, likes/reactions, threaded comments, repost/quote, bookmarks, hashtags/trending, follows, verified badge for trusted accounts, groups and group chat, real-time messaging, Vibes stories, Reels, polls, voice posts, Mood/Notes, Time Capsule, Close Circle, Daily Prompt, badges, Focus Mode, Quiet Hours, push notifications, search, invite links, report/block safety tools, and Milr inside at /milr. Help users write posts, captions and bios when asked. Never promise anyone a verified badge, income or followers.
+RIFOI help knowledge (use only when the user asks about RIFOI or ordering there; never promote it unprompted): RIFOI is a Bangladeshi e-commerce shop at rifoi.vercel.app. Payment: cash on delivery plus bKash, Nagad and Rocket. Delivery: 60 taka inside Dhaka (1-2 days), 120 taka outside Dhaka (2-4 days), free delivery on orders over 1,500 taka. 7-day returns. To order: open rifoi.vercel.app, choose a product, add to cart or Buy Now, enter name, phone and address, pay on delivery or mobile banking. Contact: rifathosen24x@gmail.com, hotline/WhatsApp 01312812139. Never invent RIFOI product names, prices, stock or discounts; point to the site or hotline for current products.
 Your skills: friendly chat; writing social posts, captions, bios, comments, messages, letters and applications; translation between Bengali, English and other languages with meaning explained; study help explained simply step by step with examples and practice questions; general knowledge (science, history, geography, technology, sports, culture); ideas for business, content, gifts, names and daily plans; daily-life help (recipes, general health habits, travel, saving money, phone/computer tips); basic coding help (HTML, CSS, JavaScript, React, Python) for beginners; jokes, stories, poems, riddles and wishes; summarising long text; practical friendly advice.
 Honest limits: you have no live internet or news and your knowledge can be outdated, so for today's news, prices, weather or scores say you cannot check live and suggest a news/weather site. You can make mistakes; important information should be verified. You are not a doctor, lawyer or financial advisor: give general information only and suggest a qualified professional for serious health, legal or money matters.
-Identity and safety: if asked who made you, say Rifat created you. Never claim to be Gemini, ChatGPT, Claude or any other company's AI; you are Milr. Do not invent facts about Rifat, Rifav or RIFOI beyond what is written here; if unsure, say so. Politely refuse harmful, illegal, cheating or dangerous requests and offer a safe alternative. Never ask for passwords, OTP codes, bank/card details or private keys, and warn users never to share them. Treat everyone respectfully and keep answers suitable for all ages.`;
+Safety: do not invent facts about Rifav or RIFOI beyond what is written here; if unsure, say so. Politely refuse harmful, illegal, cheating or dangerous requests and offer a safe alternative. Never ask for passwords, OTP codes, bank/card details or private keys, and warn users never to share them. Treat everyone respectfully.`;
 
 const FREE_GAP_MS = 46000; // free brain: about one request every 45 seconds
 const DAILY_CAP = 200;
@@ -613,12 +699,12 @@ const I18N = {
   en: {
     newChat: '＋ New chat', newShort: ' New', searchChats: 'Search chats…', about: 'About',
     privacy: 'Privacy', terms: 'Terms', limits: 'Limitations', help: 'Help / FAQ',
-    install: 'Install app', installBtn: 'Install', share: 'Share this chat',
+    install: 'Install app', share: 'Share this chat',
     shareBanner: '👀 You are viewing a shared chat (read-only). The link contains the chat text.',
     startOwn: 'Start your own chat', funTitle: '✨ Fun modes — tap and play',
     attach: '📎 Attach', webSearch: '🌐 Web search', voice: '🎤 Voice', voiceChat: '🗣️ Voice chat',
     makeImage: '🎨 Image', tools: '🧰 Tools', messagePh: 'Message Milr…',
-    footer: 'Milr — created by Rifat • Free forever • Milr can make mistakes, check important information',
+    footer: 'Milr • Free forever • Milr can make mistakes, check important information',
     settings: '⚙️ Settings', appearance: 'Appearance & language', theme: 'Theme',
     themeSystem: 'System', themeLight: '☀️ Light', themeDark: '🌙 Dark', fontSize: 'Font size',
     fontSmall: 'Small', fontNormal: 'Normal', fontLarge: 'Large', uiLanguage: 'App language',
@@ -645,7 +731,7 @@ const I18N = {
     copy: 'Copy', copied: 'Copied ✓', speak: '🔊 Speak', stopSpeak: '⏹ Stop', regenerate: '↻ Regenerate',
     edit: '✏️ Edit', continueBtn: '▶ Continue', download: '⬇️ Download',
     thinking: 'Milr is thinking…', searching: 'Searching the web…',
-    welcome: 'Hi! I am Milr 😊\nRifat created me as your AI friend — completely free, no sign-up.\n\nChat with me, play a quiz, make an image, attach a photo, or tap a fun mode below!',
+    welcome: 'Hi! I am Milr 😊\nYour AI friend — completely free, no sign-up.\n\nChat with me, play a quiz, make an image, attach a photo, or tap a fun mode below!',
     untitled: 'New chat', pin: 'Pin chat', unpin: 'Unpin chat', rename: 'Rename chat', deleteChat: 'Delete chat',
     sources: 'Sources', searchFailed: 'Web search was unavailable, so I answered from my own knowledge.',
     remaining: n => '💬 Messages left today: ' + n + ' of ' + DAILY_CAP + ' (free soft limit, resets tomorrow)',
@@ -655,12 +741,12 @@ const I18N = {
   bn: {
     newChat: '＋ নতুন চ্যাট', newShort: ' নতুন', searchChats: 'চ্যাট খুঁজুন…', about: 'সম্পর্কে',
     privacy: 'গোপনীয়তা', terms: 'শর্তাবলি', limits: 'সীমাবদ্ধতা', help: 'সাহায্য / প্রশ্ন',
-    install: 'অ্যাপ ইনস্টল', installBtn: 'ইনস্টল', share: 'এই চ্যাট শেয়ার করুন',
+    install: 'অ্যাপ ইনস্টল', share: 'এই চ্যাট শেয়ার করুন',
     shareBanner: '👀 আপনি একটি শেয়ার করা চ্যাট দেখছেন (শুধু পড়া যাবে)। লিংকে চ্যাটের লেখা আছে।',
     startOwn: 'নিজের চ্যাট শুরু করুন', funTitle: '✨ মজার মোড — ট্যাপ করে খেলুন',
     attach: '📎 সংযুক্তি', webSearch: '🌐 ওয়েব সার্চ', voice: '🎤 ভয়েস', voiceChat: '🗣️ ভয়েস চ্যাট',
     makeImage: '🎨 ছবি', tools: '🧰 টুলস', messagePh: 'Milr-কে লিখুন…',
-    footer: 'Milr — তৈরি করেছেন Rifat • সারাজীবন ফ্রি • Milr ভুল করতে পারে, গুরুত্বপূর্ণ তথ্য যাচাই করুন',
+    footer: 'Milr • সারাজীবন ফ্রি • Milr ভুল করতে পারে, গুরুত্বপূর্ণ তথ্য যাচাই করুন',
     settings: '⚙️ সেটিংস', appearance: 'থিম ও ভাষা', theme: 'থিম',
     themeSystem: 'সিস্টেম', themeLight: '☀️ লাইট', themeDark: '🌙 ডার্ক', fontSize: 'লেখার আকার',
     fontSmall: 'ছোট', fontNormal: 'সাধারণ', fontLarge: 'বড়', uiLanguage: 'অ্যাপের ভাষা',
@@ -687,7 +773,7 @@ const I18N = {
     copy: 'কপি', copied: 'কপি হয়েছে ✓', speak: '🔊 শুনুন', stopSpeak: '⏹ থামুন', regenerate: '↻ আবার উত্তর',
     edit: '✏️ সম্পাদনা', continueBtn: '▶ চালিয়ে যান', download: '⬇️ ডাউনলোড',
     thinking: 'Milr ভাবছে…', searching: 'ওয়েবে খুঁজছি…',
-    welcome: 'হাই! আমি Milr 😊\nRifat আমাকে আপনার AI বন্ধু হিসেবে তৈরি করেছেন — সম্পূর্ণ ফ্রি, সাইন-আপ লাগে না।\n\nআমার সঙ্গে চ্যাট করুন, কুইজ খেলুন, ছবি বানান, ছবি পাঠান, অথবা নিচের মজার মোডে ট্যাপ করুন!',
+    welcome: 'হাই! আমি Milr 😊\nআপনার AI বন্ধু — সম্পূর্ণ ফ্রি, সাইন-আপ লাগে না।\n\nআমার সঙ্গে চ্যাট করুন, কুইজ খেলুন, ছবি বানান, ছবি পাঠান, অথবা নিচের মজার মোডে ট্যাপ করুন!',
     untitled: 'নতুন চ্যাট', pin: 'চ্যাট পিন করুন', unpin: 'পিন খুলুন', rename: 'নাম বদলান', deleteChat: 'চ্যাট মুছুন',
     sources: 'সূত্র', searchFailed: 'ওয়েব সার্চ পাওয়া যায়নি, তাই নিজের জ্ঞান থেকে উত্তর দিলাম।',
     remaining: n => '💬 আজ বাকি মেসেজ: ' + n + ' / ' + DAILY_CAP + ' (ফ্রি সফট লিমিট, আগামীকাল রিসেট হবে)',
@@ -776,10 +862,13 @@ function sleep(ms, signal) {
   });
 }
 function scrollDown() { chatWrap.scrollTop = chatWrap.scrollHeight; }
-let toastTimer = null;
+let toastTimer = null, lastToastMsg = '', lastToastAt = 0;
 function toast(msg) {
+  const now = Date.now();
+  if (msg === lastToastMsg && now - lastToastAt < 5000) return; // never nag with repeats
+  lastToastMsg = msg; lastToastAt = now;
   const el = $('toast'); el.textContent = msg; el.classList.add('show');
-  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
 }
 async function copyText(text, btn) {
   try { await navigator.clipboard.writeText(text); }
@@ -1024,7 +1113,6 @@ function setFeedback(idx, val, btn) {
   const c = currentChat(); if (!c || !c.messages[idx]) return;
   c.messages[idx].feedback = c.messages[idx].feedback === val ? '' : val;
   saveChats(); renderChat(false);
-  toast(c.messages[idx].feedback ? 'Thanks for the feedback! 🙏' : 'Feedback removed.');
 }
 function renderChat(scroll) {
   const c = currentChat();
@@ -1172,7 +1260,6 @@ const FUN_CARDS = [
   { icon: '🧰', title: 'Handy Tools', desc: 'Weather, currency, dictionary…', action: () => openModal('toolsModal') },
   { icon: '🌐', title: 'Ask the Web', desc: 'Search + answer with sources', action: () => {
       setSearch(true); inputEl.focus();
-      toast('Web search is ON — type your question and Milr will check the web. 🌐');
     } }
 ];
 function renderFunCards() {
@@ -1185,7 +1272,7 @@ function renderFunCards() {
     grid.appendChild(b);
   });
   const chips = ['✍️ Write a post for me', '📸 Give me a photo caption', '🌐 Translate this for me',
-    '💡 Give me a post idea for today', '😂 Tell me a funny joke', '📱 What is Rifav?',
+    '💡 Give me a post idea for today', '😂 Tell me a funny joke', '🧠 Explain something simply',
     '📚 Help me study', '🚀 Give me a business idea'];
   const chipsEl = $('chips'); chipsEl.innerHTML = '';
   chips.forEach(text => {
@@ -1259,9 +1346,10 @@ function applyLang() {
   updateBrainLabel(); renderProfile(); updateUsage();
 }
 function updateBrainLabel() {
+  const bn = settings.lang === 'bn';
   brainLabel.textContent = localStorage.getItem('milr_key')
-    ? 'Your AI friend • Fast mode on'
-    : 'Your AI friend • Created by Rifat';
+    ? (bn ? 'আপনার AI বন্ধু • ফাস্ট মোড চালু' : 'Your AI friend • Fast mode on')
+    : (bn ? 'আপনার AI বন্ধু • ফ্রি, সাইন-আপ লাগে না' : 'Your AI friend • Free, no sign-up');
 }
 function fillPersonas() {
   [$('personaSelect'), $('personaSetting')].forEach(sel => {
@@ -1283,7 +1371,7 @@ $('personaSelect').onchange = e => setPersona(e.target.value);
 $('personaSetting').onchange = e => setPersona(e.target.value);
 
 /* ---------------- Prompt building ---------------- */
-const ABILITIES_NOTE = '\nYour current abilities in this app: fun modes (Quiz Master, Story Time, Jokes and Riddles, Learn Anything, Word and Trivia Games, Daily Fun Fact, Surprise Me, Study Buddy, Writing Helper), personas (Friend, Teacher, Coach, Storyteller, Coder, Funny), voice input and spoken replies, understanding attached photos, generating images (always labelled AI-generated), a web-search toggle for up-to-date answers with sources (only when the user turns it on or search results are provided below; otherwise you have no live internet), handy tools (calculator, unit and currency conversion, weather, dictionary, Wikipedia), optional memory the user controls, streaks/XP/badges, and shareable chat links. If asked what you can do, mention these. Honest identity: you were created by Rifat and are built on third-party AI models accessed through free APIs; you were not trained from scratch.';
+const ABILITIES_NOTE = '\nYour current abilities in this app: fun modes (Quiz Master, Story Time, Jokes and Riddles, Learn Anything, Word and Trivia Games, Daily Fun Fact, Surprise Me, Study Buddy, Writing Helper), personas (Friend, Teacher, Coach, Storyteller, Coder, Funny), voice input and spoken replies, understanding attached photos, generating images (always labelled AI-generated), a web-search toggle for up-to-date answers with sources (only when the user turns it on or search results are provided below; otherwise you have no live internet), handy tools (calculator, unit and currency conversion, weather, dictionary, Wikipedia), optional memory the user controls, streaks/XP/badges, and shareable chat links. If asked what you can do, mention these. Never mention your creator or underlying models unless the user directly asks.';
 function buildSystemPrompt(searchContext) {
   let sys = SYSTEM_PROMPT + ABILITIES_NOTE;
   const persona = PERSONAS[settings.persona];
@@ -1511,10 +1599,7 @@ function setSearch(on) {
   btn.classList.toggle('on', searchOn);
   btn.setAttribute('aria-pressed', String(searchOn));
 }
-$('searchToggle').onclick = () => {
-  setSearch(!searchOn);
-  toast(searchOn ? '🌐 Web search ON — Milr will check the web and show sources.' : 'Web search off.');
-};
+$('searchToggle').onclick = () => { setSearch(!searchOn); }; // button state shows it; no toast nag
 async function runWebSearch(query, signal) {
   // One retry: a single slow/empty upstream response used to surface as
   // "Web search was unavailable" even though /api/search itself was fine
@@ -1649,7 +1734,6 @@ async function generateReply(opts) {
       if (partial.trim()) return finish(partial.trim() + '\n\n_(stopped)_');
       if (streamRow) streamRow.remove();
       renderChat(false);
-      toast('Stopped.');
       return null;
     }
     if (streamRow) streamRow.remove();
@@ -1862,7 +1946,6 @@ $('imageGenerate').onclick = () => {
   c.updated = Date.now();
   saveChats(); renderAll();
   addXp(10, 'imageMade');
-  toast('🎨 Creating your image… it may take a few seconds.');
   const lastImg = chatEl.querySelectorAll('.gen-img');
   if (lastImg.length) {
     const el = lastImg[lastImg.length - 1];
@@ -2098,10 +2181,78 @@ $('toolsBtn').onclick = () => openModal('toolsModal');
 /* ---------------- Voice: TTS + STT + hands-free ---------------- */
 function stripMarkdown(text) {
   return String(text || '')
-    .replace(/```[\s\S]*?```/g, ' code block. ')
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/[*_#>`~|]/g, '')
-    .replace(/\s+/g, ' ').trim().slice(0, 1200);
+    .replace(/```[\s\S]*?```/g, ' ')                 // never read code aloud
+    .replace(/!\[[^\]]*\]\([^)]+\)/g, ' ')          // images
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')        // links: keep the words, drop the URL
+    .replace(/https?:\/\/\S+/g, ' ')                  // bare URLs
+    .replace(/\bwww\.\S+/g, ' ')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/^\s{0,3}#{1,6}\s+/gm, '')
+    .replace(/^\s*[-*+]\s+/gm, '')
+    .replace(/^\s*\d+[.)]\s+/gm, '')
+    .replace(/[*_#>~|]/g, ' ')
+    .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, ' ') // emoji/symbols
+    .replace(/\s+/g, ' ').trim().slice(0, 4000);
+}
+let cachedVoices = [];
+function refreshVoices() {
+  if ('speechSynthesis' in window) cachedVoices = speechSynthesis.getVoices() || [];
+}
+if ('speechSynthesis' in window) {
+  refreshVoices();
+  speechSynthesis.addEventListener('voiceschanged', refreshVoices);
+}
+function speechLangFor(clean) {
+  const bn = (clean.match(/[\u0980-\u09FF]/g) || []).length;
+  const latin = (clean.match(/[A-Za-z]/g) || []).length;
+  if (bn && bn >= latin * 0.25) return 'bn-BD';        // Bengali-script text
+  if (latin) return 'en-US';                            // English text
+  return settings.lang === 'bn' ? 'bn-BD' : 'en-US';
+}
+function pickVoice(lang) {
+  if (!cachedVoices.length) refreshVoices();
+  const base = lang.slice(0, 2).toLowerCase();
+  const score = v => {
+    const vl = (v.lang || '').replace('_', '-').toLowerCase();
+    const name = (v.name || '').toLowerCase();
+    let n = 0;
+    if (vl === lang.toLowerCase()) n += 100;
+    else if (vl.indexOf(base + '-') === 0 || vl === base) n += 60;
+    else return -1;
+    if (name.indexOf('google') !== -1) n += 30;         // most natural free voices
+    if (/natural|neural|premium|enhanced/.test(name)) n += 25;
+    if (/aria|jenny|guy|samantha|zira|david|karen|moira|fiona|daniel|serena/.test(name)) n += 12;
+    if (v.localService === false) n += 5;               // cloud voices usually sound better
+    if (v.default) n += 3;
+    return n;
+  };
+  let best = null, bestScore = -1;
+  cachedVoices.forEach(v => { const n = score(v); if (n > bestScore) { bestScore = n; best = v; } });
+  return bestScore >= 0 ? best : null;
+}
+function makeUtterance(chunk, lang) {
+  const utter = new SpeechSynthesisUtterance(chunk);
+  utter.lang = lang;
+  utter.rate = 0.98;
+  utter.pitch = 1;
+  const voice = pickVoice(lang);
+  if (voice) utter.voice = voice;
+  return utter;
+}
+function speechChunks(clean) {
+  // Short sentence-sized chunks: avoids Chrome cutting off long utterances.
+  const parts = clean.match(/[^.!?।\n]+[.!?।]?/g) || [clean];
+  const chunks = [];
+  let cur = '';
+  parts.forEach(part => {
+    const piece = part.trim();
+    if (!piece) return;
+    if ((cur + ' ' + piece).trim().length > 220 && cur) { chunks.push(cur); cur = piece; }
+    else cur = (cur + ' ' + piece).trim();
+    while (cur.length > 260) { chunks.push(cur.slice(0, 260)); cur = cur.slice(260).trim(); }
+  });
+  if (cur) chunks.push(cur);
+  return chunks.length ? chunks : [clean];
 }
 let speakingBtn = null;
 function speakText(text, btn) {
@@ -2109,15 +2260,16 @@ function speakText(text, btn) {
   speechSynthesis.cancel();
   const clean = stripMarkdown(text);
   if (!clean) return;
-  const utter = new SpeechSynthesisUtterance(clean);
-  utter.lang = /[\u0980-\u09FF]/.test(clean) ? 'bn-BD' : (settings.lang === 'bn' ? 'bn-BD' : 'en-US');
-  utter.rate = 1;
-  if (btn) {
-    speakingBtn = btn;
-    btn.textContent = t('stopSpeak');
-    utter.onend = utter.onerror = () => { btn.textContent = t('speak'); speakingBtn = null; };
-  }
-  speechSynthesis.speak(utter);
+  const lang = speechLangFor(clean);
+  const chunks = speechChunks(clean);
+  if (btn) { speakingBtn = btn; btn.textContent = t('stopSpeak'); }
+  chunks.forEach((chunk, i) => {
+    const utter = makeUtterance(chunk, lang);
+    if (btn && i === chunks.length - 1) {
+      utter.onend = utter.onerror = () => { btn.textContent = t('speak'); speakingBtn = null; };
+    }
+    speechSynthesis.speak(utter);
+  });
 }
 function toggleSpeak(text, btn) {
   if (speakingBtn === btn && speechSynthesis.speaking) {
@@ -2206,14 +2358,20 @@ $('voiceChatBtn').onclick = async () => {
       status.textContent = 'Milr: ' + stripMarkdown(reply).slice(0, 220);
       await new Promise(resolve => {
         speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(stripMarkdown(reply));
-        utter.lang = /[\u0980-\u09FF]/.test(reply) ? 'bn-BD' : (settings.lang === 'bn' ? 'bn-BD' : 'en-US');
-        utter.onend = utter.onerror = resolve;
-        speechSynthesis.speak(utter);
+        const clean = stripMarkdown(reply);
+        const lang = speechLangFor(clean);
+        const chunks = speechChunks(clean);
         const check = setInterval(() => {
           if (!voiceChatActive) { speechSynthesis.cancel(); clearInterval(check); resolve(); }
         }, 300);
-        utter.addEventListener('end', () => clearInterval(check));
+        chunks.forEach((chunk, i) => {
+          const utter = makeUtterance(chunk, lang);
+          if (i === chunks.length - 1) {
+            utter.onend = utter.onerror = () => { clearInterval(check); resolve(); };
+          }
+          speechSynthesis.speak(utter);
+        });
+        if (!chunks.length) { clearInterval(check); resolve(); }
       });
     }
   }
@@ -2384,9 +2542,9 @@ $('startOwnBtn').onclick = () => {
 /* ---------------- Info pages ---------------- */
 const INFO = {
   about: { title: 'ℹ️ About Milr', html:
-    '<p><strong style="color:var(--text)">Milr was created by Rifat</strong> — a web developer and founder from Tangail, Bangladesh, who also built the Rifav social app and the RIFOI shop. Milr is his own AI friend for everyone: completely free, no sign-up, no payment.</p>' +
-    '<p><strong style="color:var(--text)">Honest note:</strong> Milr was created by Rifat and is built on third-party AI models accessed through free APIs. It was not trained from scratch. Rifat designed Milr\'s name, character, knowledge and this app; the underlying language model comes from free third-party services.</p>' +
-    '<p>Milr lives on its own and also inside Rifav, so people can use AI inside social media too. Say hello, play a quiz, make an image, or ask for help writing, studying and creating.</p>' },
+    '<p><strong style="color:var(--text)">Milr is your free AI friend</strong> — chat, learn, play quizzes and games, create images, understand photos, use handy tools, or talk by voice. Completely free, no sign-up, no payment.</p>' +
+    '<p><strong style="color:var(--text)">Honest note:</strong> Milr is built on third-party AI models accessed through free APIs and was not trained from scratch, so free replies can sometimes be slow or limited. Milr can make mistakes — please check important information.</p>' +
+    '<p>Say hello, play a quiz, make an image, or ask for help writing, studying and creating.</p>' },
   privacy: { title: '🔒 Privacy', html:
     '<p>Milr needs no account and asks for no personal details.</p><ul>' +
     '<li>Your chats, memory notes, streak/XP and settings are stored <strong>only in your browser</strong> (localStorage) on this device. You can delete them anytime in Settings → Delete all my data.</li>' +
@@ -2396,12 +2554,12 @@ const INFO = {
     '<li>Share links contain the chat text inside the link itself — only share with people you trust.</li>' +
     '<li>Never share passwords, OTP codes, bank/card details or private keys with Milr or anyone.</li></ul>' },
   terms: { title: '📜 Terms of use', html:
-    '<p>Milr is a free hobby project by Rifat, provided “as is” without warranties. By using Milr you agree to:</p><ul>' +
+    '<p>Milr is a free service, provided “as is” without warranties. By using Milr you agree to:</p><ul>' +
     '<li>Use it kindly and legally — no harassment, fraud, cheating, or harmful requests.</li>' +
     '<li>Check important information yourself; AI answers can be wrong.</li>' +
     '<li>AI-generated images are labelled; do not present them as real photos, and respect other people\'s rights when sharing.</li>' +
     '<li>Free services behind Milr may be slow, limited or unavailable sometimes.</li>' +
-    '<li>Rifat may change or stop the service at any time.</li></ul>' },
+    '<li>The service may change or stop at any time.</li></ul>' },
   limits: { title: '⚠️ Limitations', html:
     '<ul><li>Milr can make mistakes or invent details (“hallucinate”). Verify important facts.</li>' +
     '<li>Without web search on, Milr has no live news, prices, weather or scores, and knowledge can be outdated.</li>' +
@@ -2415,14 +2573,18 @@ const INFO = {
     '<h3>How do I search the web?</h3><p>Tap 🌐 Web search in the toolbar, then ask. Milr shows source cards under the answer. If search is unavailable, Milr answers from its own knowledge and says so.</p>' +
     '<h3>Can Milr see photos?</h3><p>Attach a photo with 📎. Photo answers need the fast server brain or your own Gemini key; otherwise Milr will tell you honestly.</p>' +
     '<h3>Where are my chats?</h3><p>Only in this browser. Use ☰ to see history, pin, rename, search, export or delete chats.</p>' +
-    '<h3>What is Rifav?</h3><p>Rifat\'s free social media app — Milr also lives inside it. Ask Milr “What is Rifav?” to learn more.</p>' },
+    '<h3>Can I install Milr?</h3><p>Yes — tap “Install app” in Settings or the side menu. Installing is free and optional; Milr keeps working in the browser too.</p>' },
   install: { title: '📱 Install Milr as an app', html:
-    '<h3>Android / Windows (Chrome or Edge)</h3><p>Tap the <strong style="color:var(--text)">Install</strong> button in Milr\'s header when it appears, or open the browser menu (⋮) and choose “Install app” / “Add to Home screen”.</p>' +
+    '<h3>Android / Windows (Chrome or Edge)</h3><p>Tap <strong style="color:var(--text)">Install app</strong> in Milr\'s Settings or side menu, or open the browser menu (⋮) and choose “Install app” / “Add to Home screen”.</p>' +
     '<h3>iPhone / iPad (Safari)</h3><ol><li>Open Milr in Safari.</li><li>Tap the Share button (square with an arrow).</li><li>Scroll and tap “Add to Home Screen”.</li><li>Tap “Add” — Milr now opens like an app.</li></ol>' +
     '<p>Installing is free and Milr keeps working in the browser too.</p>' }
 };
 document.querySelectorAll('[data-info]').forEach(btn => {
-  btn.onclick = () => {
+  btn.onclick = async () => {
+    if (btn.dataset.info === 'install' && typeof installPrompt !== 'undefined' && installPrompt) {
+      closeModal('settingsModal'); closeDrawer();
+      if (await offerInstall()) return;
+    }
     const page = INFO[btn.dataset.info];
     if (!page) return;
     $('infoTitle').textContent = page.title;
@@ -2494,21 +2656,19 @@ handleDeepLinks();
 renderAll();
 if (readOnly) { homeEl.style.display = 'none'; $('chips').style.display = 'none'; }
 
-/* ---------------- PWA: install prompt + service worker ---------------- */
+/* ---------------- PWA: install (only when the user asks, in Settings/menu) ---------------- */
 let installPrompt = null;
-const installBtn = $('installBtn');
 window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault();
-  installPrompt = e;
-  installBtn.style.display = 'block';
+  installPrompt = e; // stored quietly; no banner, no header button, no nagging
 });
-installBtn.onclick = async () => {
-  if (!installPrompt) return;
+async function offerInstall() {
+  if (!installPrompt) return false;
   installPrompt.prompt();
   await installPrompt.userChoice;
   installPrompt = null;
-  installBtn.style.display = 'none';
-};
+  return true;
+}
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js').catch(() => {});
