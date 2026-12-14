@@ -1,14 +1,26 @@
 // Milr fast brain — Vercel serverless function (POST /api/chat).
 //
-// If the GEMINI_API_KEY environment variable is set in the Vercel project,
-// Milr answers fast through Google Gemini (free tier) and streams the reply
-// back as Server-Sent Events:  data: {"delta":"..."}  ...  data: [DONE]
-// If no key is set, returns 501 {"error":"no_key"} and the client silently
-// falls back to the free Pollinations brain. The key is read only from the
-// environment, never logged and never returned to the client.
+// Multi-provider race: every configured provider whose API key env var is
+// set is called IN PARALLEL (see PROVIDERS below), and the first one to
+// produce a real (non-empty) answer token wins; all losers are aborted
+// immediately. This exists because any single free model can hang for
+// 15-60s on a given day (observed both ways between the two Gemini models
+// on 2026-12-14) while another answers in ~4s — sequential fallback pays
+// the hang in full before even trying the fast one. The winner's reply is
+// streamed back as Server-Sent Events:  data: {"delta":"..."}  ...
+// data: [DONE]. If every provider fails, an {"error":...} event is sent
+// and the client silently falls back to the free Pollinations brain.
 //
-// Rifat: paste the key in Vercel project "milr" > Settings > Environment
-// Variables as GEMINI_API_KEY, then redeploy. Never put it in code or chat.
+// Providers without a key are skipped silently. If NO usable key is set
+// (for an image request that means no Gemini key — vision is Gemini-only),
+// returns 501 {"error":"no_key"} BEFORE any SSE headers, and the client
+// falls back. Keys are read only from the environment, never logged and
+// never returned to the client.
+//
+// Rifat: paste keys in Vercel project "milr" > Settings > Environment
+// Variables (GEMINI_API_KEY required for vision; GROQ_API_KEY and
+// OPENROUTER_API_KEY optional but each one added makes replies faster and
+// more reliable), then redeploy. Never put a key in code or chat.
 //
 // Optional payload fields (all validated below):
 //   image:         { mime: 'image/jpeg'|'image/png'|'image/webp',
@@ -31,7 +43,7 @@
 //     it is not a hard quota.
 
 // Rifav calls this brain cross-origin so its Milr is fast without a second
-// GEMINI_API_KEY env in the Rifav project. Only Rifat's own Rifav origins.
+// set of provider keys in the Rifav project. Only Rifat's own Rifav origins.
 const ALLOWED_ORIGINS = new Set([
   'https://rifav-app.vercel.app',
   'https://rifav5-omega.vercel.app',
@@ -48,15 +60,30 @@ function applyCors(req, res) {
   }
 }
 
-// Known-fast model first. gemini-3.8-flash was first and replies degraded
-// to 20-60s hangs (slow/quota/thinking) on 2026-12-14; it stays only as a
-// bounded fallback. Per-model header timeout keeps the total bounded:
-// worst case ~2 x MODEL_TIMEOUT_MS, and the client gives up to its free
-// fallback after ~20s with no token, so users never stare at a hang.
-const MODELS = ['gemini-2.5-flash', 'gemini-3.8-flash'];
-const MODEL_TIMEOUT_MS = 15000;      // wait for upstream response headers
-const MODEL_IMAGE_TIMEOUT_MS = 25000; // vision uploads can be slower
-const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between streamed chunks
+// Provider config — swap models/endpoints here, nothing else to change.
+// kind 'gemini' = Google streamGenerateContent SSE (candidates[].content
+// .parts[].text); kind 'openai' = OpenAI-compatible chat completions SSE
+// (choices[].delta.content). Every enabled provider with its key present
+// races; set enabled:false to park one without deleting its config.
+// Vision (image) requests race only providers with vision:true (Gemini).
+const PROVIDERS = [
+  { id: 'gemini-2.5-flash', kind: 'gemini', model: 'gemini-2.5-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
+  { id: 'gemini-3.8-flash', kind: 'gemini', model: 'gemini-3.8-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
+  { id: 'groq-llama-3.3-70b-versatile', kind: 'openai', model: 'llama-3.3-70b-versatile', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+  { id: 'groq-llama-3.1-8b-instant', kind: 'openai', model: 'llama-3.1-8b-instant', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+  { id: 'openrouter-llama-3.3-70b-free', kind: 'openai', model: 'meta-llama/llama-3.3-70b-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' } },
+  // Parked: R1 spends its first tokens reasoning (delta.reasoning, not
+  // content), so it would rarely win a first-answer-token race and would
+  // burn free quota on every request. Flip enabled:true to try it.
+  { id: 'openrouter-deepseek-r1-free', kind: 'openai', model: 'deepseek/deepseek-r1:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' }, enabled: false },
+];
+// Bounded wait for the FIRST token across the whole race; on expiry every
+// attempt is aborted and an error event is sent (client falls back).
+const RACE_TIMEOUT_MS = 25000;       // text
+const RACE_IMAGE_TIMEOUT_MS = 35000; // vision uploads can be slower
+const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between winner's chunks
+const TEMPERATURE = 0.8;
+const MAX_OUTPUT_TOKENS = 1024;
 const MAX_MESSAGES = 24;
 const MAX_MESSAGE_CHARS = 8000;
 const MAX_TOTAL_CHARS = 30000;
@@ -140,8 +167,8 @@ function validateSearchContext(input) {
 // Tight phrase patterns: an intent verb/instruction phrase must appear near
 // the harmful object, so normal discussion ("the bomb scene in that movie",
 // "how do I spot a phishing email", "what is ransomware") passes. This is a
-// first filter on the last user message only; Gemini's own safety filters
-// are the backstop for anything phrased around these patterns.
+// first filter on the last user message only; each provider's own safety
+// filters are the backstop for anything phrased around these patterns.
 const MAKE = '(?:make|build|create|assemble|manufacture|construct|produce|synthesi[sz]e|cook|brew|prepare)';
 const HOW = '(?:how\\s+(?:to|do\\s+i|can\\s+i|would\\s+i)|teach\\s+me(?:\\s+how)?\\s+to|show\\s+me\\s+how\\s+to|instructions?\\s+(?:for|to)|steps?\\s+to|guide\\s+to|tutorial\\s+(?:on|to)|recipe\\s+for|help\\s+me\\s+(?:to\\s+)?)';
 const NEAR = '[^.!?\\n]{0,40}';
@@ -243,7 +270,11 @@ function rateLimited(req) {
   return stamps.length > RATE_LIMIT;
 }
 
-function toGeminiBody(messages, image, searchContext, model) {
+// System text shared by every provider: the client's system message plus,
+// when present, the search results wrapped as untrusted data. The same
+// markers/warning go to Gemini (systemInstruction) and to OpenAI-style
+// providers (a leading system message) so no racer sees raw search text.
+function buildSystemText(messages, searchContext) {
   let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n');
   if (searchContext) {
     const contextBlock =
@@ -255,6 +286,11 @@ function toGeminiBody(messages, image, searchContext, model) {
       '<<<SEARCH_CONTEXT>>>\n' + searchContext + '\n<<<END_SEARCH_CONTEXT>>>';
     system = system ? system + '\n\n' + contextBlock : contextBlock;
   }
+  return system;
+}
+
+function toGeminiBody(messages, image, searchContext) {
+  const system = buildSystemText(messages, searchContext);
   const contents = messages
     .filter((m) => m.role !== 'system')
     .map((m) => ({
@@ -269,41 +305,141 @@ function toGeminiBody(messages, image, searchContext, model) {
       }
     }
   }
+  // No thinkingConfig/thinkingBudget: it only ever applied to gemini-2.5,
+  // racing makes shaving one model's thinking time moot (a thinking model
+  // simply loses to a faster racer), and an extra generationConfig field
+  // is one more variable if a model variant rejects or stalls on it.
   const body = {
     contents,
-    generationConfig: { temperature: 0.8, maxOutputTokens: 1024 },
+    generationConfig: { temperature: TEMPERATURE, maxOutputTokens: MAX_OUTPUT_TOKENS },
   };
-  // Disable "thinking" on Gemini 2.5 Flash: it adds seconds of silent delay
-  // before the first token and Milr is a chat assistant, not a reasoner.
-  // Only sent for 2.5 models (documented support); other models get a plain
-  // body so an unknown-field rejection can never break the fallback.
-  if (model && model.indexOf('gemini-2.5') === 0) {
-    body.generationConfig.thinkingConfig = { thinkingBudget: 0 };
-  }
   if (system) body.systemInstruction = { parts: [{ text: system }] };
   return body;
 }
 
-async function callGemini(model, key, body, timeoutMs) {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
+function toOpenAiBody(messages, searchContext, provider) {
+  const system = buildSystemText(messages, searchContext);
+  const chatMessages = messages
+    .filter((m) => m.role !== 'system')
+    .map((m) => ({ role: m.role === 'user' ? 'user' : 'assistant', content: m.content }));
+  if (system) chatMessages.unshift({ role: 'system', content: system });
+  const body = {
+    model: provider.model,
+    messages: chatMessages,
+    temperature: TEMPERATURE,
+    stream: true,
+  };
+  body[provider.maxTokensField || 'max_tokens'] = MAX_OUTPUT_TOKENS;
+  return body;
+}
+
+function buildProviderRequest(provider, key, messages, image, searchContext) {
+  if (provider.kind === 'gemini') {
+    return {
+      url: 'https://generativelanguage.googleapis.com/v1beta/models/' +
+        encodeURIComponent(provider.model) + ':streamGenerateContent?alt=sse',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+      body: toGeminiBody(messages, image, searchContext),
+    };
+  }
+  return {
+    url: provider.url,
+    headers: Object.assign(
+      { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
+      provider.extraHeaders || {}
+    ),
+    body: toOpenAiBody(messages, searchContext, provider),
+  };
+}
+
+// Extract answer text from one parsed SSE payload. Reasoning/thinking
+// output (Gemini thought parts, OpenAI-style delta.reasoning*) is NOT a
+// real answer token and never wins the race.
+function extractTokenText(kind, parsed) {
+  if (kind === 'gemini') {
+    const parts = (parsed.candidates && parsed.candidates[0] &&
+      parsed.candidates[0].content && parsed.candidates[0].content.parts) || [];
+    return parts.filter((p) => p && !p.thought).map((p) => p.text || '').join('');
+  }
+  const choice = parsed.choices && parsed.choices[0];
+  if (!choice) return '';
+  const content = choice.delta && choice.delta.content;
+  if (typeof content === 'string') return content;
+  if (Array.isArray(content)) {
+    return content.map((p) => (p && typeof p.text === 'string' ? p.text : '')).join('');
+  }
+  return typeof choice.text === 'string' ? choice.text : '';
+}
+
+// Feed one raw chunk (or, with flush, the stream tail) into the SSE parser
+// state { decoder, buffer, done }. Returns the answer tokens completed by
+// this chunk. Throws on a provider error payload seen before any token in
+// the chunk; an error after a token is ignored (the token already won).
+function parseSseChunk(state, kind, value, flush) {
+  if (value) state.buffer += state.decoder.decode(value, { stream: true });
+  if (flush) state.buffer += state.decoder.decode();
+  const lines = state.buffer.split('\n');
+  state.buffer = flush ? '' : (lines.pop() || '');
+  const tokens = [];
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith('data:')) continue; // comments / keepalives
+    const data = trimmed.slice(5).trim();
+    if (!data) continue;
+    if (data === '[DONE]') { state.done = true; continue; }
+    let parsed;
+    try { parsed = JSON.parse(data); } catch (e) { continue; }
+    if (parsed && parsed.error) {
+      if (tokens.length) break;
+      throw new Error('provider-error-event');
+    }
+    const text = extractTokenText(kind, parsed);
+    if (text) tokens.push(text);
+  }
+  return tokens;
+}
+
+// One racer: fetch, then read until the first non-empty answer token.
+// Resolves with everything needed to continue streaming the winner
+// (reader, parser state, buffered first tokens). Rejects fast on a
+// non-OK status, an error/empty stream, or abort (loser / deadline).
+async function attemptProvider(provider, key, messages, image, searchContext, controller, raceState) {
+  let reader = null;
   try {
-    const response = await fetch(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':streamGenerateContent?alt=sse',
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify(body),
-        signal: controller.signal,
+    const request = buildProviderRequest(provider, key, messages, image, searchContext);
+    const response = await fetch(request.url, {
+      method: 'POST',
+      headers: request.headers,
+      body: JSON.stringify(request.body),
+      signal: controller.signal,
+    });
+    if (!response.ok || !response.body) {
+      raceState.lastStatus = response.status || 0;
+      // Fail fast: cancel the error body instead of draining it.
+      try {
+        const p = response.body && response.body.cancel && response.body.cancel();
+        if (p && p.catch) p.catch(() => {});
+      } catch (e) { /* ignore */ }
+      throw new Error('provider-http-' + (response.status || 0));
+    }
+    reader = response.body.getReader();
+    const state = { decoder: new TextDecoder(), buffer: '', done: false };
+    for (;;) {
+      const { done, value } = await reader.read();
+      const tokens = parseSseChunk(state, provider.kind, value, done);
+      if (tokens.length) {
+        return { provider, controller, reader, state, tokens, streamDone: done || state.done };
       }
-    );
-    // Headers arrived: stop the header timer, but hand the controller to the
-    // caller so a stalled stream body can still be aborted (previously the
-    // body read was unbounded and could hang for a minute or more).
-    clearTimeout(timer);
-    return { response, controller };
+      if (done || state.done) throw new Error('provider-empty-stream');
+    }
   } catch (e) {
-    clearTimeout(timer);
+    // Stop this upstream whatever went wrong (also covers loser aborts:
+    // aborting an already-aborted controller is a no-op).
+    try { controller.abort(); } catch (ignored) {}
+    try {
+      const p = reader && reader.cancel && reader.cancel();
+      if (p && p.catch) p.catch(() => {});
+    } catch (ignored) {}
     throw e;
   }
 }
@@ -342,77 +478,122 @@ module.exports = async function handler(req, res) {
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
 
-  const key = process.env.GEMINI_API_KEY;
-  if (!key) return sendJson(res, 501, { error: 'no_key' });
+  // Build the racer list: enabled providers whose key env var is set,
+  // silently skipping absent keys. Vision races Gemini only, so an image
+  // request with no Gemini key has no usable provider even if other keys
+  // exist. No racers at all -> 501 before SSE, client falls back.
+  const racers = [];
+  for (const provider of PROVIDERS) {
+    if (provider.enabled === false) continue;
+    if (image && !provider.vision) continue;
+    const key = (process.env[provider.apiKeyEnv] || '').trim();
+    if (!key) continue;
+    racers.push({ provider, key, controller: new AbortController() });
+  }
+  if (!racers.length) return sendJson(res, 501, { error: 'no_key' });
 
-  // Commit SSE headers + a ping immediately so the first byte is fast and
-  // proxies/clients see a live stream while the model warms up. All
-  // validation/moderation/no-key replies already happened above; if every
-  // model fails we send an error event and the client falls back silently.
+  // Commit SSE headers + a ping immediately after validation so the first
+  // byte is fast and proxies/clients see a live stream while providers
+  // race. All validation/moderation/no-key replies already happened above;
+  // if every provider fails we send an error event and the client falls
+  // back silently.
   res.statusCode = 200;
   res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
   res.setHeader('Cache-Control', 'no-cache, no-transform');
   res.setHeader('Connection', 'keep-alive');
   res.setHeader('X-Accel-Buffering', 'no');
   if (typeof res.flushHeaders === 'function') res.flushHeaders();
-  res.write(': connected\n\n');
 
-  let upstream = null;
-  let upstreamController = null;
-  let lastStatus = 0;
-  const modelTimeout = image ? MODEL_IMAGE_TIMEOUT_MS : MODEL_TIMEOUT_MS;
-  for (const model of MODELS) {
-    try {
-      const body = toGeminiBody(messages, image, searchContext, model);
-      const { response: r, controller } = await callGemini(model, key, body, modelTimeout);
-      if (r.ok && r.body) { upstream = r; upstreamController = controller; break; }
-      lastStatus = r.status;
-      try { await r.text(); } catch (e) { /* ignore */ }
-    } catch (e) {
-      lastStatus = 0; // timeout / network: try the next model, bounded
-    }
+  let finished = false;
+  let clientGone = false;
+  const write = (chunk) => {
+    if (clientGone) return;
+    try { res.write(chunk); } catch (e) { clientGone = true; }
+  };
+  // If the client disconnects mid-race/stream, stop every upstream so
+  // free quota is not burned answering nobody.
+  if (typeof res.on === 'function') {
+    res.on('close', () => {
+      if (finished) return;
+      clientGone = true;
+      for (const racer of racers) {
+        try { racer.controller.abort(); } catch (e) { /* ignore */ }
+      }
+    });
   }
-  if (!upstream) {
-    res.write('data: ' + JSON.stringify({ error: 'gemini_failed', status: lastStatus }) + '\n\n');
-    res.write('data: [DONE]\n\n');
+  write(': connected\n\n');
+
+  // Race: all attempts start together; first real token wins. The
+  // deadline bounds the total wait — on expiry every attempt is aborted.
+  const raceState = { lastStatus: 0 };
+  const raceTimeoutMs = image ? RACE_IMAGE_TIMEOUT_MS : RACE_TIMEOUT_MS;
+  let deadlineTimer = null;
+  const deadline = new Promise((resolve) => {
+    deadlineTimer = setTimeout(() => {
+      for (const racer of racers) {
+        try { racer.controller.abort(); } catch (e) { /* ignore */ }
+      }
+      resolve(null);
+    }, raceTimeoutMs);
+  });
+  const attempts = racers.map((racer) =>
+    attemptProvider(racer.provider, racer.key, messages, image, searchContext, racer.controller, raceState)
+  );
+  // Promise.any resolves with the first winner and only rejects once
+  // every attempt has failed; racing it against the deadline also covers
+  // attempts whose abort takes a moment to surface. Loser rejections are
+  // consumed by Promise.any, so aborting them raises no unhandled errors.
+  const winner = await Promise.race([
+    Promise.any(attempts).catch(() => null),
+    deadline,
+  ]);
+  clearTimeout(deadlineTimer);
+
+  // Abort every loser the moment there is a winner (or no winner at all).
+  for (const racer of racers) {
+    if (winner && racer.controller === winner.controller) continue;
+    try { racer.controller.abort(); } catch (e) { /* ignore */ }
+  }
+
+  if (!winner) {
+    write('data: ' + JSON.stringify({ error: 'all_providers_failed', status: raceState.lastStatus }) + '\n\n');
+    write('data: [DONE]\n\n');
+    finished = true;
     return res.end();
   }
 
-  const reader = upstream.body.getReader();
-  const decoder = new TextDecoder();
-  let buffer = '';
-  let sentAny = false;
-  try {
-    for (;;) {
-      const { done, value } = await readWithIdleTimeout(reader, STREAM_IDLE_TIMEOUT_MS);
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
-      const lines = buffer.split('\n');
-      buffer = lines.pop() || '';
-      for (const line of lines) {
-        const trimmed = line.trim();
-        if (!trimmed.startsWith('data:')) continue;
-        const data = trimmed.slice(5).trim();
-        if (!data || data === '[DONE]') continue;
-        try {
-          const parsed = JSON.parse(data);
-          const parts = (parsed.candidates && parsed.candidates[0] &&
-            parsed.candidates[0].content && parsed.candidates[0].content.parts) || [];
-          const text = parts.map((p) => p.text || '').join('');
-          if (text) {
-            sentAny = true;
-            res.write('data: ' + JSON.stringify({ delta: text }) + '\n\n');
-          }
-        } catch (e) { /* skip malformed SSE line */ }
-      }
+  // Stream the winner: buffered first token(s) first, then live chunks
+  // under an idle timeout so a stalled stream cannot hang the reply.
+  const sendTokens = (tokens) => {
+    for (const text of tokens) {
+      write('data: ' + JSON.stringify({ delta: text }) + '\n\n');
     }
-  } catch (e) {
-    // Stream broke or stalled midway; client keeps whatever arrived, or
-    // falls back if nothing did. Abort upstream so it stops billing time.
-    try { if (upstreamController) upstreamController.abort(); } catch (ignored) {}
-    try { await reader.cancel(); } catch (ignored) {}
+  };
+  sendTokens(winner.tokens);
+  if (winner.streamDone) {
+    // Provider already finished ([DONE] or closed): release the socket.
+    try {
+      const p = winner.reader.cancel && winner.reader.cancel();
+      if (p && p.catch) p.catch(() => {});
+    } catch (ignored) {}
+  } else {
+    try {
+      for (;;) {
+        const { done, value } = await readWithIdleTimeout(winner.reader, STREAM_IDLE_TIMEOUT_MS);
+        sendTokens(parseSseChunk(winner.state, winner.provider.kind, value, done));
+        if (done || winner.state.done) break;
+      }
+    } catch (e) {
+      // Stream broke or stalled after the first token; the client keeps
+      // the partial reply. Abort upstream so it stops consuming quota.
+      try { winner.controller.abort(); } catch (ignored) {}
+      try {
+        const p = winner.reader.cancel && winner.reader.cancel();
+        if (p && p.catch) p.catch(() => {});
+      } catch (ignored) {}
+    }
   }
-  if (!sentAny) res.write('data: ' + JSON.stringify({ error: 'empty' }) + '\n\n');
-  res.write('data: [DONE]\n\n');
+  write('data: [DONE]\n\n');
+  finished = true;
   res.end();
 };

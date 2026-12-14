@@ -5,15 +5,25 @@
 //      first (the key is read only from the environment, never logged and
 //      never returned to the client).
 //   2. Otherwise (or if Tavily fails/returns nothing): DuckDuckGo's HTML
-//      results page AND Wikipedia opensearch+summaries run in parallel;
-//      the first non-empty result set wins (DDG capped at 4s, total ~7s).
+//      results page AND Wikipedia full-text search run in parallel and
+//      their results are merged/deduped (results with snippets first).
+//
+// Full questions ("What is the capital of Bangladesh?") used to return
+// nothing: Wikipedia opensearch matches page *titles*, so a whole question
+// matches no title. Two fixes: (a) extract keywords by stripping question
+// words/stopwords while keeping entities ("capital Bangladesh"), and
+// (b) use Wikipedia's full-text search API (action=query, list=search),
+// which searches page content and returns a snippet per hit. Wikipedia is
+// tried with BOTH the keywords and the original query; DuckDuckGo gets the
+// keywords. Bengali-script queries keep their Bengali words untouched and
+// also query bn.wikipedia.org.
 //
 // Response is always JSON: { "results": [{ "title", "url", "snippet" }] }
 // with at most 5 results, or { "results": [], "error": "<code>" }.
 // Upstream failures still return 200 with an empty list so the client can
 // simply continue the chat without search context. A missing q returns
 // 400 {"results":[],"error":"missing_q"}; q is truncated to 200 chars.
-// The whole lookup is capped at ~8 seconds and this handler never throws.
+// The whole lookup is capped at ~7 seconds and this handler never throws.
 //
 // The client passes the results to /api/chat as `searchContext`; chat.js
 // treats that text as untrusted data (prompt-injection warning), so
@@ -42,8 +52,11 @@ const MAX_TITLE_CHARS = 200;
 const MAX_SNIPPET_CHARS = 500;
 const TOTAL_TIMEOUT_MS = 7000;
 const DDG_TIMEOUT_MS = 4000;   // DDG HTML is often slow/bot-walled
-const WIKI_TIMEOUT_MS = 6000;  // opensearch + summaries, capped inside
+const WIKI_TIMEOUT_MS = 5000;  // one full-text search request
 const TAVILY_TIMEOUT_MS = 3500;
+// Once one source returns results, wait this long for the parallel sources
+// so their results can be merged in, instead of hanging on a slow loser.
+const MERGE_GRACE_MS = 900;
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
   '(KHTML, like Gecko) Chrome/126.0 Safari/537.36';
@@ -66,7 +79,13 @@ async function fetchWithTimeout(url, options, timeoutMs) {
 }
 
 function cleanText(value, maxChars) {
-  return String(value || '').replace(/\s+/g, ' ').trim().slice(0, maxChars);
+  return String(value || '')
+    .replace(/\s+/g, ' ')
+    // Tag-stripping leaves "Bangladesh ." — pull punctuation back in.
+    .replace(/\s+([.,;:!?%\)\]])/g, '$1')
+    .replace(/([\(\[])\s+/g, '$1')
+    .trim()
+    .slice(0, maxChars);
 }
 
 function validResult(title, url, snippet) {
@@ -76,16 +95,97 @@ function validResult(title, url, snippet) {
   return { title: cleanTitle, url: cleanUrl, snippet: cleanText(snippet, MAX_SNIPPET_CHARS) };
 }
 
-function dedupeAndCap(results) {
-  const seen = new Set();
-  const out = [];
-  for (const r of results) {
-    if (!r || seen.has(r.url)) continue;
-    seen.add(r.url);
-    out.push(r);
-    if (out.length >= MAX_RESULTS) break;
+// --- Keyword extraction ----------------------------------------------------
+// Question words and English stopwords are stripped so search engines get
+// the content words/entities ("What is the capital of Bangladesh?" ->
+// "capital Bangladesh"). Capitalised words after the first token are kept
+// even if they look like stopwords (they are probably part of a name, e.g.
+// "The Great Gatsby"), numbers are kept, and Bengali words are never
+// stripped (the stopword list is English-only and Bengali tokens bypass it).
+const STOPWORDS = new Set((
+  'what who whom whose when where why how which ' +
+  'is are was were be been being am do does did done ' +
+  'can could would should will shall may might must ' +
+  'the a an of in on at to for from by with about into over under ' +
+  'after before between through during against within without per via ' +
+  'and or but if then than as so such ' +
+  'it its this that these those there here ' +
+  'i you he she we they me him her us them ' +
+  'my your his our their mine yours ours theirs ' +
+  'please tell explain give list find show search ' +
+  'much many more most other another same own ' +
+  'have has had having get got make made'
+).split(' '));
+
+const BENGALI_RE = /[\u0980-\u09FF]/;
+
+function extractKeywords(query) {
+  const tokens = String(query || '').match(/[\p{L}\p{M}\p{N}]+(?:['’][\p{L}]+)?/gu) || [];
+  const kept = [];
+  tokens.forEach((token, index) => {
+    if (BENGALI_RE.test(token)) {
+      kept.push(token); // never strip Bengali words
+      return;
+    }
+    const lower = token.toLowerCase().replace(/['’].*$/, '');
+    if (!STOPWORDS.has(lower)) {
+      kept.push(token);
+      return;
+    }
+    // Keep a capitalised stopword mid-query: likely part of a proper name.
+    if (index > 0 && /^\p{Lu}/u.test(token)) kept.push(token);
+  });
+  const keywords = kept.slice(0, 15).join(' ').trim();
+  // If stripping removed everything ("What is it?"), fall back to the
+  // original words so the search still has something to work with.
+  return keywords || tokens.join(' ').trim() || String(query || '').trim();
+}
+
+// --- Merging ---------------------------------------------------------------
+function dedupeKey(url) {
+  try {
+    const parsed = new URL(url);
+    let path = parsed.pathname;
+    try { path = decodeURIComponent(path); } catch (e) { /* keep raw path */ }
+    return (
+      parsed.hostname.toLowerCase().replace(/^www\./, '') +
+      path.replace(/\/+$/, '').toLowerCase() +
+      parsed.search
+    );
+  } catch (e) {
+    return String(url || '').toLowerCase();
   }
-  return out;
+}
+
+// Merge result groups (in source-priority order) into at most MAX_RESULTS:
+// duplicates collapse to one entry keeping the longest snippet, and
+// results that have a snippet rank ahead of bare title-only results.
+function mergeResults(groups) {
+  const byKey = new Map();
+  let order = 0;
+  for (const group of groups) {
+    for (const result of group || []) {
+      if (!result) continue;
+      const key = dedupeKey(result.url);
+      const existing = byKey.get(key);
+      if (!existing) {
+        byKey.set(key, { result, order: order++ });
+      } else if ((result.snippet || '').length > (existing.result.snippet || '').length) {
+        existing.result = { ...existing.result, snippet: result.snippet };
+      }
+    }
+  }
+  return [...byKey.values()]
+    .sort((a, b) => {
+      const snippetDiff = (b.result.snippet ? 1 : 0) - (a.result.snippet ? 1 : 0);
+      return snippetDiff !== 0 ? snippetDiff : a.order - b.order;
+    })
+    .slice(0, MAX_RESULTS)
+    .map((entry) => entry.result);
+}
+
+function dedupeAndCap(results) {
+  return mergeResults([results]);
 }
 
 // --- Tavily (only when TAVILY_API_KEY is configured) ----------------------
@@ -183,59 +283,75 @@ async function searchDuckDuckGo(query, timeoutMs) {
   return parseDdgHtml(await res.text());
 }
 
-// --- Wikipedia fallback ----------------------------------------------------
-async function searchWikipedia(query, deadline) {
-  const remaining = () => deadline - Date.now();
-  const opensearchTimeout = Math.min(3500, remaining());
+// --- Wikipedia full-text search --------------------------------------------
+// action=query&list=search searches page *content* (unlike opensearch,
+// which only matches titles) and returns an HTML snippet per hit, so a
+// full question or its keywords both find the right article. The article
+// URL is constructed from the title.
+async function searchWikipedia(query, lang, timeoutMs) {
   const res = await fetchWithTimeout(
-    'https://en.wikipedia.org/w/api.php?action=opensearch&namespace=0&format=json&limit=' +
-      MAX_RESULTS + '&search=' + encodeURIComponent(query),
+    'https://' + lang + '.wikipedia.org/w/api.php?action=query&list=search' +
+      '&srnamespace=0&srlimit=' + MAX_RESULTS + '&srprop=snippet' +
+      '&format=json&formatversion=2&srsearch=' + encodeURIComponent(query),
     { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
-    opensearchTimeout
+    timeoutMs
   );
   if (!res.ok) throw new Error('wiki-' + res.status);
   const data = await res.json();
-  const titles = Array.isArray(data && data[1]) ? data[1] : [];
-  const descriptions = Array.isArray(data && data[2]) ? data[2] : [];
-  const urls = Array.isArray(data && data[3]) ? data[3] : [];
-
-  const results = await Promise.all(titles.slice(0, MAX_RESULTS).map(async (title, i) => {
-    let snippet = descriptions[i] || '';
-    if (remaining() > 300) {
-      try {
-        const summaryRes = await fetchWithTimeout(
-          'https://en.wikipedia.org/api/rest_v1/page/summary/' +
-            encodeURIComponent(String(title).replace(/ /g, '_')),
-          { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
-          Math.min(2000, remaining())
-        );
-        if (summaryRes.ok) {
-          const summary = await summaryRes.json();
-          if (summary && typeof summary.extract === 'string' && summary.extract) {
-            snippet = summary.extract;
-          }
-        }
-      } catch (e) { /* keep the opensearch description */ }
-    }
-    return validResult(title, urls[i], snippet);
+  const hits = data && data.query && Array.isArray(data.query.search) ? data.query.search : [];
+  return dedupeAndCap(hits.map((hit) => {
+    const title = hit && typeof hit.title === 'string' ? hit.title : '';
+    if (!title) return null;
+    const url = 'https://' + lang + '.wikipedia.org/wiki/' +
+      encodeURIComponent(title.replace(/ /g, '_'));
+    return validResult(title, url, stripTags(hit.snippet || ''));
   }));
-  return dedupeAndCap(results);
 }
 
-// Resolves with the first promise that settles with a non-empty array;
-// resolves [] only when every promise settled empty/failed.
-function firstNonEmpty(promises) {
+// Run all source promises in parallel and merge whatever they return.
+// Resolves when every source has settled, or MERGE_GRACE_MS after the
+// first non-empty source (so a slow/bot-walled loser cannot stall a good
+// answer), or at the deadline — whichever comes first. Never rejects.
+function collectMerged(promises, deadline) {
   return new Promise((resolve) => {
-    let pending = promises.length;
-    if (!pending) return resolve([]);
-    for (const promise of promises) {
-      promise.then((r) => {
-        if (r && r.length) resolve(r);
-        else if (--pending === 0) resolve([]);
-      }, () => {
-        if (--pending === 0) resolve([]);
+    const groups = promises.map(() => []);
+    let settled = 0;
+    let firstSuccessAt = 0;
+    let timer = null;
+    let finished = false;
+
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      if (timer) clearTimeout(timer);
+      resolve(mergeResults(groups));
+    };
+    const schedule = () => {
+      if (finished) return;
+      if (timer) clearTimeout(timer);
+      const now = Date.now();
+      let wakeAt = deadline;
+      if (firstSuccessAt) wakeAt = Math.min(wakeAt, firstSuccessAt + MERGE_GRACE_MS);
+      timer = setTimeout(finish, Math.max(0, wakeAt - now));
+    };
+
+    if (!promises.length) return finish();
+    schedule();
+    promises.forEach((promise, index) => {
+      promise.then(
+        (results) => {
+          if (Array.isArray(results) && results.length) {
+            groups[index] = results;
+            if (!firstSuccessAt) firstSuccessAt = Date.now();
+          }
+        },
+        () => { /* a failed source just contributes nothing */ }
+      ).then(() => {
+        settled += 1;
+        if (settled >= promises.length) finish();
+        else schedule();
       });
-    }
+    });
   });
 }
 
@@ -274,23 +390,23 @@ module.exports = async function handler(req, res) {
       } catch (e) { results = []; }
     }
     if (!results.length && remaining() > 0) {
-      // Run DDG and Wikipedia IN PARALLEL and take the first non-empty
-      // result set. Sequential tries meant a slow/bot-walled DDG burned
-      // 5s before Wikipedia (which answers in ~1-3s) even started, and the
-      // client showed "search unavailable". Losers keep running briefly in
-      // the background of this invocation; their errors are swallowed.
-      const attempt = (promise) => promise.then(
-        (r) => (Array.isArray(r) ? r : []),
-        () => []
-      );
-      const ddg = attempt(searchDuckDuckGo(query, Math.min(DDG_TIMEOUT_MS, remaining())));
-      const wiki = attempt(searchWikipedia(query, Math.min(deadline, Date.now() + WIKI_TIMEOUT_MS)));
-      results = await firstNonEmpty([ddg, wiki]);
-      if (!results.length) {
-        // First finisher was empty; give the other its remaining budget.
-        const settled = await Promise.all([ddg, wiki]);
-        results = settled.find((r) => r.length) || [];
+      // Keywords for DDG and Wikipedia, plus Wikipedia on the original
+      // query in case the exact phrasing matches better. Bengali queries
+      // also search bn.wikipedia.org. All run in parallel; results are
+      // merged/deduped with snippet-bearing results preferred.
+      const keywords = extractKeywords(query);
+      const wikiTimeout = Math.min(WIKI_TIMEOUT_MS, remaining());
+      const sources = [
+        searchDuckDuckGo(keywords, Math.min(DDG_TIMEOUT_MS, remaining())),
+        searchWikipedia(keywords, 'en', wikiTimeout),
+      ];
+      if (keywords.toLowerCase() !== query.toLowerCase()) {
+        sources.push(searchWikipedia(query, 'en', wikiTimeout));
       }
+      if (BENGALI_RE.test(query)) {
+        sources.push(searchWikipedia(keywords, 'bn', wikiTimeout));
+      }
+      results = await collectMerged(sources, deadline);
     }
 
     if (!results.length) {
