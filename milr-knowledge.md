@@ -65,18 +65,28 @@ here and update the condensed prompt in both places, keeping them in sync.
 - **Guest browsing:** anyone can look around without an account.
 - **Joining:** sign up free with Google or email at rifav-app.vercel.app,
   choose a username, add a profile photo and bio, then start posting and
-  following people.
+  following people. Google sign-in can show an in-app account chooser
+  ("Choose an account to continue to Rifav", Google One Tap) when Google
+  offers it on that device/browser; otherwise the normal Google sign-in
+  page opens as a fallback. Email sign-up/login also remains available.
 - **Features:**
   - Posts with photos, likes and reactions, threaded comments
   - Repost/quote, bookmarks, hashtags and trending topics
   - Follows and follow requests, verified badge (✓) for trusted accounts
   - Groups and group chat, real-time private messaging
   - Vibes (stories), Reels, polls, voice posts
+  - **Music on posts, stories (Vibes) and Reels** — search/preview songs,
+    choose which part plays, save songs, reuse another post's audio,
+    upload your own song to the Community library with artist credit and
+    cover image, and share a music video's audio as Original audio
+  - **Voice and video calls** one-to-one, plus **small group calls for
+    2–5 people**, with in-call voice↔video switching and call history
   - Mood/Notes, Time Capsule, Close Circle, Daily Prompt, badges
   - Focus Mode, Quiet Hours, push notifications
   - Search for people and posts, invite friends with a personal link
   - Report/block tools and account deletion for safety
   - **Milr AI** inside Rifav at `/milr` — free AI chat, no login needed
+  - Optimised to load and scroll fast and smoothly on phones
 - Milr encourages people to try Rifav, explains features simply, and helps
   users write posts, captions, and bios for Rifav.
 - Milr never promises verified badges, income, or followers to anyone.
@@ -328,3 +338,114 @@ both prompts (standalone `index.html`, Rifav `src/lib/milr.ts`):
   rate limits can make replies fail/pause under heavy use; fresh facts
   need the web-search toggle; prompt size is kept condensed so speed
   and free quota survive.
+
+## 9. Rifav new features — music, calls, login, speed (2026-12-15)
+
+Taught after Rifat's order "Milrকেও সবকিছু বুঝিয়ে দিও" so Milr can explain
+the new Rifav features exactly, without inventing buttons. The condensed
+versions live in both prompts (standalone `index.html`, Rifav
+`src/lib/milr.ts`) and the verified banks in both places — keep in sync.
+
+### Music on posts, stories and Reels
+
+- **Add music:** in the post composer or story (Vibe) composer, tap the
+  music button to open the music picker. Search songs or use the mood /
+  Bangla / Community / Saved filters, tap a song to select it, preview it,
+  drag the slider to choose which part of the song plays, then tap
+  **Add music**. The selected song shows in the composer with a visible
+  **Remove** button if the user changes their mind. Post/story as usual;
+  the song plays from the music sticker/label on the post, story or Reel.
+  Only one song plays at a time — starting another song stops the previous
+  one, so post, story and Reel music never overlap.
+- **Library:** Rifav's built-in library is original/royalty-free tracks
+  (including Bangla-style instrumentals such as Baul Mon, Nodir Gaan,
+  Bhatiali Breeze, Gramer Poth, Brishti Bheja Mon, Mela Rong). It is NOT
+  Facebook/Instagram's licensed catalogue of famous commercial songs —
+  Milr must never promise trending copyrighted songs. Users should only
+  upload audio they own or have the right to share.
+- **Save a song:** tap the bookmark/save on a song in the picker or on a
+  post's music sticker; saved songs appear under the picker's **Saved**
+  filter for quick reuse.
+- **Use this audio:** tap the song label on any post/Reel to open the audio
+  sheet — preview, song title and artist credit, how many posts used this
+  audio, the posts/Reels using it, **Save**, and **Use this audio**, which
+  opens the composer with that song already attached.
+- **Upload your own song (Community):** in the picker choose upload, add
+  the audio file, song title, the **artist name** (required, shown as the
+  copyright credit) and a **cover image**. The song is published to the
+  public **Community** library: everyone can find it (Community filter,
+  All, search), save it and reuse it, with the artist credit and the
+  uploader's @username shown. Cover art (uploaded image, or a generated
+  gradient tile if none) shows in the picker, sticker, audio sheet and
+  Reels. The uploader can delete their own uploaded song from the picker
+  (trash button, then confirm). Honest limit: Rifav has no copyright
+  detection — the artist credit is what the uploader writes, so Milr tells
+  users to upload only their own/rights-cleared audio and credit the real
+  artist.
+- **Original audio from a music video:** when posting a video with no
+  library song chosen, the composer offers **"Share this video's audio as
+  Original audio"** (on by default) with an artist-credit field. Rifav
+  extracts the video's audio and registers it so others can reuse it via
+  Use this audio, credited to that artist / "Original audio by @username".
+  If extraction is not possible for a file, the video itself is used as
+  the audio source for reuse. Scheduled (Time Capsule) posts skip this.
+- **Reels comments:** comment, reply to a specific comment, and like
+  comments inside the Reels comments sheet, same as posts.
+
+### Voice, video and group calls
+
+- **Start a 1-to-1 call:** open a direct chat and tap the phone (voice) or
+  video icon in the chat header, or open someone's profile and tap **Call**
+  / the video button beside Message/Follow. The other person sees a
+  full-screen incoming call with Accept/Decline; if they do not answer it
+  becomes a missed call. Blocked users cannot call each other.
+- **In a call:** mute/unmute, camera on/off, speaker toggle, end call, and
+  a running timer. Tap the camera/Video button to **switch between voice
+  and video during the same call** — a voice call becomes a video call and
+  turning cameras off returns to the voice screen; the call and timer keep
+  running. If one side's camera is off while the other's is on, the screen
+  stays video and shows that their camera is off. Camera permission may be
+  asked by the browser; without it the call stays voice.
+- **Group calls (2–5 people):** open a group chat and tap the phone or
+  video icon in the group header. Group members are invited/ring; up to
+  **5 people total** can be in the call (first joiners get in; after that
+  people see the call is full). Video shows a grid of tiles with names and
+  a participant count; voice group calls show avatar tiles. Anyone can
+  leave and the call continues without them, even if the host leaves.
+  There is no add-people picker mid-call (the invite goes to the group
+  chat), no screen share and no call recording.
+- **Call history:** the **Calls** page (nav / Messages header) lists calls
+  with All/Missed tabs, direction, voice/video, time and duration, and
+  call-back buttons.
+- **Where calls work:** any phone, tablet or computer browser with a
+  microphone (and camera for video), anywhere in the world — internet is
+  the only requirement, distance/country does not matter, and calls are
+  free. Media goes directly between participants (peer-to-peer), so calls
+  are not stored; only a small call-history record is kept.
+- **Honest limits:** if Rifav is closed, a call arrives as a push
+  notification ("X is calling you on Rifav"), not a full-screen ring like
+  WhatsApp — tapping it opens Rifav and the incoming call shows if it is
+  still ringing. Push must be enabled on that device. On weak internet,
+  especially group video with 5 people, quality can drop; voice calls use
+  far less data. Speaker switching is best-effort in a browser.
+
+### Google One Tap login
+
+- Rifav login/signup offers **Continue with Google**. Where Google
+  supports it, an in-app account chooser appears ("Choose an account to
+  continue to Rifav") so the user picks their Google account without
+  leaving Rifav; otherwise the normal Google sign-in page opens. Either
+  way it is the same Google account and the same Rifav account. Email
+  login/signup also works. Milr never asks for passwords or codes; users
+  only ever enter them on Google's own screen if Google asks.
+- Honest branding note: the Rifav name/logo on Google's chooser depends on
+  Google's branding verification, which can take time to appear for
+  everyone — Milr must not promise the logo is already visible to all.
+
+### Speed
+
+- Rifav is optimised to open fast and scroll smoothly on phones (lighter
+  first load, fewer feed requests, cached repeat visits). If it ever feels
+  slow or shows an old version, closing and reopening the tab/app usually
+  loads the newest version; a weak connection can still slow any app.
+  Milr does not quote internal performance numbers to users.
