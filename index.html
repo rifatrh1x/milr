@@ -789,11 +789,6 @@
       <label class="switch"><input type="checkbox" id="autoSpeakToggle"><span class="track"></span></label>
     </div>
     <div class="switch-row">
-      <div class="sw-text"><span>🔊 Test voice</span>
-        <small>Tap to hear Milr speak. If you hear nothing, your phone may need a Bengali voice installed.</small></div>
-      <button class="btn" id="voiceTestSettings" type="button">🔊 Test</button>
-    </div>
-    <div class="switch-row">
       <div class="sw-text"><span data-i18n="searchDefault">Web search on by default</span>
         <small data-i18n="searchDefaultHelp">Milr checks the web before answering (needs internet; sources are shown).</small></div>
       <label class="switch"><input type="checkbox" id="searchDefaultToggle"><span class="track"></span></label>
@@ -814,7 +809,7 @@
     </div>
 
     <h3 data-i18n="fastMode">⚡ Optional speed upgrade</h3>
-    <p data-i18n="fastModeHelp">Milr works free right away — 3 free messages, then free sign-in to keep chatting. Optionally paste your own free Gemini API key for faster replies and photo understanding. Get one at aistudio.google.com/apikey (sign in with Google — no money, no card). The key stays only in this browser — never share it with anyone.</p>
+    <p data-i18n="fastModeHelp">Milr works free right away — 3 free messages, then free sign-in to keep chatting. Photo understanding works directly — just send a photo. Optionally paste your own free Gemini API key for faster replies. Get one at aistudio.google.com/apikey (sign in with Google — no money, no card). The key stays only in this browser — never share it with anyone.</p>
     <input type="password" id="apiKey" placeholder="Optional: paste your Gemini API key" autocomplete="off" aria-label="Gemini API key">
     <label for="model" data-i18n="model">Model</label>
     <select id="model">
@@ -921,7 +916,6 @@
     <button class="btn danger" id="voiceStopSpeaking" style="display:none;width:100%;padding:16px;font-size:18px;font-weight:700;border-radius:16px;margin:10px 0">⏹ থামুন — Stop speaking</button>
     <div class="btn-row" style="justify-content:center">
       <button class="btn" id="voiceRetry" style="display:none">↻ Try again</button>
-      <button class="btn" id="voiceTest">🔊 Test voice</button>
       <button class="btn danger" id="voiceStop" data-i18n="stopVoice">■ Stop voice chat</button>
     </div>
   </div>
@@ -992,7 +986,7 @@ const I18N = {
     memoryAdd: 'Add a note (e.g. “My name is…”, “I like cricket”)', add: 'Add',
     memoryTip: 'Tip: with memory on, just say “Remember that I like…” in chat.',
     fastMode: '⚡ Optional speed upgrade',
-    fastModeHelp: 'Milr works free right away — 3 free messages, then free sign-in to keep chatting. Optionally paste your own free Gemini API key for faster replies and photo understanding. Get one at aistudio.google.com/apikey (sign in with Google — no money, no card). The key stays only in this browser — never share it with anyone.',
+    fastModeHelp: 'Milr works free right away — 3 free messages, then free sign-in to keep chatting. Photo understanding works directly — just send a photo. Optionally paste your own free Gemini API key for faster replies. Get one at aistudio.google.com/apikey (sign in with Google — no money, no card). The key stays only in this browser — never share it with anyone.',
     model: 'Model', save: 'Save', removeKey: 'Remove key', yourData: 'Your data',
     exportChat: '⬇️ Export chat (.txt)', printChat: '🖨️ Print / PDF', shareChat: '🔗 Share chat link',
     deleteAll: '🗑️ Delete all my data',
@@ -1947,7 +1941,7 @@ renderGuestBar();
    Returns {reply} | {blocked:message} | {rateLimited:true} | null (fall back). */
 async function askServerBrain(onToken, opts) {
   if (location.protocol.indexOf('http') !== 0) return null;
-  const body = { messages: buildMessages(20, 2000, null) };
+  const body = { messages: opts.image ? buildMessages(6, 1000, null) : buildMessages(20, 2000, null) };
   if (opts.image) body.image = { mime: opts.image.mime, data: opts.image.data };
   if (opts.searchContext) body.searchContext = opts.searchContext;
   // No-token / idle guard: server race deadline is 12s (text); if nothing
@@ -1960,7 +1954,7 @@ async function askServerBrain(onToken, opts) {
   const armIdle = () => {
     clearTimeout(idleTimer);
     idleTimer = setTimeout(() => { timedOut = true; controller.abort(); },
-      gotToken ? 25000 : (opts.image ? 30000 : 13500));
+      gotToken ? 25000 : (opts.image ? 50000 : 13500));
   };
   const onUserAbort = () => controller.abort();
   if (opts.signal) {
@@ -2473,9 +2467,23 @@ async function generateReply(opts) {
       }
       if (server && server.reply) reply = server.reply;
       else if (opts.image) {
-        typingRow.remove(); if (streamRow) streamRow.remove();
-        return finish('I received your photo 📸, but photo understanding is not available on the free brain right now. ' +
-          'You can add your own free Gemini key in ⚙️ Settings for photo answers, or describe the photo and I will help with text!');
+        // Photo: server vision (Gemini) is the primary path. One retry
+        // after a short pause covers a momentary quota/timeout blip.
+        noteEl.textContent = t('thinking');
+        await sleep(2500, brainOpts.signal);
+        const retry = await askServerBrain(onToken, brainOpts);
+        if (retry && retry.reply) reply = retry.reply;
+        else if (retry && retry.guestLimit) {
+          typingRow.remove(); if (streamRow) streamRow.remove();
+          openModal('loginModal');
+          return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
+        } else {
+          typingRow.remove(); if (streamRow) streamRow.remove();
+          const bnAsk = /[\u0980-\u09FF]/.test((lastUser && lastUser.text) || '') || settings.lang === 'bn';
+          return finish(bnAsk
+            ? 'ছবিটা পেয়েছি 📸 কিন্তু এই মুহূর্তে ছবি দেখার সার্ভিসটা ব্যস্ত আছে। একটু পর আবার ছবিটা পাঠান, আমি দেখে উত্তর দেব।'
+            : 'I received your photo 📸 but the photo service is busy right now. Please send it again in a moment and I will look at it and answer.');
+        }
       } else {
         reply = await askFreeBrain(noteEl, onToken, brainOpts);
       }
@@ -3696,8 +3704,8 @@ function speechPush(s, text) {
 function speechFinish(s) { s.finished = true; pumpSpeech(s); }
 function ttsFailMessage(lang) {
   return voiceText(
-    '🔇 Milr could not speak aloud. Check your internet and phone volume, then tap 🔊 Test voice.',
-    '🔇 Milr কথা বলতে পারল না। ইন্টারনেট আর ফোনের ভলিউম দেখুন, তারপর 🔊 Test voice চাপুন।');
+    '🔇 Milr could not speak aloud. Check your internet and phone volume, then try again.',
+    '🔇 Milr কথা বলতে পারল না। ইন্টারনেট আর ফোনের ভলিউম দেখুন, তারপর আবার চেষ্টা করুন।');
 }
 function speakText(text, btn) {
   const clean = stripMarkdown(text);
@@ -3718,7 +3726,12 @@ function toggleSpeak(text, btn) {
 }
 const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 let recogniser = null, listening = false;
-function voiceLang() { return settings.lang === 'bn' ? 'bn-BD' : 'en-US'; }
+function voiceLang() {
+  if (settings.lang === 'bn') return 'bn-BD';
+  try { const c = currentChat(); const last = c && c.messages && c.messages[c.messages.length-1];
+    if (last && /[\u0980-\u09FF]/.test(last.text || '')) return 'bn-BD'; } catch (e) {}
+  return 'en-US';
+}
 function voiceText(en, bn) { return settings.lang === 'bn' ? bn : en; }
 /* Explicit mic permission first: without this, recognition on Android
    Chrome often dies silently (not-allowed / service-not-allowed) and the
@@ -3949,7 +3962,7 @@ async function runVoiceChat() {
       else spoken = await speakReply(reply);
       if (!spoken.ok && !spoken.stopped && voiceChatActive) {
         setVoiceState('', ttsFailMessage(spoken.lang),
-          voiceText('Milr will keep listening — or tap 🔊 Test voice.', 'Milr শুনতে থাকবে — অথবা 🔊 Test voice চাপুন।'));
+          voiceText('Milr will keep listening.', 'Milr শুনতে থাকবে।'));
         await sleep(3500);
       }
     } else {
@@ -3974,8 +3987,6 @@ function testVoice() {
   unlockSpeech();
   speakText('আসসালামু আলাইকুম! আমি Milr। আমার কথা শুনতে পাচ্ছেন?');
 }
-$('voiceTest').onclick = testVoice;
-$('voiceTestSettings').onclick = testVoice;
 $('voiceChatBtn').onclick = () => {
   unlockSpeech();
   if (!settings.voice) { toast('Voice is off — turn it on in ⚙️ Settings.'); return; }
@@ -4186,7 +4197,7 @@ const INFO = {
     '<li>Without web search on, Milr has no live news, prices, weather or scores, and knowledge can be outdated.</li>' +
     '<li>Milr is not a doctor, lawyer or financial advisor — general information only; see a qualified professional for serious matters.</li>' +
     '<li>The free brain may need a short pause between messages; a personal free Gemini key removes the wait.</li>' +
-    '<li>Photo understanding needs the fast server brain or your own key; PDF text reading is not supported yet.</li>' +
+    '<li>Photo understanding works directly from the photo button; PDF text reading is not supported yet.</li>' +
     '<li>Voice features depend on your browser (best in Chrome).</li></ul>' },
   help: { title: '❓ Help / FAQ', html:
     '<h3>Is Milr really free?</h3><p>Yes — no payment. Guests get 3 free messages, then sign in free (Google or email) to keep chatting, up to ' + DAILY_CAP + ' messages a day.</p>' +
