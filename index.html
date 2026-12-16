@@ -507,7 +507,8 @@
   #plusBtn:hover,#micBtn:hover{background:var(--panel2)}
   #plusBtn.search-on::after{content:"";position:absolute;top:7px;right:7px;width:8px;height:8px;
     border-radius:50%;background:var(--orange)}
-  #micBtn.on{background:var(--orange);color:#fff}
+  #micBtn.on{background:var(--orange);color:#fff;animation:micPulse 1.1s ease-in-out infinite}
+  @keyframes micPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,100,2,.45)}50%{box-shadow:0 0 0 9px rgba(255,100,2,0)}}
   #send,#stopBtn{width:42px;height:42px;font-size:17px;box-shadow:none;
     background:var(--text);color:var(--bg)}
   #send:disabled{opacity:.3}
@@ -594,6 +595,11 @@
   .fun-sheet-row{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .fun-sheet-head{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:6px 2px 0}
   @media(max-width:380px){#composer{gap:2px}#plusBtn,#photoBtn,#micBtn,#send,#stopBtn{width:38px;height:38px}}
+
+  /* ===== Final8: Milr logo beside title (phone + desktop) ===== */
+  .title{display:flex;align-items:center;gap:9px}
+  .header-logo{display:block!important;width:30px;height:30px;border-radius:9px;flex:none;object-fit:cover;box-shadow:0 3px 12px rgba(255,100,2,.35)}
+  @media(max-width:860px){.title{justify-content:center}.header-logo{width:28px;height:28px;border-radius:8px}}
 </style>
 </head>
 <body>
@@ -629,8 +635,8 @@
 <div id="main">
   <header>
     <button class="icon-btn" id="menuBtn" aria-label="Open chat history menu">☰</button>
-    <img class="avatar" src="icon-192.png" alt="Milr">
     <div class="title">
+      <img class="avatar header-logo" src="icon-192.png" alt="Milr logo">
       <h1>Milr</h1>
       <p><span class="dot"></span><span id="brainLabel">Your AI friend • Free</span></p>
     </div>
@@ -3897,18 +3903,26 @@ function micErrorMessage(code) {
   }
   return bn ? '🎤 শোনা যায়নি — আবার চেষ্টা করুন।' : '🎤 Could not hear you — please try again.';
 }
-function listenOnceWithLang(lang, onState) {
+function listenOnceWithLang(lang, onState, opts) {
+  opts = opts || {};
   return new Promise((resolve, reject) => {
     if (!SpeechRec) { const e = new Error('unsupported'); e.code = 'unsupported'; reject(e); return; }
     const rec = new SpeechRec();
     recogniser = rec;
     rec.lang = lang;
     rec.interimResults = true;
-    rec.continuous = false;
+    rec.continuous = !!opts.continuous;
     rec.maxAlternatives = 1;
-    let finalText = '', settled = false, heardAnything = false;
+    let finalText = '', lastInterim = '', settled = false, heardAnything = false;
+    let silenceTimer = null, maxTimer = null;
+    const stopRec = () => { try { rec.stop(); } catch (e) {} };
+    if (opts.continuous) {
+      maxTimer = setTimeout(stopRec, 30000);
+      silenceTimer = setTimeout(stopRec, 8000); // nothing said at all
+    }
+    const clearTimers = () => { if (silenceTimer) clearTimeout(silenceTimer); if (maxTimer) clearTimeout(maxTimer); };
     const fail = code => {
-      if (settled) return; settled = true;
+      if (settled) return; settled = true; clearTimers();
       const err = new Error(code); err.code = code; reject(err);
     };
     rec.onresult = e => {
@@ -3918,20 +3932,22 @@ function listenOnceWithLang(lang, onState) {
         if (result.isFinal) finalText += result[0].transcript;
         else interim += result[0].transcript;
       }
+      if (opts.continuous) { if (silenceTimer) clearTimeout(silenceTimer); silenceTimer = setTimeout(stopRec, 2500); }
+      lastInterim = interim;
       if (onState) onState((finalText + interim).trim());
     };
     rec.onerror = e => {
       // 'aborted' happens when we stop it ourselves (Stop button): resolve
       // with whatever was heard instead of surfacing an error.
       if (e.error === 'aborted') {
-        if (!settled) { settled = true; resolve(finalText.trim()); }
+        if (!settled) { settled = true; clearTimers(); resolve(finalText.trim()); }
         return;
       }
       fail(e.error || 'mic-error');
     };
     rec.onend = () => {
-      if (settled) return; settled = true;
-      const text = finalText.trim();
+      if (settled) return; settled = true; clearTimers();
+      const text = (finalText.trim() || lastInterim.trim());
       if (!text && !heardAnything) {
         const err = new Error('no-speech'); err.code = 'no-speech'; reject(err);
       } else resolve(text);
@@ -3939,39 +3955,47 @@ function listenOnceWithLang(lang, onState) {
     try { rec.start(); } catch (e) { fail('mic-error'); }
   });
 }
-async function listenOnce(onFinal, onState) {
+async function listenOnce(onFinal, onState, opts) {
   const primary = voiceLang();
   try {
-    return await listenOnceWithLang(primary, onState);
+    return await listenOnceWithLang(primary, onState, opts);
   } catch (e) {
     // Bengali recognition is missing on some Android builds: fall back to
     // English recognition instead of failing the whole voice chat.
     if (primary !== 'en-US' &&
         (e.code === 'language-not-supported' || e.code === 'network' || e.code === 'service-not-allowed')) {
       if (onState) onState(voiceText('Listening (English)…', 'শুনছি (ইংরেজি মোড)…'));
-      return listenOnceWithLang('en-US', onState);
+      return listenOnceWithLang('en-US', onState, opts);
     }
     throw e;
   }
 }
 $('micBtn').onclick = async () => {
-  if (!settings.voice) { toast('Voice is off — turn it on in ⚙️ Settings.'); return; }
+  if (listening) { if (recogniser) { try { recogniser.stop(); } catch (e) {} } return; }
   if (!SpeechRec) { toast(micErrorMessage('unsupported')); return; }
-  if (listening) { if (recogniser) recogniser.stop(); return; }
   try { await ensureMicPermission(); }
   catch (e) { toast(micErrorMessage(e.code || e.message)); return; }
   listening = true;
-  $('micBtn').classList.add('on');
-  $('micBtn').textContent = '🔴'; toast(voiceText('Listening… tap mic to stop','শুনছি… থামাতে মাইকে চাপ দিন'));
+  const btn = $('micBtn');
+  const prefix = inputEl.value.trim() ? inputEl.value.trim() + ' ' : '';
+  const oldPlaceholder = inputEl.placeholder;
+  btn.classList.add('on'); btn.textContent = '🔴';
+  btn.setAttribute('aria-pressed', 'true');
+  inputEl.placeholder = voiceText('Listening… speak now', 'শুনছি… এখন বলুন');
+  toast(voiceText('Listening… tap mic again to stop','শুনছি… থামাতে আবার মাইকে চাপ দিন'));
   try {
-    const text = await listenOnce(null, partial => { inputEl.value = partial; autoGrow(); });
-    if (text) { inputEl.value = text; autoGrow(); inputEl.focus(); }
+    const text = await listenOnce(null, partial => {
+      inputEl.value = prefix + partial; autoGrow();
+    }, { continuous: true });
+    if (text) { inputEl.value = prefix + text; autoGrow(); inputEl.focus(); }
+    else if (!prefix) toast(micErrorMessage('no-speech'));
   } catch (e) {
     toast(micErrorMessage(e.code || e.message));
   } finally {
     listening = false;
-    $('micBtn').classList.remove('on');
-    $('micBtn').textContent = '🎤';
+    btn.classList.remove('on'); btn.textContent = '🎤';
+    btn.removeAttribute('aria-pressed');
+    inputEl.placeholder = oldPlaceholder;
   }
 };
 /* Speak a reply and resolve when done (or when stopped / timed out).
