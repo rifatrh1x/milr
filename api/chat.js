@@ -71,6 +71,7 @@ const PROVIDERS = [
   { id: 'gemini-2.5-flash', kind: 'gemini', model: 'gemini-2.5-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
   { id: 'gemini-3.8-flash', kind: 'gemini', model: 'gemini-3.8-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true, enabled: false }, // parked: racing two Gemini models burned the shared free quota twice as fast (2026-12-14); one Gemini + Groq + OpenRouter is the race now
   { id: 'groq-gpt-oss-120b', kind: 'openai', model: 'openai/gpt-oss-120b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+  { id: 'groq-llama4-scout-vision', kind: 'openai', model: 'meta-llama/llama-4-scout-17b-16e-instruct', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true, visionOnly: true }, // photo fallback racer: Gemini free quota can be exhausted while Groq vision still answers
   { id: 'groq-gpt-oss-20b', kind: 'openai', model: 'openai/gpt-oss-20b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', enabled: false }, // parked: one racer per provider keeps quota use sane
   { id: 'openrouter-llama-3.3-70b-free', kind: 'openai', model: 'meta-llama/llama-3.3-70b-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' } },
   // Parked: R1 spends its first tokens reasoning (delta.reasoning, not
@@ -437,11 +438,27 @@ function toGeminiBody(messages, image, searchContext) {
   return body;
 }
 
-function toOpenAiBody(messages, searchContext, provider) {
-  const system = buildSystemText(messages, searchContext);
-  const chatMessages = messages
-    .filter((m) => m.role !== 'system')
+function toOpenAiBody(messages, searchContext, provider, image) {
+  let system = buildSystemText(messages, searchContext);
+  if (image && system.length > 4500) {
+    system = system.slice(0, 4500) +
+      '\nPhoto task: look at the attached photo carefully and answer the user about it in the user\'s language (Bengali if they wrote Bengali). Describe only what is visible; do not identify real people by face.';
+  }
+  let history = messages.filter((m) => m.role !== 'system');
+  if (image && history.length > 6) history = history.slice(-6); // vision token/quota guard
+  const chatMessages = history
     .map((m) => ({ role: m.role === 'user' ? 'user' : 'assistant', content: m.content }));
+  if (image) {
+    for (let i = chatMessages.length - 1; i >= 0; i--) {
+      if (chatMessages[i].role === 'user') {
+        chatMessages[i].content = [
+          { type: 'text', text: chatMessages[i].content },
+          { type: 'image_url', image_url: { url: 'data:' + image.mime + ';base64,' + image.data } },
+        ];
+        break;
+      }
+    }
+  }
   if (system) chatMessages.unshift({ role: 'system', content: system });
   const body = {
     model: provider.model,
@@ -468,7 +485,7 @@ function buildProviderRequest(provider, key, messages, image, searchContext) {
       { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
       provider.extraHeaders || {}
     ),
-    body: toOpenAiBody(messages, searchContext, provider),
+    body: toOpenAiBody(messages, searchContext, provider, image),
   };
 }
 
@@ -611,6 +628,7 @@ module.exports = async function handler(req, res) {
   for (const provider of PROVIDERS) {
     if (provider.enabled === false) continue;
     if (image && !provider.vision) continue;
+    if (!image && provider.visionOnly) continue;
     const key = (process.env[provider.apiKeyEnv] || '').trim();
     if (!key) continue;
     racers.push({ provider, key, controller: new AbortController() });
@@ -677,13 +695,20 @@ module.exports = async function handler(req, res) {
     // Vision fallback: main Gemini model may be quota-limited (429) while
     // the lite model (also free, also vision) still answers. Sequential,
     // not raced, so normal requests never burn double quota.
-    const gkey = (process.env.GEMINI_API_KEY || '').trim();
-    if (gkey) {
-      const fb = { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY', vision: true };
+    const fallbacks = [
+      { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
+      { id: 'groq-qwen-vision', kind: 'openai', model: 'qwen/qwen3.6-27b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true },
+      { id: 'groq-llama4-maverick-vision', kind: 'openai', model: 'meta-llama/llama-4-maverick-17b-128e-instruct', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true },
+      { id: 'openrouter-vision-free', kind: 'openai', model: 'meta-llama/llama-3.2-11b-vision-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' }, vision: true },
+    ];
+    for (const fb of fallbacks) {
+      if (winner || clientGone) break;
+      const k = (process.env[fb.apiKeyEnv] || '').trim();
+      if (!k) continue;
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), 25000);
       try {
-        winner = await attemptProvider(fb, gkey, messages, image, searchContext, ctrl, raceState);
+        winner = await attemptProvider(fb, k, messages, image, searchContext, ctrl, raceState);
       } catch (e) { winner = null; }
       clearTimeout(t);
     }
