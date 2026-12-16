@@ -55,7 +55,8 @@ function applyCors(req, res) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
     res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    res.setHeader('Access-Control-Expose-Headers', 'X-Milr-Guest-Remaining');
     res.setHeader('Access-Control-Max-Age', '86400');
   }
 }
@@ -270,6 +271,84 @@ function rateLimited(req) {
   return stamps.length > RATE_LIMIT;
 }
 
+
+// --- Guest limit (standalone Milr only) ------------------------------------
+// Guests get GUEST_FREE_MESSAGES free messages, then must sign in.
+// Enforced server-side with an HMAC-signed cookie (clearing localStorage
+// does not reset it; clearing cookies / another browser can — honest
+// limit of free tier without accounts). A soft per-IP daily cap slows
+// cookie-clearing abuse without blocking shared mobile NAT users.
+// Rifav cross-origin calls are exempt (Rifav has its own accounts/guest
+// access). Signed-in users send a Supabase access token; it is verified
+// against Supabase Auth before the limit is lifted.
+const crypto = require('crypto');
+const GUEST_FREE_MESSAGES = 3;
+const GUEST_IP_DAILY_CAP = 60;
+const guestIpDay = new Map(); // ip -> {day, count}
+function guestSecret() {
+  return process.env.MILR_GUEST_SECRET || process.env.GEMINI_API_KEY ||
+    process.env.GROQ_API_KEY || process.env.OPENROUTER_API_KEY || 'milr-dev-only';
+}
+function signGuest(count) {
+  const payload = count + '.' + (Date.now() + 365 * 24 * 3600 * 1000);
+  const sig = crypto.createHmac('sha256', guestSecret()).update(payload).digest('base64url');
+  return payload + '.' + sig;
+}
+function readGuestCount(req) {
+  const cookie = (req.headers && req.headers.cookie) || '';
+  const m = cookie.match(/(?:^|;\s*)milr_guest=([^;]+)/);
+  if (!m) return 0;
+  const parts = decodeURIComponent(m[1]).split('.');
+  if (parts.length !== 3) return GUEST_FREE_MESSAGES; // tampered = used up
+  const payload = parts[0] + '.' + parts[1];
+  const expect = crypto.createHmac('sha256', guestSecret()).update(payload).digest('base64url');
+  const a = Buffer.from(expect), b = Buffer.from(parts[2]);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return GUEST_FREE_MESSAGES;
+  if (Number(parts[1]) < Date.now()) return 0;
+  const n = parseInt(parts[0], 10);
+  return Number.isFinite(n) && n >= 0 ? n : GUEST_FREE_MESSAGES;
+}
+async function signedInUser(req) {
+  const auth = (req.headers && req.headers.authorization) || '';
+  const token = auth.startsWith('Bearer ') ? auth.slice(7).trim() : '';
+  if (!token) return null;
+  const url = (process.env.SUPABASE_URL || 'https://jkihhncmgsnxkvvpqhug.supabase.co').trim(); // public project URL
+  const anon = (process.env.SUPABASE_ANON_KEY || 'sb_publishable_PCf6vmzjBCwEfYKnJwsL9w_UE5e-a5m').trim(); // public anon key (RLS-protected)
+  if (!url || !anon) return null; // cannot verify -> treat as guest, never fake
+  try {
+    const r = await fetch(url.replace(/\/$/, '') + '/auth/v1/user', {
+      headers: { apikey: anon, Authorization: 'Bearer ' + token },
+    });
+    if (!r.ok) return null;
+    const u = await r.json();
+    return u && u.id ? u : null;
+  } catch (e) { return null; }
+}
+function guestGate(req, res) {
+  // Returns {blocked:true} after sending 403, else {count} to commit later.
+  const origin = req.headers && req.headers.origin;
+  if (origin && ALLOWED_ORIGINS.has(origin)) return { exempt: true };
+  const count = readGuestCount(req);
+  const ip = clientIp(req);
+  const day = new Date().toISOString().slice(0, 10);
+  let rec = guestIpDay.get(ip);
+  if (!rec || rec.day !== day) { rec = { day, count: 0 }; guestIpDay.set(ip, rec); }
+  if (count >= GUEST_FREE_MESSAGES || rec.count >= GUEST_IP_DAILY_CAP) {
+    res.setHeader('X-Milr-Guest-Remaining', '0');
+    sendJson(res, 403, { error: 'guest_limit', remaining: 0, limit: GUEST_FREE_MESSAGES });
+    return { blocked: true };
+  }
+  rec.count += 1;
+  return { count };
+}
+function commitGuest(res, gate) {
+  if (!gate || gate.exempt || gate.blocked) return;
+  const next = gate.count + 1;
+  res.setHeader('Set-Cookie', 'milr_guest=' + encodeURIComponent(signGuest(next)) +
+    '; Path=/; Max-Age=' + (365 * 24 * 3600) + '; HttpOnly; Secure; SameSite=Lax');
+  res.setHeader('X-Milr-Guest-Remaining', String(Math.max(0, GUEST_FREE_MESSAGES - next)));
+}
+
 // System text shared by every provider: the client's system message plus,
 // when present, the search results wrapped as untrusted data. The same
 // markers/warning go to Gemini (systemInstruction) and to OpenAI-style
@@ -477,6 +556,11 @@ module.exports = async function handler(req, res) {
   const lastUser = [...messages].reverse().find((m) => m.role === 'user');
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
+
+  const user = await signedInUser(req);
+  const gate = user ? { exempt: true } : guestGate(req, res);
+  if (gate.blocked) return;
+  commitGuest(res, gate);
 
   // Build the racer list: enabled providers whose key env var is set,
   // silently skipping absent keys. Vision races Gemini only, so an image
