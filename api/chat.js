@@ -341,6 +341,41 @@ function guestGate(req, res) {
   rec.count += 1;
   return { count };
 }
+// Signed-in daily soft cap (quota guard): HMAC-signed cookie count per
+// UTC day. Clearing cookies can reset it (honest free-tier limit); the
+// per-IP rate limit still applies. Rifav cross-origin is exempt.
+const USER_DAILY_CAP = 200;
+function readDayCount(req) {
+  const cookie = (req.headers && req.headers.cookie) || '';
+  const m = cookie.match(/(?:^|;\s*)milr_day=([^;]+)/);
+  const today = new Date().toISOString().slice(0, 10);
+  if (!m) return { day: today, count: 0 };
+  const parts = decodeURIComponent(m[1]).split('.');
+  if (parts.length !== 3) return { day: today, count: USER_DAILY_CAP };
+  const payload = parts[0] + '.' + parts[1];
+  const expect = crypto.createHmac('sha256', guestSecret()).update(payload).digest('base64url');
+  const a = Buffer.from(expect), b = Buffer.from(parts[2]);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return { day: today, count: USER_DAILY_CAP };
+  if (parts[0] !== today) return { day: today, count: 0 };
+  const n = parseInt(parts[1], 10);
+  return { day: today, count: Number.isFinite(n) && n >= 0 ? n : USER_DAILY_CAP };
+}
+function userDailyGate(req, res) {
+  const origin = req.headers && req.headers.origin;
+  if (origin && ALLOWED_ORIGINS.has(origin)) return { exempt: true };
+  const rec = readDayCount(req);
+  if (rec.count >= USER_DAILY_CAP) {
+    sendJson(res, 429, { error: 'daily_limit', limit: USER_DAILY_CAP });
+    return { blocked: true };
+  }
+  const next = rec.count + 1;
+  const payload = rec.day + '.' + next;
+  const sig = crypto.createHmac('sha256', guestSecret()).update(payload).digest('base64url');
+  res.setHeader('Set-Cookie', 'milr_day=' + encodeURIComponent(payload + '.' + sig) +
+    '; Path=/; Max-Age=' + (2 * 24 * 3600) + '; HttpOnly; Secure; SameSite=Lax');
+  res.setHeader('X-Milr-Daily-Remaining', String(Math.max(0, USER_DAILY_CAP - next)));
+  return { count: next };
+}
 function commitGuest(res, gate) {
   if (!gate || gate.exempt || gate.blocked) return;
   const next = gate.count + 1;
@@ -558,9 +593,9 @@ module.exports = async function handler(req, res) {
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
 
   const user = await signedInUser(req);
-  const gate = user ? { exempt: true } : guestGate(req, res);
+  const gate = user ? userDailyGate(req, res) : guestGate(req, res);
   if (gate.blocked) return;
-  commitGuest(res, gate);
+  if (!user) commitGuest(res, gate);
 
   // Build the racer list: enabled providers whose key env var is set,
   // silently skipping absent keys. Vision races Gemini only, so an image
