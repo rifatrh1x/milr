@@ -34,8 +34,9 @@ function applyCors(req, res) {
 }
 
 // Best-effort per-IP rate guard (serverless memory; resets on cold start).
-// A spoken reply is ~5-15 chunks, so 120 chunks / 10 min is generous for
-// a person and still slows abuse.
+// A spoken reply is ~5-15 chunks; 300 chunks / 10 min stays generous
+// even when many Bangladeshi mobile users share one NAT IP, and still
+// slows abuse.
 const hits = new Map();
 function rateLimited(ip) {
   const now = Date.now();
@@ -43,7 +44,7 @@ function rateLimited(ip) {
   list.push(now);
   hits.set(ip, list);
   if (hits.size > 5000) hits.clear();
-  return list.length > 120;
+  return list.length > 300;
 }
 
 module.exports = async function handler(req, res) {
@@ -62,27 +63,36 @@ module.exports = async function handler(req, res) {
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'unknown';
   if (rateLimited(ip)) { res.status(429).json({ error: 'rate_limited' }); return; }
 
-  const url = 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob'
-    + '&tl=' + lang + '&q=' + encodeURIComponent(text);
-  let upstream;
-  try {
-    upstream = await fetch(url, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36',
-        Referer: 'https://translate.google.com/',
-      },
-      signal: AbortSignal.timeout(10000),
-    });
-  } catch {
-    res.status(502).json({ error: 'tts_upstream' });
+  if (!/[\u0980-\u09FFA-Za-z0-9]/.test(text)) {
+    res.status(400).json({ error: 'bad_text' }); return;
+  }
+  // Two upstream hosts, tried in order: one transient failure must not
+  // drop the user onto the phone voice (often no Bengali data at all).
+  const hosts = ['translate.google.com', 'translate.googleapis.com'];
+  let buf = null;
+  let lastStatus = 0;
+  for (const host of hosts) {
+    const url = 'https://' + host + '/translate_tts?ie=UTF-8&client=tw-ob&ttsspeed=1'
+      + '&tl=' + lang + '&q=' + encodeURIComponent(text);
+    try {
+      const upstream = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36',
+          Referer: 'https://translate.google.com/',
+        },
+        signal: AbortSignal.timeout(8000),
+      });
+      lastStatus = upstream.status;
+      const type = upstream.headers.get('content-type') || '';
+      if (!upstream.ok || !type.includes('audio')) continue;
+      const b = Buffer.from(await upstream.arrayBuffer());
+      if (b.length) { buf = b; break; }
+    } catch { /* try next host */ }
+  }
+  if (!buf) {
+    res.status(502).json({ error: 'tts_upstream', status: lastStatus });
     return;
   }
-  const type = upstream.headers.get('content-type') || '';
-  if (!upstream.ok || !type.includes('audio')) {
-    res.status(502).json({ error: 'tts_upstream', status: upstream.status });
-    return;
-  }
-  const buf = Buffer.from(await upstream.arrayBuffer());
   if (!buf.length) { res.status(502).json({ error: 'tts_empty' }); return; }
   res.setHeader('Content-Type', 'audio/mpeg');
   res.setHeader('Content-Length', String(buf.length));
