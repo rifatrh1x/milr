@@ -1358,7 +1358,12 @@ function bubbleFor(msg, idx, isLast) {
     const c0 = currentChat();
     let prevUser = '';
     if (c0) for (let j = idx - 1; j >= 0; j--) { if (c0.messages[j].role === 'user') { prevUser = c0.messages[j].text || ''; break; } }
-    if (/(doctor|medicine|disease|symptom|pain|fever|hospital|pregnan|legal|lawyer|court|case|contract|invest|loan|bank|money|tax|ডাক্তার|ওষুধ|রোগ|ব্যথা|জ্বর|হাসপাতাল|আইন|উকিল|মামলা|আদালত|বিনিয়োগ|ঋণ|টাকা|কর)/i.test(prevUser + ' ' + msg.text.slice(0, 400))) {
+    // Safety note only for genuine health/legal/money topics. English terms
+    // use word boundaries (so "painting"/"showcase"/"taxi" never trigger) and
+    // generic words (case, money, bank, tax, কর, টাকা, আইন) are excluded —
+    // a plain photo description must not get an expert note.
+    const safetyTopic = /(\b(doctors?|medicines?|medications?|diseases?|symptoms?|fever|hospitals?|pregnan(t|cy)|diagnos(is|e|ed)|prescriptions?|treatments?|dosage|chest pain|stomach pain|headache|infection|blood pressure|diabetes|cancer)\b|\b(lawyers?|legal advice|courts?|lawsuits?|contracts?|divorce|custody|police case)\b|\b(invest(ment|ing|s)?|loans?|mortgages?|bank account|income tax|tax return|financial advice|interest rate|stock market|share market)\b|(ডাক্তার|ওষুধ|রোগ|উপসর্গ|ব্যথা|জ্বর|হাসপাতাল|চিকিৎসা|প্রেসক্রিপশন|গর্ভবতী|গর্ভাবস্থা|ডায়াবেটিস|রক্তচাপ|সংক্রমণ|আইনজীবী|আইনি পরামর্শ|উকিল|মামলা|আদালত|চুক্তি|বিবাহবিচ্ছেদ|বিনিয়োগ|ঋণ|লোন|আয়কর|সুদের হার|শেয়ার বাজার|ব্যাংক অ্যাকাউন্ট))/i;
+    if (safetyTopic.test(prevUser + ' ' + msg.text.slice(0, 400))) {
       const note = document.createElement('div');
       note.className = 'safety-note';
       note.textContent = settings.lang === 'bn'
