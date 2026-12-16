@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Milr — Your AI Friend</title>
-<meta name="description" content="Milr — your free AI friend. Chat, learn, play, create images and use handy tools. No sign-up, no payment.">
+<meta name="description" content="Milr — your free AI friend. Chat, learn, play, create images and use handy tools. 3 free messages, then sign in free.">
 <meta name="theme-color" content="#ff6402">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Milr">
 <meta property="og:title" content="Milr — Your AI Friend">
-<meta property="og:description" content="Chat free with Milr, your AI friend. No sign-up, no payment.">
+<meta property="og:description" content="Chat free with Milr, your AI friend. Sign in free to keep chatting.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icon-512.png">
 <style>
@@ -432,6 +432,119 @@
   .login-box input[type="email"]{width:100%;background:var(--panel2);border:1px solid var(--border);color:var(--text);border-radius:12px;padding:12px 13px;font-size:16px;min-height:48px;margin:8px 0}
   .login-box .btn{width:100%;margin:6px 0}
   @media (max-width:360px){#toolbar{gap:5px}.tool-btn{padding:8px 10px;font-size:12.5px}#personaSelect{max-width:120px}}
+
+  /* ---------- FINAL premium redesign (ChatGPT-clean) ---------- */
+  :root{
+    --bg:#212121; --panel:#2a2a2a; --panel2:#303030; --panel3:#3a3a3a;
+    --text:#ececec; --muted:#a8a8a8; --border:rgba(255,255,255,.10);
+    --shadow:0 12px 40px rgba(0,0,0,.45);
+  }
+  html[data-theme="light"]{
+    --bg:#ffffff; --panel:#f7f7f8; --panel2:#f0f0f1; --panel3:#e6e6e8;
+    --text:#1f1f1f; --muted:#6b6b6b; --border:rgba(0,0,0,.09);
+    --shadow:0 12px 36px rgba(0,0,0,.12);
+  }
+  body{background-image:none;background:var(--bg)}
+  #sidebar{background:var(--panel);border-right:1px solid var(--border);width:280px}
+  header{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:none;
+    padding:calc(8px + env(safe-area-inset-top)) 14px 6px;gap:6px}
+  .avatar{width:32px;height:32px;border-radius:9px;box-shadow:none}
+  .title h1{font-size:17px;font-weight:650}
+  .title p{display:none}
+  .icon-btn{background:transparent;border:none;border-radius:10px;min-width:42px;min-height:42px;padding:8px;font-size:17px}
+  .icon-btn:hover{background:var(--panel2);border-color:transparent}
+  #chat{max-width:768px;padding:20px 18px 8px;gap:22px}
+  .row{gap:0}
+  .mini{display:none}
+  .msg-col{max-width:100%}
+  .row.me .msg-col{max-width:82%}
+  .bubble{box-shadow:none;font-size:16px;line-height:1.65}
+  .row.bot .bubble{background:transparent;border:none;padding:2px 0;border-radius:0}
+  .row.me .bubble{background:var(--panel2);color:var(--text);border-radius:22px;padding:10px 16px;box-shadow:none}
+  html[data-theme="light"] .row.me .bubble{background:#f0f0f1}
+  .actions{opacity:.75}
+  /* Home: greeting + few cards, whitespace */
+  #home{max-width:768px;padding:6vh 18px 18px;text-align:center}
+  .greet-orb{width:56px;height:56px;margin:0 auto 16px;border-radius:18px;
+    background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;
+    animation:orbFloat 3.2s ease-in-out infinite}
+  @keyframes orbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  #greetingTitle{text-transform:none;font-size:clamp(24px,5.4vw,32px);font-weight:650;letter-spacing:-.3px;margin:0 0 8px}
+  #greetingSub{color:var(--muted);font-size:15px;margin:0 auto 26px;max-width:520px;line-height:1.55}
+  #home h2{text-align:left;font-size:13px;color:var(--muted);letter-spacing:.4px;text-transform:uppercase;margin:22px 0 10px}
+  .fun-grid{grid-template-columns:repeat(2,1fr);gap:10px;text-align:left}
+  .fun-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:14px;min-height:0;box-shadow:none}
+  .fun-card:hover{box-shadow:none;background:var(--panel2)}
+  .fun-card .fc-icon{font-size:20px;margin-bottom:5px}
+  .fun-card b{font-size:14px}
+  .fun-card span{font-size:12.5px}
+  .fun-card:nth-child(n+7){display:none}
+  #chips{max-width:768px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:4px 18px 10px}
+  .chip{background:transparent;border:1px solid var(--border);border-radius:16px;padding:13px 14px;
+    font-size:14px;text-align:left;min-height:52px;line-height:1.4;color:var(--text)}
+  .chip:hover{background:var(--panel)}
+  .chip:nth-child(n+5){display:none}
+  /* Composer pill + plus sheet */
+  #composerArea{max-width:768px;padding:6px 14px calc(8px + env(safe-area-inset-bottom));position:relative}
+  #composer{background:var(--panel);border:1px solid var(--border);border-radius:28px;
+    padding:6px;gap:4px;align-items:flex-end;box-shadow:var(--shadow)}
+  html[data-theme="light"] #composer{background:#fff}
+  #input{background:transparent;border:none;box-shadow:none;border-radius:22px;
+    padding:10px 6px;min-height:42px;font-size:16px;max-height:140px}
+  #input:focus{box-shadow:none;border-color:transparent}
+  #plusBtn,#micBtn{width:42px;height:42px;flex:none;border:none;border-radius:50%;
+    background:transparent;color:var(--text);font-size:22px;cursor:pointer;position:relative}
+  #micBtn{font-size:17px}
+  #plusBtn:hover,#micBtn:hover{background:var(--panel2)}
+  #plusBtn.search-on::after{content:"";position:absolute;top:7px;right:7px;width:8px;height:8px;
+    border-radius:50%;background:var(--orange)}
+  #micBtn.on{background:var(--orange);color:#fff}
+  #send,#stopBtn{width:42px;height:42px;font-size:17px;box-shadow:none;
+    background:var(--text);color:var(--bg)}
+  #send:disabled{opacity:.3}
+  #stopBtn{background:var(--red);color:#fff}
+  #plusSheet{position:absolute;left:14px;right:14px;bottom:calc(100% + 2px);z-index:60;
+    background:var(--panel);border:1px solid var(--border);border-radius:20px;
+    box-shadow:var(--shadow);padding:10px;animation:slideUp .18s ease}
+  #plusSheet[hidden]{display:none}
+  @media(min-width:700px){#plusSheet{right:auto;width:340px}}
+  .sheet-head{display:flex;align-items:center;justify-content:space-between;padding:2px 6px 8px;
+    font-size:13px;color:var(--muted);font-weight:650;letter-spacing:.3px}
+  #toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+  .tool-btn{background:var(--panel2);border:1px solid transparent;border-radius:14px;
+    padding:12px;text-align:left;font-size:14px;min-height:48px;color:var(--text)}
+  .tool-btn:hover{border-color:var(--border)}
+  .tool-btn.on{background:var(--orange);color:#fff}
+  .persona-row{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:4px 2px 2px;font-size:14px}
+  #personaSelect{flex:1;background:var(--panel2);border:1px solid var(--border);border-radius:12px;
+    padding:10px 12px;font-size:15px;min-height:46px;max-width:none;color:var(--text)}
+  #guestBar{max-width:768px;font-size:12px;padding-top:4px}
+  footer{font-size:11px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+  /* Onboarding */
+  #onboardModal .modal{max-width:420px;text-align:center}
+  .ob-orb{width:72px;height:72px;margin:10px auto 16px;border-radius:22px;
+    background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800}
+  .ob-dots{display:flex;gap:7px;justify-content:center;margin:16px 0 4px}
+  .ob-dots span{width:8px;height:8px;border-radius:50%;background:var(--panel3)}
+  .ob-dots span.on{background:var(--orange)}
+  @media(max-width:860px){
+    .fun-card:nth-child(n+5){display:none}
+    header{padding-left:8px;padding-right:8px}
+    .avatar,#shareBtn,#gearBtn{display:none}
+    .title{text-align:center}
+    .title h1{font-size:17px}
+    #newChatBtn span{display:none}
+    #home{padding-top:4vh}
+  }
+  @media(max-width:420px){
+    #chat,#home,#chips{padding-left:14px;padding-right:14px}
+    .fun-grid,#chips{grid-template-columns:1fr 1fr;gap:8px}
+    .chip{font-size:13px;padding:11px 12px;min-height:48px}
+    footer{display:none}
+  }
+  @media(min-width:1280px){#chat,#home,#chips,#composerArea{max-width:768px}}
 </style>
 </head>
 <body>
@@ -485,6 +598,9 @@
   <div id="chatWrap">
     <main id="chat" aria-live="polite"><div class="skeleton" aria-hidden="true"><div class="sk"></div><div class="sk short"></div></div></main>
     <section id="home" aria-label="Fun modes">
+      <div class="greet-orb" aria-hidden="true">m</div>
+      <h2 id="greetingTitle">How can I help you today?</h2>
+      <p id="greetingSub">Ask anything — study, writing, ideas, images, voice. Milr replies in your language.</p>
       <h2 data-i18n="funTitle">✨ Fun modes — tap and play</h2>
       <div class="fun-grid" id="funGrid"></div>
     </section>
@@ -499,20 +615,27 @@
       <span id="attachName" style="flex:1"></span>
       <button class="mini-btn" id="attachRemove" aria-label="Remove attachment">✕</button>
     </div>
-    <div id="toolbar" role="toolbar" aria-label="Chat tools">
-      <button class="tool-btn" id="attachBtn" data-i18n="attach">📎 Attach</button>
-      <input type="file" id="fileInput" accept="image/*,.txt,text/plain,.pdf,application/pdf" hidden aria-label="Attach a photo or text file">
-      <button class="tool-btn" id="searchToggle" aria-pressed="false" data-i18n="webSearch">🌐 Web search</button>
-      <button class="tool-btn" id="micBtn" data-i18n="voice">🎤 Voice</button>
-      <button class="tool-btn" id="voiceChatBtn" data-i18n="voiceChat">🗣️ Voice chat</button>
-      <button class="tool-btn" id="imageGenBtn" data-i18n="makeImage">🎨 Image</button>
-      <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
-      <select id="personaSelect" aria-label="Milr personality"></select>
+    <div id="plusSheet" hidden role="menu" aria-label="More options">
+      <div class="sheet-head"><span>MORE</span>
+        <button class="mini-btn" id="plusClose" aria-label="Close">✕</button></div>
+      <div id="toolbar" role="toolbar" aria-label="Chat tools">
+        <button class="tool-btn" id="attachBtn" data-i18n="attach">📎 Attach</button>
+        <input type="file" id="fileInput" accept="image/*,.txt,text/plain,.pdf,application/pdf" hidden aria-label="Attach a photo or text file">
+        <button class="tool-btn" id="searchToggle" aria-pressed="false" data-i18n="webSearch">🌐 Web search</button>
+        <button class="tool-btn" id="voiceChatBtn" data-i18n="voiceChat">🗣️ Voice chat</button>
+        <button class="tool-btn" id="imageGenBtn" data-i18n="makeImage">🎨 Image</button>
+        <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
+        <button class="tool-btn" id="sheetSettings">⚙️ Settings</button>
+        <div class="persona-row"><span>😊</span>
+          <select id="personaSelect" aria-label="Milr personality"></select></div>
+      </div>
     </div>
     <div id="composer">
+      <button id="plusBtn" title="More options" aria-label="More options" aria-haspopup="true" aria-expanded="false">＋</button>
       <textarea id="input" rows="1" data-i18n-ph="messagePh" placeholder="Message Milr…" aria-label="Message Milr"></textarea>
+      <button id="micBtn" title="Voice" aria-label="Voice input">🎤</button>
       <button id="stopBtn" title="Stop generating" aria-label="Stop generating">■</button>
-      <button id="send" title="Send" aria-label="Send">➤</button>
+      <button id="send" title="Send" aria-label="Send">↑</button>
     </div>
   </div>
   <footer data-i18n="footer">Milr • Free forever • Milr can make mistakes, check important information</footer>
@@ -534,6 +657,20 @@
   </div></div>
 </div>
 
+<!-- Onboarding (first run, skippable) -->
+<div class="modal-bg" id="onboardModal" role="dialog" aria-modal="true" aria-labelledby="obTitle">
+  <div class="modal">
+    <div class="ob-orb" aria-hidden="true">m</div>
+    <h2 id="obTitle" style="justify-content:center;text-align:center">Welcome to Milr</h2>
+    <p id="obText" style="text-align:center"></p>
+    <div class="ob-dots" id="obDots"><span class="on"></span><span></span><span></span></div>
+    <div class="btn-row" style="justify-content:center">
+      <button class="btn ghost" id="obSkip">Skip</button>
+      <button class="btn" id="obNext">Next</button>
+    </div>
+  </div>
+</div>
+
 <!-- Settings modal -->
 <div class="modal-bg" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
   <div class="modal">
@@ -549,6 +686,13 @@
       <button data-val="system" data-i18n="themeSystem">System</button>
       <button data-val="light" data-i18n="themeLight">☀️ Light</button>
       <button data-val="dark" data-i18n="themeDark">🌙 Dark</button>
+    </div>
+    <label>Accent colour</label>
+    <div class="seg" id="accentSeg">
+      <button data-val="orange">🟠 Orange</button>
+      <button data-val="blue">🔵 Blue</button>
+      <button data-val="green">🟢 Green</button>
+      <button data-val="purple">🟣 Purple</button>
     </div>
     <label data-i18n="fontSize">Font size</label>
     <div class="seg" id="fontSeg">
@@ -866,7 +1010,7 @@ function loadJSON(key, fallback) {
 }
 let settings = Object.assign({
   theme: 'system', fontSize: '15.5', lang: 'en', voice: true, autoSpeak: false,
-  persona: 'friend', memoryOn: false, searchDefault: false
+  persona: 'friend', memoryOn: false, searchDefault: false, accent: 'orange'
 }, loadJSON('milr_settings', {}));
 let chats = loadJSON('milr_chats', null);
 let currentId = localStorage.getItem('milr_current') || '';
@@ -1214,10 +1358,8 @@ function renderChat(scroll) {
   const c = currentChat();
   chatEl.innerHTML = '';
   if (!c || c.messages.length === 0) {
-    const welcomeMsg = { role: 'model', text: t('welcome') };
-    chatEl.appendChild(bubbleFor(welcomeMsg, -1, false));
     homeEl.style.display = readOnly ? 'none' : 'block';
-    $('chips').style.display = readOnly ? 'none' : 'flex';
+    $('chips').style.display = readOnly ? 'none' : '';
   } else {
     homeEl.style.display = 'none';
     $('chips').style.display = 'none';
@@ -1428,10 +1570,27 @@ document.addEventListener('keydown', e => {
 
 /* ---------------- Theme / language / settings apply ---------------- */
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+const ACCENTS = { orange:['#ff6402','#ff8a3d'], blue:['#2563eb','#60a5fa'],
+  green:['#059669','#34d399'], purple:['#7c3aed','#a78bfa'] };
 function applyTheme() {
   const dark = settings.theme === 'dark' || (settings.theme === 'system' && darkQuery.matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   document.documentElement.style.setProperty('--fs', settings.fontSize + 'px');
+  const acc = ACCENTS[settings.accent] || ACCENTS.orange;
+  document.documentElement.style.setProperty('--orange', acc[0]);
+  document.documentElement.style.setProperty('--orange2', acc[1]);
+}
+function updateGreeting() {
+  const bn = settings.lang === 'bn';
+  const h = new Date().getHours();
+  const g = $('greetingTitle'), sub = $('greetingSub');
+  if (!g) return;
+  g.textContent = bn
+    ? (h < 12 ? 'সুপ্রভাত! আজ কীভাবে সাহায্য করতে পারি?' : h < 18 ? 'আজ কীভাবে সাহায্য করতে পারি?' : 'শুভ সন্ধ্যা! আজ কীভাবে সাহায্য করতে পারি?')
+    : (h < 12 ? 'Good morning! How can I help?' : h < 18 ? 'How can I help you today?' : 'Good evening! How can I help?');
+  if (sub) sub.textContent = bn
+    ? 'যেকোনো কিছু জিজ্ঞেস করুন — পড়াশোনা, লেখা, আইডিয়া, ছবি, ভয়েস। Milr আপনার ভাষাতেই উত্তর দেবে।'
+    : 'Ask anything — study, writing, ideas, images, voice. Milr replies in your language.';
 }
 darkQuery.addEventListener('change', applyTheme);
 function applyLang() {
@@ -1439,7 +1598,7 @@ function applyLang() {
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
   document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
-  updateBrainLabel(); renderProfile(); updateUsage();
+  updateBrainLabel(); renderProfile(); updateUsage(); updateGreeting(); renderGuestBar();
 }
 function updateBrainLabel() {
   const bn = settings.lang === 'bn';
@@ -1647,7 +1806,12 @@ async function askServerBrain(onToken, opts) {
   const guestLeft = res.headers.get('X-Milr-Guest-Remaining');
   if (guestLeft !== null && !guestExempt()) setGuestUsed(GUEST_FREE_MESSAGES - parseInt(guestLeft,10));
   if (res.status === 403) { clearTimeout(idleTimer); setGuestUsed(GUEST_FREE_MESSAGES); return { guestLimit: true }; }
-  if (res.status === 429) { clearTimeout(idleTimer); return { rateLimited: true }; }
+  if (res.status === 429) {
+    clearTimeout(idleTimer);
+    let d = {}; try { d = await res.json(); } catch (e) {}
+    if (d && d.error === 'daily_limit') return { dailyLimit: true };
+    return { rateLimited: true };
+  }
   if (!res.ok) { clearTimeout(idleTimer); return null; } // 501/404/502 -> fallback
   try {
     const reply = await readSse(res, d => d.delta || '', wrappedOnToken);
@@ -1756,11 +1920,20 @@ async function askGemini(key, onToken, opts) {
 }
 
 /* ---------------- Web search ---------------- */
+function needsAutoSearch(text) {
+  const q = String(text || '').toLowerCase();
+  if (q.length < 4) return false;
+  const triggers = ['today','latest','news','current','now ','price','cost of','score','weather',
+    'live ','breaking','yesterday','tomorrow','this week','exchange rate','stock','election result',
+    'আজ','এখন','খবর','সর্বশেষ','দাম','স্কোর','আবহাওয়া','বর্তমান','লাইভ','গতকাল','আগামীকাল','এই সপ্তাহ'];
+  return triggers.some(w => q.includes(w));
+}
 function setSearch(on) {
   searchOn = !!on;
   const btn = $('searchToggle');
   btn.classList.toggle('on', searchOn);
   btn.setAttribute('aria-pressed', String(searchOn));
+  const pb = $('plusBtn'); if (pb) pb.classList.toggle('search-on', searchOn);
 }
 $('searchToggle').onclick = () => { setSearch(!searchOn); }; // button state shows it; no toast nag
 async function runWebSearch(query, signal) {
@@ -2054,7 +2227,7 @@ async function generateReply(opts) {
     // Deterministic correctness first: clear questions on verified topics
     // never reach a model that might hallucinate them. Skipped when the
     // user attached a photo/file or explicitly turned web search on.
-    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context) {
+    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context && !needsAutoSearch(lastUser.text)) {
       const recent = c.messages.slice(-4, -1).map(m => m.text || '').join(' ');
       const banked = verifiedAnswer(lastUser.text, recent);
       if (banked) {
@@ -2065,7 +2238,7 @@ async function generateReply(opts) {
         return finalText;
       }
     }
-    if (searchOn && lastUser && lastUser.role === 'user') {
+    if ((searchOn || (lastUser && needsAutoSearch(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
       noteEl.textContent = t('searching');
       try {
         const found = await runWebSearch(lastUser.text, signal);
@@ -2092,6 +2265,12 @@ async function generateReply(opts) {
         typingRow.remove(); if (streamRow) streamRow.remove();
         openModal('loginModal');
         return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
+      }
+      if (server && server.dailyLimit) {
+        typingRow.remove(); if (streamRow) streamRow.remove();
+        return finish(settings.lang==='bn'
+          ? 'আজকের ফ্রি সীমা শেষ 😊 আগামীকাল আবার চ্যাট করা যাবে। ফ্রি রাখতেই এই সীমা — ধন্যবাদ পাশে থাকার জন্য!'
+          : "You've reached today's free limit 😊 It resets tomorrow. This limit keeps Milr free for everyone — thank you!");
       }
       if (server && server.rateLimited) {
         typingRow.remove(); if (streamRow) streamRow.remove();
@@ -3445,7 +3624,7 @@ $('micBtn').onclick = async () => {
   catch (e) { toast(micErrorMessage(e.code || e.message)); return; }
   listening = true;
   $('micBtn').classList.add('on');
-  $('micBtn').textContent = voiceText('🔴 Listening… tap to stop', '🔴 শুনছি… থামাতে চাপ দিন');
+  $('micBtn').textContent = '🔴'; toast(voiceText('Listening… tap mic to stop','শুনছি… থামাতে মাইকে চাপ দিন'));
   try {
     const text = await listenOnce(null, partial => { inputEl.value = partial; autoGrow(); });
     if (text) { inputEl.value = text; autoGrow(); inputEl.focus(); }
@@ -3454,7 +3633,7 @@ $('micBtn').onclick = async () => {
   } finally {
     listening = false;
     $('micBtn').classList.remove('on');
-    $('micBtn').textContent = t('voice');
+    $('micBtn').textContent = '🎤';
   }
 };
 /* Speak a reply and resolve when done (or when stopped / timed out).
@@ -3625,6 +3804,7 @@ function segWire(id, get, set) {
   return paint;
 }
 const paintTheme = segWire('themeSeg', () => settings.theme, v => { settings.theme = v; saveSettings(); applyTheme(); });
+const paintAccent = segWire('accentSeg', () => settings.accent || 'orange', v => { settings.accent = v; saveSettings(); applyTheme(); });
 const paintFont = segWire('fontSeg', () => settings.fontSize, v => { settings.fontSize = v; saveSettings(); applyTheme(); });
 const paintLang = segWire('langSeg', () => settings.lang, v => {
   settings.lang = v; saveSettings(); applyLang(); renderAll();
@@ -3684,7 +3864,7 @@ $('memoryAddBtn').onclick = () => {
   toast('🧠 Memory saved.');
 };
 function syncSettingsUI() {
-  paintTheme(); paintFont(); paintLang();
+  paintTheme(); paintFont(); paintLang(); paintAccent();
   $('voiceToggle').checked = !!settings.voice;
   $('autoSpeakToggle').checked = !!settings.autoSpeak;
   $('searchDefaultToggle').checked = !!settings.searchDefault;
@@ -3870,6 +4050,52 @@ function handleDeepLinks() {
     }
   }
 }
+
+/* ---------------- Plus sheet (composer options) ---------------- */
+(function plusSheetWire(){
+  const sheet = $('plusSheet'), btn = $('plusBtn');
+  if (!sheet || !btn) return;
+  const close = () => { sheet.hidden = true; btn.setAttribute('aria-expanded','false'); };
+  const toggle = () => { sheet.hidden = !sheet.hidden; btn.setAttribute('aria-expanded', String(!sheet.hidden)); };
+  btn.onclick = e => { e.stopPropagation(); toggle(); };
+  $('plusClose').onclick = close;
+  document.addEventListener('click', e => {
+    if (!sheet.hidden && !sheet.contains(e.target) && e.target !== btn) close();
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  ['attachBtn','voiceChatBtn','imageGenBtn','toolsBtn'].forEach(id => {
+    const el = $(id); if (el) el.addEventListener('click', close);
+  });
+  const ss = $('sheetSettings');
+  if (ss) ss.onclick = () => { close(); syncSettingsUI(); openModal('settingsModal'); };
+})();
+
+/* ---------------- Onboarding (3 screens, skippable) ---------------- */
+(function onboardingWire(){
+  if (localStorage.getItem('milr_onboarded') || readOnly) return;
+  const bn = settings.lang === 'bn';
+  const steps = bn ? [
+    ['Milr-এ স্বাগতম','আপনার ফ্রি AI বন্ধু। বাংলা বা ইংরেজিতে যেকোনো কিছু জিজ্ঞেস করুন — পড়াশোনা, লেখা, আইডিয়া।'],
+    ['ভয়েস, ছবি আর ওয়েব','মুখে কথা বলুন, ছবি পাঠিয়ে জানুন, আর আজকের খবর/দামের মতো live তথ্যে Milr নিজেই ওয়েব খুঁজে সূত্রসহ উত্তর দেবে।'],
+    ['৩টি ফ্রি মেসেজ','প্রথমে ৩টি মেসেজ সম্পূর্ণ ফ্রি। তারপর Google বা ইমেইল দিয়ে ফ্রি সাইন ইন করলেই চ্যাট চলতে থাকবে — কোনো পেমেন্ট নেই।']
+  ] : [
+    ['Welcome to Milr','Your free AI friend. Ask anything in English or Bengali — study, writing, ideas.'],
+    ['Voice, images & the web','Talk by voice, send a photo to understand it, and for live things like news or prices Milr searches the web itself and answers with sources.'],
+    ['3 free messages','Your first 3 messages are free. Then sign in free with Google or email to keep chatting — no payment, ever.']
+  ];
+  let i = 0;
+  const show = () => {
+    $('obTitle').textContent = steps[i][0];
+    $('obText').textContent = steps[i][1];
+    $('obNext').textContent = i === steps.length - 1 ? (bn ? 'শুরু করুন' : 'Start chatting') : (bn ? 'পরবর্তী' : 'Next');
+    $('obSkip').textContent = bn ? 'বাদ দিন' : 'Skip';
+    Array.from($('obDots').children).forEach((d, j) => d.classList.toggle('on', j === i));
+  };
+  const done = () => { localStorage.setItem('milr_onboarded','1'); closeModal('onboardModal'); };
+  $('obSkip').onclick = done;
+  $('obNext').onclick = () => { if (i < steps.length - 1) { i++; show(); } else done(); };
+  setTimeout(() => { show(); openModal('onboardModal'); }, 500);
+})();
 
 /* ---------------- Init ---------------- */
 touchStreak();
