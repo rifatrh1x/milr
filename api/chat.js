@@ -71,7 +71,7 @@ const PROVIDERS = [
   { id: 'gemini-2.5-flash', kind: 'gemini', model: 'gemini-2.5-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
   { id: 'gemini-3.8-flash', kind: 'gemini', model: 'gemini-3.8-flash', apiKeyEnv: 'GEMINI_API_KEY', vision: true, enabled: false }, // parked: racing two Gemini models burned the shared free quota twice as fast (2026-12-14); one Gemini + Groq + OpenRouter is the race now
   { id: 'groq-gpt-oss-120b', kind: 'openai', model: 'openai/gpt-oss-120b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
-  { id: 'groq-llama4-scout-vision', kind: 'openai', model: 'meta-llama/llama-4-scout-17b-16e-instruct', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true, visionOnly: true }, // photo fallback racer: Gemini free quota can be exhausted while Groq vision still answers
+  { id: 'groq-qwen38-vision', kind: 'openai', model: 'qwen/qwen3.8-27b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true, visionOnly: true, extraBody: { reasoning_effort: 'none' } }, // photo fallback racer: Gemini free quota can be exhausted while Groq vision still answers
   { id: 'groq-gpt-oss-20b', kind: 'openai', model: 'openai/gpt-oss-20b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', enabled: false }, // parked: one racer per provider keeps quota use sane
   { id: 'openrouter-llama-3.3-70b-free', kind: 'openai', model: 'meta-llama/llama-3.3-70b-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' } },
   // Parked: R1 spends its first tokens reasoning (delta.reasoning, not
@@ -467,6 +467,7 @@ function toOpenAiBody(messages, searchContext, provider, image) {
     stream: true,
   };
   body[provider.maxTokensField || 'max_tokens'] = MAX_OUTPUT_TOKENS;
+  if (provider.extraBody) Object.assign(body, provider.extraBody);
   return body;
 }
 
@@ -482,7 +483,7 @@ function buildProviderRequest(provider, key, messages, image, searchContext) {
   return {
     url: provider.url,
     headers: Object.assign(
-      { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
+      Object.assign({ 'Content-Type': 'application/json' }, key ? { Authorization: 'Bearer ' + key } : {}),
       provider.extraHeaders || {}
     ),
     body: toOpenAiBody(messages, searchContext, provider, image),
@@ -552,12 +553,25 @@ async function attemptProvider(provider, key, messages, image, searchContext, co
     });
     if (!response.ok || !response.body) {
       raceState.lastStatus = response.status || 0;
+      let errSnippet = '';
+      try { errSnippet = (await response.clone().text()).slice(0, 300).replace(/sk-[A-Za-z0-9_-]+/g, '[redacted]'); } catch (e) {}
+      console.error('[milr-vision] provider failed', provider.id, provider.model, 'status', response.status, errSnippet);
       // Fail fast: cancel the error body instead of draining it.
       try {
         const p = response.body && response.body.cancel && response.body.cancel();
         if (p && p.catch) p.catch(() => {});
       } catch (e) { /* ignore */ }
       throw new Error('provider-http-' + (response.status || 0));
+    }
+    const ctype = (response.headers.get('content-type') || '').toLowerCase();
+    if (ctype.includes('application/json')) {
+      const j = await response.json().catch(() => null);
+      const txt = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
+      if (typeof txt === 'string' && txt.trim()) {
+        return { provider, controller, reader: { cancel: async () => {} }, state: { decoder: new TextDecoder(), buffer: '', done: true }, tokens: [txt], streamDone: true };
+      }
+      console.error('[milr-vision] provider empty json', provider.id, provider.model);
+      throw new Error('provider-empty-json');
     }
     reader = response.body.getReader();
     const state = { decoder: new TextDecoder(), buffer: '', done: false };
@@ -697,19 +711,19 @@ module.exports = async function handler(req, res) {
     // not raced, so normal requests never burn double quota.
     const fallbacks = [
       { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY', vision: true },
-      { id: 'groq-qwen-vision', kind: 'openai', model: 'qwen/qwen3.6-27b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true },
-      { id: 'groq-llama4-maverick-vision', kind: 'openai', model: 'meta-llama/llama-4-maverick-17b-128e-instruct', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true },
+      { id: 'groq-qwen-vision', kind: 'openai', model: 'qwen/qwen3.8-27b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', vision: true, extraBody: { reasoning_effort: 'none' } },
+      { id: 'pollinations-vision', kind: 'openai', model: 'openai', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', vision: true, noKeyOk: true },
       { id: 'openrouter-vision-free', kind: 'openai', model: 'meta-llama/llama-3.2-11b-vision-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' }, vision: true },
     ];
     for (const fb of fallbacks) {
       if (winner || clientGone) break;
       const k = (process.env[fb.apiKeyEnv] || '').trim();
-      if (!k) continue;
+      if (!k && !fb.noKeyOk) continue;
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), 25000);
       try {
         winner = await attemptProvider(fb, k, messages, image, searchContext, ctrl, raceState);
-      } catch (e) { winner = null; }
+      } catch (e) { console.error('[milr-vision] fallback failed', fb.id, fb.model, e && e.message); winner = null; }
       clearTimeout(t);
     }
   }
