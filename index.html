@@ -565,6 +565,35 @@
   .study-row .tool-btn{text-align:center;font-weight:700}
   #shareCardModal .modal{max-width:440px;text-align:center}
   #shareCardImg{width:100%;border-radius:16px;border:1px solid var(--border)}
+
+  /* ===== Final3: TRUE ChatGPT-minimal first page (Rifat 2026-12-17) ===== */
+  header .icon-btn{background:transparent;border:none;box-shadow:none;font-size:20px;min-width:44px}
+  #home{padding:9vh 20px 10px}
+  .greet-orb{width:48px;height:48px;border-radius:15px;font-size:27px;margin-bottom:18px}
+  #greetingTitle{font-size:clamp(25px,6vw,32px);font-weight:600;line-height:1.25;margin-bottom:8px}
+  #greetingSub{font-size:14.5px;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media(max-width:420px){#greetingSub{white-space:normal}}
+  /* Fun modes OFF the first page entirely — they live in the + sheet */
+  #home h2[data-i18n="funTitle"],#home .fun-grid{display:none!important}
+  /* Daily Challenge = tiny single-line banner until tapped */
+  #dailyCard{max-width:520px;margin:14px auto 0;padding:0;border-radius:999px;overflow:hidden}
+  #dailyCard .dc-banner{width:100%;display:flex;align-items:center;gap:8px;background:transparent;border:none;color:var(--text);
+    padding:11px 16px;font-size:13.5px;cursor:pointer;text-align:left;min-height:44px}
+  #dailyCard .dc-banner b{font-weight:650}
+  #dailyCard .dc-banner span{color:var(--muted);margin-left:auto;white-space:nowrap;font-size:12.5px}
+  #dailyCard.open{border-radius:18px;padding:16px}
+  /* Suggestion chips: ONE quiet row, scrollable, small pills */
+  #chips{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:8px 16px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;border-radius:999px;padding:9px 14px;font-size:13.5px;min-height:40px;white-space:nowrap}
+  .chip:nth-child(n+5){display:none}
+  /* Composer: photo icon visible */
+  #photoBtn{width:42px;height:42px;flex:none;border:none;border-radius:50%;background:transparent;color:var(--text);font-size:19px;cursor:pointer}
+  #photoBtn:hover{background:var(--panel2)}
+  #photoBtn.has-photo{background:var(--orange);color:#fff}
+  .fun-sheet-row{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fun-sheet-head{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:6px 2px 0}
+  @media(max-width:380px){#composer{gap:2px}#plusBtn,#photoBtn,#micBtn,#send,#stopBtn{width:38px;height:38px}}
 </style>
 </head>
 <body>
@@ -620,7 +649,7 @@
     <section id="home" aria-label="Fun modes">
       <div class="greet-orb" aria-hidden="true">m</div>
       <h2 id="greetingTitle">How can I help you today?</h2>
-      <p id="greetingSub">Ask anything — study, writing, ideas, images, voice. Milr replies in your language.</p>
+      <p id="greetingSub">Ask anything. Milr replies in your language.</p>
       <div id="dailyCard" aria-label="Daily Challenge"></div>
       <h2 data-i18n="funTitle">✨ Fun modes — tap and play</h2>
       <div class="fun-grid" id="funGrid"></div>
@@ -648,6 +677,7 @@
         <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
         <button class="tool-btn" id="sheetSettings">⚙️ Settings</button>
         <div class="study-row" aria-label="Study help"><button class="tool-btn" id="studySsc">🎓 SSC</button><button class="tool-btn" id="studyHsc">📘 HSC</button><button class="tool-btn" id="studyBcs">🏛️ BCS</button></div>
+        <div class="fun-sheet-head">✨ Fun modes</div><div class="fun-sheet-row" id="funSheetRow"></div>
         <div class="persona-row"><span>😊</span>
           <select id="personaSelect" aria-label="Milr personality"></select></div>
       </div>
@@ -655,6 +685,8 @@
     <div id="composer">
       <button id="plusBtn" title="More options" aria-label="More options" aria-haspopup="true" aria-expanded="false">＋</button>
       <textarea id="input" rows="1" data-i18n-ph="messagePh" placeholder="Message Milr…" aria-label="Message Milr"></textarea>
+      <button id="photoBtn" title="Send a photo — Milr will look and answer" aria-label="Send a photo">🖼️</button>
+      <input type="file" id="photoInput" accept="image/*" hidden aria-label="Choose a photo to send">
       <button id="micBtn" title="Voice" aria-label="Voice input">🎤</button>
       <button id="stopBtn" title="Stop generating" aria-label="Stop generating">■</button>
       <button id="send" title="Send" aria-label="Send">↑</button>
@@ -1489,6 +1521,7 @@ const DAILY_QUIZ=[
 ];
 function dailyKey(){ const d=new Date(); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
 function dailyIndex(){ const k=dailyKey(); let h=0; for(let i=0;i<k.length;i++) h=(h*31+k.charCodeAt(i))>>>0; return h%DAILY_QUIZ.length; }
+let dailyOpen=false;
 function renderDaily(){
   const box=$('dailyCard'); if(!box) return;
   const bn=settings.lang==='bn';
@@ -1496,6 +1529,13 @@ function renderDaily(){
   const done=loadJSON('milr_daily_challenge',{});
   const answered=done.day===dailyKey();
   const streakTxt='🔥 '+(stats.streak||0)+(bn?' দিন • ⭐ ':' day • ⭐ ')+(stats.xp||0)+' XP';
+  if(!dailyOpen && !answered){
+    box.classList.remove('open');
+    box.innerHTML='<button class="dc-banner" id="dcOpen">🎯 <b>'+(bn?'আজকের চ্যালেঞ্জ':'Daily Challenge')+'</b><span>'+esc(streakTxt)+' ›</span></button>';
+    $('dcOpen').onclick=()=>{ dailyOpen=true; renderDaily(); };
+    return;
+  }
+  box.classList.add('open');
   let html='<div class="dc-head"><span>🎯 '+(bn?'আজকের চ্যালেঞ্জ':'Daily Challenge')+'</span><span>'+esc(streakTxt)+'</span></div>'+
     '<div class="dc-q">'+esc(bn?item.bn:item.q)+'</div><div class="dc-opts">';
   (bn?item.ob:item.o).forEach((opt,i)=>{
@@ -1516,7 +1556,7 @@ function renderDaily(){
   box.innerHTML=html;
   box.querySelectorAll('[data-dc]').forEach(b=>{ b.onclick=()=>{
     const choice=parseInt(b.dataset.dc,10);
-    localStorage.setItem('milr_daily_challenge',JSON.stringify({day:dailyKey(),choice:choice}));
+    dailyOpen=true; localStorage.setItem('milr_daily_challenge',JSON.stringify({day:dailyKey(),choice:choice}));
     stats.dailyDone=(stats.dailyDone||0)+1; touchStreak(); saveStats();
     if(choice===item.a) addXp(20,'quizPlayed'); else addXp(5,'quizPlayed');
     renderDaily(); renderProfile();
@@ -1660,9 +1700,13 @@ function renderFunCards() {
     b.onclick = () => { if (!readOnly) card.action(); };
     grid.appendChild(b);
   });
-  const chips = ['✍️ Write a post for me', '📸 Give me a photo caption', '🌐 Translate this for me',
-    '💡 Give me a post idea for today', '😂 Tell me a funny joke', '🧠 Explain something simply',
-    '📚 Help me study', '🚀 Give me a business idea'];
+  const sheetRow = $('funSheetRow');
+  if (sheetRow) { sheetRow.innerHTML = '';
+    FUN_CARDS.forEach(card => { const fb = document.createElement('button');
+      fb.className = 'tool-btn'; fb.textContent = card.icon + ' ' + card.title;
+      fb.onclick = () => { const sh = $('plusSheet'); if (sh) sh.hidden = true; if (!readOnly) card.action(); };
+      sheetRow.appendChild(fb); }); }
+  const chips = ['✍️ Write a post', '📸 Photo caption', '🌐 Translate', '😂 Tell a joke'];
   const chipsEl = $('chips'); chipsEl.innerHTML = '';
   chips.forEach(text => {
     const b = document.createElement('button');
@@ -2583,6 +2627,7 @@ function editLastUser() {
 /* ---------------- Attachments (image / txt / pdf note) ---------------- */
 function clearAttach() {
   pendingImage = null; pendingFile = null;
+  const pb=$('photoBtn'); if(pb) pb.classList.remove('has-photo');
   $('attachPreview').classList.remove('show');
   $('fileInput').value = '';
 }
@@ -2592,8 +2637,24 @@ function showAttach(name, thumbUrl) {
   if (thumbUrl) { img.src = thumbUrl; img.style.display = 'block'; }
   else img.style.display = 'none';
   $('attachPreview').classList.add('show');
+  const pb=$('photoBtn'); if(pb && thumbUrl) pb.classList.add('has-photo');
 }
 $('attachBtn').onclick = () => $('fileInput').click();
+$('photoBtn').onclick = () => $('photoInput').click();
+$('photoInput').addEventListener('change', async e => {
+  const file = e.target.files && e.target.files[0];
+  e.target.value = '';
+  if (!file) return;
+  if (!/^image\//.test(file.type)) { toast('Please choose a photo.'); return; }
+  if (file.size > 4 * 1024 * 1024) { toast('Photo is too large (max 4MB). Please pick a smaller one.'); return; }
+  try {
+    pendingImage = await compressImage(file);
+    pendingFile = null;
+    showAttach('📸 ' + file.name, pendingImage.dataUrl);
+    if (!$('input').value.trim()) { $('input').value = settings.lang==='bn' ? 'এই ছবিটা দেখে বলো কী আছে।' : 'Look at this photo and tell me what you see.'; autoGrow(); }
+    $('input').focus();
+  } catch (err) { toast('Could not read that photo. Please try another.'); }
+});
 $('attachRemove').onclick = clearAttach;
 $('fileInput').addEventListener('change', async e => {
   const file = e.target.files && e.target.files[0];
