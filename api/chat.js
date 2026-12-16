@@ -404,7 +404,13 @@ function buildSystemText(messages, searchContext) {
 }
 
 function toGeminiBody(messages, image, searchContext) {
-  const system = buildSystemText(messages, searchContext);
+  let system = buildSystemText(messages, searchContext);
+  if (image && system.length > 4500) {
+    // Photo answers need language/safety rules, not the whole knowledge
+    // base: trimming cuts token/quota use and first-token time a lot.
+    system = system.slice(0, 4500) +
+      '\nPhoto task: look at the attached photo carefully and answer the user about it in the user\'s language (Bengali if they wrote Bengali). Describe only what is visible; do not identify real people by face.';
+  }
   const contents = messages
     .filter((m) => m.role !== 'system')
     .map((m) => ({
@@ -662,11 +668,26 @@ module.exports = async function handler(req, res) {
   // every attempt has failed; racing it against the deadline also covers
   // attempts whose abort takes a moment to surface. Loser rejections are
   // consumed by Promise.any, so aborting them raises no unhandled errors.
-  const winner = await Promise.race([
+  let winner = await Promise.race([
     Promise.any(attempts).catch(() => null),
     deadline,
   ]);
   clearTimeout(deadlineTimer);
+  if (!winner && image && !clientGone) {
+    // Vision fallback: main Gemini model may be quota-limited (429) while
+    // the lite model (also free, also vision) still answers. Sequential,
+    // not raced, so normal requests never burn double quota.
+    const gkey = (process.env.GEMINI_API_KEY || '').trim();
+    if (gkey) {
+      const fb = { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY', vision: true };
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 25000);
+      try {
+        winner = await attemptProvider(fb, gkey, messages, image, searchContext, ctrl, raceState);
+      } catch (e) { winner = null; }
+      clearTimeout(t);
+    }
+  }
 
   // Abort every loser the moment there is a winner (or no winner at all).
   for (const racer of racers) {
