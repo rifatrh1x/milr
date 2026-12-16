@@ -427,10 +427,18 @@
   #guestBar{display:none;max-width:860px;margin:0 auto;padding:2px 16px 0;font-size:12.5px;color:var(--muted);text-align:center}
   #guestBar.show{display:block}
   #guestBar button{background:none;border:none;color:var(--orange2);font-weight:700;cursor:pointer;font-size:12.5px;padding:6px}
-  .login-box{text-align:center;padding:8px 4px}
-  .login-box .m-logo{width:64px;height:64px;margin:6px auto 12px;border-radius:20px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;font-size:38px;font-weight:800;display:flex;align-items:center;justify-content:center}
-  .login-box input[type="email"]{width:100%;background:var(--panel2);border:1px solid var(--border);color:var(--text);border-radius:12px;padding:12px 13px;font-size:16px;min-height:48px;margin:8px 0}
-  .login-box .btn{width:100%;margin:6px 0}
+  .login-box{text-align:center;padding:10px 6px 4px;max-width:380px;margin:0 auto}
+  .login-box .m-logo{width:72px;height:72px;margin:4px auto 14px;border-radius:22px;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(255,100,2,.35)}
+  .login-box h2{font-size:24px;margin:0 0 6px}
+  .login-box #loginText{color:var(--muted);font-size:14.5px;line-height:1.55;margin:0 0 18px}
+  .login-box input[type="email"]{width:100%;box-sizing:border-box;background:var(--panel2);border:1px solid var(--border);color:var(--text);border-radius:14px;padding:12px 14px;font-size:16px;min-height:50px;margin:0 0 8px}
+  .login-box .btn{width:100%;margin:0 0 8px;min-height:50px;border-radius:14px;font-size:15.5px}
+  #googleLoginBtn{background:#fff;color:#1f1f1f;border:1px solid #dadce0;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600}
+  #googleLoginBtn:hover{background:#f8f9fa}
+  .login-divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12.5px;margin:14px 0}
+  .login-divider::before,.login-divider::after{content:"";flex:1;height:1px;background:var(--border)}
+  .login-note{color:var(--muted);font-size:12px;line-height:1.5;margin:12px 0 4px}
+  #loginStatus{font-size:13.5px;color:var(--orange2)}
   @media (max-width:360px){#toolbar{gap:5px}.tool-btn{padding:8px 10px;font-size:12.5px}#personaSelect{max-width:120px}}
 
   /* ---------- FINAL premium redesign (ChatGPT-clean) ---------- */
@@ -521,14 +529,6 @@
     padding:10px 12px;font-size:15px;min-height:46px;max-width:none;color:var(--text)}
   #guestBar{max-width:768px;font-size:12px;padding-top:4px}
   footer{font-size:11px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
-  /* Onboarding */
-  #onboardModal .modal{max-width:420px;text-align:center}
-  .ob-orb{width:72px;height:72px;margin:10px auto 16px;border-radius:22px;
-    background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;
-    display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800}
-  .ob-dots{display:flex;gap:7px;justify-content:center;margin:16px 0 4px}
-  .ob-dots span{width:8px;height:8px;border-radius:50%;background:var(--panel3)}
-  .ob-dots span.on{background:var(--orange)}
   @media(max-width:860px){
     .fun-card:nth-child(n+5){display:none}
     header{padding-left:8px;padding-right:8px}
@@ -700,14 +700,15 @@
 <div class="modal-bg" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
   <div class="modal"><div class="login-box">
     <div class="m-logo" aria-hidden="true">m</div>
-    <h2 id="loginTitle" style="justify-content:center">Keep chatting with Milr</h2>
-    <p id="loginText">You've enjoyed 3 free messages. Sign in free to keep chatting — no payment, ever.</p>
-    <button class="btn" id="googleLoginBtn">Continue with Google</button>
-    <p style="margin:10px 0 2px">or with email</p>
+    <h2 id="loginTitle" style="justify-content:center">Sign in to Milr</h2>
+    <p id="loginText">You've enjoyed 3 free messages. Sign in free to keep chatting with Milr — no payment, ever.</p>
+    <button class="btn" id="googleLoginBtn"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span id="googleLoginLabel">Continue with Google</span></button>
+    <div class="login-divider" id="loginOr">or</div>
     <input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" aria-label="Email">
     <button class="btn ghost" id="magicLinkBtn">Email me a sign-in link</button>
     <p id="loginStatus" style="min-height:20px"></p>
-    <button class="btn ghost" data-close>Maybe later</button>
+    <p class="login-note" id="loginNote">Milr is free. Your password is only ever entered on Google's own page — Milr never sees it.</p>
+    <button class="btn ghost" data-close id="loginLaterBtn">Maybe later</button>
   </div></div>
 </div>
 
@@ -721,20 +722,6 @@
       <button class="btn" id="shareCardShare">Share</button>
       <button class="btn ghost" id="shareCardDownload">Download</button>
       <button class="btn ghost" data-close>Close</button>
-    </div>
-  </div>
-</div>
-
-<!-- Onboarding (first run, skippable) -->
-<div class="modal-bg" id="onboardModal" role="dialog" aria-modal="true" aria-labelledby="obTitle">
-  <div class="modal">
-    <div class="ob-orb" aria-hidden="true">m</div>
-    <h2 id="obTitle" style="justify-content:center;text-align:center">Welcome to Milr</h2>
-    <p id="obText" style="text-align:center"></p>
-    <div class="ob-dots" id="obDots"><span class="on"></span><span></span><span></span></div>
-    <div class="btn-row" style="justify-content:center">
-      <button class="btn ghost" id="obSkip">Skip</button>
-      <button class="btn" id="obNext">Next</button>
     </div>
   </div>
 </div>
@@ -1880,6 +1867,12 @@ async function readSse(res, extract, onToken) {
    never reach the server, also count). Signed-in = Supabase session.
    Own Gemini key users are exempt (their own quota). */
 const GUEST_FREE_MESSAGES = 3;
+/* Milr auth config — the ONLY two values to change when Milr gets its own
+   Supabase project (so Google's screen says "Milr"): create a free Supabase
+   project named Milr + its own Google OAuth client branded "Milr", enable
+   Google + Email providers there, add https://milr-gamma.vercel.app/** as a
+   redirect URL, then paste that project's URL + anon key here AND set
+   SUPABASE_URL / SUPABASE_ANON_KEY in Vercel env for api/chat.js. */
 const MILR_SUPABASE_URL = 'https://jkihhncmgsnxkvvpqhug.supabase.co';
 const MILR_SUPABASE_ANON = 'sb_publishable_PCf6vmzjBCwEfYKnJwsL9w_UE5e-a5m'; // public anon key, RLS-protected
 function milrSession(){ try{return JSON.parse(localStorage.getItem('milr_session')||'null');}catch(e){return null;} }
@@ -1898,12 +1891,23 @@ function renderGuestBar(){
     : (left>0 ? left+' free message'+(left===1?'':'s')+' left' : 'Free messages used up');
   const btn=document.createElement('button');
   btn.textContent = settings.lang==='bn' ? 'ফ্রি সাইন ইন করুন' : 'Sign in free';
-  btn.onclick=()=>openModal('loginModal');
+  btn.onclick=openLogin;
   bar.append(span,btn);
 }
+function renderLoginText(){
+  const bn=settings.lang==='bn';
+  $('loginTitle').textContent=bn?'Milr-এ সাইন ইন করুন':'Sign in to Milr';
+  $('loginText').textContent=bn?'আপনার ৩টি ফ্রি মেসেজ শেষ। Milr-এর সঙ্গে চ্যাট চালিয়ে যেতে ফ্রি সাইন ইন করুন — কোনো টাকা লাগবে না, কখনোই না।':"You've enjoyed 3 free messages. Sign in free to keep chatting with Milr — no payment, ever.";
+  $('googleLoginLabel').textContent=bn?'Google দিয়ে চালিয়ে যান':'Continue with Google';
+  $('loginOr').textContent=bn?'অথবা ইমেইল দিয়ে':'or with email';
+  $('magicLinkBtn').textContent=bn?'আমাকে সাইন-ইন লিংক পাঠান':'Email me a sign-in link';
+  $('loginNote').textContent=bn?'Milr সম্পূর্ণ ফ্রি। পাসওয়ার্ড শুধু Google-এর নিজের পেজেই দেবেন — Milr কখনো আপনার পাসওয়ার্ড দেখে না।':"Milr is free. Your password is only ever entered on Google's own page — Milr never sees it.";
+  $('loginLaterBtn').textContent=bn?'পরে করি':'Maybe later';
+}
+function openLogin(){ renderLoginText(); openModal('loginModal'); }
 function guestGateCheck(){
   if(guestExempt()) return true;
-  if(guestUsed()>=GUEST_FREE_MESSAGES){ openModal('loginModal'); return false; }
+  if(guestUsed()>=GUEST_FREE_MESSAGES){ openLogin(); return false; }
   return true;
 }
 function countGuestMessage(){ if(!guestExempt()) setGuestUsed(guestUsed()+1); }
@@ -1925,14 +1929,14 @@ $('googleLoginBtn').onclick=()=>{
 $('magicLinkBtn').onclick=async()=>{
   const email=$('loginEmail').value.trim();
   const st=$('loginStatus');
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ st.textContent='Please enter a valid email.'; return; }
-  st.textContent='Sending…';
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ st.textContent=settings.lang==='bn'?'সঠিক ইমেইল লিখুন।':'Please enter a valid email.'; return; }
+  st.textContent=settings.lang==='bn'?'পাঠানো হচ্ছে…':'Sending…';
   try{
     const r=await fetch(MILR_SUPABASE_URL+'/auth/v1/otp',{method:'POST',
       headers:{'Content-Type':'application/json',apikey:MILR_SUPABASE_ANON},
       body:JSON.stringify({email:email,create_user:true,options:{email_redirect_to:location.origin+location.pathname}})});
-    st.textContent=r.ok?'Check your email for the sign-in link 📧':'Could not send. Please try Google sign-in.';
-  }catch(e){ st.textContent='Network problem. Please try again.'; }
+    st.textContent=r.ok?(settings.lang==='bn'?'ইমেইল দেখুন, Milr-এর সাইন-ইন লিংক পাঠানো হয়েছে 📧':'Check your email for the Milr sign-in link 📧'):(settings.lang==='bn'?'পাঠানো যায়নি। Google দিয়ে সাইন ইন করুন।':'Could not send. Please try Google sign-in.');
+  }catch(e){ st.textContent=settings.lang==='bn'?'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন।':'Network problem. Please try again.'; }
 };
 renderGuestBar();
 
@@ -2452,7 +2456,7 @@ async function generateReply(opts) {
       }
       if (server && server.guestLimit) {
         typingRow.remove(); if (streamRow) streamRow.remove();
-        openModal('loginModal');
+        openLogin();
         return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
       }
       if (server && server.dailyLimit) {
@@ -2475,7 +2479,7 @@ async function generateReply(opts) {
         if (retry && retry.reply) reply = retry.reply;
         else if (retry && retry.guestLimit) {
           typingRow.remove(); if (streamRow) streamRow.remove();
-          openModal('loginModal');
+          openLogin();
           return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
         } else {
           typingRow.remove(); if (streamRow) streamRow.remove();
@@ -4400,33 +4404,6 @@ function handleDeepLinks() {
   });
   const ss = $('sheetSettings');
   if (ss) ss.onclick = () => { close(); syncSettingsUI(); openModal('settingsModal'); };
-})();
-
-/* ---------------- Onboarding (3 screens, skippable) ---------------- */
-(function onboardingWire(){
-  if (localStorage.getItem('milr_onboarded') || readOnly) return;
-  const bn = settings.lang === 'bn';
-  const steps = bn ? [
-    ['Milr-এ স্বাগতম','আপনার ফ্রি AI বন্ধু। বাংলা বা ইংরেজিতে যেকোনো কিছু জিজ্ঞেস করুন — পড়াশোনা, লেখা, আইডিয়া।'],
-    ['ভয়েস, ছবি আর ওয়েব','মুখে কথা বলুন, ছবি পাঠিয়ে জানুন, আর আজকের খবর/দামের মতো live তথ্যে Milr নিজেই ওয়েব খুঁজে সূত্রসহ উত্তর দেবে।'],
-    ['৩টি ফ্রি মেসেজ','প্রথমে ৩টি মেসেজ সম্পূর্ণ ফ্রি। তারপর Google বা ইমেইল দিয়ে ফ্রি সাইন ইন করলেই চ্যাট চলতে থাকবে — কোনো পেমেন্ট নেই।']
-  ] : [
-    ['Welcome to Milr','Your free AI friend. Ask anything in English or Bengali — study, writing, ideas.'],
-    ['Voice, images & the web','Talk by voice, send a photo to understand it, and for live things like news or prices Milr searches the web itself and answers with sources.'],
-    ['3 free messages','Your first 3 messages are free. Then sign in free with Google or email to keep chatting — no payment, ever.']
-  ];
-  let i = 0;
-  const show = () => {
-    $('obTitle').textContent = steps[i][0];
-    $('obText').textContent = steps[i][1];
-    $('obNext').textContent = i === steps.length - 1 ? (bn ? 'শুরু করুন' : 'Start chatting') : (bn ? 'পরবর্তী' : 'Next');
-    $('obSkip').textContent = bn ? 'বাদ দিন' : 'Skip';
-    Array.from($('obDots').children).forEach((d, j) => d.classList.toggle('on', j === i));
-  };
-  const done = () => { localStorage.setItem('milr_onboarded','1'); closeModal('onboardModal'); };
-  $('obSkip').onclick = done;
-  $('obNext').onclick = () => { if (i < steps.length - 1) { i++; show(); } else done(); };
-  setTimeout(() => { show(); openModal('onboardModal'); }, 500);
 })();
 
 /* ---------------- Init ---------------- */
