@@ -545,6 +545,26 @@
     footer{display:none}
   }
   @media(min-width:1280px){#chat,#home,#chips,#composerArea{max-width:768px}}
+
+  /* Daily Challenge + study + share card (final2) */
+  #dailyCard{max-width:560px;margin:0 auto 6px;text-align:left;background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:16px}
+  #dailyCard .dc-head{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+  #dailyCard .dc-q{font-size:16.5px;font-weight:650;line-height:1.5;margin:10px 0 12px}
+  #dailyCard .dc-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #dailyCard .dc-opt{background:var(--panel2);border:1px solid var(--border);color:var(--text);border-radius:14px;padding:12px;font-size:14.5px;min-height:48px;cursor:pointer;text-align:left}
+  #dailyCard .dc-opt:hover{border-color:var(--orange)}
+  #dailyCard .dc-opt.right{background:#14532d;color:#fff;border-color:transparent}
+  #dailyCard .dc-opt.wrong{background:#7f1d1d;color:#fff;border-color:transparent}
+  #dailyCard .dc-opt:disabled{cursor:default;opacity:.92}
+  #dailyCard .dc-foot{margin-top:12px;font-size:13.5px;color:var(--muted);line-height:1.55}
+  #dailyCard .dc-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  #dailyCard .dc-actions button{background:var(--orange);color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+  #dailyCard .dc-actions button.ghost{background:var(--panel2);color:var(--text)}
+  @media(max-width:420px){#dailyCard .dc-opts{grid-template-columns:1fr}}
+  .study-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .study-row .tool-btn{text-align:center;font-weight:700}
+  #shareCardModal .modal{max-width:440px;text-align:center}
+  #shareCardImg{width:100%;border-radius:16px;border:1px solid var(--border)}
 </style>
 </head>
 <body>
@@ -601,6 +621,7 @@
       <div class="greet-orb" aria-hidden="true">m</div>
       <h2 id="greetingTitle">How can I help you today?</h2>
       <p id="greetingSub">Ask anything — study, writing, ideas, images, voice. Milr replies in your language.</p>
+      <div id="dailyCard" aria-label="Daily Challenge"></div>
       <h2 data-i18n="funTitle">✨ Fun modes — tap and play</h2>
       <div class="fun-grid" id="funGrid"></div>
     </section>
@@ -626,6 +647,7 @@
         <button class="tool-btn" id="imageGenBtn" data-i18n="makeImage">🎨 Image</button>
         <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
         <button class="tool-btn" id="sheetSettings">⚙️ Settings</button>
+        <div class="study-row" aria-label="Study help"><button class="tool-btn" id="studySsc">🎓 SSC</button><button class="tool-btn" id="studyHsc">📘 HSC</button><button class="tool-btn" id="studyBcs">🏛️ BCS</button></div>
         <div class="persona-row"><span>😊</span>
           <select id="personaSelect" aria-label="Milr personality"></select></div>
       </div>
@@ -655,6 +677,20 @@
     <p id="loginStatus" style="min-height:20px"></p>
     <button class="btn ghost" data-close>Maybe later</button>
   </div></div>
+</div>
+
+
+<!-- Share card modal -->
+<div class="modal-bg" id="shareCardModal" role="dialog" aria-modal="true" aria-labelledby="shareCardTitle">
+  <div class="modal">
+    <h2 id="shareCardTitle" style="justify-content:center">Share your result</h2>
+    <img id="shareCardImg" alt="Milr share card">
+    <div class="btn-row" style="justify-content:center;margin-top:14px">
+      <button class="btn" id="shareCardShare">Share</button>
+      <button class="btn ghost" id="shareCardDownload">Download</button>
+      <button class="btn ghost" data-close>Close</button>
+    </div>
+  </div>
 </div>
 
 <!-- Onboarding (first run, skippable) -->
@@ -1110,7 +1146,10 @@ const BADGES = [
   { id: 'streak7', icon: '🏆', name: '7-day streak', test: s => s.streak >= 7 },
   { id: 'quiz', icon: '🧠', name: 'Quiz player', test: s => !!s.quizPlayed },
   { id: 'artist', icon: '🎨', name: 'Image creator', test: s => !!s.imageMade },
-  { id: 'explorer', icon: '🧭', name: 'Tool explorer', test: s => !!s.toolUsed }
+  { id: 'explorer', icon: '🧭', name: 'Tool explorer', test: s => !!s.toolUsed },
+  { id: 'daily1', icon: '🎯', name: 'Daily Challenge', test: s => (s.dailyDone||0) >= 1 },
+  { id: 'daily7', icon: '👑', name: '7 Daily Challenges', test: s => (s.dailyDone||0) >= 7 },
+  { id: 'study', icon: '🎓', name: 'Study helper', test: s => !!s.studyUsed }
 ];
 function touchStreak() {
   const today = new Date(); const key = today.toDateString();
@@ -1423,6 +1462,117 @@ function renderChatList() {
 function renderAll() { renderChatList(); renderChat(true); renderProfile(); updateUsage(); }
 function closeDrawer() { $('sidebar').classList.remove('open'); $('scrim').classList.remove('show'); }
 
+
+/* ---------------- Daily Challenge + share card + study (final2) ---------------- */
+const DAILY_QUIZ=[
+ {q:'Which is the longest river in Bangladesh?',bn:'বাংলাদেশের দীর্ঘতম নদী কোনটি?',o:['Padma','Jamuna','Meghna','Surma'],ob:['পদ্মা','যমুনা','মেঘনা','সুরমা'],a:1,why:'The Jamuna is generally considered the longest river flowing through Bangladesh.',whyb:'যমুনাকে সাধারণত বাংলাদেশের ভেতর দিয়ে প্রবাহিত দীর্ঘতম নদী ধরা হয়।'},
+ {q:'What is 15% of 200?',bn:'200-এর 15% কত?',o:['20','25','30','35'],ob:['20','25','30','35'],a:2,why:'200 × 15/100 = 30.',whyb:'200 × 15/100 = 30।'},
+ {q:'Which planet is called the Red Planet?',bn:'কোন গ্রহকে লাল গ্রহ বলা হয়?',o:['Venus','Mars','Jupiter','Saturn'],ob:['শুক্র','মঙ্গল','বৃহস্পতি','শনি'],a:1,why:'Mars looks red because of iron oxide dust.',whyb:'লোহার অক্সাইডের ধুলার জন্য মঙ্গল লাল দেখায়।'},
+ {q:'How many districts are there in Bangladesh?',bn:'বাংলাদেশে কয়টি জেলা আছে?',o:['54','60','64','68'],ob:['54','60','64','68'],a:2,why:'Bangladesh has 64 districts in 8 divisions.',whyb:'বাংলাদেশে ৮ বিভাগে ৬৪টি জেলা আছে।'},
+ {q:'Water is made of hydrogen and which gas?',bn:'পানি হাইড্রোজেন আর কোন গ্যাস দিয়ে তৈরি?',o:['Carbon','Nitrogen','Oxygen','Helium'],ob:['কার্বন','নাইট্রোজেন','অক্সিজেন','হিলিয়াম'],a:2,why:'H₂O = two hydrogen + one oxygen.',whyb:'H₂O = দুটি হাইড্রোজেন + একটি অক্সিজেন।'},
+ {q:'Riddle: I speak without a mouth and hear without ears. What am I?',bn:'ধাঁধা: মুখ ছাড়া কথা বলি, কান ছাড়া শুনি। আমি কী?',o:['Echo','Shadow','Wind','Mirror'],ob:['প্রতিধ্বনি','ছায়া','বাতাস','আয়না'],a:0,why:'An echo repeats sound back to you.',whyb:'প্রতিধ্বনি শব্দ ফিরিয়ে দেয়।'},
+ {q:'Which word means the opposite of "ancient"?',bn:'"Ancient" শব্দের বিপরীত অর্থ কোনটি?',o:['Old','Modern','Weak','Silent'],ob:['Old','Modern','Weak','Silent'],a:1,why:'Ancient = very old; modern = new/present-day.',whyb:'Ancient মানে প্রাচীন; modern মানে আধুনিক।'},
+ {q:'In cricket, how many players does each team field?',bn:'ক্রিকেটে প্রতি দলে কয়জন খেলোয়াড় মাঠে থাকে?',o:['9','10','11','12'],ob:['9','10','11','12'],a:2,why:'Each cricket team fields 11 players.',whyb:'প্রতি ক্রিকেট দলে ১১ জন খেলোয়াড় থাকে।'},
+ {q:'When is Victory Day in Bangladesh?',bn:'বাংলাদেশের বিজয় দিবস কবে?',o:['26 March','16 December','21 February','14 April'],ob:['২৬ মার্চ','১৬ ডিসেম্বর','২১ ফেব্রুয়ারি','১৪ এপ্রিল'],a:1,why:'Victory Day is 16 December 1971.',whyb:'বিজয় দিবস ১৬ ডিসেম্বর ১৯৭১।'},
+ {q:'What do plants use sunlight for?',bn:'গাছ সূর্যের আলো দিয়ে কী করে?',o:['Breathing only','Photosynthesis','Sleeping','Making sound'],ob:['শুধু শ্বাস','সালোকসংশ্লেষণ','ঘুম','শব্দ তৈরি'],a:1,why:'Photosynthesis makes food using sunlight, water and air.',whyb:'সালোকসংশ্লেষণে আলো, পানি ও বাতাস দিয়ে খাবার তৈরি হয়।'},
+ {q:'Which is the capital of Japan?',bn:'জাপানের রাজধানী কোনটি?',o:['Seoul','Beijing','Tokyo','Bangkok'],ob:['সিউল','বেইজিং','টোকিও','ব্যাংকক'],a:2,why:'Tokyo is the capital of Japan.',whyb:'টোকিও জাপানের রাজধানী।'},
+ {q:'If a train goes 60 km in 1 hour, how far in 2.5 hours?',bn:'ট্রেন ১ ঘণ্টায় 60 km গেলে 2.5 ঘণ্টায় কত যাবে?',o:['120 km','140 km','150 km','180 km'],ob:['120 km','140 km','150 km','180 km'],a:2,why:'60 × 2.5 = 150 km.',whyb:'60 × 2.5 = 150 km।'},
+ {q:'Riddle: What has keys but cannot open a lock?',bn:'ধাঁধা: চাবি আছে কিন্তু তালা খুলতে পারে না — কী?',o:['Piano','Door','Box','Map'],ob:['পিয়ানো','দরজা','বাক্স','মানচিত্র'],a:0,why:'A piano has keys (musical keys).',whyb:'পিয়ানোর keys থাকে, তালার চাবি নয়।'},
+ {q:'Which organ pumps blood in the human body?',bn:'মানুষের শরীরে রক্ত পাম্প করে কোন অঙ্গ?',o:['Liver','Brain','Heart','Lung'],ob:['যকৃৎ','মস্তিষ্ক','হৃদপিণ্ড','ফুসফুস'],a:2,why:'The heart pumps blood around the body.',whyb:'হৃদপিণ্ড সারা শরীরে রক্ত পাম্প করে।'},
+ {q:'What is the national flower of Bangladesh?',bn:'বাংলাদেশের জাতীয় ফুল কোনটি?',o:['Rose','Water lily','Sunflower','Jasmine'],ob:['গোলাপ','শাপলা','সূর্যমুখী','জুঁই'],a:1,why:'The water lily (shapla) is the national flower.',whyb:'শাপলা বাংলাদেশের জাতীয় ফুল।'},
+ {q:'Choose the correct sentence:',bn:'সঠিক বাক্য কোনটি?',o:['He go to school.','He goes to school.','He going school.','He gone school.'],ob:['He go to school.','He goes to school.','He going school.','He gone school.'],a:1,why:'With he/she/it, add -s: he goes.',whyb:'He/she/it-এর সঙ্গে verb-এ -s যোগ হয়: he goes।'},
+ {q:'Which gas do we breathe in to live?',bn:'বেঁচে থাকতে আমরা কোন গ্যাস শ্বাসে নিই?',o:['Carbon dioxide','Oxygen','Nitrogen only','Smoke'],ob:['কার্বন ডাই-অক্সাইড','অক্সিজেন','শুধু নাইট্রোজেন','ধোঁয়া'],a:1,why:'Our body needs oxygen from the air.',whyb:'আমাদের শরীরের বাতাস থেকে অক্সিজেন দরকার।'},
+ {q:'How many minutes are there in 2 hours?',bn:'2 ঘণ্টায় কয় মিনিট?',o:['90','100','120','140'],ob:['90','100','120','140'],a:2,why:'2 × 60 = 120 minutes.',whyb:'2 × 60 = 120 মিনিট।'},
+ {q:'Which is the largest ocean on Earth?',bn:'পৃথিবীর সবচেয়ে বড় মহাসাগর কোনটি?',o:['Atlantic','Indian','Arctic','Pacific'],ob:['আটলান্টিক','ভারত','আর্কটিক','প্রশান্ত'],a:3,why:'The Pacific Ocean is the largest.',whyb:'প্রশান্ত মহাসাগর সবচেয়ে বড়।'},
+ {q:'Word game: which word can follow "sun" to make a new word?',bn:'শব্দ খেলা: "sun"-এর পরে কোন শব্দ বসালে নতুন শব্দ হয়?',o:['flower','table','chair','river'],ob:['flower','table','chair','river'],a:0,why:'Sun + flower = sunflower.',whyb:'Sun + flower = sunflower।'},
+ {q:'Who wrote the national anthem of Bangladesh?',bn:'বাংলাদেশের জাতীয় সংগীত কে লিখেছেন?',o:['Kazi Nazrul Islam','Rabindranath Tagore','Jasimuddin','Sukanta'],ob:['কাজী নজরুল ইসলাম','রবীন্দ্রনাথ ঠাকুর','জসীমউদ্দীন','সুকান্ত'],a:1,why:'"Amar Sonar Bangla" was written by Rabindranath Tagore.',whyb:'"আমার সোনার বাংলা" লিখেছেন রবীন্দ্রনাথ ঠাকুর।'}
+];
+function dailyKey(){ const d=new Date(); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
+function dailyIndex(){ const k=dailyKey(); let h=0; for(let i=0;i<k.length;i++) h=(h*31+k.charCodeAt(i))>>>0; return h%DAILY_QUIZ.length; }
+function renderDaily(){
+  const box=$('dailyCard'); if(!box) return;
+  const bn=settings.lang==='bn';
+  const item=DAILY_QUIZ[dailyIndex()];
+  const done=loadJSON('milr_daily_challenge',{});
+  const answered=done.day===dailyKey();
+  const streakTxt='🔥 '+(stats.streak||0)+(bn?' দিন • ⭐ ':' day • ⭐ ')+(stats.xp||0)+' XP';
+  let html='<div class="dc-head"><span>🎯 '+(bn?'আজকের চ্যালেঞ্জ':'Daily Challenge')+'</span><span>'+esc(streakTxt)+'</span></div>'+
+    '<div class="dc-q">'+esc(bn?item.bn:item.q)+'</div><div class="dc-opts">';
+  (bn?item.ob:item.o).forEach((opt,i)=>{
+    let cls='dc-opt';
+    if(answered){ if(i===item.a) cls+=' right'; else if(i===done.choice) cls+=' wrong'; }
+    html+='<button class="'+cls+'" data-dc="'+i+'" '+(answered?'disabled':'')+'>'+esc(opt)+'</button>';
+  });
+  html+='</div>';
+  if(answered){
+    const right=done.choice===item.a;
+    html+='<div class="dc-foot">'+(right?(bn?'🎉 ঠিক হয়েছে! +20 XP':'🎉 Correct! +20 XP'):(bn?'ভুল হয়েছে — সঠিক উত্তর সবুজে দেখানো হয়েছে।':'Not quite — the correct answer is shown in green.'))+
+      '<br>'+esc(bn?item.whyb:item.why)+'<br>'+(bn?'আগামীকাল নতুন চ্যালেঞ্জ আসবে।':'Come back tomorrow for a new challenge.')+'</div>'+
+      '<div class="dc-actions"><button id="dcShare">📤 '+(bn?'ফল শেয়ার করুন':'Share result')+'</button>'+
+      '<button class="ghost" id="dcMore">🧠 '+(bn?'আরও কুইজ':'More quiz')+'</button></div>';
+  } else {
+    html+='<div class="dc-foot">'+(bn?'একটি উত্তর বেছে নিন — ঠিক হলে +20 XP।':'Pick one answer — +20 XP if correct.')+'</div>';
+  }
+  box.innerHTML=html;
+  box.querySelectorAll('[data-dc]').forEach(b=>{ b.onclick=()=>{
+    const choice=parseInt(b.dataset.dc,10);
+    localStorage.setItem('milr_daily_challenge',JSON.stringify({day:dailyKey(),choice:choice}));
+    stats.dailyDone=(stats.dailyDone||0)+1; touchStreak(); saveStats();
+    if(choice===item.a) addXp(20,'quizPlayed'); else addXp(5,'quizPlayed');
+    renderDaily(); renderProfile();
+  };});
+  const sh=$('dcShare'); if(sh) sh.onclick=()=>openShareCard(bn,item,done.choice===item.a);
+  const more=$('dcMore'); if(more) more.onclick=()=>sendText(bn?'আমাকে একটি মজার কুইজ খেলাও, একটা করে প্রশ্ন করো আর স্কোর রাখো।':'Quiz me! Ask one question at a time and keep my score.');
+}
+let shareCardBlob=null;
+function openShareCard(bn,item,right){
+  const c=document.createElement('canvas'); c.width=1080; c.height=1080;
+  const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,1080,1080); g.addColorStop(0,'#ff6402'); g.addColorStop(1,'#ff8a3d');
+  x.fillStyle=g; x.fillRect(0,0,1080,1080);
+  x.fillStyle='rgba(255,255,255,.16)'; x.beginPath(); x.arc(920,140,260,0,7); x.fill();
+  x.beginPath(); x.arc(120,980,220,0,7); x.fill();
+  x.fillStyle='#fff'; x.textAlign='center';
+  x.font='800 150px system-ui,sans-serif'; x.fillText('m',540,240);
+  x.font='700 54px system-ui,sans-serif'; x.fillText(bn?'আজকের চ্যালেঞ্জ':'Daily Challenge',540,350);
+  x.font='800 92px system-ui,sans-serif'; x.fillText(right?(bn?'🎉 ঠিক হয়েছে!':'🎉 Correct!'):(bn?'চেষ্টা করেছি!':'I tried!'),540,500);
+  x.font='600 44px system-ui,sans-serif';
+  const words=(bn?item.bn:item.q).split(' '); let line='',yy=610;
+  words.forEach(w=>{ if((line+' '+w).length>34){ x.fillText(line,540,yy); yy+=58; line=w; } else line=line?line+' '+w:w; });
+  if(line) x.fillText(line,540,yy);
+  x.font='700 48px system-ui,sans-serif';
+  x.fillText('🔥 '+(stats.streak||0)+(bn?' দিনের স্ট্রিক':'-day streak')+'  •  ⭐ '+(stats.xp||0)+' XP',540,900);
+  x.font='600 38px system-ui,sans-serif'; x.fillText('Milr • milr-gamma.vercel.app',540,985);
+  c.toBlob(blob=>{ shareCardBlob=blob; $('shareCardImg').src=URL.createObjectURL(blob); openModal('shareCardModal'); },'image/png');
+}
+function wireShareCard(){
+  const dl=$('shareCardDownload'), sh=$('shareCardShare');
+  if(dl) dl.onclick=()=>{ if(!shareCardBlob) return; const a=document.createElement('a');
+    a.href=URL.createObjectURL(shareCardBlob); a.download='milr-daily-challenge.png'; a.click(); };
+  if(sh) sh.onclick=async()=>{ if(!shareCardBlob) return;
+    const file=new File([shareCardBlob],'milr-daily-challenge.png',{type:'image/png'});
+    try{ if(navigator.canShare && navigator.canShare({files:[file]}))
+      await navigator.share({files:[file],title:'Milr Daily Challenge',text:'I played the Milr Daily Challenge! milr-gamma.vercel.app'});
+      else if(navigator.share) await navigator.share({title:'Milr Daily Challenge',text:'I played the Milr Daily Challenge!',url:'https://milr-gamma.vercel.app'});
+      else toast('Download the image and share it from your gallery.');
+    }catch(e){ if(e && e.name!=='AbortError') toast('Sharing was cancelled or not supported.'); } };
+}
+function studyPrompt(kind){
+  const bn=settings.lang==='bn';
+  addXp(10,'studyUsed');
+  const prompts={
+    ssc: bn?'SSC পড়ায় সাহায্য করো। প্রথমে জিজ্ঞেস করো কোন বিষয় আর কোন অধ্যায়, তারপর সহজ বাংলায় বুঝিয়ে উদাহরণ আর অনুশীলনী প্রশ্ন দাও। বোর্ড পরীক্ষার ধরন মনে রেখো।':'Help me study for SSC. First ask my subject and chapter, then explain simply with examples and practice questions in board-exam style. Reply in my language.',
+    hsc: bn?'HSC পড়ায় সাহায্য করো। প্রথমে বিষয় আর অধ্যায় জিজ্ঞেস করো, তারপর ধাপে ধাপে বুঝিয়ে সৃজনশীল প্রশ্নের অনুশীলন দাও।':'Help me study for HSC. First ask my subject and chapter, then explain step by step and give creative-question practice. Reply in my language.',
+    bcs: bn?'BCS প্রস্তুতিতে সাহায্য করো। প্রথমে জিজ্ঞেস করো কোন বিষয় (বাংলা, ইংরেজি, গণিত, সাধারণ জ্ঞান), তারপর MCQ অনুশীলনী একটা করে দাও, উত্তর যাচাই করে ব্যাখ্যা দাও। নিশ্চিত না হলে বলবে নিশ্চিত নও।':'Help me prepare for BCS. First ask the subject (Bangla, English, maths, general knowledge), then give MCQ practice one at a time, check my answer and explain. If unsure, say so. Reply in my language.'
+  };
+  sendText(prompts[kind]);
+}
+function wireStudy(){
+  [['studySsc','ssc'],['studyHsc','hsc'],['studyBcs','bcs']].forEach(([id,kind])=>{
+    const el=$(id); if(el) el.onclick=()=>{ const sh=$('plusSheet'); if(sh) sh.hidden=true; studyPrompt(kind); };
+  });
+}
+
 /* ---------------- Fun mode cards + chips ---------------- */
 const FUN_CARDS = [
   { icon: '🧠', title: 'Quiz Master', desc: 'Questions on any topic, with score', action: () => openForm({
@@ -1501,6 +1651,7 @@ const FUN_CARDS = [
     } }
 ];
 function renderFunCards() {
+  renderDaily();
   const grid = $('funGrid'); grid.innerHTML = '';
   FUN_CARDS.forEach(card => {
     const b = document.createElement('button');
@@ -1598,7 +1749,7 @@ function applyLang() {
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
   document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
-  updateBrainLabel(); renderProfile(); updateUsage(); updateGreeting(); renderGuestBar();
+  updateBrainLabel(); renderProfile(); updateUsage(); updateGreeting(); renderGuestBar(); renderDaily();
 }
 function updateBrainLabel() {
   const bn = settings.lang === 'bn';
@@ -3318,7 +3469,7 @@ function speechChunks(clean) {
     if (!piece) return;
     if ((cur + ' ' + piece).trim().length > 170 && cur) { chunks.push(cur); cur = piece; }
     else cur = (cur + ' ' + piece).trim();
-    while (cur.length > 180) { chunks.push(cur.slice(0, 180)); cur = cur.slice(180).trim(); }
+    while (cur.length > 180) { let cut = cur.lastIndexOf(' ', 180); if (cut < 80) cut = 180; chunks.push(cur.slice(0, cut)); cur = cur.slice(cut).trim(); }
   });
   if (cur) chunks.push(cur);
   return chunks.length ? chunks : [clean];
@@ -4102,7 +4253,7 @@ touchStreak();
 applyTheme();
 fillPersonas();
 setSearch(searchOn);
-renderFunCards();
+renderFunCards(); wireShareCard(); wireStudy();
 renderToolGrid();
 applyLang();
 renderAll();
