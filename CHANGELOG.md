@@ -3,6 +3,10 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Education entry (5 parts) verified and merged (130 chunks)
+
+- Other-AI education entry verified vs boards/UGC/DGME/BTEB/DSHE-PMEAT, never as-is. Merged into existing chunks, no new chunk: grading table + 4th-subject GPA + original certificate (education-boards), duplicate certificate GD/newspaper/online + Dhaka fee 500/700 CHECK (certificate chunk), NU honours admission test since 2024-25 (100 MCQ, merit 200, pass 35) + second-time rules + BOU (university chunk), GST 20 universities 2025-26 (GST chunk), medical -0.25/pass 40/second -3/admitted -5 + private fee cap 19.44L+1.8L+10k/mo (medical chunk), polytechnic any-group/8 semesters/DUET (polytechnic chunk), Alim equivalence/Qawmi separation (madrasa chunk), HSP stipend free/G2P/board gazette/admission assistance CHECK (stipend chunk). Retrieval tested twice: 12/12 top-1 BN/EN/Banglish incl. Tangail guard.
+
 ## 2026-12-17 — Pension entry verified and merged (130 chunks)
 
 - Other-AI pension entry verified vs upension.gov.bd / Act 2023 / Rules 2023 / pension.gov.bd: four schemes with Dec 2026 tiers, age 18-50/>50 10yr, pension from 60, missed instalment late fee/suspension, nominee till 75 / death<10yr refund, govt pension ePPO+EFT added to money-universal-pension. Rates CHECK OFFICIAL.
