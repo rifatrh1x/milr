@@ -203,7 +203,10 @@ const CHUNKS = [
    "মধুপুর",
    "যমুনা সেতু",
    "টাঙ্গাইল শাড়ি",
-   "tangail upazila koyti"
+   "tangail upazila koyti",
+   "মহেরা জমিদার বাড়ি মির্জাপুর",
+   "Mohera Mirzapur Tangail",
+   "Tangail Medical College"
   ],
   "text": "- Tangail district, Dhaka Division, central Bangladesh, west bank flanked by Jamuna River. Area about 3,414 sq km. Population 4,037,316 (2022 Census). District website tangail.gov.bd. - 12 upazilas: Tangail Sadar, Sakhipur, Basail, Madhupur, Ghatail, Kalihati, Bhuapur, Delduar, Dhanbari, Gopalpur, Mirzapur, Nagarpur. - Rivers: Jamuna, Dhaleshwari, Jhenai/Jhinai, Bangshi, Louhajang/ Lohajang, Turag and others. - Famous: Tangail handloom saree (GI product of Bangladesh, recognised Feb 2024; weaving villages Pathrail/Delduar), Porabari chomchom sweet (GI), Madhupur pineapple (GI), Madhupur sal forest/National Park, Jamuna Bridge at Bhuapur linking to Sirajganj/north-west, zamindar houses (Mohera, Pakutia, Dhanbari), Atia Mosque.",
   "source": "https://en.wikipedia.org/wiki/Tangail_District (2022 Census figures); https://en.banglapedia.org/index.php/Tangail_District; Financial Express GI list; UNB Tangail saree GI Feb 2024."
@@ -2400,7 +2403,1097 @@ const CHUNKS = [
   ],
   "text": "- High blood pressure and diabetes often have no symptoms early — only measurement finds them. Adults should check blood pressure and blood sugar periodically, more often if family history, overweight, age 40+, or doctor advises; one high reading is not a diagnosis, doctor confirms with repeat tests. - Habits that lower risk (WHO): less salt (under 5g/day, about 1 teaspoon total — watch processed food, pickle, restaurant food), more vegetables/fruit/whole grains, less sugar-sweetened drinks and tobacco (quit smoking/smokeless tobacco), limit alcohol, at least 150 minutes moderate activity/week for adults (e.g. brisk walking 30 min x 5 days), healthy weight, enough sleep. - If prescribed medicine, take regularly — do not stop because pressure/sugar 'feels normal', and do not change dose on pharmacy/Facebook advice. - Emergency warning: chest pain, breathlessness, weakness/numbness on one side, speech difficulty, very high reading with headache/vision change — call 999 / go to hospital immediately. General info only, not a prescription; health advice helpline 16263.",
   "source": "WHO hypertension/diabetes prevention guidance (salt <5g, activity, tobacco) summarised Dec 2026; emergency signs standard."
- }
+ },
+{
+ "id": "district-dhaka",
+ "topic": "district",
+ "keywords": [
+  "ঢাকা জেলা",
+  "Dhaka district",
+  "dhaka jela",
+  "ঢাকার উপজেলা","ঢাকা জেলার উপজেলা","ঢাকা জেলা উপজেলা কয়টি",
+  "dhaka upazila",
+  "লালবাগ কেল্লা",
+  "আহসান মঞ্জিল",
+  "জাতীয় স্মৃতিসৌধ সাভার",
+  "সদরঘাট",
+  "Bangladesh Medical University",
+  "বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয়",
+  "BSMMU"
+ ],
+ "text": "- Dhaka district, Dhaka Division, capital district on Buriganga river. 5 upazilas: Savar, Dhamrai, Keraniganj, Nawabganj, Dohar; plus Dhaka North and Dhaka South City Corporations (city thanas are NOT upazilas; whole district is not city corporation). Portal dhaka.gov.bd. - Famous: Jatiya Sangsad Bhaban, Lalbagh Fort, Ahsan Manzil, Shaheed Minar, Curzon Hall, Suhrawardy Udyan, National Martyrs Memorial at Savar. - Institutions: University of Dhaka, BUET, Dhaka Medical College, Bangladesh Medical University (renamed from BSMMU, ordinance Apr 2025), Jahangirnagar University at Savar. - Rivers Buriganga, Turag, Balu, Dhaleshwari, Kaliganga. Transport: Hazrat Shahjalal Intl Airport, Kamalapur + Airport railway stations, Sadarghat launch terminal (mainly southern routes, not every district), MRT Line-6 Uttara North-Motijheel (does not yet serve airport/Kamalapur). Emergency 999, info 333.",
+ "source": "dhaka.gov.bd; Banglapedia Dhaka; BSMMU->Bangladesh Medical University ordinance 12/2025 TBS Apr 2025; verified 2026-12-17, other-AI entry not as-is."
+},
+{
+ "id": "district-gazipur",
+ "topic": "district",
+ "keywords": [
+  "গাজীপুর জেলা",
+  "Gazipur district",
+  "gazipur jela",
+  "জয়দেবপুর",
+  "Joydebpur",
+  "ভাওয়াল জাতীয় উদ্যান",
+  "Bhawal National Park",
+  "গাজীপুর সাফারি পার্ক",
+  "Gazipur Safari Park",
+  "DUET গাজীপুর",
+  "Gazipur Agricultural University"
+ ],
+ "text": "- Gazipur district, Dhaka Division, industrial + Bhawal sal forest district. 5 upazilas: Gazipur Sadar, Kaliakair, Kaliganj, Kapasia, Sreepur; Gazipur City Corporation (Tongi-Joydebpur). HQ/sadar town Joydebpur, but upazila name is Gazipur Sadar (not Joydebpur Upazila). Portal gazipur.gov.bd. - Famous: Bhawal National Park, Gazipur Safari Park at Sreepur (formerly Bangabandhu Sheikh Mujib Safari Park), Bhawal Rajbari Joydebpur, Tongi Bishwa Ijtema ground on Turag. - Institutions: DUET, Gazipur Agricultural University at Salna (renamed from BSMRAU 12 Feb 2025), National University + Bangladesh Open University at Board Bazar, IUT, BRRI/BARI. - Rivers Turag, Shitalakshya, Bangshi, Balu, Old Brahmaputra. Transport Dhaka-Mymensingh + Dhaka-Tangail highways, Joydebpur/Tongi rail junctions.",
+ "source": "gazipur.gov.bd; Banglapedia Gazipur; GAU gau.edu.bd rename 2025; Safari Park current name 2024-25 reports; verified 2026-12-17."
+},
+{
+ "id": "district-narayanganj",
+ "topic": "district",
+ "keywords": [
+  "নারায়ণগঞ্জ জেলা",
+  "Narayanganj district",
+  "narayanganj jela",
+  "সোনারগাঁও",
+  "Sonargaon",
+  "পানাম নগর",
+  "Panam City",
+  "শীতলক্ষ্যা",
+  "প্রাচ্যের ডান্ডি",
+  "জামদানি রূপগঞ্জ"
+ ],
+ "text": "- Narayanganj district, Dhaka Division, Shitalakshya river port + textile/jute industry, called Dundee of the East. 5 upazilas: Narayanganj Sadar, Bandar, Rupganj, Sonargaon, Araihazar; Narayanganj City Corporation. Portal narayanganj.gov.bd. - Sonargaon is an upazila of Narayanganj (NOT Dhaka, NOT separate district): Panam Nagar, Folk Art and Crafts Museum, Goaldi Mosque; Hajiganj + Sonakanda forts, Rupganj Jamdani villages/Murapara Rajbari. - Institutions: Govt Tolaram College, Adamjee EPZ Siddhirganj, BKMEA HQ, Khan Shaheb Osman Ali Stadium Fatullah. Rivers Shitalakshya, Meghna, Dhaleshwari, Buriganga. Transport Dhaka-Narayanganj road/commuter rail, Dhaka-Chattogram highway, river port.",
+ "source": "narayanganj.gov.bd; Banglapedia Narayanganj/Sonargaon; verified 2026-12-17."
+},
+{
+ "id": "district-narsingdi",
+ "topic": "district",
+ "keywords": [
+  "নরসিংদী জেলা",
+  "Narsingdi district",
+  "narsingdi jela",
+  "উয়ারী বটেশ্বর",
+  "Wari Bateshwar",
+  "বাবুরহাট",
+  "Baburhat",
+  "লটকন নরসিংদী",
+  "মাধবদী তাঁত"
+ ],
+ "text": "- Narsingdi district, Dhaka Division, textile/weaving + banana/lotkon agriculture. 6 upazilas: Narsingdi Sadar, Belabo, Monohardi, Palash, Raipura, Shibpur. NO city corporation (municipalities only). Portal narsingdi.gov.bd. - Famous: Wari-Bateshwar archaeological site (Belabo/Shibpur, NOT Kishoreganj), Baburhat cloth market Shekherchar, Madhabdi textile belt. - Institutions/industry: Narsingdi Govt College, Ghorashal power + Ghorashal-Palash urea factory. Rivers Meghna, Old Brahmaputra, Shitalakshya. Transport Dhaka-Sylhet highway + railway (Narsingdi/Ghorashal stations).",
+ "source": "narsingdi.gov.bd; Banglapedia Narsingdi; verified 2026-12-17."
+},
+{
+ "id": "district-manikganj",
+ "topic": "district",
+ "keywords": [
+  "মানিকগঞ্জ জেলা",
+  "Manikganj district",
+  "manikganj jela",
+  "বালিয়াটি জমিদার বাড়ি",
+  "Baliati",
+  "পাটুরিয়া ঘাট",
+  "Paturia",
+  "তেওতা জমিদার বাড়ি",
+  "আরিচা ঘাট"
+ ],
+ "text": "- Manikganj district, Dhaka Division, Padma-Jamuna-Dhaleshwari rivers, agriculture/jute/date gur. 7 upazilas: Manikganj Sadar, Singair, Shivalaya, Saturia, Harirampur, Ghior, Daulatpur. Portal manikganj.gov.bd. - Famous: Baliati Zamindar Palace in Saturia (NOT sadar), Teota Zamindar Bari Shivalaya, Paturia + Aricha ferry ghats in Shivalaya. - Institutions: Govt Devendra College, Manikganj Medical College (renamed from Colonel Maleque Medical College 30 Oct 2024). Transport Dhaka-Aricha highway, Paturia-Daulatdia ferry; no railway in district.",
+ "source": "manikganj.gov.bd; Banglapedia Manikganj/Saturia; medical rename Daily Star Oct 2024; verified 2026-12-17."
+},
+{
+ "id": "district-munshiganj",
+ "topic": "district",
+ "keywords": [
+  "মুন্সীগঞ্জ জেলা",
+  "Munshiganj district",
+  "munshiganj jela",
+  "বিক্রমপুর",
+  "Bikrampur",
+  "ইদ্রাকপুর কেল্লা",
+  "বাবা আদম মসজিদ",
+  "মাওয়া পদ্মা সেতু",
+  "আড়িয়াল বিল"
+ ],
+ "text": "- Munshiganj district, Dhaka Division, historic Bikrampur region (Bikrampur is historic name, NOT separate district/upazila), Padma-Meghna-Dhaleshwari, potato agriculture. 6 upazilas: Munshiganj Sadar, Sreenagar, Sirajdikhan, Lohajang, Tongibari, Gazaria. Portal munshiganj.gov.bd. - Famous: Idrakpur Fort, Baba Adam Mosque Rampal, Nateshwar Buddhist vihara, Sonarang twin temples, Arial Beel. - Padma Bridge north end Mawa, Lohajang, Munshiganj (south end Janjira, Shariatpur). Institutions Govt Haraganga College. Transport Dhaka-Mawa expressway + Padma rail link, river routes.",
+ "source": "munshiganj.gov.bd; Banglapedia Munshiganj/Idrakpur/Padma Bridge; verified 2026-12-17."
+},
+{
+ "id": "district-faridpur",
+ "topic": "district",
+ "keywords": [
+  "ফরিদপুর জেলা",
+  "Faridpur district",
+  "faridpur jela",
+  "জসীমউদ্দীন বাড়ি",
+  "মথুরাপুর দেউল",
+  "ভাঙ্গা ফরিদপুর","ভাঙ্গা কোন জেলায়","ভাঙ্গা উপজেলা",
+  "Bhanga junction",
+  "রাজেন্দ্র কলেজ",
+  "Faridpur Medical College"
+ ],
+ "text": "- Faridpur district, Dhaka Division, Padma-Kumar rivers. 9 upazilas: Faridpur Sadar, Alfadanga, Bhanga, Boalmari, Charbhadrasan, Madhukhali, Nagarkanda, Sadarpur, Saltha. Bhanga IS in Faridpur, major expressway/rail junction. Portal faridpur.gov.bd. - Famous: Palli Kabi Jasimuddin house Ambikapur, Mathurapur Deul Madhukhali, River Research Institute. - Institutions: Govt Rajendra College, Faridpur Medical College (renamed back from Bangabandhu Sheikh Mujib Medical College 30 Oct 2024). Transport Dhaka-Mawa-Bhanga expressway, Padma Bridge rail link via Bhanga Junction.",
+ "source": "faridpur.gov.bd; Banglapedia Faridpur; medical rename Oct 2024; verified 2026-12-17."
+},
+{
+ "id": "district-rajbari",
+ "topic": "district",
+ "keywords": [
+  "রাজবাড়ী জেলা",
+  "Rajbari district",
+  "rajbari jela",
+  "দৌলতদিয়া ঘাট",
+  "Daulatdia",
+  "গোয়ালন্দ ঘাট",
+  "Goalanda"
+ ],
+ "text": "- Rajbari district, Dhaka Division, Padma-Gorai rivers, rail + ferry district. 5 upazilas: Rajbari Sadar, Goalanda, Pangsha, Baliakandi, Kalukhali. Portal rajbari.gov.bd. - Daulatdia Ferry Ghat is in Goalanda, Rajbari (NOT Faridpur); historic Goalanda Ghat. Mir Mosharraf Hossain tomb Padamdi Baliakandi. - Institutions Rajbari Govt College. Transport Daulatdia-Paturia ferry to Manikganj, railway Goalanda-Rajbari-Pangsha + Pachuria-Bhanga Padma rail link to Dhaka.",
+ "source": "rajbari.gov.bd; Banglapedia Rajbari/Goalanda; verified 2026-12-17."
+},
+{
+ "id": "district-gopalganj",
+ "topic": "district",
+ "keywords": [
+  "গোপালগঞ্জ জেলা",
+  "Gopalganj district",
+  "gopalganj jela",
+  "টুঙ্গিপাড়া",
+  "Tungipara",
+  "ওড়াকান্দি",
+  "Gopalganj Science and Technology University",
+  "গোপালগঞ্জ মেডিকেল কলেজ"
+ ],
+ "text": "- Gopalganj district, Dhaka Division, Madhumati river, beel/wetland agriculture. 5 upazilas: Gopalganj Sadar, Kashiani, Kotalipara, Muksudpur, Tungipara (Tungipara is upazila, NOT district). Portal gopalganj.gov.bd. - Famous: Bangabandhu Mausoleum + birthplace Tungipara, Orakandi Thakurbari Kashiani. - Institutions current names: Gopalganj Science and Technology University (renamed Feb 2025), Gopalganj Medical College (renamed Nov 2024), Gopalganj Government College (formerly Govt Bangabandhu College, 2025 lists). Transport Padma Bridge-Bhanga road, rail via Kashiani/Gopalganj.",
+ "source": "gopalganj.gov.bd; Banglapedia Tungipara; university/medical renames 2024-25; verified 2026-12-17."
+},
+{
+ "id": "district-madaripur",
+ "topic": "district",
+ "keywords": [
+  "মাদারীপুর জেলা",
+  "Madaripur district",
+  "madaripur jela",
+  "শকুনী লেক",
+  "Shakuni Lake",
+  "শিবচর মাদারীপুর","মাদারীপুর কোন বিভাগে","মাদারীপুর উপজেলা কয়টি",
+  "দাসার উপজেলা"
+ ],
+ "text": "- Madaripur district, DHAKA Division (NOT Barishal), Arial Khan-Padma rivers. 5 upazilas: Madaripur Sadar, Shibchar, Kalkini, Rajoir, Dasar (Dasar new upazila 26 Jul 2021; old lists showing 4 are outdated). Portal madaripur.gov.bd. - Famous: Shakuni Lake, Charmuguria port, Shah Madar Dargah, Haji Shariatullah tomb Shibchar, date gur. - Institutions Madaripur Government College (formerly Govt Nazimuddin College). Transport Dhaka-Bhanga expressway via Shibchar, Shibchar rail station, river routes.",
+ "source": "madaripur.gov.bd; Banglapedia Madaripur; Dasar upazila 2021 UNB; verified 2026-12-17."
+},
+{
+ "id": "district-shariatpur",
+ "topic": "district",
+ "keywords": [
+  "শরীয়তপুর জেলা",
+  "Shariatpur district",
+  "shariatpur jela",
+  "জাজিরা পদ্মা সেতু","পদ্মা সেতুর দক্ষিণ প্রান্ত","শরীয়তপুর কোন বিভাগে",
+  "Jajira",
+  "সুরেশ্বর দরবার",
+  "বিবিখানা পিঠা"
+ ],
+ "text": "- Shariatpur district, DHAKA Division (NOT Barishal), Padma-Meghna rivers. 6 upazilas: Shariatpur Sadar, Jajira, Naria, Bhedarganj, Damudya, Gosairhat. Portal shariatpur.gov.bd. - Padma Bridge south end at Jajira, Shariatpur. Famous Sureshwar Darbar Sharif Naria, Rudrakar Math, Padma hilsa, bibikhana pitha. - Institutions Shariatpur Govt College; Shariatpur Agricultural University renamed Feb 2025 (operational status CHECK official). Transport Padma Bridge road, Sadarghat launches; no district rail station verified.",
+ "source": "shariatpur.gov.bd; Banglapedia Shariatpur; university rename Feb 2025; verified 2026-12-17."
+},
+{
+ "id": "district-kishoreganj",
+ "topic": "district",
+ "keywords": [
+  "কিশোরগঞ্জ জেলা",
+  "Kishoreganj district",
+  "kishoreganj jela",
+  "শোলাকিয়া ঈদগাহ",
+  "Sholakia",
+  "পাগলা মসজিদ",
+  "নিকলী হাওর",
+  "মিঠামইন অষ্টগ্রাম",
+  "ভৈরব কিশোরগঞ্জ"
+ ],
+ "text": "- Kishoreganj district, Dhaka Division, haor + Old Brahmaputra/Narasunda/Meghna rivers. 13 upazilas: Kishoreganj Sadar, Hossainpur, Pakundia, Katiadi, Bajitpur, Kuliarchar, Bhairab, Karimganj, Tarail, Nikli, Itna, Mithamain, Austagram. Portal kishoreganj.gov.bd. - Famous: Sholakia Eidgah in Kishoreganj town (largest Eid congregation, NOT Mymensingh/haor), Pagla Mosque, Nikli Haor, Itna-Mithamain-Austagram haor road, Bhairab port/rail junction. - Institutions: Kishoreganj University (renamed Feb 2025), Gurudayal Govt College, Shahid Syed Nazrul Islam Medical College. Transport rail Dhaka-Kishoreganj/Bhairab, haor road + seasonal boats.",
+ "source": "kishoreganj.gov.bd; Banglapedia Kishoreganj; university rename 2025; verified 2026-12-17."
+},
+{
+ "id": "district-chattogram",
+ "keywords": [
+  "চট্টগ্রাম জেলা",
+  "চট্টগ্রাম",
+  "Chattogram district",
+  "Chittagong",
+  "chattogram jela",
+  "পতেঙ্গা",
+  "কর্ণফুলী টানেল",
+  "চন্দ্রনাথ",
+  "মহামায়া লেক",
+  "CUET",
+  "চট্টগ্রাম বন্দর"
+ ],
+ "source": "chittagong.gov.bd district portal + bangladesh.gov.bd; other-AI entry verified 2026-12-17, not as-is.",
+ "text": "- Chattogram (চট্টগ্রাম, old spelling Chittagong) district, Chattogram Division; commercial capital, main seaport on Karnaphuli River; HQ Chattogram city, portal chittagong.gov.bd, city corporation ccc.gov.bd. Emergency 999, govt info 333.\n- Places: Patenga sea beach, Foy's Lake, Bayezid Bostami shrine, Chandranath hill + Guliakhali beach (Sitakunda), Muhuri/Mohamaya Lake (Mirsharai), Karnaphuli Tunnel.\n- Institutions: University of Chattogram CU (Hathazari, NOT city centre), CUET (Raozan), Chattogram Medical College Hospital, CVASU veterinary university.\n- Transport: Dhaka-Chattogram highway, Chattogram railway station, Shah Amanat International Airport, seaport.\n- Guards: Cox's Bazar is a separate district, NOT a Chattogram upazila. Hill trails/waterfalls in Sitakunda-Mirsharai: check weather, monsoon flash flood risk, follow local guide/safety. Beach: tide + red-flag warnings. Tunnel/highway toll CHECK OFFICIAL.\n- Myths: কক্সবাজার চট্টগ্রামের উপজেলা = ভুল; CU শহরের মাঝখানে = ভুল, হাটহাজারীতে.",
+ "topic": "district"
+},
+{
+ "id": "district-coxs-bazar",
+ "keywords": [
+  "কক্সবাজার জেলা",
+  "কক্সবাজার",
+  "Cox's Bazar district",
+  "coxs bazar",
+  "সেন্টমার্টিন",
+  "Saint Martin",
+  "মহেশখালী",
+  "মেরিন ড্রাইভ",
+  "হিমছড়ি",
+  "ইনানী",
+  "ডুলাহাজারা",
+  "সেন্টমার্টিন যেতে",
+  "সেন্টমার্টিন নিয়ম",
+  "Saint Martin rules",
+  "saint martin travel pass",
+  "কক্সবাজার সেন্টমার্টিন"
+ ],
+ "source": "coxsbazar.gov.bd; Daily Star Saint Martin rules 10 Dec 2026 (Environment Ministry 27 Oct 2026 circular); verified 2026-12-17.",
+ "text": "- Cox's Bazar (কক্সবাজার) separate district, Chattogram Division; world's longest natural unbroken sandy sea beach, main tourism district; portal coxsbazar.gov.bd. Emergency 999, info 333.\n- Places: Laboni/Sugandha/Kolatoli beach, Inani + Patuartek, Himchhari, Marine Drive (Kolatoli to Teknaf), Saint Martin island (Teknaf upazila), Maheshkhali island (Adinath temple, only hilly island), Sonadia, Ramu Buddhist temples, Dulahazara Safari Park (Chakaria).\n- Institutions: Cox's Bazar Govt College, Cox's Bazar Medical College.\n- Transport: Chattogram-Cox's Bazar highway, Dhaka-Cox's Bazar direct train (iconic station, schedule CHECK railway), Cox's Bazar airport, boats to Maheshkhali/Saint Martin.\n- Saint Martin CURRENT rules 2026-27 (Environment Ministry circular 27 Oct 2026, reported Daily Star 10 Dec 2026): tourists 1 Nov 2026-15 Mar 2027 only, overnight stay allowed whole season, daily average cap 3,500, QR travel pass with ship ticket via Tourism Board-approved platform, Tk 100 conservation fee, approved ships only from Nuniyachhara jetty Cox's Bazar (NOT Teknaf), Chhera Dwip entry prohibited, no beach lights/loud music/barbecue at night. Rules change by notice: CHECK OFFICIAL before booking. Outside season ships stop.\n- Guards: Saint Martin is in Cox's Bazar/Teknaf, not Chattogram district. Sea bathing follow lifeguard + tide.",
+ "topic": "district"
+},
+{
+ "id": "district-rangamati",
+ "keywords": [
+  "রাঙ্গামাটি জেলা",
+  "রাঙ্গামাটি",
+  "Rangamati district",
+  "rangamati jela",
+  "সাজেক",
+  "Sajek valley",
+  "কাপ্তাই হ্রদ",
+  "ঝুলন্ত সেতু",
+  "শুভলং",
+  "রাজবন বিহার",
+  "সাজেক ভ্যালি কোন জেলায়",
+  "সাজেক বন্ধ",
+  "Sajek valley closed",
+  "sajek rangamati",
+  "সাজেক রাঙ্গামাটি"
+ ],
+ "source": "rangamati.gov.bd; Prothom Alo/Daily Star Sajek closure 22-23 Oct 2026 + Nov 2026 status reports; verified 2026-12-17.",
+ "text": "- Rangamati (রাঙ্গামাটি) district, Chattogram Division, Chittagong Hill Tracts; largest district by area in Bangladesh; Kaptai Lake, hills, waterfalls, ethnic diversity; portal rangamati.gov.bd. Emergency 999, info 333.\n- Places: Kaptai Lake + Kaptai hydroelectric dam (Karnaphuli River, Kaptai upazila), Sajek Valley, Hanging Bridge, Shuvolong waterfall, Rajban Bihar, Chakma Rajbari, Polwel Park.\n- Institutions: Rangamati Science and Technology University RMSTU, Rangamati Medical College.\n- Transport: Chattogram-Rangamati highway; boat/launch/speedboat on Kaptai Lake (wear life jacket).\n- Sajek guard: Sajek is in Baghaichhari upazila, RANGAMATI district — NOT Khagrachhari; road goes via Khagrachhari-Dighinala-Baghaihat army escort convoy. CURRENT: tourist travel to Sajek suspended by Rangamati district administration from 22 Oct 2026 until further notice (blockade/clashes, tourists evacuated; still closed in late Nov 2026 reports). Do NOT plan/book until administration lifts it; CHECK rangamati.gov.bd / DC office / resort before travel. When open: escort convoy times, NID registration at Baghaihat, foreigners need DC permission.\n- Rangamati = Kaptai Lake centred; Bandarban = high peaks — different districts.",
+ "topic": "district"
+},
+{
+ "id": "district-bandarban",
+ "keywords": [
+  "বান্দরবান জেলা",
+  "বান্দরবান",
+  "Bandarban district",
+  "bandarban jela",
+  "নীলগিরি",
+  "বগা লেক",
+  "কেওক্রাডং",
+  "নাফাখুম",
+  "থানচি",
+  "রুমা",
+  "স্বর্ণমন্দির",
+  "সাঙ্গু"
+ ],
+ "source": "bandarban.gov.bd; TBS/Prothom Alo/FE district administration notice 10-11 Dec 2026; verified 2026-12-17.",
+ "text": "- Bandarban (বান্দরবান) district, Chattogram Division, Hill Tracts; high peaks, cloud hills, forest; portal bandarban.gov.bd. Emergency 999, info 333.\n- Places: Nilgiri, Nilachal, Boga Lake + Keokradong (Ruma), Nafakhum + Amiakhum (Thanchi), Tajingdong, Buddha Dhatu Jadi Golden Temple (Balaghata, near town), Meghla, Shoilopropat, Sangu + Matamuhuri rivers.\n- Institutions: Bandarban Govt College, Bandarban Sadar Hospital.\n- Transport: Chattogram-Keranihat-Bandarban highway; chander gari jeep + boat in remote areas.\n- CURRENT restriction: Bandarban district administration public notice 10 Dec 2026 discourages tourist visits until further notice to Chimbuk + Chimbuk-Thanchi road spots and all tourist spots in Rowangchhari, Ruma and Thanchi upazilas (security, KNF attack 3 Dec). Not described as total ban by officials, but advised NOT to go; CHECK bandarban.gov.bd/DC office before any plan.\n- Normal rules when open: Ruma/Thanchi/Rowangchhari checkpost registration with NID copy + mobile, registered local guide mandatory, stay in permitted areas, foreigners via tour operator + DC permission. Golden Temple is near town, Nilgiri far on hilltop — not same place.",
+ "topic": "district"
+},
+{
+ "id": "district-khagrachhari",
+ "keywords": [
+  "খাগড়াছড়ি জেলা",
+  "খাগড়াছড়ি",
+  "Khagrachhari district",
+  "khagrachhari jela",
+  "আলুটিলা গুহা",
+  "রিসাং ঝরনা",
+  "দেবতা পুকুর",
+  "মায়াবিনী লেক"
+ ],
+ "source": "khagrachhari.gov.bd + bangladesh.gov.bd; Sajek closure reports Oct-Nov 2026; verified 2026-12-17.",
+ "text": "- Khagrachhari (খাগড়াছড়ি) district, Chattogram Division, Hill Tracts; hills, cave, waterfalls; gateway road to Sajek; portal khagrachhari.gov.bd. Emergency 999, info 333.\n- Places: Alutila mysterious cave + Risang waterfall (Matiranga area), Horticulture Park hanging bridge, Debata Pukur (Nunchhari), Mayabini Lake, Tareng.\n- Institutions: Khagrachhari Govt College, Khagrachhari modern district sadar hospital.\n- Transport: road only (Dhaka/Chattogram bus, hill roads); NO direct railway in Khagrachhari.\n- Guards: Sajek Valley is NOT in Khagrachhari — it is Rangamati/Baghaichhari, reached via Khagrachhari-Dighinala; Sajek tourist travel suspended from 22 Oct 2026 until further notice, CHECK before travel. Alutila cave: carry torch/mashal, slippery rock. Rivers Chengi + Maini.",
+ "topic": "district"
+},
+{
+ "id": "district-cumilla",
+ "keywords": [
+  "কুমিল্লা জেলা",
+  "কুমিল্লা",
+  "Cumilla district",
+  "Comilla",
+  "cumilla jela",
+  "ময়নামতি",
+  "শালবন বিহার",
+  "রসমালাই",
+  "খাদি",
+  "BARD",
+  "ধর্মসাগর",
+  "লালমাই"
+ ],
+ "source": "comilla.gov.bd district portal + bangladesh.gov.bd; verified 2026-12-17.",
+ "text": "- Cumilla (কুমিল্লা, old spelling Comilla) district, Chattogram Division; ancient Samatata/Lalmai heritage, Gomti River; famous khadi cloth + roshmalai; portal comilla.gov.bd, board comillaboard.gov.bd. Emergency 999, info 333.\n- Places: Mainamati + Shalban Bihar, Mainamati War Cemetery (near cantonment), BARD Kotbari, Dharmasagar dighi, Lalmai hills, Rupban Mura, Itakhola Mura.\n- Institutions: Cumilla University CoU, Cumilla Victoria Govt College, Cumilla Medical College, Cumilla Cadet College.\n- Transport: Dhaka-Chattogram highway; rail Cumilla/Laksam/Akhaura routes.\n- Museum/Shalban visit: check weekly holiday (often Sunday) + hours CHECK OFFICIAL. Buy roshmalai from recognised shop.",
+ "topic": "district"
+},
+{
+ "id": "district-brahmanbaria",
+ "keywords": [
+  "ব্রাহ্মণবাড়িয়া জেলা",
+  "ব্রাহ্মণবাড়িয়া",
+  "Brahmanbaria district",
+  "brahmanbaria jela",
+  "তিতাস",
+  "আখাউড়া স্থলবন্দর",
+  "ছানামুখী",
+  "আলাউদ্দিন খাঁ",
+  "আশুগঞ্জ"
+ ],
+ "source": "brahmanbaria.gov.bd + bangladesh.gov.bd; verified 2026-12-17.",
+ "text": "- Brahmanbaria (ব্রাহ্মণবাড়িয়া) district, Chattogram Division; Titas + Meghna rivers, literature/music heritage, birthplace of Ustad Allauddin Khan (Shibpur, Nabinagar); famous chhanamukhi sweet; portal brahmanbaria.gov.bd. Emergency 999, info 333.\n- Places: Titas River (Adwaita Mallabarman novel), Ashuganj power station, Akhaura land port + rail junction, Kal Bhairab temple, Ulchapara mosque, Arifail mosque Sarail, Titas gas field.\n- Institutions: Brahmanbaria Govt College, Brahmanbaria Medical College (private), 250-bed general hospital.\n- Transport: Dhaka-Sylhet / Cumilla-Sylhet highway; rail Akhaura junction + Brahmanbaria station.\n- Guards: Akhaura land port/junction is in Brahmanbaria, NOT Cumilla. India travel via Akhaura needs valid passport/visa + travel tax rules CHECK OFFICIAL.",
+ "topic": "district"
+},
+{
+ "id": "district-chandpur",
+ "keywords": [
+  "চাঁদপুর জেলা",
+  "চাঁদপুর",
+  "Chandpur district",
+  "chandpur jela",
+  "ইলিশের বাড়ি",
+  "বড়স্টেশন মোলহেড",
+  "হাজীগঞ্জ বড় মসজিদ",
+  "তিন নদীর মোহনা"
+ ],
+ "source": "chandpur.gov.bd + bangladesh.gov.bd; CSTU rename report Sep 2026 marked CHECK; verified 2026-12-17.",
+ "text": "- Chandpur (চাঁদপুর) district, Chattogram Division; confluence of Padma, Meghna + Dakatia rivers; known as Ilish er Bari (home of hilsa); portal chandpur.gov.bd. Emergency 999, info 333.\n- Places: Boro Station Molhead (three-river confluence, sunset), Raktadhara memorial, Mini Cox's Bazar Meghna char, Hajiganj historic big mosque, Rupsa zamindar house.\n- Institutions: Chandpur Science and Technology University CSTU (rename to Chandpur University reported Sep 2026, CHECK current official name), Chandpur Govt College, Chandpur Medical College.\n- Transport: launch Dhaka Sadarghat-Chandpur, road, rail Chandpur-Laksam-Chattogram.\n- Guards: hilsa fishing ban periods for mother hilsa/jatka protection — CHECK current dates official. Not launch-only; road + rail also exist.",
+ "topic": "district"
+},
+{
+ "id": "district-noakhali",
+ "keywords": [
+  "নোয়াখালী জেলা",
+  "নোয়াখালী",
+  "Noakhali district",
+  "noakhali jela",
+  "মাইজদী",
+  "Maijdee",
+  "নিঝুম দ্বীপ",
+  "বজরা শাহী মসজিদ",
+  "গান্ধী আশ্রম",
+  "NSTU"
+ ],
+ "source": "noakhali.gov.bd; medical college rename gazette 31 Oct 2024 (Daily Star/New Age, nmc.gov.bd); verified 2026-12-17.",
+ "text": "- Noakhali (নোয়াখালী) district, Chattogram Division; Meghna estuary + Bay of Bengal coast, agriculture/fisheries/remittance; portal noakhali.gov.bd. Emergency 999, info 333.\n- HQ guard: district headquarters is Maijdee (মাইজদী) — old Noakhali town was lost to Meghna river erosion; do not say HQ is 'Noakhali town'.\n- Places: Nijhum Dwip National Park (Hatiya, spotted deer + keora forest), Bajra Shahi Mosque + Gandhi Ashram (Sonaimuri), Musapur closure/sea beach (Companiganj).\n- Institutions: Noakhali Science and Technology University NSTU (Sonapur), Noakhali Govt College, Noakhali Medical College (renamed 31 Oct 2024 from Abdul Malek Ukil Medical College — use current name).\n- Transport: Dhaka-Noakhali highway; rail Maijdee/Chowmuhani/Sonapur; boat to Hatiya/Nijhum Dwip (check launch + tide + cyclone warning).\n- Guards: Nijhum Dwip is Noakhali/Hatiya, not Lakshmipur/Bhola.",
+ "topic": "district"
+},
+{
+ "id": "district-feni",
+ "keywords": [
+  "ফেনী জেলা",
+  "ফেনী",
+  "Feni district",
+  "feni jela",
+  "মুহুরী প্রজেক্ট",
+  "Muhuri project",
+  "বিলোনিয়া স্থলবন্দর",
+  "বিজয় সিংহ দীঘি",
+  "শমসের গাজী"
+ ],
+ "source": "feni.gov.bd + bangladesh.gov.bd; verified 2026-12-17.",
+ "text": "- Feni (ফেনী) district, Chattogram Division; Feni, Muhuri, Kohua + Chhoto Feni rivers; Dhaka-Chattogram link district; portal feni.gov.bd. Emergency 999, info 333.\n- Places: Muhuri Project (Sonagazi), Bijoy Singh Dighi, Rajajhir Dighi, Shamsher Gazi bamboo fort/tunnel (Chhagalnaiya), Belonia land port (Parshuram).\n- Institutions: Feni Govt College, Feni Girls Cadet College, Feni 250-bed general hospital.\n- Transport: Dhaka-Chattogram highway (Mohipal flyover), Feni rail junction.\n- Guards: Muhuri Project is Feni/Sonagazi, NOT Noakhali (near Mirsharai/Noakhali border). Belonia land port travel needs valid passport/visa CHECK OFFICIAL. Monsoon: dam/water safety at Muhuri.",
+ "topic": "district"
+},
+{
+ "id": "district-lakshmipur",
+ "keywords": [
+  "লক্ষ্মীপুর জেলা",
+  "লক্ষ্মীপুর",
+  "Lakshmipur district",
+  "lakshmipur jela",
+  "মজু চৌধুরীর হাট",
+  "দালাল বাজার জমিদার বাড়ি",
+  "সয়াবিন",
+  "রামগতি"
+ ],
+ "source": "lakshmipur.gov.bd + bangladesh.gov.bd; verified 2026-12-17.",
+ "text": "- Lakshmipur (লক্ষ্মীপুর) district, Chattogram Division; Meghna River coast, coconut/betel nut/soybean/hilsa; separate district since 1984 (not part of Noakhali now); portal lakshmipur.gov.bd. Emergency 999, info 333.\n- Places: Dalal Bazar zamindar house (Sadar), Kamankhola zamindar house, Tita Khan Jame Mosque, Moju Chowdhury Hat + Meghna bank, Ramgati Alexander Meghna beach.\n- Institutions: Lakshmipur Govt College, Lakshmipur Sadar Hospital.\n- Transport: road Dhaka/Noakhali highway; ferry/launch Moju Chowdhury Hat to Bhola Ilisha + Barishal side (check schedule + weather). NO direct railway in Lakshmipur.\n- Rivers Meghna, Dakatia, Rahmatkhali. Soybean: among top producing districts.",
+ "topic": "district"
+},
+{
+ "id": "district-rajshahi",
+ "topic": "district",
+ "keywords": [
+  "পুঠিয়া কোন জেলায়",
+  "puthia rajshahi", 
+  "রাজশাহী জেলা",
+  "Rajshahi district",
+  "rajshahi jela",
+  "পুঠিয়া রাজবাড়ি",
+  "Puthia Rajbari",
+  "বরেন্দ্র জাদুঘর",
+  "Varendra Museum",
+  "বাঘা মসজিদ",
+  "সিল্ক সিটি",
+  "রাজশাহীর আম"
+ ],
+ "text": "- Rajshahi district, Rajshahi Division, divisional HQ on Padma river, Barind region; silk city, mango, clean green city. 9 upazilas: Bagha, Bagmara, Charghat, Durgapur, Godagari, Mohanpur, Paba, Puthia, Tanore; plus Rajshahi City Corporation. Portal rajshahi.gov.bd, board rajshahiboard.gov.bd. - Famous: Padma embankment/T-Bandh, Varendra Research Museum (1910, oldest museum in Bangladesh), Puthia Rajbari + temple complex in Puthia upazila of RAJSHAHI district (NOT Natore), Bagha Shahi Mosque (1523-24, Bagha upazila). - Institutions: Rajshahi University (RU), RUET, Rajshahi Medical College, Rajshahi College (HSC + honours/masters). - Transport: Dhaka-Rajshahi highway, Rajshahi railway station, Shah Makhdum Airport (domestic, CHECK schedule). Emergency 999, info 333.",
+ "source": "rajshahi.gov.bd; Banglapedia Rajshahi District (9 upazilas, Varendra Museum); Puthia/Bagha verified 2026-12-17, other-AI entry not as-is."
+},
+{
+ "id": "district-chapainawabganj",
+ "topic": "district",
+ "keywords": [
+  "ছোট সোনা মসজিদ কোন উপজেলায়",
+  "ছোট সোনা মসজিদ কোথায়",
+  "choto sona mosque shibganj", 
+  "চাঁপাইনবাবগঞ্জ জেলা",
+  "Chapainawabganj district",
+  "chapai nawabganj jela",
+  "ছোট সোনা মসজিদ",
+  "Choto Sona Mosque",
+  "আমের রাজধানী",
+  "সোনামসজিদ স্থলবন্দর",
+  "গৌড় চাঁপাইনবাবগঞ্জ"
+ ],
+ "text": "- Chapai Nawabganj district, Rajshahi Division, westernmost border district, Padma + Mahananda rivers, part of historic Gaur. 5 upazilas: Chapai Nawabganj Sadar, Shibganj, Gomastapur, Nachole, Bholahat. Portal chapainawabganj.gov.bd. - Famous: mango capital (Khirsapat GI, Langra, Fazli; Kansat mango market Shibganj), Choto Sona Mosque + Darasbari Mosque/Madrasa + Tahkhana in Shibganj upazila (Bangladesh part of Gaur, NOT Rajshahi city), Sonamasjid land port (India trade; passenger rules CHECK official). - Institutions: Nawabganj Govt College, district sadar hospital. Transport Rajshahi highway + Chapai Nawabganj railway station.",
+ "source": "chapainawabganj.gov.bd; Gaur/Choto Sona Shibganj + 5 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-naogaon",
+ "topic": "district",
+ "keywords": [
+  "পাহাড়পুর কোন জেলায়",
+  "paharpur naogaon", 
+  "নওগাঁ জেলা",
+  "Naogaon district",
+  "naogaon jela",
+  "পাহাড়পুর বৌদ্ধ বিহার",
+  "Paharpur",
+  "সোমপুর মহাবিহার",
+  "কুসুম্বা মসজিদ",
+  "আলতাদীঘি"
+ ],
+ "text": "- Naogaon district, Rajshahi Division, largest district of the division by area, Barind, Atrai + Little Jamuna/Punarbhaba rivers. 11 upazilas: Naogaon Sadar, Atrai, Badalgachhi, Dhamoirhat, Mahadebpur, Manda, Niamatpur, Patnitala, Porsha, Raninagar, Sapahar. Portal naogaon.gov.bd. - Famous: Somapura Mahavihara at Paharpur, Badalgachhi upazila of NAOGAON (UNESCO World Heritage 1985, Pala period, NOT Bogura; nearest rail Jamalganj in Joypurhat), Kusumba Shahi Mosque (1558-59, Manda), Altadighi National Park (Dhamoirhat), Dubolhati Rajbari, Patisar Rabindra Kacharibari. - Institutions: Naogaon Govt College, Naogaon Medical College. Transport road via Rajshahi/Bogura/Joypurhat; no sadar rail station in town, Santahar/Jamalganj nearby - CHECK railway.",
+ "source": "naogaon.gov.bd; UNESCO Paharpur 1985 Badalgachhi; Kusumba Manda 1558-59; 11 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-natore",
+ "topic": "district",
+ "keywords": [
+  "নাটোর জেলা",
+  "Natore district",
+  "natore jela",
+  "উত্তরা গণভবন",
+  "Uttara Ganabhaban",
+  "কাঁচাগোল্লা",
+  "kachagolla",
+  "চলনবিল নাটোর",
+  "নাটোর রাজবাড়ি"
+ ],
+ "text": "- Natore district, Rajshahi Division. 7 upazilas: Natore Sadar, Bagatipara, Baraigram, Gurudaspur, Lalpur, Naldanga, Singra. Portal natore.gov.bd. - Famous: kachagolla sweet (GI product 2023, NOT rasmalai - that is Cumilla), Natore Rajbari (Rani Bhabani), Uttara Ganabhaban at Dighapatia (official northern residence of head of government; ticket entry, may close on official visits - CHECK), Chalan Beel wetland mainly Singra/Gurudaspur side but shared with Sirajganj + Pabna districts (not Natore only), medicinal herb village Laxmipur-Kholabaria. - Institutions: Nawab Siraj-ud-Dowla Govt College (NS College), sadar hospital. Transport Dhaka-Natore-Rajshahi highway + Natore railway station.",
+ "source": "natore.gov.bd; kachagolla GI Aug 2023; Chalan Beel 3 districts; 7 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-joypurhat",
+ "topic": "district",
+ "keywords": [
+  "joypurhat upazila koyti",
+  "জয়পুরহাট উপজেলা কয়টি",
+  "joypurhat kon bibhag", 
+  "জয়পুরহাট জেলা",
+  "Joypurhat district",
+  "joypurhat jela",
+  "জয়পুরহাট কোন বিভাগ",
+  "জয়পুরহাট উপজেলা",
+  "চুনাপাথর জয়পুরহাট"
+ ],
+ "text": "- Joypurhat district, RAJSHAHI Division (NOT Rangpur). 5 upazilas: Joypurhat Sadar, Akkelpur, Kalai, Khetlal, Panchbibi. Portal joypurhat.gov.bd. - Known: small northern district, rice/potato farming, sugar mill, underground limestone deposit (Panchbibi area, deep subsurface - not open mine tourism) + cement factory, Small Jamuna + Tulshiganga rivers. Nearest railway town for Paharpur (which is in Naogaon/Badalgachhi). - Institutions: Joypurhat Govt College, district modern/sadar hospital. Transport: Joypurhat railway station on Dhaka-Dinajpur/Panchagarh line + road via Bogura.",
+ "source": "joypurhat.gov.bd; Banglapedia Joypurhat (Rajshahi Division, limestone 1964, cement); 5 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-bogura",
+ "topic": "district",
+ "keywords": [
+  "মহাস্থানগড় কোথায়",
+  "মহাস্থানগড় কোন জেলায়",
+  "bogura kon bibhag",
+  "বগুড়া কোন বিভাগে",
+  "bogura upazila koyti", 
+  "বগুড়া জেলা",
+  "Bogura district",
+  "bogura jela",
+  "মহাস্থানগড়",
+  "Mahasthangarh",
+  "বগুড়ার দই",
+  "বেহুলার বাসর ঘর",
+  "গোকুল মেধ",
+  "বগুড়া কোন বিভাগ"
+ ],
+ "text": "- Bogura district, RAJSHAHI Division (NOT Rangpur), Karatoya river, north Bengal trade/agriculture hub. 12 upazilas: Bogura Sadar, Adamdighi, Dhunat, Dhupchanchia, Gabtali, Kahaloo, Nandigram, Sariakandi, Shajahanpur, Sherpur, Shibganj, Sonatala. Portal bogra.gov.bd (old spelling in domain). - Famous: Mahasthangarh in Shibganj upazila of BOGURA (ancient Pundranagara/Pundravardhana capital, earliest urban site, UNESCO tentative list - NOT World Heritage yet, NOT Sirajganj), Gokul Medh/Behular Basar Ghar (6th-7th century Buddhist podium, folklore link), Bogura doi (curd). - Institutions: Govt Azizul Haque College, Shaheed Ziaur Rahman Medical College Hospital (current name, DGHS Dec 2026), Bogura Polytechnic. Transport Dhaka-Bogura-Rangpur highway + Bogura/Santahar rail.",
+ "source": "bogra.gov.bd; Mahasthangarh Shibganj Bogura Pundravardhana; SZMCH current name DGHS registry updated 14 Dec 2026; verified 2026-12-17."
+},
+{
+ "id": "district-pabna",
+ "topic": "district",
+ "keywords": [
+  "পাবনা জেলা",
+  "Pabna district",
+  "pabna jela",
+  "এডওয়ার্ড কলেজ পাবনা",
+  "PUST",
+  "পাবনা মানসিক হাসপাতাল",
+  "পাবনা কোন বিভাগ"
+ ],
+ "text": "- Pabna district, RAJSHAHI Division (NOT Dhaka), Padma + Ichamati rivers. 9 upazilas: Pabna Sadar, Atgharia, Bera, Bhangura, Chatmohar, Faridpur, Ishwardi, Santhia, Sujanagar (Faridpur here is an upazila of Pabna, not Faridpur district). Portal pabna.gov.bd. - Institutions: Pabna University of Science and Technology (PUST), Govt Edward College (government college), Pabna Medical College, Pabna Mental Hospital at Hemayetpur (est. 1959, country's largest psychiatric hospital; govt project to upgrade into international-standard mental health institute by Dec 2027 - current name still Pabna Mental Hospital, CHECK official). - Transport road via Jamuna Bridge/Bera, rail via Ishwardi junction + Pabna station - CHECK railway schedule.",
+ "source": "pabna.gov.bd; Pabna Mental Hospital Hemayetpur 1959 + upgrade project ECNEC Oct 2025 bdnews24; 9 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-sirajganj",
+ "topic": "district",
+ "keywords": [
+  "রবীন্দ্র কাছারি বাড়ি",
+  "শাহজাদপুর রবীন্দ্র",
+  "rabindra kacharibari shahjadpur", 
+  "সিরাজগঞ্জ জেলা",
+  "Sirajganj district",
+  "sirajganj jela",
+  "রবীন্দ্র কাছারি বাড়ি শাহজাদপুর",
+  "যমুনা সেতু সিরাজগঞ্জ",
+  "সিরাজগঞ্জ কোন বিভাগ",
+  "তাঁত সিরাজগঞ্জ"
+ ],
+ "text": "- Sirajganj district, RAJSHAHI Division (NOT Rangpur), west bank of Jamuna river, handloom/tant + dairy/agriculture. 9 upazilas: Sirajganj Sadar, Belkuchi, Chauhali, Kamarkhanda, Kazipur, Raiganj, Shahjadpur, Tarash, Ullapara. Portal sirajganj.gov.bd. - Famous: Jamuna Bridge west end (bridge renamed from Bangabandhu Bridge to Jamuna Bridge 26 Feb 2025; separate Jamuna Railway Bridge), Rabindra Kacharibari at Shahjadpur upazila, Chalan Beel part (Tarash side), town protection embankment/crossbar. - Institutions: Rabindra University Bangladesh at Shahjadpur, Sirajganj Govt College, Sirajganj Medical College (renamed from Shahid M Mansur Ali Medical College, reported Dec 2026). Transport Dhaka-Tangail-Jamuna highway gateway to north-west + rail via Soydabad/Ullapara - CHECK railway.",
+ "source": "sirajganj.gov.bd; Jamuna Bridge rename 26 Feb 2025 Daily Star; Sirajganj Medical College rename New Age 12 Dec 2026; 9 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-khulna",
+ "topic": "district",
+ "keywords": [
+  "খুলনা জেলা",
+  "Khulna district",
+  "khulna jela",
+   "khulna kon bibhag",
+  "খুলনা কোন বিভাগ",
+  "রূপসা নদী খুলনা",
+  "KU KUET খুলনা",
+  "খুলনা বিশ্ববিদ্যালয় কোন জেলায়",
+  "khulna university kuet",
+  "খুলনা বিমানবন্দর আছে কি",
+  "khan jahan ali airport khulna",
+  "খুলনা উপজেলা কয়টি"
+ ],
+ "text": "- Khulna district, KHULNA Division headquarters, on Rupsha-Bhairab rivers, shrimp/fish, jute and industry. 9 upazilas: Batiaghata, Dacope, Dighalia, Dumuria, Koyra, Paikgachha, Phultala, Rupsha, Terokhada, plus Khulna City Corporation. Portal khulna.gov.bd, division khulnadiv.gov.bd. Emergency 999, govt info 333. - Famous: Rupsha bridge/ghat, Gallamari memorial, Sundarbans gateway side (Dacope/Koyra; Sundarbans also in Bagerhat and Satkhira districts - entry needs Forest Department pass/guide, CHECK official). GUARD: Mongla sea port is NOT in Khulna district - it is in Mongla upazila, Bagerhat district. - Institutions: Khulna University (KU), KUET, Khulna Agricultural University (KAU, est. 2019), Khulna Medical College, Govt BL College, and Khulna Medical University (renamed from Sheikh Hasina Medical University, Khulna in 2025 - supervises medical/nursing colleges of Khulna Division). - Transport: road via Padma Bridge, rail Khulna station incl. Dhaka-Khulna via Padma Bridge rail link (opened Dec 2024) and Khulna-Mongla rail - CHECK railway schedule. NO operating airport in Khulna: Khan Jahan Ali Airport is a long-stalled planned project at Rampal, Bagerhat (land acquired, no flights; feasibility/foreign interest reported 2026 - CHECK CAAB); nearest operating airport Jashore.",
+ "source": "khulna.gov.bd; khulnadiv.gov.bd; Khulna Medical University rename ordinance 13 Apr 2025; Khan Jahan Ali Airport stalled Rampal Bagerhat Daily Star/New Nation 2026; 9 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-bagerhat",
+ "topic": "district",
+ "keywords": [
+  "মোংলা বন্দর কোন জেলায়",
+  "mongla port kon jelay",
+  "Mongla port Bagerhat",
+  "ষাট গম্বুজ মসজিদ কোন জেলায়",
+  "shat gombuj masjid bagerhat",
+  "sixty dome mosque bagerhat",
+  "বাগেরহাট জেলা",
+  "Bagerhat district",
+  "bagerhat jela",
+   "bagerhat kon bibhag",
+  "খান জাহান আলী মাজার বাগেরহাট",
+  "ষাট গম্বুজ কয়টি গম্বুজ"
+ ],
+ "text": "- Bagerhat district, KHULNA Division, Khan Jahan Ali heritage, Sundarbans coast and Mongla sea port. 9 upazilas: Bagerhat Sadar, Chitalmari, Fakirhat, Kachua, Mollahat, Mongla, Morrelganj, Rampal, Sarankhola. Portal bagerhat.gov.bd. Emergency 999/333. - GUARD: Mongla Port is in Mongla upazila, BAGERHAT district (NOT Khulna district), authority mpa.gov.bd. - Famous: Sixty Dome (Shat Gombuj) Mosque - part of UNESCO World Heritage Mosque City of Bagerhat (inscribed 1985); despite name it has 77 domes over main hall + 4 corner domes = 81 total, supported by 60 pillars. Khan Jahan Ali tomb and Thakur Dighi, Sundarbans Bagerhat side (Sarankhola/Mongla - Forest Department pass/guide needed, CHECK). - Institutions: Govt PC College (Prafulla Chandra College), district hospital. Planned Khan Jahan Ali Airport site is at Rampal, Bagerhat - not operating, no flights. - Transport: Khulna-Bagerhat-Mongla road, Khulna-Mongla rail link - CHECK schedule, river routes.",
+ "source": "bagerhat.gov.bd; mpa.gov.bd; UNESCO Mosque City of Bagerhat 1985, Sixty Dome 77+4=81 domes 60 pillars; Mongla Port Bagerhat verified 2026-12-17."
+},
+{
+ "id": "district-satkhira",
+ "topic": "district",
+ "keywords": [
+  "ভোমরা স্থলবন্দর কোন জেলায়",
+  "bhomra land port satkhira",
+  "ভোমরা বন্দর সাতক্ষীরা",
+  "সাতক্ষীরা জেলা",
+  "Satkhira district",
+  "satkhira jela",
+   "satkhira kon bibhag",
+  "সাতক্ষীরা উপজেলা কয়টি",
+  "সাতক্ষীরা ট্রেন আছে কি",
+  "satkhira sundarbans shyamnagar"
+ ],
+ "text": "- Satkhira district, KHULNA Division, south-west border district, shrimp, honey and Sundarbans coast. 7 upazilas: Assasuni, Debhata, Kalaroa, Kaliganj, Satkhira Sadar, Shyamnagar, Tala. Portal satkhira.gov.bd. Emergency 999/333. - GUARD: Bhomra land port is in SATKHIRA Sadar upazila (NOT Jashore), India side Gojadanga; travel/trade needs valid passport/visa/customs rules - CHECK official. - Famous: Sundarbans Satkhira range via Shyamnagar (Burigoalini/Munshiganj side - Forest Department permission/guide, CHECK), coastal areas. - Institutions: Satkhira Govt College, Satkhira Medical College. - Transport: road Khulna-Satkhira and river routes; NO direct railway in Satkhira district.",
+ "source": "satkhira.gov.bd; Bhomra Land Port Satkhira Sadar BLPA; 7 upazilas incl. Tala verified 2026-12-17."
+},
+{
+ "id": "district-jashore",
+ "topic": "district",
+ "keywords": [
+  "বেনাপোল স্থলবন্দর কোন জেলায়",
+  "benapole land port jashore",
+  "বেনাপোল যশোর শার্শা",
+  "যশোর জেলা",
+  "Jashore district",
+  "jessore district",
+  "jashore jela",
+   "jashore kon bibhag",
+  "সাগরদাঁড়ি কোন জেলায়",
+  "মধুসূদন দত্ত বাড়ি যশোর",
+  "গদখালী ফুল যশোর",
+  "যশোর বিমানবন্দর"
+ ],
+ "text": "- Jashore district (official spelling Jashore, old Jessore; portal still jessore.gov.bd), KHULNA Division, Bhairab-Kapotakkho rivers, agriculture, flowers and Benapole land port. 8 upazilas: Abhaynagar, Bagherpara, Chaugachha, Jashore Sadar, Jhikargachha, Keshabpur, Manirampur, Sharsha. Emergency 999/333. - GUARD: Benapole land port is in Sharsha upazila, JASHORE district (NOT Satkhira); India side Petrapole - passport/visa/travel tax/customs CHECK official. - Famous: Michael Madhusudan Dutt house at Sagardari, Keshabpur; Gadkhali flower area, Jhikargachha. - Institutions: Jashore University of Science and Technology (JUST, ex-Jessore spelling changed 2018), Govt MM College, Jashore Medical College. - Transport: road via Padma Bridge, rail Jashore/Benapole incl. Dhaka-Benapole via Padma Bridge rail link Dec 2024, Jashore Airport (domestic) - CHECK schedules.",
+ "source": "jessore.gov.bd; Benapole Sharsha Jashore BLPA; JUST rename spelling 2018; 8 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-narail",
+ "topic": "district",
+ "keywords": [
+  "নড়াইল জেলা",
+  "Narail district",
+  "narail jela",
+   "narail kon bibhag",
+  "এস এম সুলতান নড়াইল",
+  "sm sultan narail",
+  "নড়াইল কোন বিভাগ",
+  "নড়াইল ট্রেন স্টেশন",
+  "narail railway station"
+ ],
+ "text": "- Narail district, KHULNA Division (NOT Barishal), Chitra/Madhumati/Nabaganga rivers, art and sports heritage. 3 upazilas: Kalia, Lohagara, Narail Sadar. Portal narail.gov.bd. Emergency 999/333. - Famous: painter SM Sultan birthplace and SM Sultan collection/museum in Narail town (NOT Jashore), Chitra river bank. - Institutions: Govt Victoria College Narail, district hospital. - Transport: road via Padma/Madhumati bridges AND rail - Narail railway station opened 24 Dec 2024 on Dhaka-Jashore Padma Bridge rail link (Dhaka-Khulna/Benapole trains stop) - CHECK railway schedule; older info saying road-only is outdated.",
+ "source": "narail.gov.bd; Narail station opened 24 Dec 2024 Daily Star; 3 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-magura",
+ "topic": "district",
+ "keywords": [
+  "মাগুরা জেলা",
+  "Magura district",
+  "magura jela",
+   "magura kon bibhag",
+  "মাগুরা কোন বিভাগ",
+  "মাগুরা উপজেলা",
+  "মাগুরা মেডিকেল কলেজ",
+  "রাজা সীতারাম রায় মাগুরা"
+ ],
+ "text": "- Magura district, KHULNA Division (NOT Dhaka), Gorai/Madhumati/Nabaganga rivers, agriculture and jute. 4 upazilas: Magura Sadar, Mohammadpur, Shalikha, Sreepur. Portal magura.gov.bd. Emergency 999/333. - Famous: Raja Sitaram Ray palace/heritage at Mohammadpur, river banks. - Institutions: Govt Hossain Shaheed Suhrawardy College, Magura Medical College (exists, est. 2018). - Transport: road Dhaka-Khulna/Jashore via Padma and Madhumati bridges; no railway station in Magura district - CHECK road route.",
+ "source": "magura.gov.bd; Magura Medical College 2018 DGME list; 4 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-jhenaidah",
+ "topic": "district",
+ "keywords": [
+  "ঝিনাইদহ জেলা",
+  "Jhenaidah district",
+  "jhenaidah jela",
+   "jhenaidah kon bibhag",
+  "ঝিনাইদহ কোন বিভাগ",
+  "ঝিনাইদহ উপজেলা",
+  "ইসলামী বিশ্ববিদ্যালয় ঝিনাইদহ",
+  "কেসি কলেজ ঝিনাইদহ"
+ ],
+ "text": "- Jhenaidah district, KHULNA Division (NOT Rajshahi), Kapotakkho/Nabaganga/Chitra rivers, agriculture. 6 upazilas: Harinakundu, Jhenaidah Sadar, Kaliganj, Kotchandpur, Maheshpur, Shailkupa. Portal jhenaidah.gov.bd. Emergency 999/333. - Famous: Naldanga Rajbari area, Kaliganj heritage sites, Kapotakkho bank. - Institutions: Govt KC College (Keshab Chandra College), district hospital. Islamic University campus at Shantidanga-Dulalpur is on Kushtia-Jhenaidah border area, about 22 km north of Jhenaidah town and 24 km south of Kushtia town - commonly called Islamic University, Kushtia (iu.ac.bd); do not place it inside Jhenaidah town. - Transport: road Jashore-Jhenaidah-Kushtia; no railway station in Jhenaidah district.",
+ "source": "jhenaidah.gov.bd; iu.ac.bd Shantidanga-Dulalpur 24km S Kushtia 22km N Jhenaidah; 6 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-kushtia",
+ "topic": "district",
+ "keywords": [
+  "শিলাইদহ কুঠিবাড়ি কোন জেলায়",
+  "shilaidaha kuthibari kushtia",
+  "লালন সাঁই আখড়া কোথায়",
+  "lalon akhra cheuria kushtia",
+  "কুষ্টিয়া জেলা",
+  "Kushtia district",
+  "kushtia jela",
+   "kushtia kon bibhag",
+  "ইসলামী বিশ্ববিদ্যালয় কোন জেলায়",
+  "islamic university kushtia jhenaidah",
+  "iu kushtia location",
+  "হার্ডিঞ্জ ব্রিজ কুষ্টিয়া পাবনা"
+ ],
+ "text": "- Kushtia district, KHULNA Division, Padma/Gorai rivers, Lalon and Rabindranath heritage. 6 upazilas: Bheramara, Daulatpur, Khoksa, Kumarkhali, Kushtia Sadar, Mirpur. Portal kushtia.gov.bd. Emergency 999/333. - GUARDS: Shilaidaha Kuthibari (Rabindranath Tagore) is in Kumarkhali upazila, KUSHTIA (NOT Pabna). Lalon Shah akhra/mausoleum at Cheuria, Kumarkhali upazila, Kushtia, near Kushtia town. Hardinge rail bridge and Lalon Shah road bridge cross Padma between Paksey/Ishwardi (Pabna) and Bheramara (Kushtia) - shared Pabna-Kushtia, not Kushtia alone. - Institutions: Islamic University (IU) campus Shantidanga-Dulalpur on Kushtia-Jhenaidah highway/border area, 175 acres, about 24 km south of Kushtia town and 22 km north of Jhenaidah town, commonly Islamic University Kushtia, iu.ac.bd - answer both districts/border, not one town only. Kushtia Govt College, Kushtia Medical College. - Transport: road and rail Kushtia Court / Poradah junction - CHECK schedule.",
+ "source": "kushtia.gov.bd; iu.ac.bd campus location; Lalon Cheuria Kumarkhali + Shilaidaha Kumarkhali verified 2026-12-17."
+},
+{
+ "id": "district-chuadanga",
+ "topic": "district",
+ "keywords": [
+  "চুয়াডাঙ্গা জেলা",
+  "Chuadanga district",
+  "chuadanga jela",
+   "chuadanga kon bibhag",
+  "চুয়াডাঙ্গা কোন বিভাগ",
+  "দর্শনা চুয়াডাঙ্গা",
+  "darshana chuadanga",
+  "চুয়াডাঙ্গা উপজেলা"
+ ],
+ "text": "- Chuadanga district, KHULNA Division (NOT Rajshahi), Mathabhanga river, border agriculture. 4 upazilas: Alamdanga, Chuadanga Sadar, Damurhuda, Jibannagar. Portal chuadanga.gov.bd. Emergency 999/333. - Famous: Darshana border/rail area in Damurhuda, Carew and Co sugar industry at Darshana - CHECK current official name/status before stating details. - Institutions: Chuadanga Govt College, district hospital. - Transport: road and important rail Chuadanga and Darshana stations on western line - CHECK railway schedule and border rules.",
+ "source": "chuadanga.gov.bd; Darshana Chuadanga land port/rail; 4 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-meherpur",
+ "topic": "district",
+ "keywords": [
+  "মুজিবনগর কোন জেলায়",
+  "mujibnagar meherpur",
+  "মুজিবনগর স্মৃতিসৌধ মেহেরপুর",
+  "মেহেরপুর জেলা",
+  "Meherpur district",
+  "meherpur jela",
+   "meherpur kon bibhag",
+  "মেহেরপুর উপজেলা",
+  "মেহেরপুর বিশ্ববিদ্যালয়",
+  "meherpur university mujibnagar"
+ ],
+ "text": "- Meherpur district, KHULNA Division, one of smallest districts, Bhairab river, Liberation War heritage. 3 upazilas: Gangni, Meherpur Sadar, Mujibnagar. Portal meherpur.gov.bd. Emergency 999/333. - GUARD: Mujibnagar is an upazila of MEHERPUR district (NOT Kushtia now; historically Baidyanathtala in then Kushtia). Provisional Government of Bangladesh formed 10 Apr 1971, oath taken 17 Apr 1971 at Mujibnagar; memorial complex there - note sculptures damaged Aug 2024, CHECK current condition/opening. Amjhupi Neel Kuthi also Meherpur. - Institutions: Meherpur Govt College, general hospital, Meherpur University (renamed from Mujibnagar University Jan 2025, early establishment stage - CHECK admission/activity official). - Transport: road Meherpur-Kushtia/Chuadanga; NO direct railway in Meherpur district.",
+ "source": "meherpur.gov.bd; Mujibnagar oath 17 Apr 1971 Meherpur; Meherpur University rename Jan 2025; 3 upazilas verified 2026-12-17."
+},
+{
+ "id": "district-barishal",
+ "keywords": [
+  "বরিশাল জেলা",
+  "Barishal district",
+  "barishal jela",
+  "বরিশাল কোন বিভাগ",
+  "barishal kon bibhag",
+  "বরিশালে ট্রেন আছে কি",
+  "barishal train ache ki",
+  "দুর্গাসাগর বরিশাল",
+  "গুঠিয়া মসজিদ",
+  "বরিশাল বিশ্ববিদ্যালয়",
+  "শের-ই-বাংলা মেডিকেল"
+ ],
+ "source": "barisal.gov.bd + barisaldiv.gov.bd; 10 upazilas LGED/BBS; no-rail Barishal division Daily Star/Bhanga-Kuakata planned line; verified 2026-12-17.",
+ "text": "- Barishal (official spelling; also written Barisal) district, BARISHAL Division headquarters, Kirtankhola river, 'dhan nodi khal' region. 10 upazilas: Agailjhara, Babuganj, Bakerganj, Banaripara, Barishal Sadar, Gournadi, Hizla, Mehendiganj, Muladi, Wazirpur. Portal barisal.gov.bd. Emergency 999/333. - Famous: Durga Sagar (Babuganj), Guthia Baitul Aman Jame Mosque (Wazirpur), Oxford Mission Church, Bibir Pukur. Floating guava markets are mainly Bhimruli Jhalokati / Atghar-Kuriana Pirojpur / Banaripara junction canals, not Barishal city alone. - Institutions: University of Barishal, Sher-e-Bangla Medical College and Hospital, Govt BM College. - Transport: road via Padma Bridge, launch Dhaka Sadarghat, Barishal Airport (Babuganj). GUARD: Barishal Division has NO operating railway in any district (Bhanga-Kuakata line only planned/suspended - CHECK official before claiming progress); do not invent a Barishal train station.",
+ "topic": "district"
+},
+{
+ "id": "district-patuakhali",
+ "keywords": [
+  "কুয়াকাটা কোন জেলায়",
+  "kuakata kon jelay",
+  "kuakata patuakhali",
+  "পায়রা বন্দর কোন জেলায়",
+  "payra port patuakhali",
+  "পটুয়াখালী জেলা",
+  "Patuakhali district",
+  "patuakhali jela",
+  "PSTU দুমকি",
+  "pstu dumki"
+ ],
+ "source": "patuakhali.gov.bd; Payra Port Kalapara Patuakhali; PSTU Dumki; 8 upazilas verified 2026-12-17.",
+ "text": "- Patuakhali district, BARISHAL Division, Bay of Bengal coast. 8 upazilas: Bauphal, Dashmina, Dumki, Galachipa, Kalapara, Mirzaganj, Patuakhali Sadar, Rangabali. Portal patuakhali.gov.bd. Emergency 999/333. - GUARDS: Kuakata sea beach is in Kalapara upazila, PATUAKHALI (NOT Barishal district), known for sunrise and sunset views from same beach. Payra Sea Port is also Kalapara, Patuakhali. Lebur Char, Fatrar Bon, Sonar Char, Rakhain villages nearby - CHECK weather/BMD warning before coast travel. - Institutions: Patuakhali Science and Technology University (PSTU) at Dumki, Patuakhali Medical College, Patuakhali Govt College. - Transport: road via Padma + Payra bridges, launch Dhaka-Patuakhali; NO railway (planned Bhanga-Kuakata only).",
+ "topic": "district"
+},
+{
+ "id": "district-bhola",
+ "keywords": [
+  "ভোলা জেলা",
+  "Bhola district",
+  "bhola jela",
+  "বৃহত্তম দ্বীপ জেলা",
+  "largest island district bangladesh",
+  "মনপুরা ভোলা",
+  "চর কুকরি মুকরি",
+  "জ্যাকব টাওয়ার চরফ্যাশন"
+ ],
+ "source": "bhola.gov.bd; largest island district; 7 upazilas verified 2026-12-17.",
+ "text": "- Bhola district, BARISHAL Division, largest island district of Bangladesh, Meghna/Tetulia rivers, gas, buffalo curd, hilsa. 7 upazilas: Bhola Sadar, Borhanuddin, Char Fasson, Daulatkhan, Lalmohan, Manpura, Tazumuddin. Portal bhola.gov.bd. Emergency 999/333. - Famous: Manpura Island, Char Kukri-Mukri wildlife sanctuary, Jacob Tower (Char Fasson), Bir Sreshtho Mostafa Kamal museum, Shahbazpur gas field. - Institutions: Bhola Govt College, 250-bed general hospital. - Transport: mainly water - launch Dhaka Sadarghat, ferry/launch via Barishal and Ilisha (Majhu Chowdhury Hat, Lakshmipur side); no direct road bridge to mainland and NO railway. CHECK BMD cyclone signal before island travel.",
+ "topic": "district"
+},
+{
+ "id": "district-pirojpur",
+ "keywords": [
+  "পিরোজপুর জেলা",
+  "Pirojpur district",
+  "pirojpur jela",
+  "আটঘর কুড়িয়ানা ভাসমান পেয়ারা বাজার",
+  "আটঘর কুড়িয়ানা পিরোজপুর",
+  "আটঘর কুড়িয়ানা কোন জেলায়",
+  "pirojpur science technology university",
+  "পিরোজপুর বিজ্ঞান প্রযুক্তি বিশ্ববিদ্যালয়"
+ ],
+ "source": "pirojpur.gov.bd; university rename ordinance Feb 2025; GST list 2025-26; 7 upazilas verified 2026-12-17.",
+ "text": "- Pirojpur district, BARISHAL Division, Baleshwar/Kocha rivers, guava/amra/coconut, boat building. 7 upazilas: Bhandaria, Kawkhali, Mathbaria, Nazirpur, Nesarabad (Swarupkathi), Pirojpur Sadar, Zianagar. Portal pirojpur.gov.bd. Emergency 999/333. - Famous: Atghar-Kuriana floating guava market (Nesarabad/Swarupkathi, season roughly Jul-Aug), Rayerkathi Zamindar Bari, Haringpala river view. - Institutions: Pirojpur Science and Technology University (renamed 2025 from Bangabandhu Sheikh Mujibur Rahman Science and Technology University, Pirojpur; operating, GST cluster - CHECK admission official), Govt Sohrawardy College, district hospital. - Transport: road via Padma/Bekutia bridges and water; NO railway in Barishal Division.",
+ "topic": "district"
+},
+{
+ "id": "district-jhalokati",
+ "keywords": [
+  "ঝালকাঠি জেলা",
+  "Jhalokati district",
+  "jhalakathi jela",
+  "ভীমরুলী ভাসমান পেয়ারা বাজার",
+  "ভীমরুলী ভাসমান পেয়ারা বাজার কোন জেলায়",
+  "ভীমরুলী ঝালকাঠি",
+  "bhimruli guava market",
+  "ঝালকাঠি কোন বিভাগ"
+ ],
+ "source": "jhalakathi.gov.bd; 4 upazilas; Bhimruli Jhalokati verified 2026-12-17.",
+ "text": "- Jhalokati (Jhalakathi) district, BARISHAL Division, Sugandha/Bishkhali rivers, shital pati, guava, amra. 4 upazilas: Jhalokati Sadar, Kathalia, Nalchity, Rajapur. Portal jhalakathi.gov.bd. Emergency 999/333. - Famous: Bhimruli floating guava market (season roughly Jul-Aug, hire boat with life jacket), Kirtipasha Zamindar Bari, Saturia Rajapur linked to Sher-e-Bangla A K Fazlul Huq memory. - Institutions: Jhalokati Govt College, Sadar hospital. - Transport: road Barishal-Jhalokati-Khulna and water; NO railway.",
+ "topic": "district"
+},
+{
+ "id": "district-barguna",
+ "keywords": [
+  "বরগুনা জেলা",
+  "Barguna district",
+  "barguna jela",
+  "শুভ সন্ধ্যা সৈকত",
+  "টেংরাগিরি বরগুনা",
+  "হরিণঘাটা পাথরঘাটা",
+  "বিবিচিনি মসজিদ"
+ ],
+ "source": "barguna.gov.bd; 6 upazilas (Taltali added, older lists 5) verified 2026-12-17.",
+ "text": "- Barguna district, BARISHAL Division, coastal Payra/Bishkhali/Baleshwar rivers, forest and fisheries. 6 upazilas: Amtali, Bamna, Barguna Sadar, Betagi, Patharghata, Taltali. Portal barguna.gov.bd. Emergency 999/333. - Famous: Shuvo Shondha beach and Tengragiri ecopark (Taltali), Haringhata forest (Patharghata), Bibichini Shahi Mosque (Betagi). CHECK BMD warning before coast/forest travel. - Institutions: Barguna Govt College, general hospital. - Transport: road via Padma/Payra-Amtali links and water; NO railway.",
+ "topic": "district"
+},
+{
+ "id": "district-sylhet",
+ "keywords": [
+  "সিলেট জেলা",
+  "Sylhet district",
+  "sylhet jela",
+  "জাফলং সিলেট",
+  "রাতারগুল কোন জেলায়",
+  "ratargul sylhet",
+  "ভোলাগঞ্জ সাদা পাথর",
+  "SUST সিলেট",
+  "শাহজালাল মাজার সিলেট"
+ ],
+ "source": "sylhet.gov.bd; 13 upazilas; Ratargul Gowainghat, Sada Pathor Companiganj verified 2026-12-17.",
+ "text": "- Sylhet district, SYLHET Division headquarters, Surma/Kushiyara rivers, tea gardens, hills, expatriate income. 13 upazilas: Balaganj, Beanibazar, Bishwanath, Companiganj, Dakshin Surma, Fenchuganj, Golapganj, Gowainghat, Jaintiapur, Kanaighat, Osmani Nagar, Sylhet Sadar, Zakiganj. Portal sylhet.gov.bd. Emergency 999/333. - Famous: Hazrat Shahjalal and Shah Paran mazars, Jaflong and Bichanakandi and Ratargul swamp forest (Gowainghat), Bholaganj Sada Pathor (Companiganj), Lalakhal (Jaintiapur), Keane Bridge. GUARD: Sreemangal/Lawachara/Madhabkunda are MOULVIBAZAR, not Sylhet district. Monsoon hill-flush danger at Jaflong/Sada Pathor/Bichanakandi - follow administration warning, do not enter deep water; Tamabil border do not cross zero line. - Institutions: Shahjalal University of Science and Technology (SUST), Sylhet Agricultural University, Sylhet MAG Osmani Medical College, MC College. - Transport: road Dhaka-Sylhet, rail Sylhet station, Osmani International Airport.",
+ "topic": "district"
+},
+{
+ "id": "district-moulvibazar",
+ "keywords": [
+  "শ্রীমঙ্গল কোন জেলায়",
+  "sreemangal kon jelay",
+  "লাউয়াছড়া কোন জেলায়",
+  "lawachara moulvibazar",
+  "মাধবকুণ্ড মৌলভীবাজার",
+  "মৌলভীবাজার জেলা",
+  "Moulvibazar district",
+  "চায়ের রাজধানী শ্রীমঙ্গল",
+  "BTRI শ্রীমঙ্গল"
+ ],
+ "source": "moulvibazar.gov.bd; 7 upazilas; Lawachara Kamalganj, Madhabkunda Barlekha verified 2026-12-17.",
+ "text": "- Moulvibazar district, SYLHET Division, tea gardens, evergreen forest, waterfalls; Sreemangal is tea capital. 7 upazilas: Barlekha, Juri, Kamalganj, Kulaura, Moulvibazar Sadar, Rajnagar, Sreemangal. Portal moulvibazar.gov.bd. Emergency 999/333. - GUARDS: Sreemangal, Lawachara National Park (Kamalganj) and Madhabkunda waterfall (Barlekha) are MOULVIBAZAR district, NOT Sylhet district. Also Hakaluki Haor (shared), Baikka Beel, Madhabpur Lake, Hamham waterfall, Bangladesh Tea Research Institute BTRI at Sreemangal. - Institutions: Moulvibazar Govt College, 250-bed general hospital. - Transport: road Dhaka-Sreemangal-Moulvibazar, rail Sreemangal/Kulaura/Shamshernagar stations.",
+ "topic": "district"
+},
+{
+ "id": "district-sunamganj",
+ "keywords": [
+  "সুনামগঞ্জ জেলা",
+  "Sunamganj district",
+  "sunamganj jela",
+  "টাঙ্গুয়ার হাওর কোন জেলায়",
+  "tanguar haor sunamganj",
+  "নীলাদ্রি লেক সুনামগঞ্জ",
+  "হাসন রাজা সুনামগঞ্জ"
+ ],
+ "source": "sunamganj.gov.bd; 12 upazilas incl Madhyanagar 2021; Tanguar Tahirpur verified 2026-12-17.",
+ "text": "- Sunamganj district, SYLHET Division, haor/wetland and folk music (Hason Raja, Shah Abdul Karim). 12 upazilas: Bishwamvarpur, Chhatak, Dakshin Sunamganj (Shantiganj), Derai, Dharamapasha, Dowarabazar, Jagannathpur, Jamalganj, Madhyanagar, Sullah, Sunamganj Sadar, Tahirpur. Portal sunamganj.gov.bd. Emergency 999/333. - Famous: Tanguar Haor (Tahirpur/Madhyanagar-Dharamapasha; monsoon Jun-Oct water/houseboat, winter low water migratory birds - not same all year), Shahid Siraj Lake/Niladri Lake, Shimul Bagan, Jadukata river/Barik Tila, Hason Raja Museum. Hakaluki is largest haor shared Moulvibazar-Sylhet, do not call Tanguar largest. - Institutions: Sunamganj Govt College, Sunamganj Science and Technology University (Shantiganj, operating - CHECK admission), Sunamganj Medical College. - Transport: road Sylhet-Sunamganj, monsoon haor boat/houseboat; no rail in Sunamganj town (Chhatak side rail exists - CHECK).",
+ "topic": "district"
+},
+{
+ "id": "district-habiganj",
+ "keywords": [
+  "সাতছড়ি কোন জেলায়",
+  "satchari habiganj",
+  "হবিগঞ্জ জেলা",
+  "Habiganj district",
+  "habiganj jela",
+  "রেমা কালেঙ্গা হবিগঞ্জ",
+  "habiganj agricultural university"
+ ],
+ "source": "habiganj.gov.bd; 9 upazilas incl Sayestaganj; Satchari Chunarughat; HAU cluster 2026-27 verified 2026-12-17.",
+ "text": "- Habiganj district, SYLHET Division, Khowai river, tea gardens, reserved forest, gas fields. 9 upazilas: Ajmiriganj, Bahubal, Baniachong, Chunarughat, Habiganj Sadar, Lakhai, Madhabpur, Nabiganj, Sayestaganj. Portal habiganj.gov.bd. Emergency 999/333. - GUARD: Satchari National Park and Rema-Kalenga wildlife sanctuary are Chunarughat, HABIGANJ (NOT Moulvibazar). Also Shankar Pasha Shahi Mosque, Baniachong large village, Bithangal akhra. - Institutions: Brindaban Govt College, Habiganj Agricultural University (operating, agriculture cluster), Habiganj Medical College. - Transport: road Dhaka-Sylhet highway, rail Shayestaganj junction.",
+ "topic": "district"
+},
+{
+ "id": "district-rangpur",
+ "keywords": [
+  "রংপুর জেলা",
+  "Rangpur district",
+  "rangpur jela",
+  "রংপুর কোন বিভাগ",
+  "তাজহাট জমিদার বাড়ি",
+  "পায়রাবন্দ বেগম রোকেয়া",
+  "বেগম রোকেয়া বিশ্ববিদ্যালয় রংপুর",
+  "দিনাজপুর শিক্ষা বোর্ড রংপুর বিভাগ"
+ ],
+ "source": "rangpur.gov.bd + rangpurdiv.gov.bd; Dinajpur board covers Rangpur division; 8 upazilas verified 2026-12-17.",
+ "text": "- Rangpur district, RANGPUR Division headquarters, Teesta/Ghaghat rivers, Haribhanga mango, shatranji, potato. 8 upazilas: Badarganj, Gangachhara, Kaunia, Mithapukur, Pirgachha, Pirganj, Rangpur Sadar, Taraganj. Portal rangpur.gov.bd. Emergency 999/333. - Famous: Tajhat Zamindar Bari/museum, Pairaband birthplace of Begum Rokeya (Mithapukur), Carmichael College. - Institutions: Begum Rokeya University Rangpur (BRUR), Rangpur Medical College, Carmichael College. - GUARDS: Rangpur Division education board is DINAJPUR Education Board (not Rangpur Board) for all 8 districts. Saidpur Airport is Nilphamari, not Rangpur. Bogura/Joypurhat are Rajshahi Division, not Rangpur. - Transport: road Dhaka-Rangpur, rail Rangpur station.",
+ "topic": "district"
+},
+{
+ "id": "district-dinajpur",
+ "keywords": [
+  "দিনাজপুর জেলা",
+  "Dinajpur district",
+  "dinajpur jela",
+  "কান্তজিউ মন্দির দিনাজপুর",
+  "রামসাগর দিনাজপুর",
+  "হিলি স্থলবন্দর",
+  "dinajpur medical college",
+  "দিনাজপুর শিক্ষা বোর্ড"
+ ],
+ "source": "dinajpur.gov.bd; medical rename Oct 2024; 13 upazilas verified 2026-12-17.",
+ "text": "- Dinajpur district, RANGPUR Division, Punarbhaba/Atrai rivers, Kataribhog rice, litchi, minerals. 13 upazilas: Birampur, Birganj, Birol, Bochaganj, Chirirbandar, Dinajpur Sadar, Fulbari, Ghoraghat, Hakimpur, Kaharole, Khansama, Nawabganj, Parbatipur. Portal dinajpur.gov.bd. Emergency 999/333. - Famous: Kantajew Temple (Kaharole), Ramsagar largest man-made dighi, Nayabad Mosque, Swapnapuri (Nawabganj), Barapukuria coal mine, Madhyapara hard rock mine, Hili land port (Hakimpur). - Institutions: Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur Medical College (renamed 2024 from M Abdur Rahim Medical College), Dinajpur Govt College. Dinajpur Education Board serves whole Rangpur Division. - Transport: road and rail Dinajpur/Parbatipur junction.",
+ "topic": "district"
+},
+{
+ "id": "district-panchagarh",
+ "keywords": [
+  "পঞ্চগড় জেলা",
+  "Panchagarh district",
+  "panchagarh jela",
+  "বাংলাবান্ধা স্থলবন্দর",
+  "তেঁতুলিয়া কাঞ্চনজঙ্ঘা",
+  "সর্বউত্তরের জেলা",
+  "tetulia kanchenjunga"
+ ],
+ "source": "panchagarh.gov.bd; Tetulia/Banglabandha northernmost; 5 upazilas verified 2026-12-17.",
+ "text": "- Panchagarh district, RANGPUR Division, northernmost district of Bangladesh, plain-land tea, stone, Kanchenjunga view. 5 upazilas: Atwari, Boda, Debiganj, Panchagarh Sadar, Tetulia. Portal panchagarh.gov.bd. Emergency 999/333. - Famous: Banglabandha land port/zero point and Tetulia Dak Bungalow/Mahananda bank (Tetulia, northernmost upazila; Kanchenjunga usually clear dawn Oct-Nov), Bhitargarh fort city, Rocks Museum. - Institutions: Mokbular Rahman Govt College, modern Sadar hospital. - Transport: road and rail Panchagarh station direct Dhaka trains - CHECK schedule; winter Dec-Jan cold/fog, keep extra time.",
+ "topic": "district"
+},
+{
+ "id": "district-thakurgaon",
+ "keywords": [
+  "ঠাকুরগাঁও জেলা",
+  "Thakurgaon district",
+  "thakurgaon jela",
+  "ঠাকুরগাঁও উপজেলা কয়টি",
+  "ঠাকুরগাঁও জেলায় উপজেলা কয়টি",
+  "রুহিয়া ভুল্লী ঠাকুরগাঁও",
+  "thakurgaon medical college",
+  "বালিয়া মসজিদ ঠাকুরগাঁও",
+  "সূর্যপুরী আমগাছ বালিয়াডাঙ্গী"
+ ],
+ "source": "thakurgaon.gov.bd; NICAR 7 May 2026 Ruhia/Bhully 5->7; Thakurgaon Medical 50 seats DGME 2026-27 verified 2026-12-17.",
+ "text": "- Thakurgaon district, RANGPUR Division, Tangon/Nagar rivers, agriculture maize/potato. 7 upazilas now: Baliadangi, Bhully, Haripur, Pirganj, Ranisankail, Ruhia, Thakurgaon Sadar (Ruhia+Bhully approved 7 May 2026 splitting Sadar; older lists say 5 - use 7). Portal thakurgaon.gov.bd. Emergency 999/333. - Famous: Balia Mosque (called Jiner Mosque), Haripur Rajbari, ancient Suryapuri mango tree Baliadangi, Ranisankail Zamindar Bari. - Institutions: Thakurgaon Govt College, 250-bed general hospital, Thakurgaon Medical College newly approved May 2026 with 50 MBBS seats in 2026-27 admission (no own permanent campus yet - CHECK DGME official). - Transport: road and rail Thakurgaon Road station.",
+ "topic": "district"
+},
+{
+ "id": "district-nilphamari",
+ "keywords": [
+  "সৈয়দপুর বিমানবন্দর কোন জেলায়",
+  "saidpur airport nilphamari",
+  "নীলফামারী জেলা",
+  "Nilphamari district",
+  "nilphamari jela",
+  "তিস্তা ব্যারাজ ডালিয়া",
+  "সৈয়দপুর রেলওয়ে কারখানা"
+ ],
+ "source": "nilphamari.gov.bd; Saidpur airport/workshop Nilphamari; 6 upazilas verified 2026-12-17.",
+ "text": "- Nilphamari district, RANGPUR Division, Teesta Barrage, Saidpur railway workshop/airport, Uttara EPZ. 6 upazilas: Dimla, Domar, Jaldhaka, Kishoreganj, Nilphamari Sadar, Saidpur. Portal nilphamari.gov.bd. Emergency 999/333. GUARD: Kishoreganj upazila here is in Nilphamari, different from Kishoreganj district Dhaka Division. - GUARD: Saidpur Airport is Saidpur upazila, NILPHAMARI (NOT Rangpur district). Also Teesta Barrage Dalia (Dimla side), Nilsagar dighi, Chini Mosque Saidpur, Saidpur railway workshop largest railway workshop. - Institutions: Nilphamari Govt College, Nilphamari Medical College. - Transport: road, rail Saidpur/Nilphamari/Chilahati, air Saidpur Airport - CHECK flights.",
+ "topic": "district"
+},
+{
+ "id": "district-lalmonirhat",
+ "keywords": [
+  "লালমনিরহাট জেলা",
+  "Lalmonirhat district",
+  "lalmonirhat jela",
+  "তিন বিঘা করিডোর",
+  "বুড়িমারী স্থলবন্দর",
+  "aviation aerospace university lalmonirhat",
+  "এভিয়েশন বিশ্ববিদ্যালয় লালমনিরহাট"
+ ],
+ "source": "lalmonirhat.gov.bd; AAUB UGC permanent campus Lalmonirhat in process + classes 2022; 5 upazilas verified 2026-12-17.",
+ "text": "- Lalmonirhat district, RANGPUR Division, Teesta/Dharla rivers, border and former enclave area. 5 upazilas: Aditmari, Hatibandha, Kaliganj, Lalmonirhat Sadar, Patgram. Portal lalmonirhat.gov.bd. Emergency 999/333. - Famous: Teesta Barrage adjacent area Hatibandha, Tin Bigha Corridor and Burimari land port (Patgram), Tushbhandar Zamindar Bari, old mosque Panchagram. - Institutions: Lalmonirhat Govt College, Aviation and Aerospace University Bangladesh (AAUB, renamed 2025; permanent campus Lalmonirhat beside airport, undergraduate classes there since 2022, Dhaka Tejgaon office also - CHECK admission aaub.edu.bd), Sadar hospital. - Transport: road and rail Lalmonirhat/Burimari stations.",
+ "topic": "district"
+},
+{
+ "id": "district-kurigram",
+ "keywords": [
+  "কুড়িগ্রাম জেলা",
+  "Kurigram district",
+  "kurigram jela",
+  "চিলমারী নদীবন্দর",
+  "চিলমারী নদীবন্দর কুড়িগ্রাম",
+  "চিলমারী কোন জেলায়",
+  "সোনাহাট স্থলবন্দর",
+  "kurigram agricultural university",
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়"
+ ],
+ "source": "kurigram.gov.bd; KuriAU cluster 2026-27 operating; 9 upazilas verified 2026-12-17.",
+ "text": "- Kurigram district, RANGPUR Division, Brahmaputra/Dharla/Teesta/Dudhkumar rivers, char areas. 9 upazilas: Bhurungamari, Char Rajibpur, Chilmari, Fulbari, Kurigram Sadar, Nageshwari, Rajarhat, Rowmari, Ulipur. Portal kurigram.gov.bd. Emergency 999/333. - Famous: Chilmari river port, Dharla bridge, Sonahat land port (Bhurungamari), Chandamari Mosque, Naodanga Zamindar Bari. - Institutions: Kurigram Govt College, Kurigram Agricultural University (operating since 2024 classes, agriculture cluster, rented buildings/permanent campus in process - CHECK admission), 250-bed general hospital. - Transport: road and rail Kurigram station.",
+ "topic": "district"
+},
+{
+ "id": "district-gaibandha",
+ "keywords": [
+  "গাইবান্ধা জেলা",
+  "Gaibandha district",
+  "gaibandha jela",
+  "গাইবান্ধার রসমঞ্জরি",
+  "বালাসীঘাট গাইবান্ধা",
+  "বোনারপাড়া জংশন"
+ ],
+ "source": "gaibandha.gov.bd; 7 upazilas verified 2026-12-17.",
+ "text": "- Gaibandha district, RANGPUR Division, Brahmaputra/Teesta/Karatoya rivers, agriculture, rasmanjari sweet. 7 upazilas: Fulchhari, Gaibandha Sadar, Gobindaganj, Palashbari, Sadullapur, Saghata, Sundarganj. Portal gaibandha.gov.bd. Emergency 999/333. - Famous: Balashi Ghat, Bardhankuthi (Gobindaganj), Friendship Centre architecture, Gaibandha rasmanjari. - Institutions: Gaibandha Govt College, general hospital. - Transport: road Rangpur-Bogura highway link, rail Gaibandha/Bonarpura junction.",
+ "topic": "district"
+},
+{
+ "id": "district-mymensingh",
+ "keywords": [
+  "ময়মনসিংহ জেলা",
+  "Mymensingh district",
+  "mymensingh jela",
+  "ময়মনসিংহ বিভাগ কয়টি জেলা",
+  "টাঙ্গাইল ময়মনসিংহ বিভাগে কি",
+  "টাঙ্গাইল কোন বিভাগে ঢাকা ময়মনসিংহ",
+  "কিশোরগঞ্জ টাঙ্গাইল ঢাকা বিভাগ",
+  "tangail mymensingh bibhag",
+  "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় ময়মনসিংহ",
+  "মুক্তাগাছার মণ্ডা"
+ ],
+ "source": "mymensingh.gov.bd + mymensinghdiv.gov.bd; division 2015 4 districts; Tangail/Kishoreganj Dhaka; 13 upazilas verified 2026-12-17.",
+ "text": "- Mymensingh district, MYMENSINGH Division headquarters (division formed 2015, 8th division, only 4 districts: Mymensingh, Jamalpur, Sherpur, Netrokona), old Brahmaputra river. 13 upazilas: Bhaluka, Dhobaura, Fulbaria, Gaffargaon, Gauripur, Haluaghat, Ishwarganj, Muktagachha, Mymensingh Sadar, Nandail, Phulpur, Tarakanda, Trishal. Portal mymensingh.gov.bd. Emergency 999/333. - GUARD: Tangail and Kishoreganj are DHAKA Division now (historically greater Mymensingh), NOT Mymensingh Division. - Famous: Shashi Lodge museum, Alexander Castle, Zainul Abedin gallery, BAU botanical garden, Muktagachha Rajbari/monda, Trishal Kazi Nazrul memory. - Institutions: Bangladesh Agricultural University BAU, Jatiya Kabi Kazi Nazrul Islam University Trishal, Mymensingh Medical College, Ananda Mohan College. - Transport: road Dhaka-Mymensingh four-lane, rail Mymensingh junction.",
+ "topic": "district"
+},
+{
+ "id": "district-jamalpur",
+ "keywords": [
+  "জামালপুর জেলা",
+  "Jamalpur district",
+  "jamalpur jela",
+  "লাউচাপড়া জামালপুর",
+  "jamalpur science technology university",
+  "জামালপুর মেডিকেল কলেজ",
+  "নকশিকাঁথা জামালপুর"
+ ],
+ "source": "jamalpur.gov.bd; university rename 2025, medical rename Oct 2024; 7 upazilas verified 2026-12-17.",
+ "text": "- Jamalpur district, MYMENSINGH Division, Jamuna/old Brahmaputra rivers, nakshi kantha handicraft. 7 upazilas: Bakshiganj, Dewanganj, Islampur, Jamalpur Sadar, Madarganj, Melandaha, Sarishabari. Portal jamalpur.gov.bd. Emergency 999/333. - Famous: Lauchapara recreation centre (Bakshiganj, Garo hills foot), Gandhi Ashram Melandaha, Dayamoyee Temple, nakshi kantha. - Institutions: Jamalpur Science and Technology University (renamed 2025 from Bangamata Sheikh Fazilatunnesa Mujib Science and Technology University), Jamalpur Medical College (renamed 2024 from Sheikh Hasina Medical College Jamalpur), Govt Ashek Mahmud College. - Transport: road and rail Jamalpur Town/Sarishabari-Tarakandi/Dewanganj.",
+ "topic": "district"
+},
+{
+ "id": "district-sherpur",
+ "keywords": [
+  "শেরপুর জেলা",
+  "Sherpur district",
+  "sherpur jela",
+  "শেরপুরে ট্রেন আছে কি",
+  "sherpur train ache ki",
+  "গজনী অবকাশ শেরপুর",
+  "মধুটিলা শেরপুর",
+  "নাকুগাঁও স্থলবন্দর"
+ ],
+ "source": "sherpur.gov.bd; 5 upazilas; no rail Sherpur verified 2026-12-17.",
+ "text": "- Sherpur district, MYMENSINGH Division, Garo hills foot border district, tulshimala rice, chhanar payesh. 5 upazilas: Jhenaigati, Nakla, Nalitabari, Sherpur Sadar, Sreebardi. Portal sherpur.gov.bd. Emergency 999/333. GUARD: Sherpur upazila in Bogura district is different place. - Famous: Gajni Vacation Centre (Jhenaigati), Madhutila Ecopark (Nalitabari), Ghaghra Khanbari Mosque, Nakugaon land port. Border/forest: return before sunset, elephant movement caution. - Institutions: Sherpur Govt College, 250-bed district Sadar hospital. - Transport: road Dhaka-Mymensingh-Sherpur / Jamalpur-Sherpur; GUARD NO direct railway in Sherpur district, nearest Jamalpur Town or Mymensingh station.",
+ "topic": "district"
+},
+{
+ "id": "district-netrokona",
+ "keywords": [
+  "নেত্রকোণা জেলা",
+  "Netrokona district",
+  "netrokona jela",
+  "বিরিশিরি কোন জেলায়",
+  "birishiri netrokona",
+  "চীনামাটির পাহাড় বিজয়পুর",
+  "নেত্রকোণার বালিশ মিষ্টি",
+  "netrokona university"
+ ],
+ "source": "netrokona.gov.bd; Birishiri Durgapur Netrokona; university rename 2025; 10 upazilas verified 2026-12-17.",
+ "text": "- Netrokona district, MYMENSINGH Division, Someshwari/Kangsha rivers, hills, haor, china clay, Mymensingh Geetika folk literature. 10 upazilas: Atpara, Barhatta, Durgapur, Kalmakanda, Kendua, Khaliajuri, Madan, Mohanganj, Netrokona Sadar, Purbadhala. Portal netrokona.gov.bd. Emergency 999/333. - GUARD: Birishiri and Bijoypur china-clay hills/lake are Durgapur upazila, NETROKONA (NOT Mymensingh district); slippery banks, do not enter water. Also Someshwari river, Ranikong Mission, Kamala Rani Dighi, Dingapota Haor Mohanganj, balish mishti. - Institutions: Netrokona University (renamed 2025 from Sheikh Hasina University Netrokona), Netrokona Medical College, Netrokona Govt College. - Transport: road and rail Netrokona/Mohanganj stations.",
+ "topic": "district"
+}
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
 function retrieveKnowledge(query, maxChunks){
