@@ -86,7 +86,13 @@ const CHUNKS = [
    "333",
    "হেল্পলাইন",
    "ফায়ার সার্ভিস",
-   "অ্যাম্বুলেন্স"
+   "অ্যাম্বুলেন্স",
+   "emergency helpline",
+   "emergency number",
+   "national emergency",
+   "helpline number",
+   "joruri number",
+   "emergency service bangladesh"
   ],
   "text": "- 999: National Emergency Service — police, fire service, ambulance; free, 24 hours. - 333: government information/services and complaints (09666789333 from landline/abroad). - 102 Fire Service; 109 violence against women/children; 1098 child helpline; 16263 Shasthyo Batayon health advice; 1090 disaster early warning. Numbers can change — in emergency call 999 first.",
   "source": "Bangladesh National Portal emergency hotlines as checked Oct–Nov 2026."
@@ -145,7 +151,13 @@ const CHUNKS = [
    "বোরো",
    "আউশ",
    "কৃষি",
-   "ফসল"
+   "ফসল",
+   "rice season",
+   "rice seasons",
+   "boro aman aus",
+   "when is boro harvested",
+   "dhan er mousum",
+   "rice cultivation bangladesh"
   ],
   "text": "- Bangladesh rice has three seasons: Boro (winter, irrigated, planted Dec–Jan, harvested Apr–May, largest production share), Aus (pre-monsoon, planted around Apr–May, harvested Aug–Sep), Aman (monsoon, planted around Jul–Sep, harvested Nov–Dec, largest area, mainly rainfed). Exact months vary by variety/region/year — for a specific crop problem advise local agriculture office/DAE, do not prescribe pesticide/fertiliser dosage from memory.",
   "source": "USDA FAS Grain and Feed reports on Bangladesh based on DAE data (2022, 2025, 2026); IRRI rice cropping patterns."
@@ -158,7 +170,15 @@ const CHUNKS = [
    "খাবার",
    "ব্যায়াম",
    "ঘুম",
-   "পানি"
+   "পানি",
+   "general health",
+   "health tips",
+   "healthy habits",
+   "exercise and sleep",
+   "sustho thakar upay",
+   "healthy diet",
+   "সুস্থ থাকা",
+   "সুস্থ থাকার উপায়"
   ],
   "text": "- General habits only, not diagnosis/prescription: WHO guidance — adults 150–300 min/week moderate activity (or 75–150 vigorous), children/youth 60 min/day; at least 400g fruit/vegetables daily; limit salt (<5g/day), free sugars and unhealthy fats; safe water, handwashing, cover food. Emergency: 999; health advice line 16263. Always end health answers with consult-a-doctor note.",
   "source": "WHO physical activity and healthy diet guidance summaries."
@@ -2135,6 +2155,8 @@ const CHUNKS = [
   "হজে যাব",
   "প্রাক-নিবন্ধন",
   "hajj registration",
+   "hajj pre-registration",
+   "how to register for hajj",
   "16136",
   "হজ প্যাকেজ"
  ],
@@ -2150,6 +2172,8 @@ const CHUNKS = [
   "ফসলের রোগ",
   "কৃষি পরামর্শ",
   "krishi call centre",
+   "agriculture call centre",
+   "farming advice helpline",
   "সার বীজ পরামর্শ"
  ],
  "text": "- Krishi Call Centre 16123: farmers anywhere in Bangladesh can call from any mobile for expert advice on crop production, pest/disease control, fertilizer and seed management, weather and modern farming methods. Run under Ministry of Agriculture (Agriculture Information Service / DAE officers). - Charge reported 25 paisa/minute plus VAT/supplementary duty — not fully free; hours reported vary by period (office hours, except Friday/govt holidays in older guidance; newer summary 8am-8pm except Fri-Sat/holidays) — CHECK current hours if call does not connect, and use upazila agriculture office for field-level/complex problems (bring affected leaf/plant sample/photo). - Online: ais.gov.bd (Agriculture Information Service: production technology, e-books, videos, agro-weather) and dae.gov.bd (Department of Agricultural Extension). Do not buy pesticide/fertilizer only on a seller's word — confirm dose and waiting period with agriculture officer/call centre, follow label safety.",
@@ -2163,6 +2187,8 @@ const CHUNKS = [
   "পরিবার সঞ্চয়পত্র",
   "পেনশনার সঞ্চয়পত্র",
   "sanchayapatra",
+   "savings certificate bangladesh",
+   "sanchayapatra interest rate",
   "মুনাফার হার"
  ],
  "text": "- Sanchayapatra = government savings certificates under National Savings Directorate (জাতীয় সঞ্চয় অধিদপ্তর), bought/cashed at district savings offices, Bangladesh Bank designated branches, commercial banks and post offices. Four main types: 5-year Bangladesh Sanchayapatra, Family (পরিবার, 5-year, monthly profit), 3-monthly profit-based (3-year), Pensioner (পেনশনার, for retired govt employees). - Investment limits reported: combined single name max Tk 50 lakh for the first three types (joint Tk 1 crore); Family single name max Tk 45 lakh, no joint; Pensioner max Tk 50 lakh from gratuity/provident fund. Eligibility differs by type (e.g. Family mainly women/others by rules) — CHECK OFFICIAL current policy at bank/savings office before buying. - Profit rates are reset every 6 months and differ by type, amount slab and how long held (early encashment = lower rate); source tax deducted (reported 5% up to Tk 5 lakh total investment, 10% above; pensioner rules differ). Jul-Dec 2026 maturity rates reported around 11.8-12.0% — CHECK OFFICIAL current rate, never calculate from an old Facebook post. Keep certificate/NID/bank details safe; profit goes to bank account.",
