@@ -3,6 +3,38 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Session refresh + Bing search (final22)
+
+- **Session refresh bug**: `milr_session` access token (~1h) was never
+  refreshed; sidebar showed signed-in from JWT claims while the server
+  treated the expired token as guest, so a signed-in user hit the
+  3-free-message limit. Now refreshed before `/api/chat` and on load
+  when expiry is within 5 min/past (`grant_type=refresh_token`, apikey
+  header); refresh failure clears the session and the UI honestly
+  shows guest. `guestExempt()` checks expiry/refreshability, not mere
+  token presence. Logout unchanged; no token values logged.
+- **`/api/search`**: Bing HTML added as a parallel source (`li.b_algo`
+  parse, `/ck/a` `u=` base64url redirect decoded incl. `a1` prefix;
+  `cc=BD`/bn locale return no result markup, so en-US headers).
+  Bangladesh-context query expansion for Bing/DDG: NID → nidw.gov.bd,
+  SSC/HSC → education board, dollar → USD/BDT, weather → forecast,
+  admission → institution + Bangladesh/BTEB, plus a `site:gov.bd` Bing
+  variant for official/service queries. Ranking boosts .gov.bd/.edu.bd/
+  .ac.bd and known official domains, demotes Wikipedia and India's
+  ssc.gov.in on Bangladesh-context queries, drops zero-overlap and
+  adult/spam domains. Merge grace raised so fast Wikipedia cannot cut
+  off Bing. Weather (wttr.in) and USD/BDT (ExchangeRate-API open
+  endpoint) also get exact keyless data sources, since Bing from a US
+  datacentre IP returns junk for those. Total cap ~7s, never throws,
+  max 5 results.
+- Local matrix (2026-12-17): Tangail Govt Technical School official
+  tsc.tangail.gov.bd #1; NID services.nidw.gov.bd #1; dollar exact
+  reference rate #1; Tangail weather weather.com/AccuWeather top;
+  Dhaka University Wikipedia #1 (correct); Tangail Polytechnic
+  admission Wikipedia #1, official admission page not surfaced;
+  SSC exam date still weak (Wikipedia board pages, no routine) —
+  Bing from this IP intermittently returns US/India junk for SSC.
+
 ## 2026-12-17 — Auto web search fix (no toggle)
 
 - Rifat's screenshot: "তুমি খোঁজ কর" about Tangail Government Technical

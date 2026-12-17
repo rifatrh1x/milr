@@ -1961,7 +1961,61 @@ const MILR_SUPABASE_ANON = 'sb_publishable_PCf6vmzjBCwEfYKnJwsL9w_UE5e-a5m'; // 
 function milrSession(){ try{return JSON.parse(localStorage.getItem('milr_session')||'null');}catch(e){return null;} }
 function guestUsed(){ return Math.max(0, parseInt(localStorage.getItem('milr_guest_used')||'0',10)||0); }
 function setGuestUsed(n){ localStorage.setItem('milr_guest_used', String(Math.max(0,n))); renderGuestBar(); }
-function guestExempt(){ return !!milrSession(); }
+/* Session expiry (final22): access tokens live ~1h. The old code never
+   refreshed, so the sidebar still showed signed-in (JWT claims) while
+   the server treated the expired token as guest and the 3-message limit
+   hit a signed-in user. Now: refresh before chat + on load when expiry
+   is within 5 min/past; refresh failure clears the session so the UI
+   honestly shows guest. Token values are never logged. */
+function sessionExpiresMs(sess){
+  const v=Number(sess&&sess.expires_at)||0;
+  if(!v) return 0;
+  return v<1e12 ? v*1000 : v; // tolerate seconds or ms
+}
+function sessionFresh(sess){
+  return !!(sess&&sess.access_token&&sessionExpiresMs(sess)>Date.now()+5*60*1000);
+}
+function guestExempt(){
+  const sess=milrSession();
+  if(!sess||!sess.access_token) return false;
+  // Fresh token, or expired-but-refreshable (refresh runs before chat).
+  return sessionFresh(sess)||!!sess.refresh_token||
+    sessionExpiresMs(sess)>Date.now();
+}
+let milrRefreshPromise=null;
+function clearMilrSession(){
+  try{ localStorage.removeItem('milr_session'); }catch(e){}
+  if(typeof renderGuestBar==='function') renderGuestBar();
+  if(typeof renderAccount==='function') renderAccount();
+}
+async function refreshMilrSession(){
+  const sess=milrSession();
+  if(!sess||!sess.access_token) return null;
+  if(sessionFresh(sess)) return sess;
+  if(!sess.refresh_token){ clearMilrSession(); return null; }
+  if(milrRefreshPromise) return milrRefreshPromise;
+  milrRefreshPromise=(async()=>{
+    try{
+      const r=await fetch(MILR_SUPABASE_URL+'/auth/v1/token?grant_type=refresh_token',{
+        method:'POST',
+        headers:{'Content-Type':'application/json',apikey:MILR_SUPABASE_ANON},
+        body:JSON.stringify({refresh_token:sess.refresh_token})});
+      if(!r.ok) throw new Error('refresh-failed');
+      const d=await r.json();
+      if(!d||!d.access_token) throw new Error('refresh-empty');
+      const next={access_token:d.access_token,
+        refresh_token:d.refresh_token||sess.refresh_token,
+        expires_at:Date.now()+((parseInt(d.expires_in,10)||3600)*1000)};
+      localStorage.setItem('milr_session',JSON.stringify(next));
+      renderGuestBar(); renderAccount();
+      return next;
+    }catch(e){
+      clearMilrSession();
+      return null;
+    }finally{ milrRefreshPromise=null; }
+  })();
+  return milrRefreshPromise;
+}
 function renderGuestBar(){
   const bar=$('guestBar'); if(!bar) return;
   if(guestExempt()){ bar.className=''; bar.innerHTML=''; return; }
@@ -2026,6 +2080,7 @@ renderGuestBar();
    Settings + Log out always visible in the sidebar footer (Rifat 2026-12-17). */
 function sessionUser(){
   const sess=milrSession(); if(!sess||!sess.access_token) return null;
+  if(!guestExempt()) return null; // expired + unrefreshable = guest UI
   try{
     const part=sess.access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');
     const claims=JSON.parse(decodeURIComponent(escape(atob(part))));
@@ -2065,6 +2120,9 @@ async function milrLogout(){
   toast(uiLang()==='bn'?'লগ আউট হয়ে গেছে। আবার দেখা হবে 😊':'Logged out. See you again 😊');
 }
 renderAccount();
+/* On load: silently refresh a near-expiry/expired session (or clear it
+   so the UI honestly shows guest). Fire-and-forget; chat also awaits it. */
+refreshMilrSession();
 
 /* ---------------- Brains ---------------- */
 /* Fast server brain: POST /api/chat {messages, image?, searchContext?} -> SSE.
@@ -2098,7 +2156,7 @@ async function askServerBrain(onToken, opts) {
   armIdle();
   let res;
   try {
-    const sess = milrSession();
+    const sess = await refreshMilrSession();
     res = await fetch('/api/chat', {
       method: 'POST',
       headers: Object.assign({ 'Content-Type': 'application/json' },
