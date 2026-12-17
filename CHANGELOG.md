@@ -3,6 +3,53 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — All weak search points (final24)
+
+Rifat: "যা যা দুর্বল আছে সব ভালো কর" + double-check thoroughly so
+mistakes are fewer. Full 17-query matrix run twice locally.
+
+- **Curated official sources** in `/api/search` for known BD services —
+  always in the result set with honest snippets (never changing
+  dates/fees): SSC/HSC routine (dhakaeducationboard.gov.bd + DSHE),
+  SSC/HSC result (educationboardresults.gov.bd), Tangail Polytechnic
+  admission (tangail.polytech.gov.bd + btebadmission.gov.bd + BTEB),
+  Tangail Technical School (tsc.tangail.gov.bd), NID, birth registration
+  (bdris.gov.bd), e-passport, land mutation, railway e-ticket, GST
+  admission, BAJUS gold, Bangladesh Bank. Fixes empty/junk results for
+  birth registration (dictionary pages), land mutation (was EMPTY),
+  SSC result (Indonesia/US junk), Polytechnic admission (official page
+  never surfaced).
+- **New expansions**: birth/passport/land/gold/news/cricket/train/
+  university admission; Bengali→English map extended.
+- **News/cricket RSS** (keyless): Prothom Alo + BBC Bangla headlines for
+  খবর (Daily Star RSS excluded — stale 2022 items), ESPNcricinfo
+  Bangladesh feed for cricket (headlines, not ball-by-ball score).
+- **Ranking**: foreign look-alikes demoted for BD queries (admissions.
+  nid.edu, usd.edu, sscok.edu, SSCASN, Nevada NID, Amtrak), one result
+  per host (NID duplicate gone, Wikipedia subdomains deduped), stricter
+  tail threshold, exact-data weather (wttr.in) and dollar
+  (exchangerate-api) ranked first, generic Britannica/bangladesh.com
+  demoted.
+- **Flakiness**: retry once with alternate queries when first merge is
+  empty/thin; 5-minute in-memory cache of good results per warm
+  instance; official sources guarantee non-empty for known services.
+- **Knowledge**: new chunks `ssc-hsc-routine-result` (boards, official
+  routine/result sites, never invent dates) and `gold-dollar-price-bd`
+  (BAJUS bhori, making/VAT, reference-vs-bank rate, state the date).
+  56 chunks total.
+- **Chat instruction**: dates/prices/scores/news only as shown in
+  results with date/source; SSC/HSC date unconfirmed → say so + official
+  site; dollar/gold rate with update date and differences; headlines
+  are not a live score.
+- **Auto-search triggers**: train ticket, university/GST admission,
+  cricket score, gold price added.
+- **Honest remaining limits**: exact SSC/HSC routine dates and gold
+  bhori rate still depend on what free search returns that day —
+  official-source path + honest "could not confirm" instead of invented
+  dates/prices; cricket is latest headlines, not live ball-by-ball;
+  Bing/DDG relevance still varies by IP/run (official sources and
+  retry/cache reduce, not eliminate, variance).
+
 ## 2026-12-17 — Exact-entity search answers (final23)
 
 - **Institution conflation fix**: a chat test asking about Tangail
