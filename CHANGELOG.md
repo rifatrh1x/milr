@@ -3,6 +3,19 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — English retrieval keys audit (130 chunks)
+
+Rifat approved fixing English search. Audit of all 130 chunks: exactly
+3 had no English keywords — gov-helplines (emergency helpline),
+agriculture-rice (rice season), health-general (general health) —
+now fixed BN/EN/Banglish. Three more with only one English key
+strengthened: gov-hajj-registration, agriculture-krishi-call-centre,
+money-sanchayapatra. After fix: 0 chunks without English keys,
+0 with only one. English retrieval tested twice identical:
+emergency helpline -> gov-helplines #1, rice season ->
+agriculture-rice #1, general health tips -> health-general #1;
+Bangla queries and Tangail institution guards intact.
+
 ## 2026-12-17 — Daily research: knowledge 123 -> 130 chunks
 
 Scheduled daily research (Rifat's standing order). Seven new verified
