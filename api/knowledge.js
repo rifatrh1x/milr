@@ -190,6 +190,20 @@ const CHUNKS = [
   "source": "en/bn Wikipedia verified 2026-12-17"
  },
  {
+  "id": "tangail-technical-school",
+  "topic": "education",
+  "keywords": [
+   "টাঙ্গাইল সরকারি টেকনিক্যাল",
+   "টাঙ্গাইল টেকনিক্যাল স্কুল",
+   "tangail technical school",
+   "tangail govt technical",
+   "tangail government technical",
+   "tsc.tangail"
+  ],
+  "text": "Tangail Government Technical School and College (টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ) is a separate government technical school and college in Tangail. Official website: tsc.tangail.gov.bd. It is NOT Tangail Polytechnic Institute (tangail.polytech.gov.bd, established 1991, Deula) — never use Polytechnic facts (1991, Deula address, 7 diploma technologies) for this school. Establishment year, courses/trades, admission process and dates, exact address and contact: CHECK the official site tsc.tangail.gov.bd / official notice; do not invent these details.",
+  "source": "Official site tsc.tangail.gov.bd confirmed live 2026-12-17 (search result #1); no further facts verified from it."
+ },
+ {
   "id": "bd-history-language-movement",
   "keywords": [
    "ভাষা আন্দোলন",
@@ -954,7 +968,16 @@ function retrieveKnowledge(query, maxChunks){
     if(score>0) scored.push({c,score});
   }
   scored.sort((a,b)=>b.score-a.score);
-  return scored.slice(0,maxChunks||3).map(x=>x.c);
+  // Tangail Technical School vs Tangail Polytechnic: partial word overlap
+  // ("টাঙ্গাইল") pulled the Polytechnic chunk into Technical School
+  // questions and the model conflated the two institutions (2026-12-17).
+  // Unless the user named both, never inject the other institution.
+  const asksTechSchool=/(টেকনিক্যাল স্কুল|technical school|tsc\.tangail)/.test(q);
+  const asksPolytechnic=/(পলিটেকনিক|polytechnic|polytech)/.test(q);
+  let hits=scored;
+  if(asksTechSchool&&!asksPolytechnic) hits=hits.filter(x=>x.c.id!=='tangail-polytechnic');
+  if(asksPolytechnic&&!asksTechSchool) hits=hits.filter(x=>x.c.id!=='tangail-technical-school');
+  return hits.slice(0,maxChunks||3).map(x=>x.c);
 }
 function knowledgeContext(query){
   const hits=retrieveKnowledge(query,3);

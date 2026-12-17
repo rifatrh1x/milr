@@ -168,8 +168,18 @@ function expandWebQuery(query, keywords) {
   const base = (en && en.length >= 3) ? en : keywords;
   if (/\bnid\b|জাতীয় পরিচয়|জাতীয় পরিচয়|ভোটার/.test(q))
     return keywords + ' Bangladesh NID correction nidw.gov.bd';
-  if (/\b(ssc|hsc|jsc|psc)\b|পরীক্ষা|exam/.test(q))
-    return 'SSC exam Bangladesh education board routine Secondary School Certificate dhakaeducationboard.gov.bd';
+  if (/\b(ssc|hsc|jsc|psc)\b|এসএসসি|এইচএসসি/.test(q)) {
+    // Keep SSC and HSC apart (the old expansion answered every exam
+    // question as SSC) and carry the year/routine intent into the query
+    // so board routine notices can surface.
+    const isHsc = /\bhsc\b|এইচএসসি/.test(q);
+    const yearMatch = q.match(/20\d\d/) || q.match(/[০-৯]{4}/);
+    const bnDigits = {'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
+    const year = yearMatch ? yearMatch[0].replace(/[০-৯]/g, d => bnDigits[d]) : '';
+    const exam = isHsc ? 'HSC Higher Secondary Certificate' : 'SSC Secondary School Certificate';
+    return exam + ' exam routine' + (year ? ' ' + year : '') +
+      ' Bangladesh education board dhakaeducationboard.gov.bd';
+  }
   if (/ডলার|\bdollar\b|\busd\b|exchange rate/.test(q))
     return 'USD to BDT exchange rate today Bangladesh Bank dollar price';
   if (/আবহাওয়া|আবহাওয়া|\bweather\b/.test(q))
