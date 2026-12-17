@@ -204,6 +204,13 @@ function expandWebQuery(query, keywords) {
     return 'USD to BDT exchange rate today Bangladesh Bank dollar price';
   if (/আবহাওয়া|আবহাওয়া|\bweather\b/.test(q))
     return base.replace(/\b(weather|today|price)\b/gi,'').trim() + ' weather forecast Bangladesh';
+  if (/eiin|ইআইআইএন|banbeis|ব্যানবেইস/.test(q))
+    return base + ' EIIN BANBEIS Bangladesh institution';
+  if (/টেকনিক্যাল স্কুল|technical school/.test(q))
+    return base + ' EIIN institute code address Bangladesh techedu.gov.bd bteb.gov.bd';
+  if (/স্কুল|কলেজ|বিশ্ববিদ্যালয়|পলিটেকনিক|ইনস্টিটিউট|মাদ্রাসা|school|college|university|polytechnic|institute|madrasa/.test(q) &&
+      /(তথ্য|সম্পর্কে|ঠিকানা|eiin|কোড|address|information|details|about)/.test(q))
+    return base + ' EIIN institute code address official Bangladesh';
   if (/ভর্তি|\badmission/.test(q))
     return base + (/polytechnic/i.test(base) && !/institute/i.test(base) ? ' Institute' : '') + ' admission Bangladesh bteb.gov.bd';
   if (/সরকারি|\bgovernment\b|স্কুল|কলেজ|বিশ্ববিদ্যালয়|পলিটেকনিক|school|college|university|polytechnic/.test(q))
@@ -288,7 +295,7 @@ function dedupeAndCap(results) {
 const OFFICIAL_DOMAINS = [
   'nidw.gov.bd','bb.org.bd','bangladeshbank.org.bd','bteb.gov.bd','btebadmission.gov.bd',
   'techedu.gov.bd','educationboardresults.gov.bd','dhakaeducationboard.gov.bd',
-  'dshe.gov.bd','moedu.gov.bd','bdris.gov.bd','epassport.gov.bd','mutation.land.gov.bd',
+  'dshe.gov.bd','moedu.gov.bd','banbeis.gov.bd','emis.gov.bd','police.gov.bd','fireservice.gov.bd','dot.gov.bd','bmet.gov.bd','bdris.gov.bd','epassport.gov.bd','mutation.land.gov.bd',
   'land.gov.bd','railway.gov.bd','gstadmission.ac.bd','du.ac.bd','bmd.gov.bd','gov.bd'
 ];
 // Curated official sources for known Bangladesh services/topics. Free web
@@ -319,7 +326,7 @@ function officialSources(query) {
   }
   if (/(টাঙ্গাইল.*টেকনিক্যাল স্কুল|tangail.*technical school|tsc\.tangail)/.test(q))
     add('টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ (official)', 'https://tsc.tangail.gov.bd/',
-      'Official website of Tangail Government Technical School and College — a separate institution from Tangail Polytechnic Institute. Establishment, courses, admission, address and contact: check this official site/notice; do not use Polytechnic facts for this school.');
+      'Official website of Tangail Government Technical School and College (government, co-education, DTE/BTEB): Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900; EIIN 133685; BTEB institute code 54029; JSC/SSC/HSC (Vocational). Separate institution from Tangail Polytechnic Institute — never use Polytechnic facts for this school. Admission dates/seats/trades: check this official site/notice.');
   if (/polytechnic|পলিটেকনিক/.test(q) && /admission|ভর্তি|vorti/.test(q)) {
     if (/tangail|টাঙ্গাইল/.test(q)) add('Tangail Polytechnic Institute (official)',
       'https://tangail.polytech.gov.bd/',
@@ -329,6 +336,18 @@ function officialSources(query) {
     add('Bangladesh Technical Education Board (BTEB)', 'https://bteb.gov.bd/',
       'BTEB official site: diploma admission policy, notices and results.');
   }
+  if (/(টেক্সটাইল|textile institute|titangail)/.test(q) && /(tangail|টাঙ্গাইল)/.test(q))
+    add('Textile Institute, Tangail (official)', 'https://www.titangail.gov.bd/',
+      'Government textile diploma institute under Department of Textiles (dot.gov.bd), Bajitpur Road, Tangail Sadar; EIIN 136245. Diploma courses/seats/dates: check the current dot.gov.bd/BTEB admission circular. Separate from Tangail Polytechnic and Tangail TSC.');
+  if (/(টিটিসি|technical training cent|টেকনিক্যাল ট্রেনিং)/.test(q) && /(tangail|টাঙ্গাইল)/.test(q))
+    add('Tangail Technical Training Centre — BMET skills courses', 'https://bmet.gov.bd/',
+      'Tangail TTC is a government skills training centre under BMET at Nagor Jalfai, Tangail Sadar; EIIN 133683, BTEB code 54096. Short job/overseas-oriented courses — check BMET/TTC notice for current courses and admission. Separate from Tangail Polytechnic and Tangail TSC.');
+  if (/eiin|ইআইআইএন|banbeis|ব্যানবেইস/.test(q))
+    add('BANBEIS (official) — EIIN / education statistics', 'https://banbeis.gov.bd/',
+      'BANBEIS (Ministry of Education) assigns the six-digit EIIN to recognised schools, colleges, madrasahs and technical institutions. Verify an institution by EIIN/name + district + upazila on BANBEIS/EMIS (apps.emis.gov.bd) or board lists; EIIN is an identifier, not a quality mark.');
+  if (/(জিডি|online gd|general diary|থানায় জিডি)/.test(q))
+    add('Online GD — Bangladesh Police (official)', 'https://gd.police.gov.bd/',
+      'File a General Diary online: register with NID + live photo + mobile OTP, choose type and police station, submit, download digital GD copy with number. No government fee. Help 01320-001428. Emergency/crime: police station or 999.');
   if (/\bnid\b|জাতীয় পরিচয়|জাতীয় পরিচয়/.test(q))
     add('Bangladesh NID Application System (official)', 'https://services.nidw.gov.bd/',
       'Official NID services: new application, correction and address change. Helpline 105. Never pay a broker or share OTP/password.');

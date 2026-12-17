@@ -198,10 +198,16 @@ const CHUNKS = [
    "tangail technical school",
    "tangail govt technical",
    "tangail government technical",
-   "tsc.tangail"
+   "tsc.tangail",
+   "tangailtsc",
+   "133685",
+   "১৩৩৬৮৫",
+   "54029",
+   "tangail tsc",
+   "টাঙ্গাইল টিএসসি"
   ],
-  "text": "Tangail Government Technical School and College (টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ) is a separate government technical school and college in Tangail. Official website: tsc.tangail.gov.bd. It is NOT Tangail Polytechnic Institute (tangail.polytech.gov.bd, established 1991, Deula) — never use Polytechnic facts (1991, Deula address, 7 diploma technologies) for this school. Establishment year, courses/trades, admission process and dates, exact address and contact: CHECK the official site tsc.tangail.gov.bd / official notice; do not invent these details.",
-  "source": "Official site tsc.tangail.gov.bd confirmed live 2026-12-17 (search result #1); no further facts verified from it."
+  "text": "Tangail Government Technical School and College (টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ) — VERIFIED profile, answer institution questions in this structure (table: name/type/district/upazila/address/EIIN/code/postcode, then classes, admission, official site, sources; any field not here = say plainly it could not be confirmed, never fill from another institution): Type: government technical school and college, co-education, under Directorate of Technical Education (DTE) / Bangladesh Technical Education Board (BTEB). District: Tangail. Upazila: Tangail Sadar. Address: Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900. EIIN: 133685. BTEB institute code: 54029. Postcode: 1900. Official websites: tsc.tangail.gov.bd and tangailtsc.gov.bd. Classes/courses: JSC (Vocational), SSC (Vocational) and HSC (Vocational) — general education with vocational/technical subjects under BTEB. Admission is reported in classes 6, 7, 8, 9 and 11 subject to vacant seats at the board-fixed time — CHECK the current official admission notice for dates, seats, trades and fees; do not invent them. Establishment year and current trades/contact numbers: not verified here — say so plainly and point to the official site. It is NOT Tangail Polytechnic Institute (tangail.polytech.gov.bd, established 1991, Deula, 7 diploma technologies) and NOT Textile Institute Tangail or Tangail Technical Training Centre — never use their facts for this school.",
+  "source": "EIIN 133685 + Bajitpur Road/Adi Tangail/Ward 12: locator.eduportalbd.com/institutes/?ins=133685 (BANBEIS-register directory) and bn.wikipedia govt TSC list (EIIN 133685, tangailtsc.gov.bd); BTEB institute code 54029 + address Adi Tangail, Bajitpur Road: btebcbt.gov.bd institute list; classes JSC/SSC/HSC (Voc) + admission classes 6/7/8/9/11 subject to seats: institution description via Instagram location page — CHECK official notice. Researched/verified 2026-12-17."
  },
  {
   "id": "bd-history-language-movement",
@@ -986,6 +992,147 @@ const CHUNKS = [
  ],
  "text": "Gold shop price in Bangladesh is per bhori (1 bhori = 11.664 grams) for 22K/21K/18K/traditional grades, announced by BAJUS (Bangladesh Jewellers Association, bajus.org) and changed with the market; making charge and VAT are added when buying jewellery, and selling back usually gets less. International spot conversion differs from BAJUS shop rate — say which one a search result shows. USD/BDT: reference rate differs slightly from bank/money-changer buying-selling rates; Bangladesh Bank (bb.org.bd) is the official source. Prices/rates change daily — state the date of any rate from search results, never quote an old rate as today's.",
  "source": "BAJUS role/bhori 11.664g cross-checked in Dec 2026 gold-price reporting; bb.org.bd official"
+},
+{
+ "id": "tangail-institutions-overview",
+ "topic": "education/tangail",
+ "keywords": [
+  "টাঙ্গাইলের প্রতিষ্ঠান",
+  "tangail institutions",
+  "টাঙ্গাইল টেক্সটাইল",
+  "textile institute tangail",
+  "tangail textile",
+  "টাঙ্গাইল টিটিসি",
+  "tangail ttc",
+  "technical training centre tangail",
+  "টেকনিক্যাল ট্রেনিং সেন্টার টাঙ্গাইল",
+  "136245",
+  "133683",
+  "titangail"
+ ],
+ "text": "Tangail Sadar government technical institutions — FOUR different institutions, never mix their facts: (1) Tangail Polytechnic Institute — Diploma in Engineering (4-year, after SSC), est. 1991, Deula, Tangail-Mymensingh Road, EIIN 132682, tangail.polytech.gov.bd. (2) Tangail Government Technical School and College (TSC) — JSC/SSC/HSC (Vocational), Bajitpur Road, Adi Tangail, EIIN 133685, BTEB code 54029, tsc.tangail.gov.bd. (3) Textile Institute, Tangail — government textile diploma institute under Department of Textiles (dot.gov.bd), Bajitpur Road, Tangail Sadar, EIIN 136245, website titangail.gov.bd; diploma courses reported include Textile Engineering and Jute Technology (also Wet Processing/Apparel Manufacturing in BTEB admission lists) — CHECK current dot.gov.bd/BTEB admission circular for courses, seats, dates. (4) Tangail Technical Training Centre (TTC) — government skills training centre under BMET (Bureau of Manpower, Employment and Training), Nagor Jalfai, Tangail Sadar, EIIN 133683, BTEB code 54096; short skills courses (e.g. welding, electrical installation, graphics design, IT support, driving in SEIP/BMET lists) for jobs/overseas work — CHECK BMET/TTC notice for current courses and admission. Admission dates/fees/seats for all: CHECK official notice, never invent.",
+ "source": "EIINs: locator.eduportalbd.com ins=136245 (Textile, Bazidpur) + ins=133683 (TTC, Nagor Jalfai) + Tangail Sadar EIIN list (Polytechnic 132682, TSC 133685); Textile Bajitpur Road/titangail.gov.bd/dot.gov.bd diploma circular reports; TTC BMET partner + Nagor Jalfai: sp.seip-fd.gov.bd course pages, BTEB code 54096 btebcbt.gov.bd. Verified 2026-12-17."
+},
+{
+ "id": "bd-technical-education-system",
+ "topic": "education",
+ "keywords": [
+  "কারিগরি শিক্ষা",
+  "technical education",
+  "vocational",
+  "ভোকেশনাল",
+  "tsc ki",
+  "পলিটেকনিক কি",
+  "diploma ki",
+  "ডিপ্লোমা",
+  "bteb",
+  "কারিগরি শিক্ষা বোর্ড",
+  "techedu",
+  "dte",
+  "ssc vocational",
+  "hsc vocational",
+  "jsc vocational",
+  "karigori shikkha"
+ ],
+ "text": "Bangladesh technical education (TVET) — who does what: Directorate of Technical Education (DTE, techedu.gov.bd, est. 1980, under Technical and Madrasah Education Division, Ministry of Education) runs government technical institutions. Bangladesh Technical Education Board (BTEB, bteb.gov.bd) sets curriculum, gives affiliation, governs admission, conducts exams and awards certificates for SSC (Vocational), HSC (Vocational/BM) and 4-year Diploma programmes (Engineering, Textile, Agriculture, Medical Technology etc.). Institution types: Technical School and College (TSC) = school/college level JSC (Vocational, class 6-8 in TSCs), SSC (Vocational, class 9-10, entry after class 8) and HSC (Vocational, class 11-12) — general subjects + practical trade subjects. Polytechnic Institute = 4-year Diploma in Engineering after SSC, central online admission through btebadmission.gov.bd. Textile Institute = diploma in textile/jute under Department of Textiles (dot.gov.bd) + BTEB. Technical Training Centre (TTC) = short skills courses under BMET, mainly job/overseas-employment oriented, not SSC/HSC/diploma. HSC (BM/BMT) is business management at higher-secondary level, mostly private MPO institutions. Admission dates, GPA rules, fees and seats change yearly — CHECK official BTEB/DTE/DOT/BMET notice; never guess.",
+ "source": "en.banglapedia.org Technical and Vocational Education and Training (DTE 1980, TSC/Polytechnic counts, JSC Voc from 2021, SSC/HSC Voc structure); en.wikipedia Bangladesh Technical Education Board (curriculum/affiliation/admission/exams). Verified 2026-12-17."
+},
+{
+ "id": "eiin-banbeis",
+ "topic": "education",
+ "keywords": [
+  "eiin",
+  "ইআইআইএন",
+  "banbeis",
+  "ব্যানবেইস",
+  "eiin number ki",
+  "eiin ki",
+  "প্রতিষ্ঠান যাচাই",
+  "institution verify"
+ ],
+ "text": "EIIN = Educational Institution Identification Number: a unique six-digit number BANBEIS (Bangladesh Bureau of Educational Information and Statistics, banbeis.gov.bd, under Ministry of Education) assigns to recognised secondary/higher-secondary schools, colleges, madrasahs and technical institutions (not primary schools/kindergartens — they use other IDs). One institution, one EIIN; it stays even if the name changes. EIIN appears on admit/registration cards, board institution-result lookup (educationboardresults.gov.bd: exam + year + board + EIIN) and government circulars. To verify an institution: search its EIIN/name on BANBEIS/EMIS (apps.emis.gov.bd) or the board list and match name + district + upazila (many institutions share similar names); EIIN alone says nothing about quality. If an institution cannot be found by EIIN/name in official lists, say so plainly and advise checking with the education office before admission/payment.",
+ "source": "en.wikipedia Educational Institute Identification Number (BANBEIS, Ministry of Education, scope/exclusions); BANBEIS role/EIIN service summaries checked 2026-12-17."
+},
+{
+ "id": "gov-police-gd",
+ "topic": "gov",
+ "keywords": [
+  "জিডি",
+  "gd korbo",
+  "online gd",
+  "থানায় জিডি",
+  "হারানো ফোন",
+  "phone harano",
+  "document harano",
+  "general diary",
+  "gd.police"
+ ],
+ "text": "Online GD (General Diary) — Bangladesh Police: gd.police.gov.bd or the official Online GD app (publisher: Bangladesh Police). Register once with NID number + date of birth, live photo, mobile OTP; then choose GD type (lost/found document, phone, certificate etc.), district + police station, describe date/time/place/details, attach evidence if any, submit; accepted GD gives a digital copy with GD number + investigating officer details, downloadable/trackable in the account. All GD types at every police station online since September 2025 (Police Headquarters announcement). No government fee for a GD — online or at the station; never pay anyone. Help: 01320-001428, gd@police.gov.bd. A GD records information; a criminal case (FIR) is different — for theft/assault/cognizable offence or any emergency, go to the police station / call 999 first. Keep the GD copy for NID/passport/phone replacement steps.",
+ "source": "Bangladesh Police Online GD announcements reported BSS/Dhaka Tribune/bdnews24 + jagonews24 guide (gd.police.gov.bd, NID+mobile+live photo, digital copy), checked 2026-12-17."
+},
+{
+ "id": "gov-union-upazila-services",
+ "topic": "gov",
+ "keywords": [
+  "ইউনিয়ন পরিষদ",
+  "union parishad",
+  "নাগরিক সনদ",
+  "citizen certificate",
+  "চেয়ারম্যান সনদ",
+  "উপজেলা পরিষদ",
+  "upazila parishad",
+  "ওয়ারিশ সনদ",
+  "warish",
+  "union porishod"
+ ],
+ "text": "Union Parishad (village) / Pourashava (municipality) / City Corporation ward offices give local certificates: nationality/citizen certificate, character certificate, family/warish (inheritance) certificate, birth/death registration (registrar office — start at bdris.gov.bd, finish at the office), trade licence and holding-tax related services. Typical proof: NID or birth registration number + ward member clearance; fees and time are in the office citizen charter (সিটিজেন চার্টার) posted at the office — CHECK that chart and always take a money receipt; fees vary by union/pourashava, never quote a fee from memory. Upazila Parishad/UNO office coordinates upazila-level government offices (education, health, agriculture, land AC office, social services); many services now start online (bdris, mutation, NID, passport) and finish at the named office. Govt info/complaints helpline 333. Never pay a broker for a certificate; if asked extra money, ask for the citizen charter + receipt.",
+ "source": "Union Parishad citizen charters (e.g. mathiuraup.com citizen charter: nationality/character/family certificates, documents, 1-2 days) + BDRIS registrar-office process; checked 2026-12-17. Fees deliberately not quoted — they vary."
+},
+{
+ "id": "railway-ticket-refund",
+ "topic": "travel",
+ "keywords": [
+  "ট্রেন টিকিট ফেরত",
+  "ticket refund",
+  "train ticket cancel",
+  "টিকিট বাতিল",
+  "railway refund",
+  "train er ticket ferot"
+ ],
+ "text": "Bangladesh Railway domestic e-ticket refund (official e-ticket terms, eticket.railway.gov.bd / Rail Sheba app): deduction from fare by time before departure — 48h or more: Tk 40 or 10% (whichever more); 24-48h: Tk 40 or 25%; 12-24h: Tk 40 or 50%; 6-12h: Tk 40 or 75%; under 6h: no refund. Online service charge is never refunded. Eid advance tickets are non-refundable. Online cancel only for tickets bought online/app and NOT printed at a counter (printed/counter tickets: refund counter at departure station). Cancel in account Purchase History with OTP; confirming releases the seat. Refund goes back to the original payment method (bKash/Nagad/Rocket/card), up to 8 business days. Rules change, especially Eid — CHECK eticket.railway.gov.bd terms before cancelling; support@eticket.railway.gov.bd for e-ticket problems.",
+ "source": "Bangladesh Railway e-ticketing terms (train.shohoz.com terms page + eticket.railway.gov.bd refund table as read Nov-Dec 2026): deduction slabs, service charge, Eid non-refundable, 8 working days."
+},
+{
+ "id": "emergency-fire-ambulance",
+ "topic": "gov/safety",
+ "keywords": [
+  "আগুন লেগেছে",
+  "fire service",
+  "ফায়ার সার্ভিস",
+  "অ্যাম্বুলেন্স ডাকব",
+  "ambulance",
+  "জরুরি নম্বর",
+  "emergency number",
+  "16163"
+ ],
+ "text": "Fire/rescue/ambulance in Bangladesh: call 999 first (National Emergency Service — police, fire, ambulance; free, 24 hours) or Fire Service and Civil Defence hotline 102 (16163 also reaches Fire Service). Say clearly: what happened, exact place/address with landmark, anyone trapped/injured, your mobile number; do not hang up until the operator says so. Move people away from fire/smoke first, do not use lift in a burning building, do not re-enter for belongings. Ambulance itself may charge even though the 999 call is free — ask the operator. Health advice line 16263 (Shasthyo Batayon). Website fireservice.gov.bd for station information.",
+ "source": "National Portal/Fire Service emergency numbers (999, 102) as checked Oct-Dec 2026; 16163 Fire Service direct line in emergency guides. Existing gov-helplines chunk has the full list."
+},
+{
+ "id": "mobile-banking-safety",
+ "topic": "money/safety",
+ "keywords": [
+  "বিকাশ প্রতারণা",
+  "bkash scam",
+  "nagad scam",
+  "নগদ প্রতারণা",
+  "pin chaiche",
+  "otp chaiche",
+  "bkash pin",
+  "mobile banking safety"
+ ],
+ "text": "bKash/Nagad/Rocket safety: the company, bank or government NEVER calls/SMS asking for PIN, OTP or password — anyone asking is a fraud, hang up. Never dial a code someone tells you to 'receive' money, never send money to 'verify' an account, beware fake prize/lottery/job and look-alike Facebook pages. Check the number carefully before sending; money sent to a wrong number is hard to recover — contact the official helpline from the app/website immediately (type the official address yourself). Keep PIN secret, use app lock, update the app from Play Store/App Store only. If scammed: call official helpline at once, file a GD (gd.police.gov.bd / police station) with number, time, amount and screenshots, and call 999 if threatened.",
+ "source": "General mobile-banking fraud pattern + Bangladesh Bank/operator safety guidance; GD route gd.police.gov.bd. No fees/numbers quoted from memory — helpline from official app/site."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
@@ -1009,11 +1156,18 @@ function retrieveKnowledge(query, maxChunks){
   // ("টাঙ্গাইল") pulled the Polytechnic chunk into Technical School
   // questions and the model conflated the two institutions (2026-12-17).
   // Unless the user named both, never inject the other institution.
-  const asksTechSchool=/(টেকনিক্যাল স্কুল|technical school|tsc\.tangail)/.test(q);
+  const asksTechSchool=/(টেকনিক্যাল স্কুল|technical school|tsc\.tangail|tangailtsc|133685)/.test(q);
   const asksPolytechnic=/(পলিটেকনিক|polytechnic|polytech)/.test(q);
+  const asksTextile=/(টেক্সটাইল|textile|titangail|136245)/.test(q);
+  const asksTtc=/(টিটিসি|\bttc\b|technical training cent|টেকনিক্যাল ট্রেনিং|133683)/.test(q);
+  const tangailNamed=[asksTechSchool,asksPolytechnic,asksTextile,asksTtc].filter(Boolean).length;
   let hits=scored;
-  if(asksTechSchool&&!asksPolytechnic) hits=hits.filter(x=>x.c.id!=='tangail-polytechnic');
-  if(asksPolytechnic&&!asksTechSchool) hits=hits.filter(x=>x.c.id!=='tangail-technical-school');
+  // One named Tangail institution: drop the other single-institution
+  // chunks (overview chunk may stay — it separates all four explicitly).
+  if(tangailNamed===1){
+    if(!asksTechSchool) hits=hits.filter(x=>x.c.id!=='tangail-technical-school');
+    if(!asksPolytechnic) hits=hits.filter(x=>x.c.id!=='tangail-polytechnic');
+  }
   return hits.slice(0,maxChunks||3).map(x=>x.c);
 }
 function knowledgeContext(query){
