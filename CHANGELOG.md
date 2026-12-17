@@ -3,6 +3,38 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Big research batch: knowledge 64 -> 123 chunks
+
+Rifat: "তুমি রিসার্চ এর কাছে সম্পূর্ণ মনোযোগ দাও" — full attention to
+research. Six parallel research passes, official/trusted sources only,
+fees/dates CHECK OFFICIAL, unverified facts skipped honestly:
+
+- Govt services deep (9): DNCRP consumer complaint 16121, legal aid
+  16699 (16430 replaced), marriage/divorce law, khatian types,
+  deed vs mutation, warish/succession, lost e-passport, voter
+  migration Form-13, birth correction deep.
+- Education (10): form fill-up, board challenge, result web/SMS,
+  XI migration, university types/UGC, medical DGME, madrasa,
+  stipends, NCTB books, certificate correction/MOFA attestation.
+- Tangail local (10): 12 upazilas, medical college/hospital, MBSTU,
+  Saadat/Kumudini/MM Ali colleges, textile engineering college,
+  transport/Jamuna bridges, heritage, Madhupur, saree/chomchom GI,
+  administration/rivers.
+- Daily life (9 new + DNCRP merged): bKash/Nagad charges, railway
+  classes, cyclone signals, dengue/ORS/snake/heatstroke, electricity
+  hotlines, SIM registration.
+- Jobs/study (10): BCS written/viva, Teletalk circulars, bank jobs,
+  primary teacher, diploma paths, CV/interview, freelancing/Payoneer,
+  English method, computer/programming start, LinkedIn/internship.
+- Bangladesh knowledge (10): ancient/medieval/partition history,
+  Fazlul Huq/Bhashani, Shahidullah/Shamsur/Zainul/Jahanara,
+  haor/char/seasons, Baul/Jamdani/Nakshi Kantha, ports/shipbuilding,
+  kabaddi/archery/women's sports, liberation sectors.
+
+Retrieval tested twice: all 59 new chunks reachable in top-3 by their
+keywords; Tangail institution mix-up guards intact. Not deployed in
+this batch stage — parent uploads api/knowledge.js + CHANGELOG.md.
+
 ## 2026-12-17 — Milr researches + verified knowledge grows (final27)
 
 Rifat: "শুধু এই স্কুল না এখন থেকে Milr রিসার্চ করবে" — after seeing
