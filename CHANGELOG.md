@@ -3,6 +3,42 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Birth/death registration entry verified and merged (130 chunks)
+
+Other-AI birth registration entry forwarded by Rifat verified claim by
+claim against bdris.gov.bd / orgbdr.gov.bd fee list (updated 4 Apr
+2026) + Act 2004/Rules 2018 before adding (never as-is). Merged into
+gov-birth-registration: Registrar General/LGD, registrars, 17-digit
+Bangla+English certificate, everify free, online application pending
+until office approval, steps/documents by age, fees free 45 days /
+Tk 25 / Tk 50, duplicate Tk 50, correction DOB Tk 100 / other Tk 50 /
+corrected copy free, English-adding = correction, lost reprint at
+original office, death registration (prior birth reg needed, death
+proof options, 7 working days rule), uses, OTP safety, fee answers
+end with official-site check line. Retrieval tested twice: 7/7
+top-1 BN/EN/Banglish incl. Tangail guard.
+
+## 2026-12-17 — Passport entry verified and merged (130 chunks)
+
+Other-AI passport entry forwarded by Rifat verified claim by claim
+against epassport.gov.bd / dip.gov.bd before adding (never as-is).
+Merged into gov-epassport (+ lost-chunk keywords): DIP/Home Affairs,
+MRP domestic e-Passport only + existing MRP valid to expiry + mission
+MRP ends 31 Dec 2026 (reported), age documents (under 18 online BRC
+English + parents' NID, 18-20 either, over 20 NID mandatory in BD),
+police verification removed 18 Feb 2025 circular, validity 18-65
+5/10yr and under-18/over-65 5yr/48p, official fee table incl. 15%
+VAT (48p/5yr 4025/6325/8625 ... 64p/10yr 8050/10350/13800),
+delivery 21/10/2 days, Super Express collect Agargaon only, payment
+A-Challan/DGePay/ShurjoPay + bank, steps, status via Application
+ID/OID + DOB, mission USD fees, hotline 16445 (other AI missed it),
+OTP/password safety, fee answers end with official-site check line.
+Corrections: 64-page presented as normal choice — booklet delivery
+halted 15 Jan 2023, resumption unverified, confirm before paying;
+SMS status shortcode not official-verified, portal is reliable check.
+Retrieval tested twice: 11/11 top-1 BN/EN/Banglish incl. lost
+passport and Tangail guard.
+
 ## 2026-12-17 — NID entry verified and merged (130 chunks)
 
 Other-AI NID entry forwarded by Rifat was verified claim by claim
