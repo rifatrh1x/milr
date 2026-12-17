@@ -14,6 +14,11 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Afternoon research batch (209 chunks)
+
+- Daily research (afternoon): 10 new verified chunks, 199 -> 209: disaster flood/lightning/earthquake (Fire Service Nov 2025 guideline, 999/102/1090), fisheries pond advice (fisheries.gov.bd citizen charter, free upazila advice), livestock/DLS vaccination & treatment (mofl.gov.bd, helpline 16358, fees CHECK), solar system 8 planets (NASA), mental health self-care (WHO, 16263/999 crisis), Dhaka WASA water/billing complaint (16162, dwasa.org.bd), Facebook hacked-account recovery (facebook.com/hacked, 2FA, no-money-scam guard), kids foundational reading/numeracy at home (UNICEF MICS 2025 50.2%/39.2%), photosynthesis (Britannica), Dhaka Metro MRT Line-6 16 stations Tk20-100 (DMTCL/DTCA, Kamalapur not open, CHECK OFFICIAL).
+- Retrieval tested twice: 22/22 top-1 BN/EN/Banglish incl. Tangail Technical School/Polytechnic guards; syntax OK, duplicate ids 0.
+
 ## 2026-12-17 — Health, agriculture, jobs/study, money entries verified and staged (193 chunks, NOT deployed)
 
 - Other-AI entries 4-7 verified vs DGHS/EPI/BMDC, DAE/MoA/BMD, BPSC/Bangladesh Bank, BB/MFS/NSD, never as-is; expanded existing chunks only, total stays 193. Stage only (collect-all order, source/live untouched).
