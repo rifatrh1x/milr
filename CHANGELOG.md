@@ -3,6 +3,22 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — NID entry verified and merged (130 chunks)
+
+Other-AI NID entry forwarded by Rifat was verified claim by claim
+against services.nidw.gov.bd / nidw.gov.bd and EC news before adding
+(never added as-is). Merged into gov-nid + life-govt-voter-nid:
+GD not mandatory since Sep 2025, reissue fees (115/345, 345/575,
+575/1150 VAT incl., EC letter 30 Jul 2026), correction fees
+(230/345/460 printed, 115/230/345 non-printed — other AI said
+unknown, now verified), 5 Jul 2026 order clarified (ETI building
+central service stopped for 6 categories, field officers settle —
+service not closed), free online copy download, penalty 1yr/Tk20k,
+514 offices, Agargaon, helpline 105, 16-17 registration (EC
+circular 22 Feb 2026), OTP/password/NID safety, fee answers end
+with official-site check line. Unverified policy items (15-year
+renewal, online migration fee) not added as fact.
+
 ## 2026-12-17 — English retrieval keys audit (130 chunks)
 
 Rifat approved fixing English search. Audit of all 130 chunks: exactly
