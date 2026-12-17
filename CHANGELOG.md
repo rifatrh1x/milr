@@ -3,6 +3,19 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Daily research: knowledge 123 -> 130 chunks
+
+Scheduled daily research (Rifat's standing order). Seven new verified
+chunks, official/trusted sources only, changing amounts/dates marked
+CHECK OFFICIAL: social allowances (old-age/widow/disability, DSS
+dss.bhata.gov.bd, Suborno Nagorik card), universal pension (upension
+.gov.bd, Probash/Pragati/Surokkha/Somota, 16131), Hajj registration
+(hajj.gov.bd, pre-registration, 16136), Krishi Call Centre 16123,
+Sanchayapatra types/limits/rates, overseas jobs BMET/BOESL safety
+(RL check, 16135), hypertension/diabetes habits (WHO).
+Retrieval tested twice per chunk (BN + Banglish/EN): 14/14 in top-3;
+Tangail institution guards intact.
+
 ## 2026-12-17 — Big research batch: knowledge 64 -> 123 chunks
 
 Rifat: "তুমি রিসার্চ এর কাছে সম্পূর্ণ মনোযোগ দাও" — full attention to
