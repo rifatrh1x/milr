@@ -3,6 +3,60 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Slow-data answers + session kept (final26)
+
+Rifat's phone on 0.08 KB/s data opened Milr from cache but answering
+failed (friendly-fail) and showed "Free messages used up" though he had
+signed in. Root causes found in code, all fixed:
+
+- **Compact payload**: the client uploaded the ~25 KB system prompt +
+  20-message history + up to 6 KB search context in EVERY /api/chat
+  request (~33-39 KB typical) — that upload alone timed out on slow
+  data. Prompt now lives server-side (`api/prompt.js`, exact same text);
+  client sends recent history (12 msgs, 6k char budget) + small flags
+  {prompt, persona, memory, lang, searchFailed, requestId} + search
+  context trimmed to 3k. Typical upload ~4.1 KB (no search) / ~7.1 KB
+  (with search); screenshot case ~3.3 KB. Client prompt copy removed
+  from index.html too (339 KB -> 318 KB, gzip ~95 KB). Old cached
+  clients and Rifav-embedded still send their own system message and
+  are used unchanged (backward compatible, tested).
+- **Session never lost on network failure**: refresh now clears the
+  session ONLY on definitive auth rejection (400/401 invalid_grant);
+  network error/timeout/5xx keeps the session + signed-in UI and
+  retries with backoff (5s/15s/45s/60s). Concurrent refreshes share
+  one in-flight call (token rotation safe). Server: a rejected/expired
+  token returns 401 `session_expired` (client refreshes + resends)
+  instead of falling into the guest gate; a transient Supabase verify
+  failure answers as signed-in. Signed-in users never see the guest
+  "used up" bar/message from a session problem.
+- **Patient slow-data path**: search is one 12s attempt (retry only on
+  fast failure), then the brain answers from knowledge with the
+  searchFailed note. Chat: 60s to reach server, server heartbeat every
+  5s during provider race/fallback, 100s first-token idle resetting on
+  any byte, 45s between tokens. One client server-retry (same
+  requestId), then compact free-brain fallback (short core prompt,
+  60s timeout) instead of the old 25 KB fallback upload.
+- **Guest counting**: a free message counts only when an answer
+  actually arrives; retries share a requestId and the server counts
+  each request once (idempotent guest/daily counters), so a network
+  failure + retry cannot burn extra free messages.
+- Tested twice locally: compact prompt assembly (persona/memory/lang/
+  searchFailed), old-style Rifav system prompt unchanged, expired
+  token -> 401 no guest cookie, transient auth failure -> answered,
+  guest 3 + retry-of-3rd allowed + new 4th blocked, refresh
+  network/500 keep session, invalid_grant clears, success rotates,
+  concurrent dedupe. Syntax checked all files.
+- **Honest limit**: 0.08 KB/s is near-no-connection — even a 3 KB
+  upload + answer needs ~1 minute at that speed and may still fail;
+  Milr now waits patiently, keeps the message for one-tap resend, and
+  never logs the user out or burns free messages for the failure.
+
+## 2026-12-17 — Slow-data cached page (final25)
+
+- Service worker v9: fresh page when network is fine; if data is too
+  slow (2.5s), open the cached copy instead of a timeout screen and
+  refresh the cache in the background. Deployed earlier today.
+
 ## 2026-12-17 — All weak search points (final24)
 
 Rifat: "যা যা দুর্বল আছে সব ভালো কর" + double-check thoroughly so
