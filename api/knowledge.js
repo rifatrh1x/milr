@@ -188,10 +188,14 @@ const CHUNKS = [
    "BCS",
    "MCQ",
    "bcs prostuti",
-   "ssc prostuti"
+   "ssc prostuti",
+   "BCS প্রিলিমিনারি নম্বর বণ্টন",
+   "bcs preliminary marks distribution",
+   "50th BCS syllabus marks",
+   "বিসিএস কোন বিষয়ে কত নম্বর"
   ],
-  "text": "- Study method (general guidance): syllabus checklist, textbook first, board/past questions, timed model tests, revise after 1 day/1 week, weak-topic notebook, sleep before exam. Milr gives practice MCQ one at a time with explanation; if unsure of an answer, say so. - BCS (Bangladesh Public Service Commission, bpsc.gov.bd): preliminary = 200 MCQ, 200 marks, 2 hours, 0.50 deducted per wrong answer. 50th BCS distribution (BPSC syllabus Dec 2025): Bangla 30, English 30, Bangladesh affairs 25, International affairs 25, Geography/environment/ disaster 10, General science 15, Computer/IT 15, Mathematical reasoning 20, Mental ability 15, Ethics/values/good governance 15. Distribution can change per circular — CHECK OFFICIAL circular for the specific BCS; older cycles differed (Bangla/English 35 each).",
-  "source": "Prothom Alo/bdnews24 reporting BPSC 50th BCS syllabus, Dec 2025."
+  "text": "- Study method (general guidance): syllabus checklist, textbook first, board/past questions, timed model tests, revise after 1 day/1 week, weak-topic notebook, sleep before exam. Milr gives practice MCQ one at a time with explanation; if unsure of an answer, say so. - BCS (Bangladesh Public Service Commission, bpsc.gov.bd): preliminary = 200 MCQ, 200 marks, 2 hours, 0.50 deducted per wrong answer. 50th BCS distribution (BPSC syllabus Dec 2025): Bangla 30, English 30, Bangladesh affairs 25, International affairs 25, Geography/environment/ disaster 10, General science 15, Computer/IT 15, Mathematical reasoning 20, Mental ability 15, Ethics/values/good governance 15. Distribution can change per circular — CHECK OFFICIAL circular for the specific BCS; older cycles differed (Bangla/English 35 each). - CORRECTION to older guides: other-AI 35/35/30/20 distribution is the OLD pattern. From 50th BCS (BPSC syllabus published 9 Dec 2025) it is Bangla 30, English 30, Bangladesh 25, International 25, Geography 10, Science 15, Computer 15, Maths 20, Mental ability 15, Ethics 15 = 200. Special BCS can differ. - Bank/primary/NTRCA: combined state-bank recruitment via Bangladesh Bank Bankers Selection Committee (BSC), its secretariat is called BSCS in notices — both names refer to same system, portal erecruitment.bb.org.bd; primary teacher DPE dpe.gov.bd; teacher registration NTRCA ntrca.gov.bd. Age/quota/fee/dates per circular CHECK OFFICIAL bpsc.gov.bd / erecruitment.bb.org.bd / dpe.gov.bd / ntrca.gov.bd. Guidebook alone is not enough: NCTB textbooks + constitution + past questions + timed mocks.",
+  "source": "Prothom Alo/bdnews24 reporting BPSC 50th BCS syllabus, Dec 2025. 50th BCS distribution BPSC syllabus 9 Dec 2025 summaries; BSC/BSCS naming clarified from BB notices 2026-12-17."
  },
  {
   "id": "tangail-district",
@@ -302,10 +306,12 @@ const CHUNKS = [
    "১৩৩৬৮৫",
    "54029",
    "tangail tsc",
-   "টাঙ্গাইল টিএসসি"
+   "টাঙ্গাইল টিএসসি",
+   "টাঙ্গাইল টেকনিক্যাল স্কুল EIIN",
+   "tangail technical school eiin"
   ],
-  "text": "Tangail Government Technical School and College (টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ) — VERIFIED profile, answer institution questions in this structure (table: name/type/district/upazila/address/EIIN/code/postcode, then classes, admission, official site, sources; any field not here = say plainly it could not be confirmed, never fill from another institution): Type: government technical school and college, co-education, under Directorate of Technical Education (DTE) / Bangladesh Technical Education Board (BTEB). District: Tangail. Upazila: Tangail Sadar. Address: Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900. EIIN: 133685. BTEB institute code: 54029. Postcode: 1900. Official websites: tsc.tangail.gov.bd and tangailtsc.gov.bd. Classes/courses: JSC (Vocational), SSC (Vocational) and HSC (Vocational) — general education with vocational/technical subjects under BTEB. Admission is reported in classes 6, 7, 8, 9 and 11 subject to vacant seats at the board-fixed time — CHECK the current official admission notice for dates, seats, trades and fees; do not invent them. Establishment year and current trades/contact numbers: not verified here — say so plainly and point to the official site. It is NOT Tangail Polytechnic Institute (tangail.polytech.gov.bd, established 1991, Deula, 7 diploma technologies) and NOT Textile Institute Tangail or Tangail Technical Training Centre — never use their facts for this school.",
-  "source": "EIIN 133685 + Bajitpur Road/Adi Tangail/Ward 12: locator.eduportalbd.com/institutes/?ins=133685 (BANBEIS-register directory) and bn.wikipedia govt TSC list (EIIN 133685, tangailtsc.gov.bd); BTEB institute code 54029 + address Adi Tangail, Bajitpur Road: btebcbt.gov.bd institute list; classes JSC/SSC/HSC (Voc) + admission classes 6/7/8/9/11 subject to seats: institution description via Instagram location page — CHECK official notice. Researched/verified 2026-12-17."
+  "text": "Tangail Government Technical School and College (টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ) — VERIFIED profile, answer institution questions in this structure (table: name/type/district/upazila/address/EIIN/code/postcode, then classes, admission, official site, sources; any field not here = say plainly it could not be confirmed, never fill from another institution): Type: government technical school and college, co-education, under Directorate of Technical Education (DTE) / Bangladesh Technical Education Board (BTEB). District: Tangail. Upazila: Tangail Sadar. Address: Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900. EIIN: 133685. BTEB institute code: 54029. Postcode: 1900. Official websites: tsc.tangail.gov.bd and tangailtsc.gov.bd. Classes/courses: JSC (Vocational), SSC (Vocational) and HSC (Vocational) — general education with vocational/technical subjects under BTEB. Admission is reported in classes 6, 7, 8, 9 and 11 subject to vacant seats at the board-fixed time — CHECK the current official admission notice for dates, seats, trades and fees; do not invent them. Establishment year and current trades/contact numbers: not verified here — say so plainly and point to the official site. It is NOT Tangail Polytechnic Institute (tangail.polytech.gov.bd, established 1991, Deula, 7 diploma technologies) and NOT Textile Institute Tangail or Tangail Technical Training Centre — never use their facts for this school. - Guard: Tangail Govt Technical School and College EIIN 133685 is a different institution from Tangail Polytechnic Institute and from Bindubasini/Saadat colleges.",
+  "source": "EIIN 133685 + Bajitpur Road/Adi Tangail/Ward 12: locator.eduportalbd.com/institutes/?ins=133685 (BANBEIS-register directory) and bn.wikipedia govt TSC list (EIIN 133685, tangailtsc.gov.bd); BTEB institute code 54029 + address Adi Tangail, Bajitpur Road: btebcbt.gov.bd institute list; classes JSC/SSC/HSC (Voc) + admission classes 6/7/8/9/11 subject to seats: institution description via Instagram location page — CHECK official notice. Researched/verified 2026-12-17. Exact-phrase guard added 2026-12-17."
  },
  {
   "id": "bd-history-language-movement",
@@ -1745,10 +1751,13 @@ const CHUNKS = [
    "Tangail General Hospital",
    "tangail medical college hospital",
    "কোদালিয়া হাসপাতাল",
-   "শেখ হাসিনা মেডিকেল কলেজ টাঙ্গাইল"
+   "শেখ হাসিনা মেডিকেল কলেজ টাঙ্গাইল",
+   "টাঙ্গাইল ডায়াবেটিক হাসপাতাল",
+   "Tangail hospital list",
+   "tangail clinic phone"
   ],
-  "source": "Tangail Medical College https://en.wikipedia.org/wiki/Tangail_Medical_College ; Daily Star on 250-bed General Hospital est.1974 https://online-d11.thedailystar.net/health/healthcare/hospitals/news/tangail-hospital-crippled-manpower-crisis-4001921",
-  "text": "টাঙ্গাইল মেডিকেল কলেজ সরকারি মেডিকেল কলেজ, প্রতিষ্ঠিত ২০১৪ সালে, টাঙ্গাইল শহরের কোদালিয়া এলাকায় অবস্থিত এবং ঢাকা বিশ্ববিদ্যালয়ের অধিভুক্ত। আগে এর নাম ছিল শেখ হাসিনা মেডিকেল কলেজ, টাঙ্গাইল; স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় ৩০ অক্টোবর ২০২৪-এ নাম বদলে টাঙ্গাইল মেডিকেল কলেজ করে। সরকারি মেডিকেল কলেজের তালিকায় এর আসন ১২৫ দেখানো হয়েছে (ভর্তির বছরে আসন বদলাতে পারে, DGME বিজ্ঞপ্তি দেখতে হবে)। আলাদাভাবে টাঙ্গাইলের ২৫০ শয্যার জেনারেল হাসপাতাল ১৯৭৪ সালে ৫০ শয্যা নিয়ে শুরু হয়ে পরে ১০০ ও ২৫০ শয্যায় উন্নীত হয় বলে সংবাদ প্রতিবেদনে বলা হয়েছে। জরুরি সেবা, ICU, বেড বা ডাক্তারের বর্তমান অবস্থা সময়ের সঙ্গে বদলায়—হাসপাতালে যাওয়ার আগে সরাসরি যাচাই করতে হবে; এখানে কোনো ফোন নম্বর দেওয়া হয়নি কারণ অফিসিয়াল প্রকাশিত নম্বর যাচাই করা যায়নি।",
+  "source": "Tangail Medical College https://en.wikipedia.org/wiki/Tangail_Medical_College ; Daily Star on 250-bed General Hospital est.1974 https://online-d11.thedailystar.net/health/healthcare/hospitals/news/tangail-hospital-crippled-manpower-crisis-4001921 Unverified clinic phones excluded 2026-12-17.",
+  "text": "টাঙ্গাইল মেডিকেল কলেজ সরকারি মেডিকেল কলেজ, প্রতিষ্ঠিত ২০১৪ সালে, টাঙ্গাইল শহরের কোদালিয়া এলাকায় অবস্থিত এবং ঢাকা বিশ্ববিদ্যালয়ের অধিভুক্ত। আগে এর নাম ছিল শেখ হাসিনা মেডিকেল কলেজ, টাঙ্গাইল; স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় ৩০ অক্টোবর ২০২৪-এ নাম বদলে টাঙ্গাইল মেডিকেল কলেজ করে। সরকারি মেডিকেল কলেজের তালিকায় এর আসন ১২৫ দেখানো হয়েছে (ভর্তির বছরে আসন বদলাতে পারে, DGME বিজ্ঞপ্তি দেখতে হবে)। আলাদাভাবে টাঙ্গাইলের ২৫০ শয্যার জেনারেল হাসপাতাল ১৯৭৪ সালে ৫০ শয্যা নিয়ে শুরু হয়ে পরে ১০০ ও ২৫০ শয্যায় উন্নীত হয় বলে সংবাদ প্রতিবেদনে বলা হয়েছে। জরুরি সেবা, ICU, বেড বা ডাক্তারের বর্তমান অবস্থা সময়ের সঙ্গে বদলায়—হাসপাতালে যাওয়ার আগে সরাসরি যাচাই করতে হবে; এখানে কোনো ফোন নম্বর দেওয়া হয়নি কারণ অফিসিয়াল প্রকাশিত নম্বর যাচাই করা যায়নি। - Private clinic/hospital phone numbers from other-AI lists were NOT official-verified and are not stored here; for emergency call 999, health advice 16263, and CHECK current hospital/clinic service and phone on dghs.gov.bd facility list or the institution itself before going. Do not invent a Tangail clinic phone number.",
   "topic": "Tangail local: medical college and general hospital"
  },
  {
@@ -1776,10 +1785,16 @@ const CHUNKS = [
    "Saadat College Tangail EIIN",
    "Kumudini College EIIN",
    "MM Ali College Kagmari",
-   "tangail college eiin"
+   "tangail college eiin",
+   "বিন্দুবাসিনী বালক স্কুল EIIN",
+   "Bindubasini Boys School EIIN 114680",
+   "মির্জাপুর ক্যাডেট কলেজ EIIN",
+   "Mirzapur Cadet College EIIN 133861",
+   "মধুপুর শহীদ স্মৃতি EIIN 114460",
+   "tangail school college eiin list"
   ],
-  "source": "Saadat College official https://www.saadatcollege.gov.bd/en/about ; Kumudini College Banglapedia https://en.banglapedia.org/index.php?title=Kumudini_College and official https://kgc.ac.bd/about/ ; MM Ali College Banglapedia https://en.banglapedia.org/index.php?title=Maulana_Mohammad_Ali_College",
-  "text": "টাঙ্গাইলের তিনটি ঐতিহ্যবাহী সরকারি কলেজ: (১) সরকারি সা'দত কলেজ, করটিয়া—১৯২৬ সালে জমিদার ওয়াজেদ আলী খান পন্নী তাঁর দাদা সা'দত আলী খান পন্নীর নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ হয়, EIIN 114747, কলেজ কোড 5301, ঠিকানা করটিয়া, টাঙ্গাইল-১৯০৩ (কলেজের অফিসিয়াল সাইট অনুযায়ী)। (২) কুমুদিনী সরকারি কলেজ, টাঙ্গাইল শহরের বিশ্বাস বেতকায় অবস্থিত মহিলা কলেজ—১৯৪৩ সালে রণদা প্রসাদ সাহা (আর পি সাহা) মায়ের নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ, EIIN 114743। (৩) সরকারি মাওলানা মোহাম্মদ আলী কলেজ (এম এম আলী কলেজ), কাগমারী—১৯৫৭ সালে মাওলানা আবদুল হামিদ খান ভাসানী খিলাফত নেতা মোহাম্মদ আলী জওহরের নামে প্রতিষ্ঠা করেন, ১৯৭৫ সালে জাতীয়করণ, EIIN 114744। ভর্তির জন্য EIIN ও কলেজ কোড জাতীয় বিশ্ববিদ্যালয়/শিক্ষা বোর্ডের চলতি বিজ্ঞপ্তিতে মিলিয়ে নিতে হবে।",
+  "source": "Saadat College official https://www.saadatcollege.gov.bd/en/about ; Kumudini College Banglapedia https://en.banglapedia.org/index.php?title=Kumudini_College and official https://kgc.ac.bd/about/ ; MM Ali College Banglapedia https://en.banglapedia.org/index.php?title=Maulana_Mohammad_Ali_College EIIN 114680/133861/114460 verified BANBEIS-register lists + board institute lists 2026-12-17, other-AI Tangail entry not as-is.",
+  "text": "টাঙ্গাইলের তিনটি ঐতিহ্যবাহী সরকারি কলেজ: (১) সরকারি সা'দত কলেজ, করটিয়া—১৯২৬ সালে জমিদার ওয়াজেদ আলী খান পন্নী তাঁর দাদা সা'দত আলী খান পন্নীর নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ হয়, EIIN 114747, কলেজ কোড 5301, ঠিকানা করটিয়া, টাঙ্গাইল-১৯০৩ (কলেজের অফিসিয়াল সাইট অনুযায়ী)। (২) কুমুদিনী সরকারি কলেজ, টাঙ্গাইল শহরের বিশ্বাস বেতকায় অবস্থিত মহিলা কলেজ—১৯৪৩ সালে রণদা প্রসাদ সাহা (আর পি সাহা) মায়ের নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ, EIIN 114743। (৩) সরকারি মাওলানা মোহাম্মদ আলী কলেজ (এম এম আলী কলেজ), কাগমারী—১৯৫৭ সালে মাওলানা আবদুল হামিদ খান ভাসানী খিলাফত নেতা মোহাম্মদ আলী জওহরের নামে প্রতিষ্ঠা করেন, ১৯৭৫ সালে জাতীয়করণ, EIIN 114744। ভর্তির জন্য EIIN ও কলেজ কোড জাতীয় বিশ্ববিদ্যালয়/শিক্ষা বোর্ডের চলতি বিজ্ঞপ্তিতে মিলিয়ে নিতে হবে। - More verified EIIN (BANBEIS register lists): Bindubasini Govt Boys High School, Tangail Sadar EIIN 114680 (girls school is separate, 114681 — do not mix); Mirzapur Cadet College, Rajabari Mirzapur EIIN 133861; Madhupur Shahid Smrity Higher Secondary School EIIN 114460. EIIN lookup: BANBEIS / district education office deo.tangail.gov.bd; admission choice uses EIIN, so copy digits exactly and CHECK current XI admission circular.",
   "topic": "Tangail local: Saadat, Kumudini and MM Ali colleges"
  },
  {
@@ -1806,10 +1821,14 @@ const CHUNKS = [
    "Tangail railway station",
    "Jamuna Bridge Tangail Bhuapur",
    "tangail train station",
-   "ইব্রাহিমাবাদ স্টেশন"
+   "ইব্রাহিমাবাদ স্টেশন",
+   "ঢাকা টাঙ্গাইল বাস ভাড়া",
+   "Dhaka Tangail bus fare",
+   "ঢাকা টাঙ্গাইল ট্রেন ভাড়া",
+   "tangail bus vara koto"
   ],
-  "source": "Banglapedia Jamuna Bridge https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge ; Tangail railway station https://en.wikipedia.org/wiki/Tangail_railway_station ; Daily Star Jamuna Rail Bridge March 2025 https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
-  "text": "টাঙ্গাইল রেলওয়ে স্টেশন শহরের প্রধান স্টেশন, জামতৈল–জয়দেবপুর রেললাইনে অবস্থিত, ঢাকা থেকে প্রায় ৯৭ কিমি উত্তর-পশ্চিমে; স্টেশনটি ২০০৩ সালে চালু হয় এবং এতে ২টি প্ল্যাটফর্ম আছে। টাঙ্গাইল জেলার অন্য স্টেশনের মধ্যে মির্জাপুর, করটিয়া, মহেরা, ভূঞাপুর, হেমনগর ও ইব্রাহিমাবাদ উল্লেখযোগ্য। যমুনা বহুমুখী সেতু (আগের নাম বঙ্গবন্ধু সেতু) ভূঞাপুর, টাঙ্গাইল (পূর্ব তীর) ও সিরাজগঞ্জের (পশ্চিম তীর) মধ্যে যমুনা নদীর ওপর ৪.৮ কিমি দীর্ঘ; ২৩ জুন ১৯৯৮-এ যান চলাচলের জন্য খুলে দেওয়া হয় এবং ২৬ ফেব্রুয়ারি ২০২৫-এ নাম যমুনা সেতু করা হয়। এর প্রায় ৩০০ মিটার উজানে নতুন যমুনা রেলওয়ে সেতু (৪.৮ কিমি, ডাবল ট্র্যাক) দিয়ে ১২ ফেব্রুয়ারি ২০২৫ থেকে বাণিজ্যিক ট্রেন চলা শুরু হয় এবং মার্চ ২০২৫-এ আনুষ্ঠানিক উদ্বোধন হয়; টাঙ্গাইল পাশের স্টেশনের নাম ইব্রাহিমাবাদ। ট্রেনের সময়সূচি বদলায়—eticket.railway.gov.bd-তে যাচাই করতে হবে।",
+  "source": "Banglapedia Jamuna Bridge https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge ; Tangail railway station https://en.wikipedia.org/wiki/Tangail_railway_station ; Daily Star Jamuna Rail Bridge March 2025 https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231 Fares marked CHECK OFFICIAL 2026-12-17; other-AI fare figures not added as fact.",
+  "text": "টাঙ্গাইল রেলওয়ে স্টেশন শহরের প্রধান স্টেশন, জামতৈল–জয়দেবপুর রেললাইনে অবস্থিত, ঢাকা থেকে প্রায় ৯৭ কিমি উত্তর-পশ্চিমে; স্টেশনটি ২০০৩ সালে চালু হয় এবং এতে ২টি প্ল্যাটফর্ম আছে। টাঙ্গাইল জেলার অন্য স্টেশনের মধ্যে মির্জাপুর, করটিয়া, মহেরা, ভূঞাপুর, হেমনগর ও ইব্রাহিমাবাদ উল্লেখযোগ্য। যমুনা বহুমুখী সেতু (আগের নাম বঙ্গবন্ধু সেতু) ভূঞাপুর, টাঙ্গাইল (পূর্ব তীর) ও সিরাজগঞ্জের (পশ্চিম তীর) মধ্যে যমুনা নদীর ওপর ৪.৮ কিমি দীর্ঘ; ২৩ জুন ১৯৯৮-এ যান চলাচলের জন্য খুলে দেওয়া হয় এবং ২৬ ফেব্রুয়ারি ২০২৫-এ নাম যমুনা সেতু করা হয়। এর প্রায় ৩০০ মিটার উজানে নতুন যমুনা রেলওয়ে সেতু (৪.৮ কিমি, ডাবল ট্র্যাক) দিয়ে ১২ ফেব্রুয়ারি ২০২৫ থেকে বাণিজ্যিক ট্রেন চলা শুরু হয় এবং মার্চ ২০২৫-এ আনুষ্ঠানিক উদ্বোধন হয়; টাঙ্গাইল পাশের স্টেশনের নাম ইব্রাহিমাবাদ। ট্রেনের সময়সূচি বদলায়—eticket.railway.gov.bd-তে যাচাই করতে হবে। - Dhaka-Tangail travel: bus from Mohakhali/Kallyanpur and train from Kamalapur/Airport (north Bengal trains stopping at Tangail station) are the usual routes; tickets only via eticket.railway.gov.bd / Rail Sheba app / counter, helpline 131. Bus and train fares and schedules CHANGE — other-AI figures (bus non-AC about Tk150-260, AC about Tk400; train Shovon about Tk95) were NOT official-verified, so never quote them as current: tell user CHECK OFFICIAL railway.gov.bd/eticket for train fare and the bus counter for bus fare before travelling.",
   "topic": "Tangail local: railway station and Jamuna bridges"
  },
  {
@@ -1824,10 +1843,15 @@ const CHUNKS = [
    "Atia Mosque Tangail",
    "Dhanbari Mosque",
    "Pakutia Zamindar Bari",
-   "tangail dorshonio sthan"
+   "tangail dorshonio sthan",
+   "২০১ গম্বুজ মসজিদ গোপালপুর",
+   "201 dome mosque Tangail Gopalpur",
+   "পাথরাইল মসজিদ দেলদুয়ার",
+   "এলেঙ্গা রিসোর্ট কালিহাতী",
+   "tangail ghurte jabo kothay"
   ],
-  "source": "Banglapedia Atiya Mosque https://en.banglapedia.org/index.php?title=Atiya_Mosque ; Banglapedia Dhanbari Mosque https://en.banglapedia.org/index.php?title=Dhanbari_Mosque ; Mohera Zamindar Bari https://en.wikipedia.org/wiki/Mohera_Zamindar_Bari ; Pakutia https://en.wikipedia.org/wiki/Palace_of_Pakutia",
-  "text": "টাঙ্গাইলের বিখ্যাত ঐতিহাসিক জায়গা: (১) মহেরা জমিদার বাড়ি, মির্জাপুর—প্রায় ১৮৯০ সালে কলকাতা থেকে আসা দুই ভাই কালীচরণ সাহা ও আনন্দ সাহা গড়েন, টাঙ্গাইল শহর থেকে প্রায় ১৮ কিমি দূরে প্রায় ৮ একর জায়গায় চৌধুরী, আনন্দ, মহারাজ ও কালীচরণ লজ আছে; এখন এটি পুলিশ ট্রেনিং সেন্টার (১৯৯০ সালে স্কুল থেকে সেন্টারে উন্নীত)। (২) আতিয়া মসজিদ, দেলদুয়ার—টাঙ্গাইল শহর থেকে প্রায় ৬ কিমি দক্ষিণে আতিয়া গ্রামে; শিলালিপি অনুযায়ী ১৬১০-১১ সালে সম্রাট জাহাঙ্গীরের আমলে সৈয়দ খান পন্নী শাহ বাবা কাশ্মীরীর সম্মানে নির্মাণ করেন, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত স্থাপনা, একসময় ১০ টাকার নোটে এর ছবি ছিল বলে '১০ টাকার মসজিদ' নামেও পরিচিত। (৩) ধনবাড়ী মসজিদ ও নবাব মঞ্জিল, ধনবাড়ী—মসজিদে কোনো শিলালিপি নেই, প্রত্নতত্ত্ববিদদের মতে জাহাঙ্গীরের আমলের; নবাব সৈয়দ নওয়াব আলী চৌধুরী (১৮৬৩-১৯২৯) এটি সম্প্রসারণ করেন, পাশে তাঁর সমাধি। জনপ্রিয় '৭০০ বছরের পুরনো' দাবিটি বাংলাপিডিয়ার তথ্যের সঙ্গে মেলে না, তাই নিশ্চিত বলে বলা যাবে না। (৪) পাকুটিয়া জমিদার বাড়ি, নাগরপুর—রামকৃষ্ণ সাহা মণ্ডলের বংশধর তিন ভাইয়ের জন্য ১৯১৫ সালে তিনটি প্রাসাদ (বড়, মেজো ও ছোট তরফ) তৈরি হয়; বড় ভবনে এখন পাকুটিয়া বিসিআরজি ডিগ্রি কলেজ চলে।",
+  "source": "Banglapedia Atiya Mosque https://en.banglapedia.org/index.php?title=Atiya_Mosque ; Banglapedia Dhanbari Mosque https://en.banglapedia.org/index.php?title=Dhanbari_Mosque ; Mohera Zamindar Bari https://en.wikipedia.org/wiki/Mohera_Zamindar_Bari ; Pakutia https://en.wikipedia.org/wiki/Palace_of_Pakutia 201 Dome Mosque location/history Daily Star/Dhaka Tribune + trust reports verified 2026-12-17.",
+  "text": "টাঙ্গাইলের বিখ্যাত ঐতিহাসিক জায়গা: (১) মহেরা জমিদার বাড়ি, মির্জাপুর—প্রায় ১৮৯০ সালে কলকাতা থেকে আসা দুই ভাই কালীচরণ সাহা ও আনন্দ সাহা গড়েন, টাঙ্গাইল শহর থেকে প্রায় ১৮ কিমি দূরে প্রায় ৮ একর জায়গায় চৌধুরী, আনন্দ, মহারাজ ও কালীচরণ লজ আছে; এখন এটি পুলিশ ট্রেনিং সেন্টার (১৯৯০ সালে স্কুল থেকে সেন্টারে উন্নীত)। (২) আতিয়া মসজিদ, দেলদুয়ার—টাঙ্গাইল শহর থেকে প্রায় ৬ কিমি দক্ষিণে আতিয়া গ্রামে; শিলালিপি অনুযায়ী ১৬১০-১১ সালে সম্রাট জাহাঙ্গীরের আমলে সৈয়দ খান পন্নী শাহ বাবা কাশ্মীরীর সম্মানে নির্মাণ করেন, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত স্থাপনা, একসময় ১০ টাকার নোটে এর ছবি ছিল বলে '১০ টাকার মসজিদ' নামেও পরিচিত। (৩) ধনবাড়ী মসজিদ ও নবাব মঞ্জিল, ধনবাড়ী—মসজিদে কোনো শিলালিপি নেই, প্রত্নতত্ত্ববিদদের মতে জাহাঙ্গীরের আমলের; নবাব সৈয়দ নওয়াব আলী চৌধুরী (১৮৬৩-১৯২৯) এটি সম্প্রসারণ করেন, পাশে তাঁর সমাধি। জনপ্রিয় '৭০০ বছরের পুরনো' দাবিটি বাংলাপিডিয়ার তথ্যের সঙ্গে মেলে না, তাই নিশ্চিত বলে বলা যাবে না। (৪) পাকুটিয়া জমিদার বাড়ি, নাগরপুর—রামকৃষ্ণ সাহা মণ্ডলের বংশধর তিন ভাইয়ের জন্য ১৯১৫ সালে তিনটি প্রাসাদ (বড়, মেজো ও ছোট তরফ) তৈরি হয়; বড় ভবনে এখন পাকুটিয়া বিসিআরজি ডিগ্রি কলেজ চলে। - 201 Dome Mosque: South Pathalia village, Nagda Simla Union, Gopalpur upazila, east bank of Jhinai River, about 7 km from Gopalpur town and about 50 km from Tangail town; construction began 13 Jan 2013 by Bir Muktijoddha Rafiqul Islam Kalyan Trust, central dome plus 200 smaller domes, capacity reported about 15,000. It is a modern mosque and place of worship, not an ancient archaeological site — visit respectfully, CHECK opening/visitor rules before going. - Pathrail (Delduar) is known for Tangail saree weaving and its mosque; Elenga Resort is in Kalihati. Market/haat days differ by place and change — CHECK locally, do not state a fixed haat day without source.",
   "topic": "Tangail local: famous heritage places"
  },
  {
@@ -2121,10 +2145,12 @@ const CHUNKS = [
    "সম্মিলিত ব্যাংক চাকরি",
    "somonnito bank chakri",
    "bankers selection committee",
-   "BSC bank job"
+   "BSC bank job",
+   "BSCS bank",
+   "bankers selection committee secretariat"
   ],
-  "text": "- Bangladesh Bank (central bank, bb.org.bd) recruits its own officers (e.g. Assistant Director, grade 9) through its official e-recruitment portal erecruitment.bb.org.bd — create/update CV there, apply online, pay fee by the method in the circular (recent circulars: Bangla QR), complete payment verification, save Tracking ID. Selection is typically preliminary MCQ, written, then viva. - State-owned/commercial bank combined recruitment is separate, usually through Bangladesh Bank's Bankers' Selection Committee (BSC) circulars on bb.org.bd; private banks recruit on their own official career pages. - Eligibility (usually honours/masters), age, fee and dates change per circular — CHECK OFFICIAL circular at bb.org.bd / erecruitment.bb.org.bd, never a job-site copy alone. - Preparation (general): Bangla, English, maths, general knowledge/ICT for prelim; analytical/argumentative writing for written; practise timed MCQ and past bank questions. No one can guarantee a bank job for money. - Name guard: state-bank combined recruitment is by Bankers' Selection Committee (BSC) of Bangladesh Bank — not 'BSCS'. Apply only via bb.org.bd circular / erecruitment.bb.org.bd route named in circular.",
-  "source": "Bangladesh Bank official bb.org.bd and erecruitment.bb.org.bd; Dec 2026 Assistant Director circular process cross-checked (portal, Bangla QR fee, payment verification, tracking ID). | Bangladesh Bank bb.org.bd BSC circulars."
+  "text": "- Bangladesh Bank (central bank, bb.org.bd) recruits its own officers (e.g. Assistant Director, grade 9) through its official e-recruitment portal erecruitment.bb.org.bd — create/update CV there, apply online, pay fee by the method in the circular (recent circulars: Bangla QR), complete payment verification, save Tracking ID. Selection is typically preliminary MCQ, written, then viva. - State-owned/commercial bank combined recruitment is separate, usually through Bangladesh Bank's Bankers' Selection Committee (BSC) circulars on bb.org.bd; private banks recruit on their own official career pages. - Eligibility (usually honours/masters), age, fee and dates change per circular — CHECK OFFICIAL circular at bb.org.bd / erecruitment.bb.org.bd, never a job-site copy alone. - Preparation (general): Bangla, English, maths, general knowledge/ICT for prelim; analytical/argumentative writing for written; practise timed MCQ and past bank questions. No one can guarantee a bank job for money. - Name guard: state-bank combined recruitment is by Bankers' Selection Committee (BSC) of Bangladesh Bank — not 'BSCS'. Apply only via bb.org.bd circular / erecruitment.bb.org.bd route named in circular. - Naming clarified: the committee is Bankers Selection Committee (BSC); Bangladesh Bank notices also name its secretariat BSCS (Bankers Selection Committee Secretariat), contact info.bscs@bb.org.bd reported in notices. Earlier text saying BSCS is simply wrong is corrected — do not tell user BSCS is a fake name; the only safe portal is erecruitment.bb.org.bd.",
+  "source": "Bangladesh Bank official bb.org.bd and erecruitment.bb.org.bd; Dec 2026 Assistant Director circular process cross-checked (portal, Bangla QR fee, payment verification, tracking ID). | Bangladesh Bank bb.org.bd BSC circulars. BSCS secretariat naming verified BB notice summaries Dec 2026."
  },
  {
   "id": "jobs-primary-teacher",
@@ -2411,10 +2437,15 @@ const CHUNKS = [
    "jatiyo khela",
    "জাতীয় খেলা কী",
    "national game of Bangladesh",
-   "cricket national game"
+   "cricket national game",
+   "ক্রিকেট খেলার নিয়ম",
+   "ফুটবল খেলার নিয়ম",
+   "cricket rules bangla",
+   "football rules 90 minute",
+   "BCB BFF official site"
   ],
-  "text": "Ha-du-du, known internationally as kabaddi, is recognised as the national sport of Bangladesh and is played across the country, including at the Asian Games. In archery, Ruman Shana became the first Bangladeshi to win a World Archery Championships medal, taking men's individual recurve bronze in the Netherlands on 16 June 2019, and later competed at the Tokyo Olympics. Bangladesh's women have won major titles: the women's cricket team beat India by three wickets in Kuala Lumpur on 10 June 2018 to win the Women's T20 Asia Cup, and the women's football team won the SAFF Women's Championship in Kathmandu in 2022 (beating Nepal 3-1) and again in 2024 (beating Nepal 2-1), then qualified for the AFC Women's Asian Cup finals for the first time in July 2025. - Myth: cricket is NOT the national game — kabaddi (ha-du-du), given national-game status in 1972, is; cricket and football are the most popular. Bangladesh Kabaddi Federation formed 1973.",
-  "source": "https://en.wikipedia.org/wiki/Sport_in_Bangladesh | Bangladesh Kabaddi Federation about page; verified 2026-12-17"
+  "text": "Ha-du-du, known internationally as kabaddi, is recognised as the national sport of Bangladesh and is played across the country, including at the Asian Games. In archery, Ruman Shana became the first Bangladeshi to win a World Archery Championships medal, taking men's individual recurve bronze in the Netherlands on 16 June 2019, and later competed at the Tokyo Olympics. Bangladesh's women have won major titles: the women's cricket team beat India by three wickets in Kuala Lumpur on 10 June 2018 to win the Women's T20 Asia Cup, and the women's football team won the SAFF Women's Championship in Kathmandu in 2022 (beating Nepal 3-1) and again in 2024 (beating Nepal 2-1), then qualified for the AFC Women's Asian Cup finals for the first time in July 2025. - Myth: cricket is NOT the national game — kabaddi (ha-du-du), given national-game status in 1972, is; cricket and football are the most popular. Bangladesh Kabaddi Federation formed 1973. - Cricket basics: 2 teams of 11, formats Test/ODI (50 overs)/T20 (20 overs), more runs wins subject to wickets/overs and match rules. Football basics: 2 teams of 11 including goalkeeper, normally 90 minutes (45+45) plus stoppage time, goal by putting ball in opponent goal without hand use (goalkeeper exception inside own penalty area), offside/foul rules apply. GUARD: national sport is KABADDI (ha-du-du, recognised 1972), cricket is most popular but NOT national sport. Current squad/ranking/schedule change — CHECK OFFICIAL BCB tigercricket.com.bd, BFF bff.com.bd, Ministry of Youth and Sports moysports.gov.bd. Balance entertainment with study, work, sleep and health.",
+  "source": "https://en.wikipedia.org/wiki/Sport_in_Bangladesh | Bangladesh Kabaddi Federation about page; verified 2026-12-17 Cricket/football standard rules; kabaddi national sport 1972; BCB/BFF/moysports portals verified 2026-12-17."
  },
  {
   "id": "bd-history-liberation-sectors-commanders",
@@ -2571,10 +2602,17 @@ const CHUNKS = [
    "প্রবাসী হেল্পলাইন",
    "16135",
    "bideshe chakri",
-   "RL নম্বর"
+   "RL নম্বর",
+   "সৌদি আরব চাকরি ভিসা",
+   "মালয়েশিয়া চাকরি",
+   "কাতার দুবাই চাকরি",
+   "saudi job visa bangladesh",
+   "malaysia job visa",
+   "probashi bondhu 16135",
+   "BMET smart card free"
   ],
-  "text": "- Overseas job safety: genuine route is BMET-licensed recruiting agency (check agency name + RL recruiting licence number against BMET list at bmet.gov.bd) or state-owned BOESL (boesl.gov.bd, government-to-government programmes like EPS Korea). Recruitment is regulated by Overseas Employment and Migrants Act 2013. - Before flying a worker needs BMET registration (OEP platform employee.oep.gov.bd), pre-departure orientation (PDO) and BMET emigration clearance/smart card; written contract in a language understood (job, salary, hours, employer) and visa verifiable on destination country's official channel. - Red flags: no RL number, cash payment without receipt, tourist visa for work, salary/job changed after payment, passport kept by dalal, 'guaranteed visa' Facebook/WhatsApp offer. Keep every receipt/contract/message. - Help: Probash Bandhu call centre 16135 toll-free inside Bangladesh (+8809610102030 from abroad — CHECK probashi.gov.bd), District Employment and Manpower Office, or written complaint to BMET; fraud is also a police matter. Fees/costs change by country — CHECK OFFICIAL BMET/BOESL notice, never pay extra to a sub-agent.",
-  "source": "Overseas Employment and Migrants Act 2013 + BMET/BOESL routes and 16135 as reported Dec 2026 (bdnews24 BOESL notice, BMET OEP guidance)."
+  "text": "- Overseas job safety: genuine route is BMET-licensed recruiting agency (check agency name + RL recruiting licence number against BMET list at bmet.gov.bd) or state-owned BOESL (boesl.gov.bd, government-to-government programmes like EPS Korea). Recruitment is regulated by Overseas Employment and Migrants Act 2013. - Before flying a worker needs BMET registration (OEP platform employee.oep.gov.bd), pre-departure orientation (PDO) and BMET emigration clearance/smart card; written contract in a language understood (job, salary, hours, employer) and visa verifiable on destination country's official channel. - Red flags: no RL number, cash payment without receipt, tourist visa for work, salary/job changed after payment, passport kept by dalal, 'guaranteed visa' Facebook/WhatsApp offer. Keep every receipt/contract/message. - Help: Probash Bandhu call centre 16135 toll-free inside Bangladesh (+8809610102030 from abroad — CHECK probashi.gov.bd), District Employment and Manpower Office, or written complaint to BMET; fraud is also a police matter. Fees/costs change by country — CHECK OFFICIAL BMET/BOESL notice, never pay extra to a sub-agent. - Destinations Saudi Arabia/Malaysia/Qatar/UAE work visas differ by country and job type (work permit, domestic/service, professional); medical, police clearance and eligibility rules differ — CHECK destination official channel + BMET/BOESL notice, never a dalal promise. - BMET smart card (emigration clearance card) itself is reported FREE since Dec 2024 ministry letter; welfare fee + insurance are separate payments with receipt (amounts change, reported welfare Tk5,500 from 1 Oct 2026 + insurance Tk1,000 — CHECK OFFICIAL bmet.gov.bd/wewb.gov.bd before paying anyone). Registration/PDO/clearance run on BMET Overseas Employment Platform employee.oep.gov.bd. - Probash Bandhu call centre 16135 toll-free in Bangladesh, +8809610102030 from abroad (CHECK probashi.gov.bd). Keep passport copy, contract, receipts; embassy/mission help abroad. Remittance only legal bank/MFS channel for incentive and safety; hundi illegal.",
+  "source": "Overseas Employment and Migrants Act 2013 + BMET/BOESL routes and 16135 as reported Dec 2026 (bdnews24 BOESL notice, BMET OEP guidance). BMET OEP/smart-card-free/16135 verified ministry/BMET summaries Dec 2026; fees CHECK OFFICIAL."
  },
  {
   "id": "health-hypertension-diabetes-habits",
@@ -3687,6 +3725,111 @@ const CHUNKS = [
   "source": "netrokona.gov.bd; Birishiri Durgapur Netrokona; university rename 2025; 10 upazilas verified 2026-12-17.",
   "text": "- Netrokona district, MYMENSINGH Division, Someshwari/Kangsha rivers, hills, haor, china clay, Mymensingh Geetika folk literature. 10 upazilas: Atpara, Barhatta, Durgapur, Kalmakanda, Kendua, Khaliajuri, Madan, Mohanganj, Netrokona Sadar, Purbadhala. Portal netrokona.gov.bd. Emergency 999/333. - GUARD: Birishiri and Bijoypur china-clay hills/lake are Durgapur upazila, NETROKONA (NOT Mymensingh district); slippery banks, do not enter water. Also Someshwari river, Ranikong Mission, Kamala Rani Dighi, Dingapota Haor Mohanganj, balish mishti. - Institutions: Netrokona University (renamed 2025 from Sheikh Hasina University Netrokona), Netrokona Medical College, Netrokona Govt College. - Transport: road and rail Netrokona/Mohanganj stations.",
   "topic": "district"
+ },
+ {
+  "id": "study-ssc-hsc-creative-question",
+  "topic": "study",
+  "keywords": [
+   "সৃজনশীল প্রশ্ন",
+   "সৃজনশীল প্রশ্নের নিয়ম",
+   "CQ marks",
+   "creative question marks",
+   "ssc srijonshil",
+   "hsc srijonshil proshno",
+   "ক খ গ ঘ নম্বর",
+   "mcq strategy ssc",
+   "গণিত সূত্র ssc",
+   "ssc math formula",
+   "পরীক্ষার রুটিন পড়াশোনা"
+  ],
+  "text": "- Creative Question (CQ/srijonshil) structure: one stimulus (uddipok) with four parts — (ka) knowledge 1 mark: direct definition/fact from textbook; (kha) comprehension 2: explain why/how in own words; (ga) application 3: apply the textbook concept/formula to the stimulus situation; (gha) higher ability 4: analyse, compare and give a reasoned judgement/conclusion. Total 10 per CQ. Maths CQ can differ (often 2+4+4) and English 1st/2nd paper have no CQ — CHECK subject-wise NCTB/board mark distribution for your exam year. - SSC pattern note: NCTB revised distribution (SSC 2026 onwards reported): subjects without practical written 70 (CQ 50 + short-answer 20) + MCQ 30; with practical theory 75 (CQ 40 + short 10 + MCQ 25) + practical 25. HSC per paper commonly CQ 70+MCQ 30 without practical, CQ 50+MCQ 25+practical 25 with practical. Patterns change by year/subject — CHECK OFFICIAL NCTB nctb.gov.bd / own board (Tangail = Dhaka Board, dhakaeducationboard.gov.bd). - MCQ method: answer sure ones first, mark hard ones and return, eliminate wrong options, practise textbook lines/definitions; SSC/HSC MCQ normally has no negative marking but CHECK exam instructions. - Core formulas: (a+b)^2=a^2+2ab+b^2; (a-b)^2=a^2-2ab+b^2; a^2-b^2=(a+b)(a-b); sin^2θ+cos^2θ=1; v=u+at; s=ut+1/2 at^2; F=ma; V=IR. Learn meaning + unit, not only memorise. - Routine: daily 3 slots (hard subject/math-science practice; Bangla/English grammar; past board questions + timed model test), error notebook, revise 1 day/1 week later, finish syllabus 1-2 months before exam for model tests. Myth: longer CQ answer = more marks is false; ka/kha must be exact and short, ga/gha relevant analysis.",
+  "source": "CQ 1-2-3-4 structure board/NCTB guidance summaries; SSC 2026 revised distribution NCTB notice Dec 2024 reported RisingBD; HSC split NCTB mark distribution summaries; verified 2026-12-17, other-AI entry not as-is."
+ },
+ {
+  "id": "study-english-grammar-voice-narration",
+  "topic": "study",
+  "keywords": [
+   "ইংরেজি ব্যাকরণ",
+   "tense শেখা",
+   "voice change",
+   "narration change",
+   "english grammar bangla",
+   "tense kivabe shikhbo",
+   "I am agree vul keno",
+   "spoken english sentence",
+   "english vocabulary shikha"
+  ],
+  "text": "- Tense: 3 times (present/past/future) x 4 forms (simple/continuous/perfect/perfect continuous) = 12, e.g. I write / I am writing / I have written / I have been writing; I wrote / I was writing / I had written; I will write. Learn by timeline + real sentences, not table memorising alone. - Voice: active subject does the work (He writes a letter) -> passive object first (A letter is written by him); auxiliary be-verb changes with tense/modal, main verb past participle. - Narration: direct speech to indirect; if reporting verb is past, tense usually steps back and pronoun/time-place words change (today->that day, here->there). - Basic sentence: Subject + Verb + Object. Common errors: I am agree is WRONG, say I agree (agree is itself a verb); discuss about is wrong, say discuss; one of the boy is wrong, say one of the boys. Useful: Can I help you? I would like to...; decision=সিদ্ধান্ত, improve=উন্নত করা, opportunity=সুযোগ, reliable=নির্ভরযোগ্য. - Method: 5-10 new words daily inside sentences + revision, listen daily, speak small sentences daily even with mistakes, grammar rules with board-style examples. Free practice: learnenglish.britishcouncil.org, bbc.co.uk/learningenglish. Myth: perfect grammar first, speaking later is false; speaking practice removes hesitation.",
+  "source": "Standard English grammar; British Council LearnEnglish + BBC Learning English portals; verified 2026-12-17."
+ },
+ {
+  "id": "study-computer-programming-c-python-web",
+  "topic": "study",
+  "keywords": [
+   "C programming শেখা",
+   "Python শেখা কিভাবে",
+   "HTML CSS শেখা",
+   "প্রোগ্রামিং শুরু",
+   "programming kivabe shuru korbo",
+   "database primary key ki",
+   "HTTP HTTPS parthokko",
+   "operating system ki",
+   "computer science note bangla"
+  ],
+  "text": "- Start order: algorithm/flowchart thinking -> one language basics (variable, data type, if-else, loop, array/list, function) -> small projects -> debugging. Do not try all languages at once; problem solving + debugging is the real skill, code memorising is not. - C: int/float/char, if-else, for/while, array, function, pointer; good for logic/memory/system basics. Python: readable syntax, indentation matters; data, automation, web backend, AI/ML. Beginner either is fine: Python easier start, C deeper logic. - Web: HTML is markup language NOT programming language; it builds page structure (h1, p, a, div). CSS controls colour, layout, font, responsive design. Docs: developer.mozilla.org (MDN), docs.python.org/3. - Database/SQL: table, Primary Key = unique column identifying each record, Foreign Key links tables; SELECT/INSERT/UPDATE/DELETE. - Network: IP address, DNS (name to IP), HTTP vs HTTPS (HTTPS encrypted with SSL/TLS, safer), LAN/WAN, router/switch. - Operating system (Windows/Linux/Android): manages CPU process/thread, memory, files, devices between hardware and user. Course/syllabus details CHECK own institution (Tangail Polytechnic/BTEB notice).",
+  "source": "MDN Web Docs + Python official docs; standard CS concepts verified 2026-12-17."
+ },
+ {
+  "id": "life-business-online-shop-cod-accounts",
+  "topic": "life",
+  "keywords": [
+   "অনলাইন ব্যবসা শুরু",
+   "ফেসবুক পেজে ব্যবসা",
+   "online business bangladesh",
+   "facebook page sell",
+   "COD cash on delivery",
+   "ব্যবসার হিসাব লাভ ক্ষতি",
+   "bebsha shuru korbo kivabe",
+   "e-TIN kivabe pabo",
+   "DBID digital business"
+  ],
+  "text": "- Start small: one clear product/service, real photo/video, clear price + delivery charge + return/refund policy, page/phone contact, courier with home delivery + COD (Cash on Delivery = buyer pays after receiving product, builds trust), payment record for every order. - Papers: e-TIN free online from NBR (nbr.gov.bd / e-return portal, NID+mobile), usually needed for trade licence and bank account; trade licence from city corporation/pourashava/union parishad of business address, normally one financial year (1 Jul-30 Jun) renewable yearly, fee by business type/authority CHECK local official portal (etradelicense.gov.bd where applicable); VAT BIN/enlistment only when turnover/sector requires, CHECK NBR. Digital/online sellers may also need DBID (Digital Business Identity, Ministry of Commerce) — CHECK current rule. TIN is not trade licence, trade licence is not BIN. - Accounts: keep business money separate from personal money; record capital, fixed cost (rent/decoration/equipment), running cost (product purchase, electricity, salary, marketing, courier), daily sales; profit = total income minus product cost and ALL expenses. Do not spend whole capital expecting big profit in first month; keep emergency fund. - Safety: never share OTP/PIN, beware fake courier/payment messages, verify buyer payment in own account/app, keep invoice/receipt. Tax/licence rules change — CHECK OFFICIAL nbr.gov.bd and local authority.",
+  "source": "NBR e-TIN, local govt trade licence framework, DBID commerce summaries verified 2026-12-17; fees CHECK OFFICIAL."
+ },
+ {
+  "id": "religion-islam-basics-zakat-hajj-respectful",
+  "topic": "culture",
+  "keywords": [
+   "নামাজের নিয়ম",
+   "রোজা নিয়ম",
+   "যাকাত হিসাব",
+   "যাকাত কত পারসেন্ট",
+   "zakat calculation bangla",
+   "jakat hisab",
+   "হজ উমরাহ নিয়ম",
+   "hajj umrah bangladesh",
+   "দোয়া শিষ্টাচার",
+   "ইসলাম ধর্মীয় তথ্য"
+  ],
+  "text": "- Respectful general information only, NOT fatwa: for personal religious rulings (madhhab differences, doubtful cases) ask a trusted qualified scholar/local imam; Milr must not declare halal/haram on disputed personal cases. - Salah (namaz): one of five pillars; wudu/purity, qibla direction, fixed prayer times, intention, recitation, ruku-sujud according to Quran, authentic hadith and reliable fiqh guidance. Sawm (roza): Ramadan fasting from dawn (subh-e-sadiq) to sunset, with valid exemptions/rules in shariah. - Zakat: obligatory on qualifying wealth reaching nisab and held one lunar year (hawl); common rate for money/gold/silver/trade goods 2.5% (1/40) of qualifying wealth, not only the part above nisab. Nisab is measured by gold/silver value (about 85g gold or 595g silver in many calculations; some Hanafi calculations use about 87.48g/612.36g) and taka value changes with price — calculate carefully and CHECK with trusted scholar/institution. Recipients: eight categories in Quran 9:60 (poor, needy, zakat administrators, hearts to be reconciled, freeing captives, debtors, in cause of Allah, stranded traveller). Guessing a small amount without calculation does not fulfil zakat. - Hajj: once in lifetime obligatory for able Muslims; ihram from miqat, tawaf, saee, standing at Arafat etc. Umrah at permitted times. Bangladesh process only via hajj.gov.bd / Ministry of Religious Affairs mora.gov.bd, authorised agencies listed on portal, Hajj call centre 16136; pre-registration fee reported Tk30,000 and package/primary registration amounts change yearly — CHECK OFFICIAL hajj.gov.bd before paying any agency. - Dua etiquette: sincerity, humility, patience, authentic duas; do not spread weak/unverified narrations. Respect all religions and festivals.",
+  "source": "Quran 9:60 eight zakat categories; nisab/2.5% standard fiqh summaries; hajj.gov.bd + mora.gov.bd + call centre 16136 verified Dec 2026; no-fatwa guard added."
+ },
+ {
+  "id": "life-cooking-home-food-safety-budget",
+  "topic": "life",
+  "keywords": [
+   "রান্না শেখা",
+   "বাংলাদেশি রান্না রেসিপি",
+   "bazar khoroch komano",
+   "বাজারের হিসাব",
+   "খাবার সংরক্ষণ ফ্রিজ",
+   "food safety bangladesh",
+   "ভাত ঝরঝরে করা",
+   "মাছ মাংস মসলা কষানো",
+   "ghoroya tips"
+  ],
+  "text": "- Bangladeshi everyday cooking: rice, dal, fish curry/bhuna (rui, katla, ilish), meat, vegetables, khichuri, bhorta, pitha-payesh. Core ingredients onion, garlic, ginger, turmeric, chilli, coriander, cumin, garam masala (cardamom, cinnamon, clove, bay leaf), mustard/soybean oil, salt. Taste comes from right proportion, heat control and fresh ingredients — more oil/spice does not automatically mean tastier or healthier. - Method tips: wash hands and ingredients; koshano (frying spices properly) removes raw smell and blends colour/flavour in fish/meat; fluffy rice needs washed rice, measured water, right heat and resting covered after cooking. - Budget: make weekly/monthly list (rice, dal, oil, flour, spices, fish/meat, vegetables) before market, buy seasonal produce, cook needed quantity, reduce waste. - Food safety: keep raw fish/meat separate from cooked food, dry food in airtight container, fridge does not keep food forever, cool leftovers quickly and store properly, throw spoiled/expired food. Adulteration complaint: Bangladesh Food Safety Authority bfsa.gov.bd / DNCRP dncrp.gov.bd, helpline 333; CHECK current complaint process.",
+  "source": "BFSA bfsa.gov.bd + DNCRP dncrp.gov.bd portals; general cooking/food-safety guidance verified 2026-12-17."
  }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
