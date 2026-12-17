@@ -76,6 +76,16 @@
   .side-links { display: flex; flex-wrap: wrap; gap: 6px 12px; }
   .side-links button { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 13px; padding: 6px 2px; min-height: 36px; }
   .side-links button:hover { color: var(--orange2); }
+  #accountBox { display:none; align-items:center; gap:10px; background:var(--panel2); border:1px solid var(--border); border-radius:14px; padding:10px 12px; margin-bottom:10px; }
+  #accountBox.show { display:flex; }
+  #accountBox .acc-ava { width:34px; height:34px; border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,var(--brand,#ff6402),var(--brand2,#ff8a3d)); color:#fff; font-weight:700; font-size:15px; }
+  #accountBox .acc-meta { min-width:0; flex:1; }
+  #accountBox .acc-name { font-weight:600; font-size:13.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #accountBox .acc-mail { color:var(--muted); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .side-actions { display:flex; gap:8px; margin-bottom:10px; }
+  .side-actions button { flex:1; background:var(--panel2); border:1px solid var(--border); color:var(--text); border-radius:12px; padding:10px 8px; font-size:13.5px; font-weight:600; cursor:pointer; min-height:44px; }
+  .side-actions button:hover { border-color:var(--orange); color:var(--orange2); }
+  #sideLogout { color:#e5484d; }
   #scrim { display: none; }
   /* ---------- Main column ---------- */
   #main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
@@ -627,6 +637,12 @@
   <nav id="chatList" aria-label="Chat history"></nav>
   <div class="side-foot">
     <div id="profileBox" aria-label="Your streak, XP and badges"></div>
+    <div id="accountBox" aria-label="Account"></div>
+    <div class="side-actions">
+      <button id="sideSettings" type="button">⚙️ <span data-i18n="settingsShort">Settings</span></button>
+      <button id="sideLogout" type="button" hidden>🚪 <span data-i18n="logout">Log out</span></button>
+      <button id="sideLogin" type="button" hidden>👤 <span data-i18n="loginShort">Sign in</span></button>
+    </div>
     <div class="side-links">
       <button data-info="about" data-i18n="about">About</button>
       <button data-info="privacy" data-i18n="privacy">Privacy</button>
@@ -969,7 +985,7 @@ const I18N = {
     attach: '📎 Attach', webSearch: '🌐 Web search', voice: '🎤 Voice', voiceChat: '🗣️ Voice chat',
     makeImage: '🎨 Image', tools: '🧰 Tools', messagePh: 'Message Milr…',
     footer: 'Milr • Free forever • Milr can make mistakes, check important information',
-    settings: '⚙️ Settings', appearance: 'Appearance & language', theme: 'Theme',
+    settings: '⚙️ Settings', settingsShort: 'Settings', logout: 'Log out', loginShort: 'Sign in', appearance: 'Appearance & language', theme: 'Theme',
     themeSystem: 'System', themeLight: '☀️ Light', themeDark: '🌙 Dark', fontSize: 'Font size',
     fontSmall: 'Small', fontNormal: 'Normal', fontLarge: 'Large', uiLanguage: 'App language',
     personality: "Milr's personality", voiceSearch: 'Voice & search', voiceOn: 'Voice replies',
@@ -1011,7 +1027,7 @@ const I18N = {
     attach: '📎 সংযুক্তি', webSearch: '🌐 ওয়েব সার্চ', voice: '🎤 ভয়েস', voiceChat: '🗣️ ভয়েস চ্যাট',
     makeImage: '🎨 ছবি', tools: '🧰 টুলস', messagePh: 'Milr-কে লিখুন…',
     footer: 'Milr • সারাজীবন ফ্রি • Milr ভুল করতে পারে, গুরুত্বপূর্ণ তথ্য যাচাই করুন',
-    settings: '⚙️ সেটিংস', appearance: 'থিম ও ভাষা', theme: 'থিম',
+    settings: '⚙️ সেটিংস', settingsShort: 'সেটিংস', logout: 'লগ আউট', loginShort: 'সাইন ইন', appearance: 'থিম ও ভাষা', theme: 'থিম',
     themeSystem: 'সিস্টেম', themeLight: '☀️ লাইট', themeDark: '🌙 ডার্ক', fontSize: 'লেখার আকার',
     fontSmall: 'ছোট', fontNormal: 'সাধারণ', fontLarge: 'বড়', uiLanguage: 'অ্যাপের ভাষা',
     personality: 'Milr-এর ব্যক্তিত্ব', voiceSearch: 'ভয়েস ও সার্চ', voiceOn: 'ভয়েস উত্তর',
@@ -1820,7 +1836,7 @@ function updateGreeting() {
 }
 setInterval(updateGreeting, 60000); // keep greeting right if Milr stays open across a boundary
 darkQuery.addEventListener('change', applyTheme);
-function applyLang() {
+function applyLang() { if (typeof renderAccount==='function') renderAccount();
   document.documentElement.lang = uiLang();
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
@@ -2002,6 +2018,49 @@ $('magicLinkBtn').onclick=async()=>{
   }catch(e){ st.textContent=uiLang()==='bn'?'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন।':'Network problem. Please try again.'; }
 };
 renderGuestBar();
+/* Sidebar account: name/email from the Supabase session JWT (display only),
+   Settings + Log out always visible in the sidebar footer (Rifat 2026-12-17). */
+function sessionUser(){
+  const sess=milrSession(); if(!sess||!sess.access_token) return null;
+  try{
+    const part=sess.access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');
+    const claims=JSON.parse(decodeURIComponent(escape(atob(part))));
+    const meta=claims.user_metadata||{};
+    return { email: claims.email||'', name: meta.full_name||meta.name||'' };
+  }catch(e){ return { email:'', name:'' }; }
+}
+function renderAccount(){
+  const box=$('accountBox'), out=$('sideLogout'), inn=$('sideLogin');
+  if(!box) return;
+  const u=sessionUser();
+  if(u){
+    const label=u.name||u.email||(uiLang()==='bn'?'সাইন ইন করা আছে':'Signed in');
+    box.innerHTML='';
+    const ava=document.createElement('div'); ava.className='acc-ava'; ava.textContent=(label.trim()[0]||'M').toUpperCase();
+    const meta=document.createElement('div'); meta.className='acc-meta';
+    const nm=document.createElement('div'); nm.className='acc-name'; nm.textContent=label;
+    meta.appendChild(nm);
+    if(u.name&&u.email){ const ml=document.createElement('div'); ml.className='acc-mail'; ml.textContent=u.email; meta.appendChild(ml); }
+    box.append(ava,meta); box.classList.add('show');
+    if(out) out.hidden=false; if(inn) inn.hidden=true;
+  } else {
+    box.classList.remove('show'); box.innerHTML='';
+    if(out) out.hidden=true; if(inn) inn.hidden=false;
+  }
+}
+async function milrLogout(){
+  const sess=milrSession();
+  try{
+    if(sess&&sess.access_token) await fetch(MILR_SUPABASE_URL+'/auth/v1/logout',{method:'POST',
+      headers:{apikey:MILR_SUPABASE_ANON,Authorization:'Bearer '+sess.access_token}});
+  }catch(e){ /* local sign-out still proceeds */ }
+  localStorage.removeItem('milr_session');
+  // Back to guest: fresh 3 free messages on this device, chats stay saved.
+  localStorage.setItem('milr_guest_used','0');
+  renderGuestBar(); renderAccount(); closeDrawer();
+  toast(uiLang()==='bn'?'লগ আউট হয়ে গেছে। আবার দেখা হবে 😊':'Logged out. See you again 😊');
+}
+renderAccount();
 
 /* ---------------- Brains ---------------- */
 /* Fast server brain: POST /api/chat {messages, image?, searchContext?} -> SSE.
@@ -2021,7 +2080,7 @@ async function askServerBrain(onToken, opts) {
   const armIdle = () => {
     clearTimeout(idleTimer);
     idleTimer = setTimeout(() => { timedOut = true; controller.abort(); },
-      gotToken ? 25000 : (opts.image ? 50000 : 13500));
+      gotToken ? 25000 : (opts.image ? 50000 : 45000));
   };
   const onUserAbort = () => controller.abort();
   if (opts.signal) {
@@ -2100,7 +2159,7 @@ async function askFreeBrain(noteEl, onToken, opts) {
     let res = await fetch('https://text.pollinations.ai/openai', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'openai-fast', messages: messages, temperature: 0.8, stream: true }),
+      body: JSON.stringify({ model: attempt === 0 ? 'openai-fast' : 'openai', messages: messages, temperature: 0.8, stream: true }),
       signal: opts.signal
     });
     if (res.status === 429 && attempt === 0) {
@@ -2144,12 +2203,25 @@ async function askFreeBrain(noteEl, onToken, opts) {
 
 /* ---------------- Web search ---------------- */
 function needsAutoSearch(text) {
-  const q = String(text || '').toLowerCase();
-  if (q.length < 4) return false;
-  const triggers = ['today','latest','news','current','now ','price','cost of','score','weather',
-    'live ','breaking','yesterday','tomorrow','this week','exchange rate','stock','election result',
-    'আজ','এখন','খবর','সর্বশেষ','দাম','স্কোর','আবহাওয়া','বর্তমান','লাইভ','গতকাল','আগামীকাল','এই সপ্তাহ'];
-  return triggers.some(w => q.includes(w));
+  // Narrow on purpose (2026-12-17): bare words like এখন / now / আজ in an
+  // ordinary instruction ("তুমি এখন শর্টকাটে উত্তর দিবা") must NOT trigger
+  // web search — it returned irrelevant source cards. Only clear
+  // fresh-information phrases trigger auto-search; the 🌐 toggle still
+  // lets the user force search anytime.
+  const q = ' ' + String(text || '').toLowerCase().replace(/\s+/g, ' ') + ' ';
+  if (q.trim().length < 8) return false;
+  const phrases = [
+    'latest news','breaking news','news today',"today's news",'current price','price today',
+    'weather today','weather tomorrow','live score','match score','cricket score','football score',
+    'exchange rate','dollar rate','gold price','stock price','election result','who won',
+    'আজকের খবর','সর্বশেষ খবর','খবরে','আজকের আবহাওয়া','আবহাওয়া কেমন','আজকের দাম',
+    'বর্তমান দাম','এখন দাম কত','দাম কত এখন','ডলারের দাম','সোনার দাম','লাইভ স্কোর',
+    'খেলার স্কোর','ম্যাচের ফল','নির্বাচনের ফল','কে জিতল','আজ কত তারিখ'];
+  if (phrases.some(w => q.includes(w))) return true;
+  // Freshness word + information noun together (either order, close by).
+  const fresh = /(today|latest|current|আজকের|সর্বশেষ|বর্তমান|এখনকার)/;
+  const info = /(news|price|weather|score|rate|খবর|দাম|আবহাওয়া|স্কোর|ফলাফল)/;
+  return fresh.test(q) && info.test(q);
 }
 function setSearch(on) {
   searchOn = !!on;
@@ -2455,9 +2527,9 @@ async function generateReply(opts) {
     if (opts.onToken) opts.onToken(delta, full);
   };
 
-  const finish = replyText => {
+  const finish = (replyText, ok) => {
     const msg = { role: 'model', text: replyText };
-    if (sources) msg.sources = sources;
+    if (ok && sources) msg.sources = sources; // sources only under a real answer, never under a failure/limit note
     if (searchNote) msg.searchNote = searchNote;
     c.messages.push(msg);
     c.updated = Date.now();
@@ -2474,7 +2546,7 @@ async function generateReply(opts) {
       const banked = verifiedAnswer(lastUser.text, recent);
       if (banked) {
         typingRow.remove();
-        const finalText = finish(banked);
+        const finalText = finish(banked, true);
         bumpDaily(); addXp(5);
         if (settings.voice && settings.autoSpeak && !voiceChatActive) speakText(finalText);
         return finalText;
@@ -2535,8 +2607,8 @@ async function generateReply(opts) {
         }
       } else {
         // Silent retries: server fallback chain first, then free brain.
-        for (let attempt = 0; attempt < 2 && !reply; attempt++) {
-          await sleep(attempt === 0 ? 700 : 1600, brainOpts.signal);
+        for (let attempt = 0; attempt < 3 && !reply; attempt++) {
+          await sleep([700, 1600, 3000][attempt], brainOpts.signal);
           noteEl.textContent = t('thinking');
           const again = await askServerBrain(onToken, brainOpts);
           if (again && again.reply) reply = again.reply;
@@ -2546,14 +2618,14 @@ async function generateReply(opts) {
       }
     }
     typingRow.remove();
-    const finalText = finish(reply);
+    const finalText = finish(reply, true);
     bumpDaily(); addXp(5);
     if (settings.voice && settings.autoSpeak && !voiceChatActive) speakText(finalText);
     return finalText;
   } catch (err) {
     typingRow.remove();
     if (err && err.name === 'AbortError') {
-      if (partial.trim()) return finish(partial.trim() + '\n\n_(stopped)_');
+      if (partial.trim()) return finish(partial.trim() + '\n\n_(stopped)_', true);
       if (streamRow) streamRow.remove();
       renderChat(false);
       return null;
@@ -4303,6 +4375,9 @@ function syncSettingsUI() {
   renderMemory(); updateUsage(); renderProfile();
 }
 $('gearBtn').onclick = () => { syncSettingsUI(); openModal('settingsModal'); };
+$('sideSettings').onclick = () => { closeDrawer(); syncSettingsUI(); openModal('settingsModal'); };
+$('sideLogout').onclick = milrLogout;
+$('sideLogin').onclick = () => { closeDrawer(); openLogin(); };
 $('deleteAllBtn').onclick = () => {
   if (!confirm('Delete ALL Milr data on this device? Chats, memory, streak, settings and any saved key will be removed.')) return;
   Object.keys(localStorage).filter(k => k.indexOf('milr_') === 0)
