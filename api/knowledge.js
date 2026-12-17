@@ -60,32 +60,32 @@ const CHUNKS = [
   "id": "gov-epassport",
   "topic": "gov",
   "keywords": [
-     "পাসপোর্ট",
-     "ই-পাসপোর্ট",
-     "e-passport",
-     "epassport",
-     "passport fee",
-     "পাসপোর্ট ফি",
-     "passport apply",
-     "পাসপোর্ট আবেদন",
-     "passport renewal",
-     "পাসপোর্ট নবায়ন",
-     "MRP",
-     "এমআরপি",
-     "passport status",
-     "পাসপোর্ট স্ট্যাটাস",
-     "পুলিশ ভেরিফিকেশন",
-     "police verification passport",
-     "passport korbo",
-     "passport korte ki lage",
-     "passport koto taka",
-     "child passport",
-     "শিশুর পাসপোর্ট",
-     "probashi passport",
-     "প্রবাসী পাসপোর্ট",
-     "passport office",
-     "পাসপোর্ট অফিস",
-     "16445"
+   "পাসপোর্ট",
+   "ই-পাসপোর্ট",
+   "e-passport",
+   "epassport",
+   "passport fee",
+   "পাসপোর্ট ফি",
+   "passport apply",
+   "পাসপোর্ট আবেদন",
+   "passport renewal",
+   "পাসপোর্ট নবায়ন",
+   "MRP",
+   "এমআরপি",
+   "passport status",
+   "পাসপোর্ট স্ট্যাটাস",
+   "পুলিশ ভেরিফিকেশন",
+   "police verification passport",
+   "passport korbo",
+   "passport korte ki lage",
+   "passport koto taka",
+   "child passport",
+   "শিশুর পাসপোর্ট",
+   "probashi passport",
+   "প্রবাসী পাসপোর্ট",
+   "passport office",
+   "পাসপোর্ট অফিস",
+   "16445"
   ],
   "text": "- Authority: Department of Immigration and Passports (DIP), Ministry of Home Affairs (Security Services Division). Official portal epassport.gov.bd only; department site dip.gov.bd. Passport hotline 16445, govt info 333. - MRP: inside Bangladesh new/renewal issuance is e-Passport only — renewal means re-issue application on the portal, you get an e-Passport. An existing MRP stays valid until its printed expiry; reported: MRP issuance at missions abroad ends 31 Dec 2026. Never hide a previous passport (MRP/ePP) in the form — portal warns application is rejected and payment lost/non-refundable. - Identity document by age: under 18 = online-registered birth registration certificate (English version, 17-digit online-verifiable) + both parents' NID; age 18-20 = NID or online BRC (English); over 20 inside Bangladesh = NID mandatory. Expatriates/minors are verified on online BRC where applicable. Name, parents' names, date/place of birth must match NID/BRC exactly — mismatch stalls application; fix NID/BRC first. - Police verification: REMOVED for e-passport by Home Ministry Security Services Division circular 18 Feb 2025 (gazette 17 Feb 2025). Passports issued after online check of NID data (minors/expatriates: online BRC). Do not pay anyone for 'police verification'; if data does not match or documents look doubtful, authority may still check further. - Validity/pages: age 18-65 can choose 5 or 10 years; under 18 or over 65 = 5 years, 48 pages. 64-page fees are listed on official fee page BUT 64-page booklet delivery was halted from 15 Jan 2023 and resumption was NOT verified Dec 2026 — confirm 64-page availability on portal/passport office before paying for 64 pages. - Fees inside Bangladesh incl. 15% VAT (official epassport.gov.bd fee page, checked 17 Dec 2026): 48p/5yr Regular Tk 4,025, Express 6,325, Super Express 8,625; 48p/10yr 5,750 / 8,050 / 10,350; 64p/5yr 6,325 / 8,625 / 12,075; 64p/10yr 8,050 / 10,350 / 13,800. Delivery from biometric enrolment: Regular within 15 working days/21 days, Express 7 working/10 days, Super Express 2 working days (collect only from Divisional Passport and Visa Office, Agargaon, Dhaka-1207). Govt employees with NOC/PRL: Express at Regular fee, Super Express at Express fee. - Payment: online via A-Challan, DGePay, ShurjoPay (card/bKash/Nagad/Rocket etc. as portal shows) or offline at banks through A-Challan; keep payment slip. - Steps: epassport.gov.bd -> check e-Passport availability/office by district+police station -> Apply Online for e-Passport/Re-Issue -> create account with active email + NID/BRC + mobile, verify email -> choose type/pages/validity/delivery, fill form exactly as NID/BRC incl. present/permanent address, emergency contact, previous passport if any -> pay fee -> book biometric appointment -> attend passport office in person (photo, fingerprints, iris) with printed application summary+form, payment slip, original NID/BRC, previous passport if any, address proof (utility bill), profession proof/NOC/GO or marriage/divorce papers where applicable; child under 6: recent lab photo grey background -> keep delivery slip. - Tracking: portal Check Status with Application ID / Online Registration ID (on delivery slip) + date of birth; SMS updates may come to registered mobile. SMS shortcode formats circulating online were NOT official-verified — portal is the reliable check. Collect in person from enrolment office with delivery slip + NID (+ old passport); Super Express only Agargaon. - Expatriates: apply through Bangladesh embassy/high commission/consulate covering your area (mission process/appointment rules differ); mission fees in USD on official fee page (general 48p/5yr Regular USD 100, Express 150; labour/student lower, e.g. 48p/5yr 30/45) — CHECK OFFICIAL mission/fee page; no Super Express abroad. - Lost/stolen/damaged: see lost-passport rules — report online to DIP + GD at nearest police station immediately (Home Ministry circular 21 Sep 2026). - Safety: never share OTP, password or application ID with anyone; DIP never asks OTP by phone/Facebook. Apply only on epassport.gov.bd, never Facebook page/agent look-alike site; portal itself warns against fraudulent activities. For any fee/rule/date answer end with: official site-এ যাচাই করে নিন: epassport.gov.bd. - Myths: পুলিশ ভেরিফিকেশন ছাড়া পাসপোর্ট হয় না = ভুল (Feb 2025 থেকে নেই); MRP নবায়ন করে MRP-ই পাওয়া যাবে = ভুল, e-Passport পাবেন; সবার ফি এক = ভুল, মেয়াদ/পৃষ্ঠা/ডেলিভারি অনুযায়ী আলাদা; NID-এর সঙ্গে অমিল থাকলেও চলবে = ভুল.",
   "source": "epassport.gov.bd official fee page (fees/delivery/payment, crawled 17 Dec 2026), urgent-applications page (Super Express Agargaon), FAQ status check, 64-page halt notice 15 Jan 2023; Home Ministry circular 18 Feb 2025 police verification removal (UNB/New Age/BSS gazette report); age-document rules UNB/DIP checklist reports; MRP phase-out 31 Dec 2026 Daily Sun/Wego Sep 2026; hotline 16445 DIP/regional passport office. Other-AI entry verified claim by claim 17 Dec 2026, not added as-is."
@@ -102,7 +102,17 @@ const CHUNKS = [
    "DCR",
    "AC Land",
    "namjari",
-   "jomir namjari","নামজারি ফি","নামজারি কত টাকা","নামজারি নামঞ্জুর","নামজারি আপিল","ওয়ারিশ নামজারি","mutation fee","namjari koto taka","namjari appeal","warish namjari","land mutation rejected"
+   "jomir namjari",
+   "নামজারি ফি",
+   "নামজারি কত টাকা",
+   "নামজারি নামঞ্জুর",
+   "নামজারি আপিল",
+   "ওয়ারিশ নামজারি",
+   "mutation fee",
+   "namjari koto taka",
+   "namjari appeal",
+   "warish namjari",
+   "land mutation rejected"
   ],
   "text": "- Mutation (namjari/kharij) = land office updates record of rights (khatian) to new owner after sale/gift/inheritance/decree. It is NOT deed registration (that is sub-registry); both steps matter. - Official portal: mutation.land.gov.bd. Register with NID + mobile, new application, enter mouza/khatian/dag exactly as deed + latest khatian, upload deed/khatian/khajna receipt/NID/photo, pay online, union land office report, AC (Land) hearing (notice by SMS), approval, pay remaining fee online, download QR-coded khatian + DCR. - Official fee total Tk 1,170 (Tk 70 at filing: 20 court + 50 notice; Tk 1,100 after approval: 1,000 record correction + 100 khatian), Ministry of Land citizen charter / Feb 2026 directive. Target 28 working days for complete application (shorter targets expatriate/freedom fighter/priority industry; objection/paper mismatch takes longer); status on portal + SMS updates, keep application number. Documents: deed (sale/gift/heba/partition as applicable), latest/previous khatian, updated khajna dakhila, NID + photo; inheritance adds warish/succession certificate + partition deed if any; court decree cases decree copy. Hearing: attend AC (Land) office on SMS notice date with originals. Deed registration alone does NOT auto-mutate — separate application needed. If rejected: read AC (Land) order reason first; missing/wrong paper = fresh application; review to same AC (Land) or appeal to ADC (Revenue) within 30 days of order date, then Divisional Commissioner / Land Appeal Board stages — lawyer/AC Land guidance, deadlines count from order date. Wrong mutation in another name: mis case to AC (Land). Land helpline 16122 (24/7, not toll-free; abroad +8809612316122), complaint hotline.land.gov.bd. CHECK OFFICIAL — rules/fees can change; confirm portal/AC Land office. Pay online only, no cash to brokers.",
   "source": "mutation.land.gov.bd; Ministry of Land Jan/Feb 2026 fee directive (Tk 1,170 no extra), bhumipedia.land.gov.bd, bangladesh.gov.bd helpline 16122; appeal SAT Act stages, checked 17 Dec 2026."
@@ -150,10 +160,23 @@ const CHUNKS = [
    "দাখিল",
    "আলিম",
    "vocational",
-   "রেজাল্ট"
+   "রেজাল্ট",
+   "grading system",
+   "গ্রেডিং",
+   "A+ কত নম্বর",
+   "GPA হিসাব",
+   "gpa calculation",
+   "চতুর্থ বিষয়",
+   "4th subject",
+   "golden A+",
+   "মূল সনদ",
+   "original certificate",
+   "কয়টি শিক্ষা বোর্ড",
+   "how many education boards",
+   "ssc gpa kivabe"
   ],
-  "text": "- 11 education boards run SSC/HSC and equivalents: 9 general boards (Dhaka, Rajshahi, Cumilla, Jashore, Chattogram, Barishal, Sylhet, Dinajpur, Mymensingh) + Madrasah Education Board (Dakhil/Alim) + Technical Education Board (SSC/HSC Vocational, diploma/polytechnic). - SSC/Dakhil/SSC Vocational at end of class 10; HSC/Alim/HSC Vocational at end of class 12. Streams: general, madrasah, technical-vocational. - Results official: educationboardresults.gov.bd / eduboardresults.gov.bd. Exam dates/routines change yearly — CHECK OFFICIAL board notice, never guess dates.",
-  "source": "BANBEIS Bangladesh Education Statistics 2025 summary; Wikipedia list of BISE boards."
+  "text": "- 11 education boards run SSC/HSC and equivalents: 9 general boards (Dhaka, Rajshahi, Cumilla, Jashore, Chattogram, Barishal, Sylhet, Dinajpur, Mymensingh) + Madrasah Education Board (Dakhil/Alim) + Technical Education Board (SSC/HSC Vocational, diploma/polytechnic). - SSC/Dakhil/SSC Vocational at end of class 10; HSC/Alim/HSC Vocational at end of class 12. Streams: general, madrasah, technical-vocational. - Results official: educationboardresults.gov.bd / eduboardresults.gov.bd. Exam dates/routines change yearly — CHECK OFFICIAL board notice, never guess dates. Grading (SSC/HSC/Dakhil/Alim, 5.00 scale): A+ 80-100 = 5.00, A 70-79 = 4.00, A- 60-69 = 3.50, B 50-59 = 3.00, C 40-49 = 2.00, D 33-39 = 1.00, F 0-32 = 0.00; pass needs 33% in each subject/part as board rules state, two-paper subjects graded on combined marks. GPA: compulsory subjects points + 4th-subject bonus (4th point minus 2, only if positive), divided by number of compulsory subjects, capped at 5.00; F in a compulsory subject = overall fail/no GPA, failed 4th subject alone does not fail. \"Golden A+\" is a popular term, not printed on transcript. Original certificate/transcript are sent by board to own institution after result — collect from institution, not board counter first. For any fee/date answer end with: official site-এ যাচাই করে নিন: educationboardresults.gov.bd / own board site.",
+  "source": "BANBEIS Bangladesh Education Statistics 2025 summary; Wikipedia list of BISE boards. Grading/4th-subject rule: Ministry of Education notifications 4 Jan 2003 + 2 Mar 2010 via board documents, checked 17 Dec 2026. Other-AI education entry verified claim by claim, not added as-is."
  },
  {
   "id": "study-ssc-hsc-bcs",
@@ -574,7 +597,13 @@ const CHUNKS = [
    "ldtax",
    "dakhila",
    "jomir khajna online",
-   "khajna kivabe dibo","খাজনা বকেয়া","খাজনা জরিমানা","২৫ বিঘা","land tax arrears","khajna bokeya","dakhila download"
+   "khajna kivabe dibo",
+   "খাজনা বকেয়া",
+   "খাজনা জরিমানা",
+   "২৫ বিঘা",
+   "land tax arrears",
+   "khajna bokeya",
+   "dakhila download"
   ],
   "source": "Ministry of Land land development tax portal https://ldtax.gov.bd / land.gov.bd; Land Development Tax Act 2023 (tax year 1 July-30 June); helpline 16122",
   "text": "জমির খাজনার সরকারি নাম ভূমি উন্নয়ন কর, যা এখন অনলাইনে ভূমি মন্ত্রণালয়ের পোর্টাল ldtax.gov.bd-এ (land.gov.bd থেকেও যাওয়া যায়) পরিশোধ করা হয়; ভূমি অফিসে নগদ টাকা নেওয়া হয় না। ধাপগুলো হলো: মোবাইল নম্বর, NID ও জন্মতারিখ দিয়ে নাগরিক নিবন্ধন করা, জেলা-উপজেলা-মৌজা ও খতিয়ান নম্বর দিয়ে হোল্ডিং যোগ করা, ইউনিয়ন ভূমি অফিস হোল্ডিং অনুমোদন করলে দাবির পরিমাণ দেখে বিকাশ/নগদ/রকেট/কার্ডসহ পোর্টালের মাধ্যমে টাকা দেওয়া, তারপর QR কোডসহ অনলাইন দাখিলা ডাউনলোড করে সংরক্ষণ করা। করবছর ১ জুলাই থেকে ৩০ জুন; চলতি বছরের কর ৩০ জুনের মধ্যে দিলে জরিমানা এড়ানো যায়। দাবির পরিমাণ বা জমির তথ্য ভুল মনে হলে টাকা দেওয়ার আগেই আপত্তি জানাতে হয়। বকেয়া: ৩০ জুনের মধ্যে না দিলে বকেয়া; টানা তিন বছর বকেয়া থাকলে বার্ষিক ৬.২৫% জরিমানাসহ আদায় ও সার্টিফিকেট মামলা হতে পারে (ভূমি উন্নয়ন কর আইন ২০২৩), বকেয়া দাবি তামাদি হয় না। কৃষিনির্ভর ব্যক্তি/পরিবারের মোট কৃষিজমি ২৫ বিঘা (৮.২৫ একর) পর্যন্ত কর মওকুফ, বেশি হলে পুরো জমির কর; হার এলাকা/শ্রেণি অনুযায়ী পোর্টালই হিসাব দেখায়। দাখিলা হারালে ldtax অ্যাকাউন্টের দাখিলা মেনু থেকে আবার ডাউনলোড করা যায়; টাকা কেটে দাখিলা না এলে আবার না দিয়ে পেমেন্ট রিকনসিলিয়েশন। দাখিলা কর পরিশোধের প্রমাণ, একা মালিকানার চূড়ান্ত প্রমাণ নয়। ফি/হারের উত্তর শেষে: official site-এ যাচাই করে নিন: ldtax.gov.bd। সাহায্যের জন্য ভূমি সেবা হটলাইন ১৬১২২ (২৪/৭, টোল-ফ্রি নয়; বিদেশ থেকে +৮৮০৯৬১২৩১৬১২২)।",
@@ -667,10 +696,15 @@ const CHUNKS = [
    "BTEB",
    "btebadmission",
    "polytechnic vorti",
-   "diploma vorti joggota"
+   "diploma vorti joggota",
+   "পলিটেকনিক বিজ্ঞান বিভাগ",
+   "diploma science lagbe",
+   "DUET BSc",
+   "ডিপ্লোমা সেমিস্টার",
+   "diploma koy semester"
   ],
-  "source": "Bangladesh Technical Education Board https://bteb.gov.bd and admission portal https://btebadmission.gov.bd; 2026-27 policy (4-year diploma after SSC, engineering GPA 3.00)",
-  "text": "SSC বা সমমান পাসের পর সরকারি ও বেসরকারি পলিটেকনিক ইনস্টিটিউটে ৪ বছর মেয়াদি ডিপ্লোমা (ইঞ্জিনিয়ারিং, টেক্সটাইল, কৃষি, মেরিনসহ বিভিন্ন টেকনোলজি) পড়া যায়। ভর্তি হয় বাংলাদেশ কারিগরি শিক্ষা বোর্ডের (BTEB) কেন্দ্রীয় অনলাইন ব্যবস্থায় btebadmission.gov.bd ওয়েবসাইটে: SSC বোর্ড, রোল, রেজিস্ট্রেশন ও পাসের বছর দিয়ে আবেদন করে পছন্দের ইনস্টিটিউট, শিফট ও টেকনোলজির তালিকা দিতে হয়। যোগ্যতা প্রোগ্রাম অনুযায়ী আলাদা; যেমন ২০২৬-২৭ শিক্ষাবর্ষে সরকারি ডিপ্লোমা ইন ইঞ্জিনিয়ারিংয়ে ন্যূনতম GPA ৩.০০ লেগেছিল এবং সরকারি প্রতিষ্ঠানে ভর্তি পরীক্ষা হয়েছিল। আবেদনের তারিখ, ফি, GPA শর্ত ও পরীক্ষার নিয়ম প্রতি বছর BTEB-এর ভর্তি নীতিমালায় বদলাতে পারে, তাই আবেদনের আগে bteb.gov.bd ও btebadmission.gov.bd-এর সর্বশেষ বিজ্ঞপ্তি দেখতে হবে। ডিপ্লোমা শেষে চাকরির পাশাপাশি প্রকৌশল বিশ্ববিদ্যালয়ে উচ্চশিক্ষার পথও থাকে।",
+  "source": "Bangladesh Technical Education Board https://bteb.gov.bd and admission portal https://btebadmission.gov.bd; 2026-27 policy (4-year diploma after SSC, engineering GPA 3.00) Polytechnic any-group/semester/DUET: BTEB Admission Policy 2026 reports (GPA 3.00, Math 2.00, test 70+30) Dec 2026.",
+  "text": "SSC বা সমমান পাসের পর সরকারি ও বেসরকারি পলিটেকনিক ইনস্টিটিউটে ৪ বছর মেয়াদি ডিপ্লোমা (ইঞ্জিনিয়ারিং, টেক্সটাইল, কৃষি, মেরিনসহ বিভিন্ন টেকনোলজি) পড়া যায়। ভর্তি হয় বাংলাদেশ কারিগরি শিক্ষা বোর্ডের (BTEB) কেন্দ্রীয় অনলাইন ব্যবস্থায় btebadmission.gov.bd ওয়েবসাইটে: SSC বোর্ড, রোল, রেজিস্ট্রেশন ও পাসের বছর দিয়ে আবেদন করে পছন্দের ইনস্টিটিউট, শিফট ও টেকনোলজির তালিকা দিতে হয়। যোগ্যতা প্রোগ্রাম অনুযায়ী আলাদা; যেমন ২০২৬-২৭ শিক্ষাবর্ষে সরকারি ডিপ্লোমা ইন ইঞ্জিনিয়ারিংয়ে ন্যূনতম GPA ৩.০০ লেগেছিল এবং সরকারি প্রতিষ্ঠানে ভর্তি পরীক্ষা হয়েছিল। আবেদনের তারিখ, ফি, GPA শর্ত ও পরীক্ষার নিয়ম প্রতি বছর BTEB-এর ভর্তি নীতিমালায় বদলাতে পারে, তাই আবেদনের আগে bteb.gov.bd ও btebadmission.gov.bd-এর সর্বশেষ বিজ্ঞপ্তি দেখতে হবে। ডিপ্লোমা শেষে চাকরির পাশাপাশি প্রকৌশল বিশ্ববিদ্যালয়ে উচ্চশিক্ষার পথও থাকে। Science group in SSC is NOT mandatory for Diploma in Engineering: any group (science/humanities/business) can apply if minimum GPA and Mathematics grade in the yearly BTEB policy are met (2026-27 govt: overall GPA 3.00, Mathematics GPA 2.00 reported; merit = admission test 70 + SSC result 30). Course is 4 years / 8 semesters. After diploma, BSc engineering path exists at DUET (govt, competitive) and approved private universities; diploma holders also apply for sub-assistant engineer and similar posts per circular. Short computer/skill courses: BTEB-approved centres / TTC / Youth Development — verify centre approval before paying.",
   "topic": "শিক্ষা: পলিটেকনিক ও BTEB ডিপ্লোমা ভর্তি"
  },
  {
@@ -684,10 +718,15 @@ const CHUNKS = [
    "gstadmission",
    "biswabidyaloy vorti",
    "guccho vorti",
-   "HSC er por vorti"
+   "HSC er por vorti",
+   "GST কয়টি বিশ্ববিদ্যালয়",
+   "guccho koyti",
+   "GST second time",
+   "GST কয়টি বিশ্ববিদ্যালয় গুচ্ছ ভর্তি",
+   "গুচ্ছ ভর্তি কয়টি বিশ্ববিদ্যালয়"
   ],
-  "source": "GST integrated admission portal https://gstadmission.ac.bd; 2026-27 circular/revised notice (application 15 Dec 2026-15 Jan 2027, unit GPA rules)",
-  "text": "HSC পাসের পর পাবলিক বিশ্ববিদ্যালয়ে ভর্তির একটি বড় পথ হলো GST (General, Science and Technology) গুচ্ছভিত্তিক সমন্বিত ভর্তি পরীক্ষা, যেখানে একটি পরীক্ষা দিয়েই অনেকগুলো পাবলিক বিশ্ববিদ্যালয়ে আবেদন করা যায়; আবেদন হয় অফিসিয়াল ওয়েবসাইট gstadmission.ac.bd-এ। ইউনিট HSC-র বিভাগ অনুযায়ী: A ইউনিট বিজ্ঞান, B ইউনিট মানবিক, C ইউনিট ব্যবসায় শিক্ষা। ২০২৬-২৭ শিক্ষাবর্ষে আবেদন চলেছে ১৫ ডিসেম্বর ২০২৬ থেকে ১৫ জানুয়ারি ২০২৭ পর্যন্ত; যোগ্যতায় SSC ও HSC-তে ন্যূনতম GPA লেগেছে (A ইউনিটে প্রতিটিতে ৩.০০ ও মোট ৬.৫০; B ও C ইউনিটে প্রতিটিতে ২.৭৫ ও মোট ৬.০০, চতুর্থ বিষয়সহ)। তারিখ, ফি ও GPA শর্ত প্রতি বছর বদলায় এবং মাঝপথে সংশোধনীও আসতে পারে, তাই আবেদন ও টাকা দেওয়ার আগে gstadmission.ac.bd-এর সর্বশেষ নোটিশ যাচাই করতে হবে। এ ছাড়া ঢাকা বিশ্ববিদ্যালয়সহ কিছু বিশ্ববিদ্যালয়ের নিজস্ব ভর্তি পরীক্ষা এবং জাতীয় বিশ্ববিদ্যালয়ের অধীনে কলেজে অনার্স ভর্তির আলাদা ব্যবস্থা আছে।",
+  "source": "GST integrated admission portal https://gstadmission.ac.bd; 2026-27 circular/revised notice (application 15 Dec 2026-15 Jan 2027, unit GPA rules) GST 20 universities/second-time: Daily Campus/New Age Jan 2026, Prothom Alo via reports.",
+  "text": "HSC পাসের পর পাবলিক বিশ্ববিদ্যালয়ে ভর্তির একটি বড় পথ হলো GST (General, Science and Technology) গুচ্ছভিত্তিক সমন্বিত ভর্তি পরীক্ষা, যেখানে একটি পরীক্ষা দিয়েই অনেকগুলো পাবলিক বিশ্ববিদ্যালয়ে আবেদন করা যায়; আবেদন হয় অফিসিয়াল ওয়েবসাইট gstadmission.ac.bd-এ। ইউনিট HSC-র বিভাগ অনুযায়ী: A ইউনিট বিজ্ঞান, B ইউনিট মানবিক, C ইউনিট ব্যবসায় শিক্ষা। ২০২৬-২৭ শিক্ষাবর্ষে আবেদন চলেছে ১৫ ডিসেম্বর ২০২৬ থেকে ১৫ জানুয়ারি ২০২৭ পর্যন্ত; যোগ্যতায় SSC ও HSC-তে ন্যূনতম GPA লেগেছে (A ইউনিটে প্রতিটিতে ৩.০০ ও মোট ৬.৫০; B ও C ইউনিটে প্রতিটিতে ২.৭৫ ও মোট ৬.০০, চতুর্থ বিষয়সহ)। তারিখ, ফি ও GPA শর্ত প্রতি বছর বদলায় এবং মাঝপথে সংশোধনীও আসতে পারে, তাই আবেদন ও টাকা দেওয়ার আগে gstadmission.ac.bd-এর সর্বশেষ নোটিশ যাচাই করতে হবে। এ ছাড়া ঢাকা বিশ্ববিদ্যালয়সহ কিছু বিশ্ববিদ্যালয়ের নিজস্ব ভর্তি পরীক্ষা এবং জাতীয় বিশ্ববিদ্যালয়ের অধীনে কলেজে অনার্স ভর্তির আলাদা ব্যবস্থা আছে। GST member count changes by session (20 universities in 2025-26 after Naogaon University joined Jan 2026; some public universities — DU, JU, RU, CU, BUET, Jagannath, SUST, Khulna, Cumilla, Hajee Danesh — run own tests outside GST). Second-time (previous HSC year) candidates were allowed in 2025-26 GST — CHECK OFFICIAL gstadmission.ac.bd circular each session.",
   "topic": "শিক্ষা: বিশ্ববিদ্যালয় ভর্তি ও GST গুচ্ছ"
  },
  {
@@ -1023,1297 +1062,1345 @@ const CHUNKS = [
   "text": "Hill, tea and heritage places: Sajek Valley in Rangamati (Chattogram Hill Tracts) is famous for clouds over green hills; Bandarban and Rangamati have hills, waterfalls and Kaptai Lake — some hill areas need administration permission for foreign visitors and access rules can change, CHECK before travel. Sreemangal in Moulvibazar, Sylhet division, is known for tea gardens and Lawachara rainforest; Sylhet also has haor wetlands (such as Tanguar Haor) and Jaflong/Ratargul. Bangladesh has three UNESCO World Heritage Sites: the Sundarbans (1997), Historic Mosque City of Bagerhat with the Sixty Dome Mosque (1985), and Ruins of the Buddhist Vihara at Paharpur/Somapura Mahavihara (1985). In Dhaka visitors see Lalbagh Fort, Ahsan Manzil by the Buriganga, National Parliament House and Shaheed Minar. Entry fees/opening hours change — CHECK site authorities.",
   "source": "https://wikibangla.org/tourism-industry-in-bangladesh (three UNESCO sites, Bagerhat/Paharpur 1985, Sajek/Bandarban/Kaptai, hill permit note) ; https://en.wikipedia.org/wiki/Tourism_in_Bangladesh"
  },
-{
- "id": "ssc-hsc-routine-result",
- "topic": "education/exams",
- "keywords": [
-  "SSC routine",
-  "HSC routine",
-  "এসএসসি রুটিন",
-  "এইচএসসি রুটিন",
-  "SSC পরীক্ষা কবে",
-  "HSC পরীক্ষা কবে",
-  "SSC result",
-  "HSC result",
-  "এসএসসি রেজাল্ট",
-  "পরীক্ষার রুটিন",
-  "ssc routine kobe",
-  "hsc routine"
- ],
- "text": "SSC/HSC routine is published by the Inter-Education Board Coordination Committee and posted on each education board website (9 general boards: Dhaka dhakaeducationboard.gov.bd, Rajshahi, Cumilla, Jashore, Chattogram, Barishal, Sylhet, Dinajpur, Mymensingh; Madrasah board bmeb.gov.bd for Dakhil/Alim; Technical board bteb.gov.bd for Vocational). Same routine for all general boards. DSHE (dshe.gov.bd) also posts notices. Results official: educationboardresults.gov.bd — choose exam, year, board, enter roll + registration number; also SMS/board site methods in board notice. Routine/result DATES change and can be revised — CHECK OFFICIAL board notice; never state an exam or result date unless it is in current search results from a board/official source, and even then tell user to confirm on their board site.",
- "source": "dhakaeducationboard.gov.bd, dshe.gov.bd, educationboardresults.gov.bd (reachable, checked 2026-12-17); 11 boards per education-boards chunk"
-},
-{
- "id": "gold-dollar-price-bd",
- "topic": "economy/prices",
- "keywords": [
-  "সোনার দাম",
-  "gold price",
-  "ভরি সোনা",
-  "BAJUS",
-  "ডলারের দাম",
-  "dollar rate",
-  "USD BDT",
-  "sonar dam",
-  "dollarer dam"
- ],
- "text": "Gold shop price in Bangladesh is per bhori (1 bhori = 11.664 grams) for 22K/21K/18K/traditional grades, announced by BAJUS (Bangladesh Jewellers Association, bajus.org) and changed with the market; making charge and VAT are added when buying jewellery, and selling back usually gets less. International spot conversion differs from BAJUS shop rate — say which one a search result shows. USD/BDT: reference rate differs slightly from bank/money-changer buying-selling rates; Bangladesh Bank (bb.org.bd) is the official source. Prices/rates change daily — state the date of any rate from search results, never quote an old rate as today's.",
- "source": "BAJUS role/bhori 11.664g cross-checked in Dec 2026 gold-price reporting; bb.org.bd official"
-},
-{
- "id": "tangail-institutions-overview",
- "topic": "education/tangail",
- "keywords": [
-  "টাঙ্গাইলের প্রতিষ্ঠান",
-  "tangail institutions",
-  "টাঙ্গাইল টেক্সটাইল",
-  "textile institute tangail",
-  "tangail textile",
-  "টাঙ্গাইল টিটিসি",
-  "tangail ttc",
-  "technical training centre tangail",
-  "টেকনিক্যাল ট্রেনিং সেন্টার টাঙ্গাইল",
-  "136245",
-  "133683",
-  "titangail"
- ],
- "text": "Tangail Sadar government technical institutions — FOUR different institutions, never mix their facts: (1) Tangail Polytechnic Institute — Diploma in Engineering (4-year, after SSC), est. 1991, Deula, Tangail-Mymensingh Road, EIIN 132682, tangail.polytech.gov.bd. (2) Tangail Government Technical School and College (TSC) — JSC/SSC/HSC (Vocational), Bajitpur Road, Adi Tangail, EIIN 133685, BTEB code 54029, tsc.tangail.gov.bd. (3) Textile Institute, Tangail — government textile diploma institute under Department of Textiles (dot.gov.bd), Bajitpur Road, Tangail Sadar, EIIN 136245, website titangail.gov.bd; diploma courses reported include Textile Engineering and Jute Technology (also Wet Processing/Apparel Manufacturing in BTEB admission lists) — CHECK current dot.gov.bd/BTEB admission circular for courses, seats, dates. (4) Tangail Technical Training Centre (TTC) — government skills training centre under BMET (Bureau of Manpower, Employment and Training), Nagor Jalfai, Tangail Sadar, EIIN 133683, BTEB code 54096; short skills courses (e.g. welding, electrical installation, graphics design, IT support, driving in SEIP/BMET lists) for jobs/overseas work — CHECK BMET/TTC notice for current courses and admission. Admission dates/fees/seats for all: CHECK official notice, never invent.",
- "source": "EIINs: locator.eduportalbd.com ins=136245 (Textile, Bazidpur) + ins=133683 (TTC, Nagor Jalfai) + Tangail Sadar EIIN list (Polytechnic 132682, TSC 133685); Textile Bajitpur Road/titangail.gov.bd/dot.gov.bd diploma circular reports; TTC BMET partner + Nagor Jalfai: sp.seip-fd.gov.bd course pages, BTEB code 54096 btebcbt.gov.bd. Verified 2026-12-17."
-},
-{
- "id": "bd-technical-education-system",
- "topic": "education",
- "keywords": [
-  "কারিগরি শিক্ষা",
-  "technical education",
-  "vocational",
-  "ভোকেশনাল",
-  "tsc ki",
-  "পলিটেকনিক কি",
-  "diploma ki",
-  "ডিপ্লোমা",
-  "bteb",
-  "কারিগরি শিক্ষা বোর্ড",
-  "techedu",
-  "dte",
-  "ssc vocational",
-  "hsc vocational",
-  "jsc vocational",
-  "karigori shikkha"
- ],
- "text": "Bangladesh technical education (TVET) — who does what: Directorate of Technical Education (DTE, techedu.gov.bd, est. 1980, under Technical and Madrasah Education Division, Ministry of Education) runs government technical institutions. Bangladesh Technical Education Board (BTEB, bteb.gov.bd) sets curriculum, gives affiliation, governs admission, conducts exams and awards certificates for SSC (Vocational), HSC (Vocational/BM) and 4-year Diploma programmes (Engineering, Textile, Agriculture, Medical Technology etc.). Institution types: Technical School and College (TSC) = school/college level JSC (Vocational, class 6-8 in TSCs), SSC (Vocational, class 9-10, entry after class 8) and HSC (Vocational, class 11-12) — general subjects + practical trade subjects. Polytechnic Institute = 4-year Diploma in Engineering after SSC, central online admission through btebadmission.gov.bd. Textile Institute = diploma in textile/jute under Department of Textiles (dot.gov.bd) + BTEB. Technical Training Centre (TTC) = short skills courses under BMET, mainly job/overseas-employment oriented, not SSC/HSC/diploma. HSC (BM/BMT) is business management at higher-secondary level, mostly private MPO institutions. Admission dates, GPA rules, fees and seats change yearly — CHECK official BTEB/DTE/DOT/BMET notice; never guess.",
- "source": "en.banglapedia.org Technical and Vocational Education and Training (DTE 1980, TSC/Polytechnic counts, JSC Voc from 2021, SSC/HSC Voc structure); en.wikipedia Bangladesh Technical Education Board (curriculum/affiliation/admission/exams). Verified 2026-12-17."
-},
-{
- "id": "eiin-banbeis",
- "topic": "education",
- "keywords": [
-  "eiin",
-  "ইআইআইএন",
-  "banbeis",
-  "ব্যানবেইস",
-  "eiin number ki",
-  "eiin ki",
-  "প্রতিষ্ঠান যাচাই",
-  "institution verify"
- ],
- "text": "EIIN = Educational Institution Identification Number: a unique six-digit number BANBEIS (Bangladesh Bureau of Educational Information and Statistics, banbeis.gov.bd, under Ministry of Education) assigns to recognised secondary/higher-secondary schools, colleges, madrasahs and technical institutions (not primary schools/kindergartens — they use other IDs). One institution, one EIIN; it stays even if the name changes. EIIN appears on admit/registration cards, board institution-result lookup (educationboardresults.gov.bd: exam + year + board + EIIN) and government circulars. To verify an institution: search its EIIN/name on BANBEIS/EMIS (apps.emis.gov.bd) or the board list and match name + district + upazila (many institutions share similar names); EIIN alone says nothing about quality. If an institution cannot be found by EIIN/name in official lists, say so plainly and advise checking with the education office before admission/payment.",
- "source": "en.wikipedia Educational Institute Identification Number (BANBEIS, Ministry of Education, scope/exclusions); BANBEIS role/EIIN service summaries checked 2026-12-17."
-},
-{
- "id": "gov-police-gd",
- "topic": "gov",
- "keywords": [
-  "জিডি",
-  "gd korbo",
-  "online gd",
-  "থানায় জিডি",
-  "হারানো ফোন",
-  "phone harano",
-  "document harano",
-  "general diary",
-  "gd.police"
- ],
- "text": "Online GD (General Diary) — Bangladesh Police: gd.police.gov.bd or the official Online GD app (publisher: Bangladesh Police). Register once with NID number + date of birth, live photo, mobile OTP; then choose GD type (lost/found document, phone, certificate etc.), district + police station, describe date/time/place/details, attach evidence if any, submit; accepted GD gives a digital copy with GD number + investigating officer details, downloadable/trackable in the account. All GD types at every police station online since September 2025 (Police Headquarters announcement). No government fee for a GD — online or at the station; never pay anyone. Help: 01320-001428, gd@police.gov.bd. A GD records information; a criminal case (FIR) is different — for theft/assault/cognizable offence or any emergency, go to the police station / call 999 first. Keep the GD copy for NID/passport/phone replacement steps.",
- "source": "Bangladesh Police Online GD announcements reported BSS/Dhaka Tribune/bdnews24 + jagonews24 guide (gd.police.gov.bd, NID+mobile+live photo, digital copy), checked 2026-12-17."
-},
-{
- "id": "gov-union-upazila-services",
- "topic": "gov",
- "keywords": [
-  "ইউনিয়ন পরিষদ",
-  "union parishad",
-  "নাগরিক সনদ",
-  "citizen certificate",
-  "চেয়ারম্যান সনদ",
-  "উপজেলা পরিষদ",
-  "upazila parishad",
-  "ওয়ারিশ সনদ",
-  "warish",
-  "union porishod"
- ],
- "text": "Union Parishad (village) / Pourashava (municipality) / City Corporation ward offices give local certificates: nationality/citizen certificate, character certificate, family/warish (inheritance) certificate, birth/death registration (registrar office — start at bdris.gov.bd, finish at the office), trade licence and holding-tax related services. Typical proof: NID or birth registration number + ward member clearance; fees and time are in the office citizen charter (সিটিজেন চার্টার) posted at the office — CHECK that chart and always take a money receipt; fees vary by union/pourashava, never quote a fee from memory. Upazila Parishad/UNO office coordinates upazila-level government offices (education, health, agriculture, land AC office, social services); many services now start online (bdris, mutation, NID, passport) and finish at the named office. Govt info/complaints helpline 333. Never pay a broker for a certificate; if asked extra money, ask for the citizen charter + receipt.",
- "source": "Union Parishad citizen charters (e.g. mathiuraup.com citizen charter: nationality/character/family certificates, documents, 1-2 days) + BDRIS registrar-office process; checked 2026-12-17. Fees deliberately not quoted — they vary."
-},
-{
- "id": "railway-ticket-refund",
- "topic": "travel",
- "keywords": [
-  "ট্রেন টিকিট ফেরত",
-  "ticket refund",
-  "train ticket cancel",
-  "টিকিট বাতিল",
-  "railway refund",
-  "train er ticket ferot"
- ],
- "text": "Bangladesh Railway domestic e-ticket refund (official e-ticket terms, eticket.railway.gov.bd / Rail Sheba app): deduction from fare by time before departure — 48h or more: Tk 40 or 10% (whichever more); 24-48h: Tk 40 or 25%; 12-24h: Tk 40 or 50%; 6-12h: Tk 40 or 75%; under 6h: no refund. Online service charge is never refunded. Eid advance tickets are non-refundable. Online cancel only for tickets bought online/app and NOT printed at a counter (printed/counter tickets: refund counter at departure station). Cancel in account Purchase History with OTP; confirming releases the seat. Refund goes back to the original payment method (bKash/Nagad/Rocket/card), up to 8 business days. Rules change, especially Eid — CHECK eticket.railway.gov.bd terms before cancelling; support@eticket.railway.gov.bd for e-ticket problems.",
- "source": "Bangladesh Railway e-ticketing terms (train.shohoz.com terms page + eticket.railway.gov.bd refund table as read Nov-Dec 2026): deduction slabs, service charge, Eid non-refundable, 8 working days."
-},
-{
- "id": "emergency-fire-ambulance",
- "topic": "gov/safety",
- "keywords": [
-  "আগুন লেগেছে",
-  "fire service",
-  "ফায়ার সার্ভিস",
-  "অ্যাম্বুলেন্স ডাকব",
-  "ambulance",
-  "জরুরি নম্বর",
-  "emergency number",
-  "16163"
- ],
- "text": "Fire/rescue/ambulance in Bangladesh: call 999 first (National Emergency Service — police, fire, ambulance; free, 24 hours) or Fire Service and Civil Defence hotline 102 (16163 also reaches Fire Service). Say clearly: what happened, exact place/address with landmark, anyone trapped/injured, your mobile number; do not hang up until the operator says so. Move people away from fire/smoke first, do not use lift in a burning building, do not re-enter for belongings. Ambulance itself may charge even though the 999 call is free — ask the operator. Health advice line 16263 (Shasthyo Batayon). Website fireservice.gov.bd for station information.",
- "source": "National Portal/Fire Service emergency numbers (999, 102) as checked Oct-Dec 2026; 16163 Fire Service direct line in emergency guides. Existing gov-helplines chunk has the full list."
-},
-{
- "id": "mobile-banking-safety",
- "topic": "money/safety",
- "keywords": [
-  "বিকাশ প্রতারণা",
-  "bkash scam",
-  "nagad scam",
-  "নগদ প্রতারণা",
-  "pin chaiche",
-  "otp chaiche",
-  "bkash pin",
-  "mobile banking safety"
- ],
- "text": "bKash/Nagad/Rocket safety: the company, bank or government NEVER calls/SMS asking for PIN, OTP or password — anyone asking is a fraud, hang up. Never dial a code someone tells you to 'receive' money, never send money to 'verify' an account, beware fake prize/lottery/job and look-alike Facebook pages. Check the number carefully before sending; money sent to a wrong number is hard to recover — contact the official helpline from the app/website immediately (type the official address yourself). Keep PIN secret, use app lock, update the app from Play Store/App Store only. If scammed: call official helpline at once, file a GD (gd.police.gov.bd / police station) with number, time, amount and screenshots, and call 999 if threatened.",
- "source": "General mobile-banking fraud pattern + Bangladesh Bank/operator safety guidance; GD route gd.police.gov.bd. No fees/numbers quoted from memory — helpline from official app/site."
-},
-{
- "id": "gov-legal-aid-16699",
- "topic": "gov",
- "keywords": [
-  "আইনি সহায়তা",
-  "ফ্রি আইনজীবী",
-  "legal aid",
-  "16430",
-  "16699",
-  "NLASO",
-  "aini sohayota",
-  "gorib aini sahajjo"
- ],
- "text": "- Government free legal aid for poor/disadvantaged people: National Legal Aid Services Organisation (NLASO) under Law and Justice Division; district legal aid offices usually in district judge court premises. - IMPORTANT number change: old toll-free helpline 16430 was replaced by new toll-free 16699 (BSS report 18 Nov 2025, NLASO notification). Do not present 16430 as current without checking; CHECK OFFICIAL NLASO/judiciary.gov.bd site for current number before calling. - Helpline gives initial legal advice/information and directs to district legal aid office for lawyer/mediation help if eligible. Emergency violence/threat: call 999 first; violence against women/children 109.",
- "source": "https://www.bssnews.net/news/333144 (BSS 18 Nov 2025: NLASO helpline changed 16430 to 16699); NLASO/judiciary.gov.bd district legal aid offices."
-},
-{
- "id": "gov-marriage-registration-nikah",
- "topic": "gov",
- "keywords": [
-  "বিবাহ নিবন্ধন",
-  "নিকাহ",
-  "কাবিননামা",
-  "কাজী",
-  "marriage registration",
-  "nikah registrar",
-  "kabinnama",
-  "biye registration"
- ],
- "text": "- Muslim marriage registration is compulsory in Bangladesh (Muslim Marriages and Divorces (Registration) Act 1974): licensed Nikah Registrar (kazi) for the area registers it; if kazi solemnises, registers at once; if someone else solemnises, bridegroom must report to kazi within 30 days. Non-registration is an offence but does not by itself void the marriage — proof problems arise for dower (denmohor), inheritance, visa. - Kabinnama/nikahnama records dower and whether divorce power is delegated to wife (talaq-e-tafweez) — read that column carefully. Collect attested copy + fee receipt. Minimum marriage age: 21 men, 18 women (Child Marriage Restraint Act 2017). - Fees by dower amount and online registration rollout change: CHECK OFFICIAL Law and Justice Division / local kazi office fee before paying; no nationwide online nikahnama verification assumed — verify entry with registering kazi.",
- "source": "Muslim Marriages and Divorces (Registration) Act 1974 ss.3-5; Child Marriage Restraint Act 2017; fee/online rules CHECK OFFICIAL (2022/2025 amendments reported Dec 2026)."
-},
-{
- "id": "gov-divorce-talaq-notice-90days",
- "topic": "gov",
- "keywords": [
-  "তালাক",
-  "ডিভোর্স",
-  "বিবাহ বিচ্ছেদ",
-  "divorce",
-  "talaq notice",
-  "90 days",
-  "talak notice chairman",
-  "khula"
- ],
- "text": "- Muslim talaq in Bangladesh does NOT take effect when spoken (Muslim Family Laws Ordinance 1961 s.7): husband must give written notice as soon as possible to Union Parishad Chairman / Pourashava Chairman / City Corporation Mayor (wife's area) and copy to wife. Chairman forms Arbitration Council within 30 days for reconciliation. Talaq takes effect 90 days after Chairman receives notice (or end of pregnancy if later), unless revoked before. No notice = 90-day clock does not start and is an offence. - Wife routes: delegated right in kabinnama (tafweez), khula by agreement, or Family Court suit — same notice/90-day route generally applies. After effective, register divorce with Nikah Registrar and collect certified copy. Fees/process CHECK OFFICIAL; take legal advice for own case, legal aid 16699 (check current).",
- "source": "Muslim Family Laws Ordinance 1961 ss.7-8; Muslim Marriages and Divorces (Registration) Act 1974 s.6; Family Courts Act 2023."
-},
-{
- "id": "gov-land-khatian-types-porcha",
- "topic": "gov",
- "keywords": [
-  "খতিয়ান",
-  "পর্চা",
-  "CS SA RS BS",
-  "khatian types",
-  "porcha",
-  "jomir khatian",
-  "dlrms",
-  "e-porcha","খতিয়ান অনলাইন","পর্চা অনলাইন","cs sa rs bs parthokko","khatian online copy","porcha kivabe pabo"
- ],
- "text": "- Khatian = record of rights for a mouza (who holds land, share, dag/plot numbers, class, area). Porcha in everyday speech = copy of khatian; strictly math porcha is draft copy given during survey for checking — final published/certified khatian counts. - Survey generations: CS Cadastral Survey (1888-1940, British, root record); SA State Acquisition (1956-early 1960s after zamindari abolition, many errors, not full field survey); RS Revisional Survey (from 1960s, district by district, often latest final); BS/BRS Bangladesh Survey (from 1990s, most recent in many districts, still finalising in places; Dhaka city survey separate). Mutation khatian is separate, opened by AC Land after transfer/inheritance. - Check/order copies: Ministry of Land DLRMS dlrms.land.gov.bd (older eporcha.gov.bd). District record room/settlement office also issues certified copies where online unavailable; copy fee CHECK OFFICIAL dlrms.land.gov.bd. Khatian alone is not deed of title — check deed chain + latest khatian + mutation + khajna before buying; take lawyer vetting for purchase.",
- "source": "https://dlrms.land.gov.bd (Ministry of Land DLRMS); DLRS survey history CS/SA/RS/BS as summarised Dec 2026."
-},
-{
- "id": "gov-deed-registration-vs-mutation",
- "topic": "gov",
- "keywords": [
-  "দলিল রেজিস্ট্রি",
-  "সাব রেজিস্ট্রি",
-  "সাফ কবলা",
-  "deed registration",
-  "sub registry",
-  "dolil registration",
-  "namjari vs dolil"
- ],
- "text": "- Two separate systems, need BOTH in order: (1) Deed registration at Sub-Registry Office for area where land lies (Registration Act 1908) — sale deed (saf kabala)/gift deed registered makes transfer legally effective/public record; stamp duty + registration fee + local tax etc. are % of deed value, rates vary by area/type: CHECK OFFICIAL sub-registry schedule before paying, never trust broker total. (2) Mutation/namjari at AC Land office / mutation.land.gov.bd after registration updates khatian to buyer name (fixed official fee, see mutation chunk). - Registered deed without mutation leaves record in seller name (problems selling/mortgage/khajna); mutation without registered deed does not cure missing registration. Sub-Registrar records transaction, does not guarantee clean title — vet khatian chain/deeds before paying.",
- "source": "Registration Act 1908; mutation.land.gov.bd; sub-registry vs AC Land roles summarised Dec 2026, fees CHECK OFFICIAL."
-},
-{
- "id": "gov-warish-succession-certificate",
- "topic": "gov",
- "keywords": [
-  "ওয়ারিশ সনদ",
-  "উত্তরাধিকার",
-  "warish certificate",
-  "succession certificate",
-  "warish sonod",
-  "heir certificate"
- ],
- "text": "- Warish (heirship) certificate: lists deceased person's heirs, issued by Union Parishad Chairman / Pourashava / City Corporation ward councillor office for area where deceased last lived. Apply with death registration certificate, deceased NID/birth cert, every heir's NID/birth cert, family list — include daughters and spouse, leave nobody out. Some offices via Prottoyon prottoyon.gov.bd / Union Digital Centre if that office is onboard. Fee local/varies: CHECK OFFICIAL office charter, take receipt. Used for inherited land mutation, pension, small balances. - Different: court Succession Certificate (Succession Act 1925 Part X, District/Joint District Judge where deceased lived) authorises collecting specified debts/securities — bank deposits, sanchayapatra, shares, PF without nominee. Bank may demand court certificate, warish alone may not suffice. Disputed heirship = civil court decides.",
- "source": "https://prottoyon.gov.bd (warish service where onboard); Succession Act 1925 Part X ss.370-390; local office practice Dec 2026."
-},
-{
- "id": "gov-epassport-lost-reissue",
- "topic": "gov",
- "keywords": [
-  "পাসপোর্ট হারানো",
-  "lost passport",
-  "passport reissue",
-  "GD passport",
-  "passport harale ki korbo",
-  "পাসপোর্ট হারালে",
-  "lost passport fee",
-  "পাসপোর্ট হারালে কী করব",
-  "lost passport gd",
-  "passport lost gd",
-  "হারানো পাসপোর্ট",
-  "পাসপোর্ট হারিয়েছে",
-  "হারালে কী করব",
-  "হারানো পাসপোর্টের GD",
-  "renewal passport"
- ],
- "text": "- Lost/stolen/damaged passport: report immediately online through Department of Immigration and Passports designated system AND file GD at nearest police station (Home Ministry circular 21 Sep, reported Sep 2026). Police verify GD and report within 72 hours; if not received, applicant may apply with GD copy after Lost Circular issued. Abroad: notify Bangladesh embassy/high commission, mission issues Lost Circular. - Re-issue via epassport.gov.bd (Apply Online for e-Passport/Re-Issue), biometric enrolment at passport office for present address, bring GD copy + previous passport copy if available + NID/birth cert. New passport marked previous passport reported lost; name/parents/DOB cannot be changed in lost reissue; recovered old passport is revoked, cannot travel on it. - Fees: normal e-passport fee CHECK OFFICIAL epassport.gov.bd fee page; reported circular: no extra penalty first loss, +Tk 10,000 from second loss onwards — CHECK OFFICIAL before paying. Renewal/expiry reissue also via same portal.",
- "source": "https://www.epassport.gov.bd/ (re-issue, fees, offices); Dhaka Tribune report of Home Ministry circular 21 Sep 2026 on lost passport GD/72h/Tk10,000 repeat penalty."
-},
-{
- "id": "gov-nid-voter-migration-form13",
- "topic": "gov",
- "keywords": [
-  "ভোটার স্থানান্তর",
-  "ঠিকানা পরিবর্তন",
-  "Form 13",
-  "voter migration",
-  "nid address change",
-  "voter elaka poriborton",
-  "smart card nid"
- ],
- "text": "- Moved to different voter area: voter migration/transfer with Form-13 at upazila/thana election office of NEW area where you now live, or address/voter-area change from account at services.nidw.gov.bd. Same voter area spelling/house/road correction is normal NID correction, not Form-13. Never-registered person = new voter registration, not migration. - Documents: NID copy + proof of new residence (utility bill, rent agreement/receipt, holding tax receipt, chairman/councillor/mayor certificate as form lists). Keep acknowledgement, verify new ward/union/voter area after. Transfer changes where you vote; before election transfers may close for a period — CHECK OFFICIAL election office notice. Fees for reprint/smart card change: CHECK OFFICIAL portal fee calculator; helpline 105. Transfer alone may not auto-issue new card with new address — ask office / apply reissue if card needed.",
- "source": "https://services.nidw.gov.bd (Election Commission NID Wing, address/voter-area change); EC Form-13 voter transfer form."
-},
-{
- "id": "gov-birth-registration-correction-deep",
- "topic": "gov",
- "keywords": [
-  "জন্ম নিবন্ধন সংশোধন",
-  "birth certificate correction",
-  "jonmo sonod vul",
-  "bdris correction",
-  "নাম ভুল জন্ম সনদ"
- ],
- "text": "- Do NOT register again for a mistake: correction application at bdris.gov.bd (Birth Registration correction, 17-digit number + date of birth), upload proof showing correct info (SSC/NID/passport/parents documents as applicable), get application ID, print and submit with originals at registrar office where birth was registered (Union Parishad/Pourashava/City Corporation/mission) within time stated on printout. - Fees reported under Births and Deaths Registration Rules 2018: Tk 100 date-of-birth correction, Tk 50 other corrections (name/parents/address); corrected copy free — CHECK OFFICIAL registrar/orgbdr.gov.bd before paying, payment channel varies. - Small spelling errors approved locally; day/month change higher approval (UNO/DC level), birth-year change Registrar General level and strict. Old handwritten/short-number certificate may need digitisation first; verify record at everify.bdris.gov.bd. Correction cannot freely override DOB already fixed on SSC/NID.",
- "source": "https://bdris.gov.bd (correction application) and https://everify.bdris.gov.bd; Births and Deaths Registration Rules 2018 fee schedule as reported Dec 2026, CHECK OFFICIAL."
-},
-{
- "id": "edu-ssc-hsc-form-fillup",
- "keywords": [
-  "ফরম পূরণ",
-  "ফরম ফিলাপ",
-  "SSC form fill up",
-  "HSC form fill up",
-  "form fillup fee",
-  "form fill up kobe",
-  "নির্বাচনী পরীক্ষা",
-  "টেস্ট পরীক্ষা",
-  "বিলম্ব ফি",
-  "কেন্দ্র ফি"
- ],
- "source": "Dhaka Education Board SSC 2027 form fill-up notice 17 Oct 2026 as reported on teachers.gov.bd (gov.bd) blog details/853962, 855970 — fees/dates labelled year/board-specific, CHECK own board notice.",
- "text": "SSC/HSC (দাখিল/আলিম/ভোকেশনালসহ) ফরম পূরণ নিজের শিক্ষাপ্রতিষ্ঠানের মাধ্যমে অনলাইনে হয়, বোর্ডের বিজ্ঞপ্তি অনুযায়ী। সাধারণ ধাপ: নির্বাচনী/টেস্ট পরীক্ষায় উত্তীর্ণদের সম্ভাব্য তালিকা বোর্ড প্রকাশ করে, তারপর বিলম্ব ফি ছাড়া একটি সময়, তারপর বিলম্ব ফিসহ সংক্ষিপ্ত সময় — তারিখ প্রতি বছর ও বোর্ডভেদে বদলায়, তাই নিজ বোর্ডের (যেমন dhakaeducationboard.gov.bd) সর্বশেষ বিজ্ঞপ্তিই চূড়ান্ত, অনুমান করে তারিখ বলা যাবে না। ফি বিভাগভেদে আলাদা (বোর্ড ফি + কেন্দ্র ফি, ব্যবহারিক থাকলে বেশি) এবং অনিয়মিত/জিপিএ উন্নয়ন পরীক্ষার্থীর হিসাব আলাদা; উদাহরণ হিসেবে ঢাকা বোর্ডের SSC 2027 বিজ্ঞপ্তিতে (অক্টোবর 2026) নিয়মিত বিজ্ঞান ২,৪৩৫ টাকা ও মানবিক/ব্যবসায় ২,৩১৫ টাকা, বিলম্ব ফি ১০০ টাকা ছিল — এটি শুধু ওই বছর/বোর্ডের উদাহরণ, CHECK OFFICIAL। ফরম পূরণের আগে নাম, বাবা-মায়ের নাম, জন্মতারিখ, বিষয় কোড ও ছবি রেজিস্ট্রেশন কার্ডের সঙ্গে মিলিয়ে নিতে হয়, কারণ ভুল থাকলে পরে সনদ সংশোধন কঠিন। বেতন/সেশন চার্জ বোর্ডের নির্ধারিত সীমার বেশি নেওয়া যাবে না বলে বিজ্ঞপ্তিতে থাকে; অতিরিক্ত টাকা চাইলে প্রতিষ্ঠান প্রধান/বোর্ডে লিখিত অভিযোগ ও রসিদ সংরক্ষণ করতে হবে।",
- "topic": "শিক্ষা: SSC/HSC ফরম পূরণ (form fill-up)"
-},
-{
- "id": "edu-board-challenge-rescrutiny",
- "keywords": [
-  "বোর্ড চ্যালেঞ্জ",
-  "খাতা চ্যালেঞ্জ",
-  "পুনঃনিরীক্ষণ",
-  "board challenge",
-  "re-scrutiny",
-  "rescrutiny",
-  "RSC SMS",
-  "khata challenge",
-  "16222 challenge"
- ],
- "source": "educationboardresults.gov.bd SSC rescrutiny SMS method (RSC board roll subject code to 16222, Teletalk prepaid, PIN confirmation); teachers.gov.bd board-challenge guides Dec 2026 — fee conflicts noted, CHECK OFFICIAL.",
- "text": "বোর্ড চ্যালেঞ্জ মানে পুরো খাতা নতুন করে মূল্যায়ন নয়; বোর্ড মূলত যোগফল, নম্বর তোলা/বাদ পড়া, উত্তরপত্রের সব অংশ দেখা হয়েছে কি না — এসব যাচাই করে, তাই ফল বদলানো নিশ্চিত নয়। আবেদন ফল প্রকাশের পর বোর্ডের ঘোষিত সংক্ষিপ্ত সময়ে (সাধারণত প্রায় এক সপ্তাহ) শুধু Teletalk prepaid SIM থেকে SMS-এ হয়: প্রথমে RSC <বোর্ডের প্রথম ৩ অক্ষর> <রোল> <বিষয় কোড> লিখে 16222 নম্বরে, ফিরতি SMS-এ ফি ও PIN এলে RSC YES <PIN> <যোগাযোগের মোবাইল> লিখে আবার 16222-এ পাঠিয়ে নিশ্চিত করতে হয়; দ্বিতীয় SMS না পাঠালে আবেদন সম্পূর্ণ হয় না। ফি প্রতি পত্র হিসেবে কাটা হয়, দুই পত্রের বিষয়ে দুই পত্রের ফি লাগতে পারে; ফির অঙ্ক বছরভেদে বদলেছে (আগে প্রতি পত্র ১২৫ টাকা পাওয়া গেছে, পরে বেশি বলেও প্রতিবেদন আছে) — CHECK OFFICIAL বোর্ড বিজ্ঞপ্তি ও ফিরতি SMS-এ দেখানো অঙ্ক, ব্যালেন্সে ফির চেয়ে কিছু বেশি রাখতে হয়। পরিবর্তিত ফল বোর্ড ওয়েবসাইটে প্রকাশ হয়; ফল বদলালে নতুন মার্কশিট/সনদের জন্য প্রতিষ্ঠান/বোর্ডের নির্দেশনা মানতে হয়।",
- "topic": "শিক্ষা: বোর্ড চ্যালেঞ্জ / খাতা পুনঃনিরীক্ষণ"
-},
-{
- "id": "edu-result-web-sms",
- "keywords": [
-  "রেজাল্ট দেখা",
-  "SSC result",
-  "HSC result",
-  "result SMS",
-  "educationboardresults",
-  "eboardresults",
-  "মার্কশিট",
-  "result kivabe dekhbo",
-  "16222 result"
- ],
- "source": "educationboardresults.gov.bd official portal; SMS format/board codes and 16222/16140 variation cross-checked in Dec 2026 result guides — number CHECK board notice each year.",
- "text": "SSC/HSC/দাখিল/আলিম/ভোকেশনালের অফিসিয়াল ফল দেখার ওয়েবসাইট educationboardresults.gov.bd (এবং eboardresults.com); পরীক্ষা, বোর্ড, বছর, রোল ও রেজিস্ট্রেশন নম্বর দিয়ে Individual/Detailed Result-এ বিষয়ভিত্তিক গ্রেড/মার্কশিট দেখা যায়, এটি বিনামূল্যে। রেজিস্ট্রেশন নম্বর রেজিস্ট্রেশন কার্ডে থাকে, হারালে নিজ প্রতিষ্ঠান থেকে জানতে হয়। SMS-এ সংক্ষিপ্ত ফলের সাধারণ ফরম্যাট: SSC/HSC <বোর্ডের প্রথম ৩ অক্ষর> <রোল> <বছর> (যেমন SSC DHA 123456 2026; দাখিলে Dakhil MAD, ভোকেশনালে SSC TEC) পাঠাতে হয় বোর্ডের ঘোষিত নম্বরে — ঐতিহ্যগতভাবে 16222, কোনো কোনো বছরে 16140-ও ব্যবহৃত হয়েছে, তাই ফল প্রকাশের আগে বোর্ড বিজ্ঞপ্তিতে নম্বর মিলিয়ে নিতে হবে, CHECK OFFICIAL। SMS-এ সাধারণত GPA/পাস-ফেল আসে, পুরো মার্কশিট নয় এবং প্রতি SMS-এ অপারেটর চার্জ কাটতে পারে। ফলের দিন ভুয়া সাইটে রোল/রেজিস্ট্রেশন ছাড়া ব্যক্তিগত তথ্য বা টাকা দেওয়া যাবে না।",
- "topic": "শিক্ষা: SSC/HSC ফল ওয়েব ও SMS-এ দেখা"
-},
-{
- "id": "edu-xi-migration-release-slip",
- "keywords": [
-  "মাইগ্রেশন",
-  "অটো মাইগ্রেশন",
-  "রিলিজ স্লিপ",
-  "migration XI",
-  "release slip",
-  "college migration",
-  "nishchayon",
-  "নিশ্চায়ন",
-  "xiclassadmission migration"
- ],
- "source": "xiclassadmission.gov.bd XI admission system; migration/release-slip mechanics cross-checked Dec 2026 guides against portal rules — dates/fees CHECK yearly policy.",
- "text": "একাদশ শ্রেণির কেন্দ্রীয় ভর্তিতে (xiclassadmission.gov.bd) মেধাতালিকায় কলেজ পেলে নির্ধারিত সময়ে নিশ্চায়ন ফি দিয়ে আসন নিশ্চিত করতে হয়; নিশ্চায়ন না করলে ওই আসন/আবেদন বাতিল হতে পারে। অটো-মাইগ্রেশন: নিশ্চায়ন করা শিক্ষার্থীর পছন্দক্রমের উপরের কোনো কলেজে আসন খালি হলে সিস্টেম নিজে থেকেই উপরের কলেজে তুলে দিতে পারে — মাইগ্রেশন শুধু উপরের দিকে, শুধু নিজের দেওয়া পছন্দতালিকার মধ্যেই, এবং নিশ্চিত আসন কেড়ে নেয় না; চাইলে পোর্টালে মাইগ্রেশন বন্ধ করা যায় কি না ও কয়টি মাইগ্রেশন হবে তা ওই বছরের নীতিমালা অনুযায়ী, CHECK OFFICIAL। যারা কোনো পর্যায়ে কলেজ পায়নি বা নিশ্চায়ন করেনি, তাদের জন্য পরের পর্যায়/রিলিজ স্লিপে শূন্য আসনে আবার পছন্দ দেওয়ার সুযোগ থাকতে পারে — তারিখ, ফি ও নিয়ম প্রতি বছর বদলায়। মাইগ্রেশনের পর চূড়ান্ত কলেজে গিয়ে মূল কাগজপত্র (SSC মার্কশিট/প্রশংসাপত্র, ছবি ইত্যাদি কলেজের তালিকা অনুযায়ী) দিয়ে ভর্তি সম্পন্ন করতে হয়; SMS দেরিতে আসতে পারে, পোর্টালের ফলই রেকর্ড।",
- "topic": "শিক্ষা: একাদশ ভর্তি মাইগ্রেশন ও রিলিজ স্লিপ"
-},
-{
- "id": "edu-university-admission-types-private-ugc",
- "keywords": [
-  "বিশ্ববিদ্যালয় ভর্তি",
-  "ঢাকা বিশ্ববিদ্যালয় ভর্তি",
-  "BUET ভর্তি",
-  "কৃষি গুচ্ছ",
-  "agriculture cluster",
-  "private university",
-  "UGC list",
-  "besorkari biswabidyaloy",
-  "engineering cluster"
- ],
- "source": "UGC private-university list ugc-universities.gov.bd/private-universities (approved courses via university name); UGC/public-university admission structure reporting Dec 2026 (GST, agriculture cluster, autonomous DU/BUET separate).",
- "text": "বাংলাদেশে সবার জন্য একটিমাত্র বিশ্ববিদ্যালয় ভর্তি পরীক্ষা নেই। পাবলিক বিশ্ববিদ্যালয়ে মূলত: (১) GST গুচ্ছ (সাধারণ/বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়সমূহের সম্মিলিত পরীক্ষা, gstadmission.ac.bd), (২) কৃষি গুচ্ছ (কৃষি/ভেটেরিনারি বিশ্ববিদ্যালয়সমূহের সম্মিলিত পরীক্ষা), (৩) প্রকৌশল গুচ্ছ/আলাদা পরীক্ষা (CUET/KUET/RUET ইত্যাদি বছরভেদে), এবং (৪) স্বায়ত্তশাসিত/বড় বিশ্ববিদ্যালয়ের নিজস্ব পরীক্ষা — যেমন ঢাকা বিশ্ববিদ্যালয়, BUET, জাহাঙ্গীরনগর, রাজশাহী, চট্টগ্রাম — প্রতিটিতে আলাদা আবেদন, ফি ও তারিখ। GPA শর্ত, ইউনিট, সিলেবাস ও তারিখ প্রতি বছর বদলায়, CHECK OFFICIAL প্রতিটি বিশ্ববিদ্যালয়/গুচ্ছের বিজ্ঞপ্তি; কেউ আসন নিশ্চিত করার কথা বললে প্রতারণা। বেসরকারি বিশ্ববিদ্যালয়ে ভর্তির আগে UGC-এর অফিসিয়াল তালিকায় (ugc-universities.gov.bd / ugc.gov.bd) বিশ্ববিদ্যালয়টির নাম, অনুমোদিত ক্যাম্পাস ও অনুমোদিত প্রোগ্রাম/কোর্স আছে কি না যাচাই করতে হয় — শুধু বিশ্ববিদ্যালয়ের নিজের ওয়েবসাইট দেখলেই হবে না; অননুমোদিত ক্যাম্পাস/প্রোগ্রামে ভর্তি হলে ডিগ্রি নিয়ে ঝুঁকি থাকে এবং UGC দায় নেবে না বলে সতর্ক করেছে।",
- "topic": "শিক্ষা: বিশ্ববিদ্যালয় ভর্তির ধরন ও বেসরকারি বিশ্ববিদ্যালয় যাচাই"
-},
-{
- "id": "edu-medical-mbbs-bds-dgme",
- "keywords": [
-  "মেডিকেল ভর্তি",
-  "MBBS",
-  "BDS",
-  "DGME",
-  "medical admission",
-  "ডাক্তারি ভর্তি",
-  "medical vorti GPA",
-  "dgme.teletalk"
- ],
- "source": "DGME MBBS/BDS admission circulars 2025-26/2026-27 via dgme.gov.bd and dgme.teletalk.com.bd, reported Dhaka Tribune/Daily Sun Dec 2026 — GPA/subject/merit formula, dates CHECK yearly circular.",
- "text": "সরকারি ও বেসরকারি মেডিকেল/ডেন্টাল কলেজে MBBS/BDS ভর্তি একটিমাত্র জাতীয় ভর্তি পরীক্ষায় হয়, পরিচালনা করে স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME, dgme.gov.bd), আবেদন অনলাইনে dgme.teletalk.com.bd-তে এবং ফি সাধারণত Teletalk prepaid-এ দিতে হয়। সাধারণ যোগ্যতা (সাম্প্রতিক বিজ্ঞপ্তিগুলোতে): বিজ্ঞান বিভাগে HSC/সমমানে পদার্থ, রসায়ন ও জীববিজ্ঞান থাকতে হয়, SSC+HSC মিলিয়ে ন্যূনতম GPA ৮.৫০ ও HSC জীববিজ্ঞানে ন্যূনতম ৩.৫০ (পিছিয়ে পড়া/উপজাতি-পাহাড়ি প্রার্থীদের জন্য শিথিল শর্ত বিজ্ঞপ্তিতে থাকে)। পরীক্ষা সাধারণত ১০০ MCQ, ১০০ নম্বর, HSC সিলেবাসভিত্তিক — জীববিজ্ঞান ৩০, রসায়ন ২৫, পদার্থ ১৫, ইংরেজি ১৫, সাধারণ জ্ঞান/মানবিক গুণ ১৫; মেধা স্কোরে পরীক্ষার নম্বরের সঙ্গে SSC GPA×৮ (সর্বোচ্চ ৪০) + HSC GPA×১২ (সর্বোচ্চ ৬০) যোগ হয় এবং ভুল উত্তরে নম্বর কাটা ও ন্যূনতম পাস নম্বরের নিয়ম থাকে। আবেদনের বছর-সীমা, তারিখ, ফি, কাটা নম্বর (আগের বছরের HSC/সরকারিতে ভর্তি থাকলে) প্রতি বছর বদলায় — CHECK OFFICIAL DGME বিজ্ঞপ্তি, ফি ফেরতযোগ্য নয় ধরে যোগ্যতা যাচাই করে আবেদন করতে হয়।",
- "topic": "শিক্ষা: মেডিকেল MBBS/BDS ভর্তি (DGME)"
-},
-{
- "id": "edu-madrasa-dakhil-alim-fazil-kamil",
- "keywords": [
-  "মাদরাসা",
-  "দাখিল",
-  "আলিম",
-  "ফাজিল",
-  "কামিল",
-  "ইবতেদায়ি",
-  "madrasa",
-  "dakhil alim",
-  "fazil kamil",
-  "ebmeb"
- ],
- "source": "Bangladesh Madrasa Education Board (ebmeb.gov.bd) levels and Islamic Arabic University affiliation for Fazil/Kamil, cross-checked Dec 2026.",
- "text": "আলিয়া মাদরাসা ধারার ধাপ: ইবতেদায়ি (প্রাথমিক, ১ম–৫ম), দাখিল (মাধ্যমিক, SSC-সমমান), আলিম (উচ্চমাধ্যমিক, HSC-সমমান), ফাজিল (স্নাতক-সমমান) ও কামিল (স্নাতকোত্তর-সমমান)। ইবতেদায়ি, দাখিল ও আলিম স্তর বাংলাদেশ মাদরাসা শিক্ষা বোর্ডের (ebmeb.gov.bd) অধীনে, আর ফাজিল ও কামিল স্তর ইসলামি আরবি বিশ্ববিদ্যালয়ের অধিভুক্ত। দাখিল/আলিমে কুরআন-হাদিস-আরবির পাশাপাশি বাংলা, ইংরেজি, গণিত, বিজ্ঞানসহ সাধারণ বিষয়ও পড়ানো হয়, তাই দাখিলের পর সাধারণ কলেজে একাদশে বা আলিমের পর বিশ্ববিদ্যালয়ে আবেদনের পথ যোগ্যতা অনুযায়ী খোলা থাকে। ভর্তি, ফরম পূরণ, ফল ও সনদ সংশোধনের নিয়ম মাদরাসা বোর্ড/ইসলামি আরবি বিশ্ববিদ্যালয়ের নিজ বিজ্ঞপ্তি অনুযায়ী — সাধারণ বোর্ডের তারিখ ধরে নেওয়া যাবে না, CHECK OFFICIAL। কওমি মাদরাসা আলিয়া ধারা থেকে আলাদা ব্যবস্থা; কোন সনদ কোথায় সমমান হিসেবে গৃহীত হবে তা নির্দিষ্ট ভর্তি/চাকরির বিজ্ঞপ্তিতে যাচাই করতে হয়।",
- "topic": "শিক্ষা: মাদরাসা ধারা — দাখিল, আলিম, ফাজিল, কামিল"
-},
-{
- "id": "edu-stipend-upobritti-pm-fellowship",
- "keywords": [
-  "উপবৃত্তি",
-  "বৃত্তি",
-  "stipend",
-  "upobritti",
-  "প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্ট",
-  "PM fellowship",
-  "প্রধানমন্ত্রী ফেলোশিপ",
-  "মেধাবৃত্তি",
-  "dshe stipend"
- ],
- "source": "DSHE dshe.gov.bd scholarship/stipend notices (G2P EFT, MIS entry); PM Education Assistance Trust stipend reporting Dec 2026; pmfellowship.pmo.gov.bd portal — amounts/eligibility CHECK yearly notice.",
- "text": "উপবৃত্তি/বৃত্তি একটিমাত্র কর্মসূচি নয়: প্রাথমিকে প্রাথমিক শিক্ষা উপবৃত্তি, মাধ্যমিক-উচ্চমাধ্যমিকে সমন্বিত উপবৃত্তি ও DSHE-র রাজস্ব খাতের মেধা/সাধারণ বৃত্তি, এবং প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের মাধ্যমে স্কুল-কলেজ-মাদরাসার বিভিন্ন স্তরে দরিদ্র ও মেধাবী শিক্ষার্থীদের উপবৃত্তি — কোন স্তরে ছাত্রী/ছাত্র কারা পাবেন, পরিমাণ ও শর্ত কর্মসূচি ও বছরভেদে বদলায়। টাকা সাধারণত G2P/EFT-তে শিক্ষার্থী/অভিভাবকের ব্যাংক বা মোবাইল ব্যাংকিং হিসাবে যায়, তথ্য এন্ট্রি হয় নিজ প্রতিষ্ঠানের মাধ্যমে, তাই প্রথম যোগাযোগ নিজ স্কুল/কলেজ/মাদরাসা ও উপজেলা শিক্ষা অফিস; dshe.gov.bd-তে বৃত্তি সংক্রান্ত নোটিশ দেখতে হয়, CHECK OFFICIAL। কেউ উপবৃত্তি পাইয়ে দেওয়ার নামে টাকা/OTP চাইলে প্রতারণা। প্রধানমন্ত্রী ফেলোশিপ আলাদা: বিদেশের শীর্ষ বিশ্ববিদ্যালয়ে মাস্টার্স/পিএইচডির জন্য প্রধানমন্ত্রীর কার্যালয়ের ফেলোশিপ (pmfellowship.pmo.gov.bd), যার চক্র/বিজ্ঞপ্তি সব বছর খোলা থাকে না — বিজ্ঞপ্তি না থাকলে আবেদন চলছে ধরা যাবে না।",
- "topic": "শিক্ষা: উপবৃত্তি, বৃত্তি ও প্রধানমন্ত্রী ফেলোশিপ"
-},
-{
- "id": "edu-nctb-textbook-free-books",
- "keywords": [
-  "NCTB",
-  "পাঠ্যবই",
-  "বিনামূল্যে বই",
-  "textbook",
-  "nctb book",
-  "বোর্ড বই",
-  "পাঠ্যসূচি",
-  "syllabus NCTB"
- ],
- "source": "NCTB nctb.gov.bd homepage/functions pages (curriculum, free textbook distribution for declared levels, XI-XII marketed books) checked Dec 2026.",
- "text": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB, nctb.gov.bd) প্রাক-প্রাথমিক থেকে উচ্চমাধ্যমিক পর্যন্ত শিক্ষাক্রম ও পাঠ্যবই তৈরি/পরিমার্জন করে। সরকার ঘোষিত শ্রেণি ও স্তরে (প্রাথমিক, মাধ্যমিক, ইবতেদায়ি, দাখিল, ভোকেশনালসহ) পাঠ্যবই বিনামূল্যে বিতরণ করা হয়, বই পাওয়া যায় নিজ শিক্ষাপ্রতিষ্ঠান থেকে; একাদশ-দ্বাদশের বই সাধারণত বাজার থেকে কিনতে হয় NCTB অনুমোদিত তালিকা অনুযায়ী। কোন বছরে কোন শ্রেণির পাঠ্যসূচি/বই বদলেছে তা NCTB-র নোটিশে জানানো হয়, তাই পুরনো বছরের বই/সিলেবাস ধরে পরীক্ষার প্রস্তুতি নেওয়ার আগে চলতি শিক্ষাবর্ষের পাঠ্যসূচি মিলিয়ে নিতে হয়, CHECK OFFICIAL nctb.gov.bd। পরীক্ষার প্রস্তুতিতে বোর্ড বই প্রথমে শেষ করে তারপর বোর্ড প্রশ্ন অনুশীলন করাই নিরাপদ পদ্ধতি; গাইড বই বোর্ড বইয়ের বিকল্প নয়। বই না পেলে প্রতিষ্ঠান প্রধান ও উপজেলা শিক্ষা অফিসে জানাতে হয়, বইয়ের জন্য কাউকে টাকা দেওয়ার কথা নয় যেখানে বিনামূল্যে বিতরণ ঘোষিত।",
- "topic": "শিক্ষা: NCTB পাঠ্যবই ও বিনামূল্যে বই"
-},
-{
- "id": "edu-certificate-correction-transcript-mofa-attestation",
- "keywords": [
-  "সনদ সংশোধন",
-  "নাম সংশোধন সার্টিফিকেট",
-  "certificate correction",
-  "transcript",
-  "ট্রান্সক্রিপ্ট",
-  "MOFA attestation",
-  "সত্যায়ন",
-  "apostille",
-  "বিদেশে পড়াশোনা",
-  "study abroad attestation"
- ],
- "source": "Dhaka board certificate-correction process/fees via board citizen charter summaries Dec 2026; MOFA mission attestation pages (copenhagen/istanbul/manila.mofa.gov.bd: board/university → Ministry of Education → MOFA, e-Apostille since 29 July 2024) — CHECK own board/MOFA.",
- "text": "SSC/HSC সনদে নাম, বাবা-মায়ের নাম বা জন্মতারিখ ভুল থাকলে সংশোধনের আবেদন যে বোর্ডে পরীক্ষা দিয়েছেন সেই বোর্ডেই, সাধারণত নিজ শিক্ষাপ্রতিষ্ঠানের মাধ্যমে বোর্ডের অনলাইন ব্যবস্থায় (প্রতিষ্ঠানের EIIN লগইন লাগতে পারে) করতে হয়। কাগজপত্র সংশোধনের ধরন অনুযায়ী লাগে: জন্ম নিবন্ধন, বাবা-মায়ের NID, আগের সনদ/রেজিস্ট্রেশন কার্ড, এফিডেভিট ও পত্রিকায় বিজ্ঞাপন ইত্যাদি; নাম ও জন্মতারিখ একসঙ্গে নয়, আলাদা আবেদন লাগতে পারে এবং বয়স সংশোধনে সময়সীমা থাকতে পারে। ফি বোর্ডভেদে আলাদা (ঢাকা বোর্ডে নাম সংশোধনে প্রতি পরীক্ষায় ৫০০ টাকা ও বয়স সংশোধনে ১,০০০ টাকার তথ্য পাওয়া গেছে) — CHECK OFFICIAL নিজ বোর্ডের সিটিজেন চার্টার/অনলাইন নির্দেশিকা। অনুমোদনের পর সংশোধিত সনদ/ট্রান্সক্রিপ্টের ফ্রেশ কপির জন্য আলাদা আবেদন লাগতে পারে। বিদেশে পড়াশোনা/কাজের জন্য শিক্ষাগত সনদ সত্যায়নের সাধারণ ক্রম: সংশ্লিষ্ট বোর্ড/বিশ্ববিদ্যালয় → শিক্ষা মন্ত্রণালয় → পররাষ্ট্র মন্ত্রণালয় (MOFA) কনস্যুলার বিভাগ; বাংলাদেশ Apostille Convention-এ যোগ দেওয়ার পর e-Apostille অনলাইন ব্যবস্থাও আছে (mygov.bd/MOFA পোর্টাল), তবে গন্তব্য দেশ apostille গ্রহণ করে কি না আগে যাচাই করতে হয়, CHECK OFFICIAL mofa.gov.bd।",
- "topic": "শিক্ষা: সনদ সংশোধন, ট্রান্সক্রিপ্ট ও বিদেশের জন্য সত্যায়ন"
-},
-{
- "id": "tangail-12-upazilas-details",
- "keywords": [
-  "টাঙ্গাইল উপজেলা",
-  "টাঙ্গাইলের ১২ উপজেলা",
-  "Tangail upazila list",
-  "Tangail 12 upazila",
-  "tangail koyti upazila",
-  "ঘাটাইল",
-  "মধুপুর",
-  "মির্জাপুর",
-  "কালিহাতী",
-  "সখিপুর"
- ],
- "source": "Banglapedia Tangail District https://en.banglapedia.org/index.php/Tangail_District ; Tangail District upazila/population 2022 table https://en.wikipedia.org/wiki/Tangail_District",
- "text": "টাঙ্গাইল জেলায় মোট ১২টি উপজেলা: টাঙ্গাইল সদর, বাসাইল, ভূঞাপুর, দেলদুয়ার, ধনবাড়ী, ঘাটাইল, গোপালপুর, কালিহাতী, মধুপুর, মির্জাপুর, নাগরপুর ও সখিপুর। বাংলাপিডিয়া অনুযায়ী ঘাটাইল আয়তনে জেলার সবচেয়ে বড় উপজেলা (প্রায় ৪৫০.৭১ বর্গকিমি)। ২০২২ সালের জনশুমারির তালিকায় টাঙ্গাইল সদর সবচেয়ে জনবহুল উপজেলা (৬,০১,১৮৫ জন), তারপর মির্জাপুর, কালিহাতী ও ঘাটাইল। উপজেলা-ভিত্তিক সেবা, ইউএনও অফিস ও ইউনিয়নের তথ্যের জন্য সংশ্লিষ্ট উপজেলা পোর্টাল (tangail.gov.bd থেকে লিংক করা) দেখতে হয়; কর্মকর্তার নাম বদলাতে পারে বলে নাম মুখস্থ না করে পোর্টালে যাচাই করা উচিত।",
- "topic": "Tangail local: 12 upazilas"
-},
-{
- "id": "tangail-medical-college-general-hospital",
- "keywords": [
-  "টাঙ্গাইল মেডিকেল কলেজ",
-  "টাঙ্গাইল জেনারেল হাসপাতাল",
-  "Tangail Medical College",
-  "Tangail General Hospital",
-  "tangail medical college hospital",
-  "কোদালিয়া হাসপাতাল",
-  "শেখ হাসিনা মেডিকেল কলেজ টাঙ্গাইল"
- ],
- "source": "Tangail Medical College https://en.wikipedia.org/wiki/Tangail_Medical_College ; Daily Star on 250-bed General Hospital est.1974 https://online-d11.thedailystar.net/health/healthcare/hospitals/news/tangail-hospital-crippled-manpower-crisis-4001921",
- "text": "টাঙ্গাইল মেডিকেল কলেজ সরকারি মেডিকেল কলেজ, প্রতিষ্ঠিত ২০১৪ সালে, টাঙ্গাইল শহরের কোদালিয়া এলাকায় অবস্থিত এবং ঢাকা বিশ্ববিদ্যালয়ের অধিভুক্ত। আগে এর নাম ছিল শেখ হাসিনা মেডিকেল কলেজ, টাঙ্গাইল; স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় ৩০ অক্টোবর ২০২৪-এ নাম বদলে টাঙ্গাইল মেডিকেল কলেজ করে। সরকারি মেডিকেল কলেজের তালিকায় এর আসন ১২৫ দেখানো হয়েছে (ভর্তির বছরে আসন বদলাতে পারে, DGME বিজ্ঞপ্তি দেখতে হবে)। আলাদাভাবে টাঙ্গাইলের ২৫০ শয্যার জেনারেল হাসপাতাল ১৯৭৪ সালে ৫০ শয্যা নিয়ে শুরু হয়ে পরে ১০০ ও ২৫০ শয্যায় উন্নীত হয় বলে সংবাদ প্রতিবেদনে বলা হয়েছে। জরুরি সেবা, ICU, বেড বা ডাক্তারের বর্তমান অবস্থা সময়ের সঙ্গে বদলায়—হাসপাতালে যাওয়ার আগে সরাসরি যাচাই করতে হবে; এখানে কোনো ফোন নম্বর দেওয়া হয়নি কারণ অফিসিয়াল প্রকাশিত নম্বর যাচাই করা যায়নি।",
- "topic": "Tangail local: medical college and general hospital"
-},
-{
- "id": "tangail-mbstu-santosh-university",
- "keywords": [
-  "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-  "ভাসানী বিশ্ববিদ্যালয় টাঙ্গাইল",
-  "MBSTU",
-  "Mawlana Bhashani Science and Technology University",
-  "mbstu tangail santosh",
-  "সন্তোষ বিশ্ববিদ্যালয়"
- ],
- "source": "MBSTU official SDG/about https://sdg.mbstu.ac.bd/ ; MBSTU history/departments https://en.wikipedia.org/wiki/Mawlana_Bhashani_Science_and_Technology_University",
- "text": "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (MBSTU) টাঙ্গাইলের সন্তোষে অবস্থিত সরকারি বিশ্ববিদ্যালয়। ১৯৯৯ সালে সন্তোষে এর ভিত্তিপ্রস্তর স্থাপন হয় এবং ২৫ অক্টোবর ২০০৩-এ কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং (CSE) ও ইনফরমেশন অ্যান্ড কমিউনিকেশন টেকনোলজি (ICT)—এই দুই বিভাগে ৮৩ জন শিক্ষার্থী ও ৫ জন শিক্ষক নিয়ে পাঠদান শুরু হয়। পরে টেক্সটাইল ইঞ্জিনিয়ারিং, বায়োটেকনোলজি, ফার্মেসি, পরিবেশ বিজ্ঞান, ক্রিমিনোলজি, ব্যবসায় প্রশাসন, অর্থনীতি, ইংরেজিসহ অনেক বিভাগ চালু হয়েছে; বর্তমান তালিকায় ২০টি বিভাগের কথা বলা হয়। ভর্তি, বিভাগ ও সার্কুলারের সর্বশেষ তথ্যের জন্য অফিসিয়াল ওয়েবসাইট mbstu.ac.bd দেখতে হবে।",
- "topic": "Tangail local: Mawlana Bhashani Science and Technology University"
-},
-{
- "id": "tangail-major-govt-colleges-eiin",
- "keywords": [
-  "সরকারি সা'দত কলেজ",
-  "করটিয়া কলেজ",
-  "কুমুদিনী সরকারি কলেজ",
-  "মাওলানা মোহাম্মদ আলী কলেজ",
-  "এম এম আলী কলেজ",
-  "Saadat College Tangail EIIN",
-  "Kumudini College EIIN",
-  "MM Ali College Kagmari",
-  "tangail college eiin"
- ],
- "source": "Saadat College official https://www.saadatcollege.gov.bd/en/about ; Kumudini College Banglapedia https://en.banglapedia.org/index.php?title=Kumudini_College and official https://kgc.ac.bd/about/ ; MM Ali College Banglapedia https://en.banglapedia.org/index.php?title=Maulana_Mohammad_Ali_College",
- "text": "টাঙ্গাইলের তিনটি ঐতিহ্যবাহী সরকারি কলেজ: (১) সরকারি সা'দত কলেজ, করটিয়া—১৯২৬ সালে জমিদার ওয়াজেদ আলী খান পন্নী তাঁর দাদা সা'দত আলী খান পন্নীর নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ হয়, EIIN 114747, কলেজ কোড 5301, ঠিকানা করটিয়া, টাঙ্গাইল-১৯০৩ (কলেজের অফিসিয়াল সাইট অনুযায়ী)। (২) কুমুদিনী সরকারি কলেজ, টাঙ্গাইল শহরের বিশ্বাস বেতকায় অবস্থিত মহিলা কলেজ—১৯৪৩ সালে রণদা প্রসাদ সাহা (আর পি সাহা) মায়ের নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ, EIIN 114743। (৩) সরকারি মাওলানা মোহাম্মদ আলী কলেজ (এম এম আলী কলেজ), কাগমারী—১৯৫৭ সালে মাওলানা আবদুল হামিদ খান ভাসানী খিলাফত নেতা মোহাম্মদ আলী জওহরের নামে প্রতিষ্ঠা করেন, ১৯৭৫ সালে জাতীয়করণ, EIIN 114744। ভর্তির জন্য EIIN ও কলেজ কোড জাতীয় বিশ্ববিদ্যালয়/শিক্ষা বোর্ডের চলতি বিজ্ঞপ্তিতে মিলিয়ে নিতে হবে।",
- "topic": "Tangail local: Saadat, Kumudini and MM Ali colleges"
-},
-{
- "id": "tangail-textile-engineering-college-kalihati",
- "keywords": [
-  "টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ",
-  "টেক্সটাইল ইনস্টিটিউট টাঙ্গাইল",
-  "Tangail Textile Engineering College",
-  "TTEC Kalihati",
-  "tangail textile college admission",
-  "বুটেক্স অধিভুক্ত কলেজ টাঙ্গাইল"
- ],
- "source": "Tangail Textile Engineering College https://en.wikipedia.org/wiki/Tangail_Textile_Engineering_College ; BUTEX affiliated institutes https://newsite.butex.edu.bd/all-affiliate-institutes ; renaming Dhaka Tribune https://www.dhakatribune.com/bangladesh/government-affairs/373295/sheikh-family-names-removed-from-11-more",
- "text": "টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ (TTEC) কালিহাতী উপজেলার বাঘুটিয়া, ধুনাইল এলাকায় অবস্থিত সরকারি টেক্সটাইল কলেজ। ২০০৭ সালে বাংলাদেশ ইনস্টিটিউট অব টেক্সটাইল টেকনোলজি (BITT) নামে টেক্সটাইল ইনস্টিটিউট, টাঙ্গাইলের অস্থায়ী ক্যাম্পাসে শুরু হয়; পরে বঙ্গবন্ধু টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ নাম ছিল, ২০২৫ সালের ফেব্রুয়ারিতে নাম বদলে টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ হয়। এটি বস্ত্র ও পাট মন্ত্রণালয়ের অধীন বস্ত্র অধিদপ্তরের নিয়ন্ত্রণে এবং ২০১৬-১৭ শিক্ষাবর্ষ থেকে বাংলাদেশ ইউনিভার্সিটি অব টেক্সটাইলসের (BUTEX) অধিভুক্ত। এখানে ৪ বছর মেয়াদি বি.এসসি. ইন টেক্সটাইল ইঞ্জিনিয়ারিংয়ে ইয়ার্ন, ফ্যাব্রিক, ওয়েট প্রসেস ও অ্যাপারেল—প্রতিটিতে ৩০টি করে মোট ১২০ আসনের তালিকা পাওয়া যায়; ভর্তি সাধারণত ডিপ্লোমা ইন টেক্সটাইল পটভূমির শিক্ষার্থীদের জন্য, চলতি সার্কুলার BUTEX/কলেজ সাইটে যাচাই করতে হবে।",
- "topic": "Tangail local: textile engineering college and institute"
-},
-{
- "id": "tangail-transport-railway-jamuna-bridge",
- "keywords": [
-  "টাঙ্গাইল রেলওয়ে স্টেশন",
-  "যমুনা সেতু",
-  "বঙ্গবন্ধু সেতু",
-  "যমুনা রেল সেতু",
-  "Tangail railway station",
-  "Jamuna Bridge Tangail Bhuapur",
-  "tangail train station",
-  "ইব্রাহিমাবাদ স্টেশন"
- ],
- "source": "Banglapedia Jamuna Bridge https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge ; Tangail railway station https://en.wikipedia.org/wiki/Tangail_railway_station ; Daily Star Jamuna Rail Bridge March 2025 https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
- "text": "টাঙ্গাইল রেলওয়ে স্টেশন শহরের প্রধান স্টেশন, জামতৈল–জয়দেবপুর রেললাইনে অবস্থিত, ঢাকা থেকে প্রায় ৯৭ কিমি উত্তর-পশ্চিমে; স্টেশনটি ২০০৩ সালে চালু হয় এবং এতে ২টি প্ল্যাটফর্ম আছে। টাঙ্গাইল জেলার অন্য স্টেশনের মধ্যে মির্জাপুর, করটিয়া, মহেরা, ভূঞাপুর, হেমনগর ও ইব্রাহিমাবাদ উল্লেখযোগ্য। যমুনা বহুমুখী সেতু (আগের নাম বঙ্গবন্ধু সেতু) ভূঞাপুর, টাঙ্গাইল (পূর্ব তীর) ও সিরাজগঞ্জের (পশ্চিম তীর) মধ্যে যমুনা নদীর ওপর ৪.৮ কিমি দীর্ঘ; ২৩ জুন ১৯৯৮-এ যান চলাচলের জন্য খুলে দেওয়া হয় এবং ২৬ ফেব্রুয়ারি ২০২৫-এ নাম যমুনা সেতু করা হয়। এর প্রায় ৩০০ মিটার উজানে নতুন যমুনা রেলওয়ে সেতু (৪.৮ কিমি, ডাবল ট্র্যাক) দিয়ে ১২ ফেব্রুয়ারি ২০২৫ থেকে বাণিজ্যিক ট্রেন চলা শুরু হয় এবং মার্চ ২০২৫-এ আনুষ্ঠানিক উদ্বোধন হয়; টাঙ্গাইল পাশের স্টেশনের নাম ইব্রাহিমাবাদ। ট্রেনের সময়সূচি বদলায়—eticket.railway.gov.bd-তে যাচাই করতে হবে।",
- "topic": "Tangail local: railway station and Jamuna bridges"
-},
-{
- "id": "tangail-heritage-mohera-atia-dhanbari-pakutia",
- "keywords": [
-  "মহেরা জমিদার বাড়ি",
-  "আতিয়া মসজিদ",
-  "ধনবাড়ী মসজিদ",
-  "ধনবাড়ী নবাব বাড়ি",
-  "পাকুটিয়া জমিদার বাড়ি",
-  "Mohera Zamindar Bari",
-  "Atia Mosque Tangail",
-  "Dhanbari Mosque",
-  "Pakutia Zamindar Bari",
-  "tangail dorshonio sthan"
- ],
- "source": "Banglapedia Atiya Mosque https://en.banglapedia.org/index.php?title=Atiya_Mosque ; Banglapedia Dhanbari Mosque https://en.banglapedia.org/index.php?title=Dhanbari_Mosque ; Mohera Zamindar Bari https://en.wikipedia.org/wiki/Mohera_Zamindar_Bari ; Pakutia https://en.wikipedia.org/wiki/Palace_of_Pakutia",
- "text": "টাঙ্গাইলের বিখ্যাত ঐতিহাসিক জায়গা: (১) মহেরা জমিদার বাড়ি, মির্জাপুর—প্রায় ১৮৯০ সালে কলকাতা থেকে আসা দুই ভাই কালীচরণ সাহা ও আনন্দ সাহা গড়েন, টাঙ্গাইল শহর থেকে প্রায় ১৮ কিমি দূরে প্রায় ৮ একর জায়গায় চৌধুরী, আনন্দ, মহারাজ ও কালীচরণ লজ আছে; এখন এটি পুলিশ ট্রেনিং সেন্টার (১৯৯০ সালে স্কুল থেকে সেন্টারে উন্নীত)। (২) আতিয়া মসজিদ, দেলদুয়ার—টাঙ্গাইল শহর থেকে প্রায় ৬ কিমি দক্ষিণে আতিয়া গ্রামে; শিলালিপি অনুযায়ী ১৬১০-১১ সালে সম্রাট জাহাঙ্গীরের আমলে সৈয়দ খান পন্নী শাহ বাবা কাশ্মীরীর সম্মানে নির্মাণ করেন, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত স্থাপনা, একসময় ১০ টাকার নোটে এর ছবি ছিল বলে '১০ টাকার মসজিদ' নামেও পরিচিত। (৩) ধনবাড়ী মসজিদ ও নবাব মঞ্জিল, ধনবাড়ী—মসজিদে কোনো শিলালিপি নেই, প্রত্নতত্ত্ববিদদের মতে জাহাঙ্গীরের আমলের; নবাব সৈয়দ নওয়াব আলী চৌধুরী (১৮৬৩-১৯২৯) এটি সম্প্রসারণ করেন, পাশে তাঁর সমাধি। জনপ্রিয় '৭০০ বছরের পুরনো' দাবিটি বাংলাপিডিয়ার তথ্যের সঙ্গে মেলে না, তাই নিশ্চিত বলে বলা যাবে না। (৪) পাকুটিয়া জমিদার বাড়ি, নাগরপুর—রামকৃষ্ণ সাহা মণ্ডলের বংশধর তিন ভাইয়ের জন্য ১৯১৫ সালে তিনটি প্রাসাদ (বড়, মেজো ও ছোট তরফ) তৈরি হয়; বড় ভবনে এখন পাকুটিয়া বিসিআরজি ডিগ্রি কলেজ চলে।",
- "topic": "Tangail local: famous heritage places"
-},
-{
- "id": "tangail-madhupur-forest-pineapple-gi",
- "keywords": [
-  "মধুপুর বন",
-  "মধুপুর জাতীয় উদ্যান",
-  "মধুপুরের আনারস",
-  "Madhupur pineapple GI",
-  "Madhupur forest Tangail",
-  "madhupur anaros",
-  "জলছত্র বাজার"
- ],
- "source": "Dhaka Tribune Madhupur pineapple GI 24 Sep 2024 https://www.dhakatribune.com/bangladesh/nation/359852/recommendation-made-for-gi-recognition-of-madhupur ; Dhaka Tribune GI pineapple/Jalchhatra https://www.dhakatribune.com/bangladesh/nation/414265/madhupur-pineapple-wins-countrywide-recognition-as",
- "text": "মধুপুর টাঙ্গাইলের উত্তরের উপজেলা, লাল মাটির মধুপুর গড় ও শালবনের জন্য পরিচিত; মধুপুর জাতীয় উদ্যান এই শালবনের একটি সংরক্ষিত অংশ। মধুপুরের আনারস ২৪ সেপ্টেম্বর ২০২৪-এ বাংলাদেশের ভৌগোলিক নির্দেশক (GI) পণ্য হিসেবে নিবন্ধিত হয়। প্রধান জাত জলডুগি (হানিকুইন, ছোট ও খুব মিষ্টি, মূলত মে-জুনে ওঠে) ও ক্যালেন্ডার (জায়ান্ট কিউ, বড়, মূলত জুলাই-আগস্টে ওঠে)। জলছত্র মধুপুরের সবচেয়ে বড় আনারসের বাজার/হাট হিসেবে পরিচিত। দাম ও উৎপাদনের হিসাব প্রতি মৌসুমে বদলায়, তাই পুরনো দামকে বর্তমান দাম বলে বলা যাবে না।",
- "topic": "Tangail local: Madhupur forest and pineapple"
-},
-{
- "id": "tangail-saree-porabari-chomchom-karatia-haat",
- "keywords": [
-  "টাঙ্গাইল শাড়ি",
-  "পাথরাইল শাড়ি",
-  "পোড়াবাড়ীর চমচম",
-  "করটিয়া হাট",
-  "Tangail saree GI UNESCO",
-  "Porabari chomchom",
-  "Karatia haat",
-  "tangail sari pathrail",
-  "porabari chomchom gi"
- ],
- "source": "TBS Tangail saree GI/Pathrail https://www.tbsnews.net/features/panorama/tangail-saree-fiasco-why-cry-over-gi-tag-when-we-cant-make-use-it-789718?amp ; New Age Porabari Chamcham GI 25 Apr 2024 https://www.newagebd.net/print/post/278989 ; Daily Star Karatia/Bajitpur haat https://www.thedailystar.net/news/bangladesh/news/made-tangail-3015471",
- "text": "টাঙ্গাইল শাড়ি মূলত দেলদুয়ার ও টাঙ্গাইল সদরের পাথরাইল, নলশোধা, চণ্ডী, বাজিতপুরসহ তাঁতিপাড়ায় বোনা হয়; বসাক সম্প্রদায়সহ তাঁতিরা এই ঐতিহ্যের ধারক। বাংলাদেশে টাঙ্গাইল শাড়ি ২০২৪ সালের ফেব্রুয়ারিতে GI পণ্য হিসেবে স্বীকৃতি পায় (সনদ হস্তান্তর এপ্রিল ২০২৪) এবং ২০২৫ সালের ডিসেম্বরে টাঙ্গাইলের ঐতিহ্যবাহী শাড়ি বুনন শিল্প UNESCO-র বিমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় ওঠে। পোড়াবাড়ীর চমচম টাঙ্গাইল শহরের পশ্চিমে ধলেশ্বরী তীরের পোড়াবাড়ী গ্রামের বিখ্যাত মিষ্টি; টাঙ্গাইল জেলা প্রশাসনের আবেদনে ২৫ এপ্রিল ২০২৪-এ এটি GI পণ্য হিসেবে স্বীকৃতি পায়। শাড়ির পাইকারি বেচাকেনার বড় সাপ্তাহিক হাট করটিয়া হাট (টাঙ্গাইল শহর থেকে প্রায় ৭ কিমি) ও বাজিতপুর হাট; করটিয়া হাট সাধারণত মঙ্গলবার থেকে বৃহস্পতিবার পর্যন্ত চলে বলে প্রতিবেদনে বলা হয়—যাওয়ার আগে দিন যাচাই করা ভালো।",
- "topic": "Tangail local: saree, Porabari chomchom and Karatia haat"
-},
-{
- "id": "tangail-administration-municipality-rivers",
- "keywords": [
-  "টাঙ্গাইল জেলা প্রশাসক",
-  "ডিসি অফিস টাঙ্গাইল",
-  "টাঙ্গাইল পৌরসভা",
-  "টাঙ্গাইলের নদী",
-  "লৌহজং নদী",
-  "Tangail DC office",
-  "Tangail municipality",
-  "Tangail rivers Louhajang",
-  "dc tangail email"
- ],
- "source": "Tangail district portal officers https://tangail.gov.bd/pages/officers ; Tangail city/municipality https://en.wikipedia.org/wiki/Tangail ; Tangail rivers/Louhajang https://en.wikipedia.org/wiki/Tangail_District and https://en.wikipedia.org/wiki/Louhajang_River",
- "text": "টাঙ্গাইল জেলা প্রশাসকের কার্যালয়ের অফিসিয়াল ওয়েবসাইট tangail.gov.bd; সেখানে প্রকাশিত জেলা প্রশাসকের অফিসিয়াল ইমেইল dctangail@mopa.gov.bd ও অফিস ফোন ০২৯৯৭৭১৪৯০২ (কর্মকর্তা বদলালে নাম বদলায়, তাই বর্তমান ডিসি/এসপির নাম এই তথ্যে স্থায়ীভাবে বলা হয়নি—পোর্টালে যাচাই করতে হবে)। টাঙ্গাইল পৌরসভা প্রতিষ্ঠিত হয় ১ জুলাই ১৮৮৭-তে; বর্তমান কাঠামোয় শহর ১৮টি ওয়ার্ডে বিভক্ত (১৯৯৯ সালে পুনর্গঠন) এবং আয়তন প্রায় ৩৫.২২ বর্গকিমি, ওয়েবসাইট tangailpourashava.gov.bd। টাঙ্গাইলের প্রধান নদী যমুনা (জেলার পশ্চিম সীমানা), ধলেশ্বরী, বংশী, লৌহজং, ঝিনাই, এলেংজানি, ফটিকজানি, পুংলি ও তুরাগ। লৌহজং যমুনা থেকে ভূঞাপুরের গাবসাইন এলাকায় শাখা হয়ে টাঙ্গাইল শহর ও করটিয়ার পাশ দিয়ে বয়ে বংশীতে মেশে; নদীটি এখন অনেকটাই মৃতপ্রায় বলে বর্ণনা করা হয়।",
- "topic": "Tangail local: administration, municipality and rivers"
-},
-{
- "id": "life-mfs-bkash-nagad-cashout-charges",
- "topic": "Daily life - mobile banking cash out",
- "keywords": [
-  "বিকাশ ক্যাশ আউট চার্জ",
-  "নগদ ক্যাশ আউট",
-  "bkash cash out charge",
-  "nagad cash out",
-  "priyo agent",
-  "cash out khoroch koto",
-  "16247",
-  "16167"
- ],
- "text": "bKash agent Cash Out (official bKash page, checked 2026-12-17): from up to 2 Priyo Agents, 13.95 taka per 1,000 up to 50,000 taka per calendar month; from other agents 18.50 taka per 1,000, via app or *247#. If a Priyo transaction crosses the 50,000 limit, 18.50/thousand applies to that transaction. For Cash Out of 5,000 taka or more at an agent, bKash says to mention NID number and write account number/amount in agent register; always enter PIN yourself, check agent number, amount and confirmation SMS, never share PIN/OTP. Nagad published rates reported from its official pages in Nov-Dec 2026: Regular app 12.99 taka per 1,000 (VAT included), *167# USSD and Nagad Islamic 15 taka per 1,000; limits/charges change, so the amount shown on the app/USSD confirmation screen before PIN is final. Helplines: bKash 16247, Nagad 16167 / 096 096 16167. If someone calls claiming to be bKash/Nagad and asks PIN/OTP, hang up and call helpline yourself.",
- "source": "bKash official https://www.bkash.com/en/products-services/cashout-from-agent ; Nagad official limits/charges via https://nagad.com.bd/en/services/experience_nagad/ (rates cross-checked Nov-Dec 2026 reports of Nagad page)"
-},
-{
- "id": "life-railway-booking-classes",
- "topic": "Daily life - railway booking",
- "keywords": [
-  "ট্রেনের টিকিট",
-  "রেল সেবা",
-  "train ticket booking",
-  "rail sheba",
-  "shovan chair snigdha",
-  "ticket kobe pawa jay",
-  "eticket railway"
- ],
- "text": "Bangladesh Railway online tickets: buy only on eticket.railway.gov.bd or official Rail Sheba app published by Bangladesh Railway (fake apps: railway takes no liability). Official site says tickets can be bought online ten days in advance; pay by bKash, Nagad, Rocket, Upay, Tap or Mastercard/Visa/DBBL Nexus card. If money is deducted but ticket/confirmation not received, refund by bank/MFS within 8 business days; ticket copy can be downloaded from purchase history. Seat guide (official): AC-B = AC cabin berth (night), AC-S = AC cabin seat (day), Snigdha = AC chair, F-Berth/F-Seat/F-Chair = non-AC first class berth/seat/chair, S-Chair (Shovan Chair) = non-AC chair, Shovan = non-AC flat bench, Shulov = non-AC wooden bench. Extra-coach tickets: +20% Shovon, +30% Snigdha/upper class. Eid and special periods have separate notices - check official site that day. Refund rules are separate existing chunk; do not buy from black-market/social media sellers.",
- "source": "Bangladesh Railway E-Ticketing Service official https://eticket.railway.gov.bd/ (checked 2026-12-17)"
-},
-{
- "id": "life-consumer-dncrp-complaint",
- "topic": "Daily life - consumer rights",
- "keywords": [
-  "16121",
-  "DNCRP",
-  "DNCRP complaint",
-  "consumer complaint",
-  "consumer rights bangladesh",
-  "dam beshi",
-  "online shop refund complaint",
-  "online shopping ovijog",
-  "ovijog kivabe korbo",
-  "vokta odhikar ovijog",
-  "অভিযোগ",
-  "ভোক্তা অধিকার",
-  "ভোক্তা অধিকার অভিযোগ",
-  "মেয়াদোত্তীর্ণ পণ্য"
- ],
- "text": "Consumer complaint in Bangladesh: Directorate of National Consumers' Right Protection (DNCRP, জাতীয় ভোক্তা-অধিকার সংরক্ষণ অধিদপ্তর) hotline 16121 (24/7 guidance). Formal complaint should be in writing/online/email within 30 days of the problem under Consumers' Right Protection Act 2009 section 60 - keep receipt, photos, seller name/address, price proof. Online complaint portal dncrp.com (linked from dncrp.gov.bd), email nccc@dncrp.gov.bd, or district/head office (TCB Bhaban, Karwan Bazar, Dhaka). Examples: charging above fixed/MRP price, fake/adulterated/expired goods, short weight, false advertising, not delivering paid online order. If allegation is proved and seller is fined, complainant may receive 25% of the fine. A phone call alone may not complete formal filing, so submit written/online complaint and keep tracking/reference number. This is general information, not legal advice.",
- "source": "DNCRP official dncrp.gov.bd / dncrp.com, hotline 16121; Consumers' Right Protection Act 2009 s.60 (cross-checked 2026)"
-},
-{
- "id": "life-weather-cyclone-signals-bmd",
- "topic": "Daily life - weather cyclone flood safety",
- "keywords": [
-  "ঘূর্ণিঝড় সংকেত",
-  "cyclone signal koto",
-  "BMD signal",
-  "danger signal 8 9 10",
-  "1090 weather",
-  "bonna safety",
-  "আবহাওয়া সতর্কতা"
- ],
- "text": "Bangladesh cyclone signals (BMD, sea ports Chattogram/Cox's Bazar/Mongla/Payra): 1 Distant Cautionary, 2 Distant Warning (storm far at sea), 3 Local Cautionary (squally 40-50 km/h may affect port), 4 Local Warning (51-61 km/h), 5/6/7 Danger (62-88 km/h, crossing left/right/over-near port), 8/9/10 Great Danger (89+ km/h severe cyclone, left/right/over-near), 11 communication failure and local officials consider weather extremely dangerous. River ports use separate signals 1-4; do not mix them with sea-port numbers. Coastal flags: 1 flag cautionary, 2 danger, 3 great danger - go to cyclone shelter/pucca safe building with family when authorities/CPP volunteers say evacuate, do not wait to see water. Dial 1090 toll-free for disaster/weather warnings, follow BMD bulletin (bmd.gov.bd) and local administration, not Facebook rumours. For flood: move documents/medicine/dry food high, switch off electricity if water enters home, never walk/drive through fast floodwater, avoid fallen electric wires.",
- "source": "Bangladesh Meteorological Department https://cap.bmd.gov.bd/bmd-cap-alerts/ and Standing Orders on Disaster signal definitions; DDM household guidance, 1090"
-},
-{
- "id": "life-health-dengue-warning-signs",
- "topic": "Health general - dengue",
- "keywords": [
-  "ডেঙ্গু জ্বর",
-  "dengue warning signs",
-  "dengue hole ki korbo",
-  "platelet dengue",
-  "ডেঙ্গুতে প্যারাসিটামল",
-  "mosha dengue"
- ],
- "text": "General information only, not medical advice - see a doctor/health facility for fever in dengue season, especially children, pregnant people, elderly or chronic disease. Dengue has no specific antiviral medicine; rest, fluids and paracetamol/acetaminophen for fever as directed by a clinician/pharmacist. Do NOT take aspirin or ibuprofen/NSAID painkillers for suspected dengue unless a doctor says so, because bleeding risk can increase. Go to hospital/emergency immediately if warning signs appear, often 24-48 hours after fever falls: severe belly pain/tenderness, vomiting 3+ times in 24 hours or persistent vomiting, bleeding nose/gums, vomit blood or black/bloody stool, feeling very tired/restless/irritable, difficulty breathing, very little urine, cold/pale skin or fainting. Prevent: remove stagnant water in pots/tyres/roof, cover water containers, use mosquito net/repellent, wear long sleeves. Expert note: platelet number alone does not decide treatment; doctor assessment matters.",
- "source": "CDC Dengue treatment/warning signs https://www.cdc.gov/dengue/treatment/index.html ; WHO dengue guidance"
-},
-{
- "id": "life-health-diarrhoea-ors-zinc",
- "topic": "Health general - diarrhoea ORS",
- "keywords": [
-  "ডায়রিয়া ওরস্যালাইন",
-  "ORS saline",
-  "diarrhoea baccha",
-  "patla paykhana",
-  "zinc diarrhoea",
-  "ors kivabe banabo"
- ],
- "text": "General information only - seek care urgently for dehydration, blood in stool, repeated vomiting, high fever, very thirsty/dry mouth, sunken eyes, little/no urine, weakness/unconsciousness, or a small baby. Main danger in diarrhoea is dehydration. Give oral rehydration solution (ORS/ওরস্যালাইন) made exactly as packet says with clean water, in small frequent sips; continue breastfeeding and normal feeding. WHO/UNICEF: for children, ORS plus zinc supplement (commonly 20 mg/day over 6 months, 10 mg/day under 6 months, for 10-14 days) reduces duration/severity - dose/product should be confirmed by health worker/pharmacist, as formulations vary. Do not stop fluids because stool continues; ORS replaces lost water/salt, it does not instantly stop diarrhoea. Avoid self-starting antibiotics or anti-diarrhoea medicine for children without medical advice. Wash hands with soap, use safe water and clean toilet.",
- "source": "WHO zinc/ORS https://www.who.int/tools/elena/bbc/zinc-diarrhoea ; UNICEF ORS and Zinc update"
-},
-{
- "id": "life-health-snake-bite-first-aid",
- "topic": "Health general - snake bite",
- "keywords": [
-  "সাপে কামড়ালে",
-  "snake bite ki korbo",
-  "sap kamor first aid",
-  "ojha snake",
-  "antivenom hospital"
- ],
- "text": "General information only - snake bite is an emergency: call 999 / go to nearest hospital with antivenom capability immediately, do not wait for symptoms and do not go to ojha/traditional healer first. Keep person calm and still, keep bitten limb immobilised with splint/sling, remove rings/bangles/tight items/tabij before swelling, gently cover bite. Do NOT tie tight tourniquet/ligature, cut, suck venom, apply herbs/stone/chemicals/ice, or give aspirin/NSAID. If a tight band was already tied, do not release it before hospital staff/resuscitation are ready. Note time of bite and, only if safe, photo of snake - do not try to catch/kill it. Antivenom is hospital treatment decided by doctors after signs/tests; not every bite needs it, but only hospital assessment can decide. Expert note: painless night bite (possible krait) still needs urgent hospital care.",
- "source": "Bangladesh DGHS Learner's Guide for Management of Snakebite (summary https://guidelines.abdullahdmc.com/topics/snake-bite/bd-dghs/ ); WHO snakebite first aid"
-},
-{
- "id": "life-health-heatstroke-heatwave",
- "topic": "Health general - heatstroke",
- "keywords": [
-  "হিটস্ট্রোক",
-  "heatstroke lokkhon",
-  "gorome matha ghora",
-  "heatwave safety",
-  "rod e osustho"
- ],
- "text": "General information only. Heatwave safety: drink water regularly, stay shade/cool room, light loose clothes, avoid heavy work in hottest hours, never leave child/elderly in closed vehicle. Heatstroke is a medical emergency: faint/dizzy/nauseous, confusion/delirium, convulsions, unconsciousness, hot skin or stopping sweating in extreme heat - call 999/ambulance immediately, move person to shade/cool place, loosen/remove extra clothing, cool aggressively with cold wet cloths/towels, fanning, ice packs if available while waiting. WHO says do not give aspirin or paracetamol for heatstroke; position unconscious person on side and monitor breathing. If dizzy/weak/intense thirst/headache or muscle cramps: rest in cool place, drink water/ORS with electrolytes, seek medical help if cramps >1 hour, vomiting, symptoms persist, or person is elderly, pregnant, child or has heart/kidney disease. Expert note: cooling + emergency care first, do not delay for home remedies.",
- "source": "WHO Heatwaves: How to stay cool https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool"
-},
-{
- "id": "life-electricity-complaint-hotlines",
- "topic": "Daily life - electricity bill complaint",
- "keywords": [
-  "বিদ্যুৎ বিল অভিযোগ",
-  "load shedding complaint",
-  "DESCO 16120 DPDC 16116 NESCO 16603",
-  "16999 electricity",
-  "bidyut nai ovijog",
-  "prepaid meter problem"
- ],
- "text": "Electricity complaint Bangladesh: first check your bill/prepaid card for distributor name, customer/account and meter number. Integrated Power Division call centre 16999 can route to all distribution companies. Direct hotlines reported by Power Division/UNB: DPDC 16116 (south Dhaka/Narayanganj side), DESCO 16120 (north Dhaka/Tongi side), NESCO 16603 (Rajshahi/Rangpur urban), WZPDCL 16117, BPDB 16200, BREB/Palli Bidyut 16899. For load shedding/power cut, wrong bill, meter or prepaid token problem, call your distributor, note complaint/reference number, date and officer name; if unresolved, go to local NOCS/zonal office grievance officer, then government Grievance Redress System grs.gov.bd / BERC consumer complaint route. Do not pay anyone cash to 'fix bill' without official receipt. Emergency only: fallen live wire, sparking, fire or electric shock - keep distance and call 999 first, not billing hotline.",
- "source": "Power Division hotlines via UNB https://unb.com.bd/category/Bangladesh/power-division-meeting-reviews-high-electricity-bill-complaints/189733 ; distributor hotlines cross-checked 2026"
-},
-{
- "id": "life-sim-registration-nid-check",
- "topic": "Daily life - SIM registration safety",
- "keywords": [
-  "আমার এনআইডিতে কয়টা সিম",
-  "SIM check *16001#",
-  "nid diye sim check",
-  "biometric sim registration",
-  "ojana sim bondho",
-  "BTRC 100"
- ],
- "text": "Check SIMs registered under your NID (BTRC NEIR official method): from a mobile number registered with your NID, dial *16001#, enter last 4 digits of NID when asked; SMS lists mobile numbers registered under your NID across all operators. Compare with SIMs you actually own. Current enforced limit reported in 2025-2026 is 10 SIMs per NID across all operators combined (not per operator); proposals to reduce to 5 were reported but not to be treated as in force unless BTRC/operator official notice says so - check latest notice. If unknown/unused SIM appears: go to that operator's customer care centre with original NID, biometric verification, ask de-registration of specific number and keep reference; re-check *16001# after a few days. If operator does not help, BTRC hotline 100. Safety: *16001# needs only last 4 NID digits on your own phone; never give full NID photo, fingerprint, OTP/PIN to caller/shop for 'checking' or extra SIM registration. When buying SIM, confirm exactly one number is being registered with your fingerprint.",
- "source": "BTRC NEIR Citizen official https://neir.btrc.gov.bd/ (*16001# method); BTRC/operator notices on 10-SIM limit cross-checked Dec 2026"
-},
-{
- "id": "jobs-bcs-written-viva",
- "topic": "jobs",
- "keywords": [
-  "BCS লিখিত",
-  "BCS ভাইভা",
-  "বিসিএস রিটেন",
-  "BCS written",
-  "BCS viva",
-  "bcs likhito prostuti",
-  "cadre choice"
- ],
- "text": "- General BCS (BPSC, bpsc.gov.bd) has 3 stages: preliminary screening, written, viva. Preliminary marks do NOT count in final merit. - Written (general cadre): 900 marks — Bangla 200, English 200, Bangladesh Affairs 200, International Affairs 100, Mathematical Reasoning + Mental Ability 100, General Science & Technology 100. Technical/professional cadres have post-related subject papers and a different Bangla split; both-cadre candidates sit extra papers. - Viva: 100 marks in recent cycles (47th BCS onward; older cycles were 200). Final merit = written + viva (1000 for general cadre). Board asks about yourself, your subject, cadre choices, Bangladesh and current affairs. - Special BCS (e.g. health) can differ: MCQ written + viva, no descriptive written. - Age, qualification, fees, dates, syllabus and cadre list change per circular — CHECK OFFICIAL circular at bpsc.gov.bd / bpsc.teletalk.com.bd before applying or planning. Never pay anyone promising BCS selection.",
- "source": "BPSC official site bpsc.gov.bd and bpsc.teletalk.com.bd (circular is final); cross-checked Dec 2026 reporting of 50th/51st BCS structure (written 900 + viva 100, prelim screening only)."
-},
-{
- "id": "jobs-govt-circular-teletalk-verify",
- "topic": "jobs",
- "keywords": [
-  "সরকারি চাকরি সার্কুলার",
-  "টেলিটক আবেদন",
-  "govt job circular",
-  "teletalk apply",
-  "sorkari chakri abedon",
-  "alljobs teletalk",
-  "চাকরির বিজ্ঞপ্তি যাচাই"
- ],
- "text": "- Verify any government job circular on the recruiting organisation's official .gov.bd website first; Facebook/job sites only copy it and can be wrong or fake. Running Teletalk applications are listed at alljobs.teletalk.com.bd. - Most ministries/directorates take applications at <organisation>.teletalk.com.bd named in the circular (BPSC: bpsc.teletalk.com.bd). Typical flow: fill form exactly as on certificates, upload colour photo (commonly 300x300px, max 100KB) and signature (300x80px, max 60KB), submit, note User ID, then pay fee by 2 SMS from any Teletalk prepaid number to 16222 within the time in the circular (commonly 72 hours): 1st '<CODE> <UserID>', 2nd '<CODE> YES <PIN>' from the reply SMS. Keep applicant copy, User ID/password for admit card download from same site. - Photo/signature size, fee, age limit and deadline differ per circular — CHECK OFFICIAL circular. - Scam warning: government recruitment does not take bKash/Nagad personal-number payments, Facebook-agent fees, or money for 'confirming' a job. If asked, it is fraud.",
- "source": "Teletalk application portals (alljobs.teletalk.com.bd, bpsc.teletalk.com.bd) and 2026 official circulars' standard instructions, cross-checked Dec 2026; each circular's terms are final."
-},
-{
- "id": "jobs-bank-bangladesh-bank",
- "topic": "jobs",
- "keywords": [
-  "ব্যাংক চাকরি",
-  "বাংলাদেশ ব্যাংক চাকরি",
-  "সহকারী পরিচালক",
-  "bank job Bangladesh",
-  "Bangladesh Bank AD",
-  "bank chakri prostuti",
-  "erecruitment bb"
- ],
- "text": "- Bangladesh Bank (central bank, bb.org.bd) recruits its own officers (e.g. Assistant Director, grade 9) through its official e-recruitment portal erecruitment.bb.org.bd — create/update CV there, apply online, pay fee by the method in the circular (recent circulars: Bangla QR), complete payment verification, save Tracking ID. Selection is typically preliminary MCQ, written, then viva. - State-owned/commercial bank combined recruitment is separate, usually through Bangladesh Bank's Bankers' Selection Committee (BSC) circulars on bb.org.bd; private banks recruit on their own official career pages. - Eligibility (usually honours/masters), age, fee and dates change per circular — CHECK OFFICIAL circular at bb.org.bd / erecruitment.bb.org.bd, never a job-site copy alone. - Preparation (general): Bangla, English, maths, general knowledge/ICT for prelim; analytical/argumentative writing for written; practise timed MCQ and past bank questions. No one can guarantee a bank job for money.",
- "source": "Bangladesh Bank official bb.org.bd and erecruitment.bb.org.bd; Dec 2026 Assistant Director circular process cross-checked (portal, Bangla QR fee, payment verification, tracking ID)."
-},
-{
- "id": "jobs-primary-teacher",
- "topic": "jobs",
- "keywords": [
-  "প্রাইমারি শিক্ষক নিয়োগ",
-  "সহকারী শিক্ষক",
-  "primary teacher job",
-  "DPE circular",
-  "primary chakri",
-  "dpe teletalk"
- ],
- "text": "- Government primary school Assistant Teacher recruitment is run by the Directorate of Primary Education (DPE), Ministry of Primary and Mass Education. Official circular: dpe.gov.bd; application online only at dpe.teletalk.com.bd when a circular is open. - Recent (2025) recruitment rules: bachelor's/honours or equivalent with at least 2nd class / CGPA 2.25 (scale 4), age 21-32 on the date stated in the circular, permanent resident of the upazila/district area named; written MCQ + viva, then medical/police verification. Posts are area-based, so check whether your own upazila is included. - Number of posts, fee, age cut-off and dates change every recruitment — CHECK OFFICIAL DPE circular; news about 'upcoming' recruitment is not a circular. - DPE does not take money through bKash/Nagad personal numbers, Facebook pages or agents. Preparation (general): Bangla, English, maths, general knowledge — timed MCQ practice from past primary questions.",
- "source": "DPE official dpe.gov.bd / dpe.teletalk.com.bd; Prothom Alo 8 Nov 2025 reporting 2025 Assistant Teacher circular (10,219 posts, eligibility, age 21-32, fee via Teletalk)."
-},
-{
- "id": "jobs-diploma-engineer-paths",
- "topic": "jobs",
- "keywords": [
-  "ডিপ্লোমা ইঞ্জিনিয়ার চাকরি",
-  "সাব অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার",
-  "পলিটেকনিক চাকরি",
-  "diploma engineer job",
-  "sub assistant engineer",
-  "polytechnic chakri",
-  "computer diploma job"
- ],
- "text": "- Diploma in Engineering (4-year, polytechnic) job paths in Bangladesh: (1) Government: Sub-Assistant Engineer / Sub-Assistant Maintenance Engineer (usually grade 10) in departments like PWD, LGED, DPHE, BREB/palli bidyut, railways, passport/immigration, city corporations — recruited via BPSC non-cadre (bpsc.gov.bd) or the organisation's Teletalk portal; computer/software diploma holders are eligible where the circular lists Computer/Software. (2) Private: IT support, network technician, junior web/software developer, QA, data/entry and office IT roles — skills and portfolio matter more than certificate alone. (3) Further study: BSc in Engineering (public DUET and private universities have diploma-entry routes; check each university's official admission notice). (4) Freelancing/remote work with a proven skill. - Build proof while studying: projects on GitHub, internship/industrial attachment, typing + English, one strong skill (web, networking, or support). - Post, grade, age and eligibility differ per circular — CHECK OFFICIAL circular; a diploma alone does not guarantee a government job.",
- "source": "BPSC non-cadre circulars at bpsc.gov.bd (e.g. 2026 Sub-Assistant Maintenance Engineer grade 10, Computer/Software diploma eligible); general career guidance for private/study paths."
-},
-{
- "id": "jobs-cv-interview",
- "topic": "jobs",
- "keywords": [
-  "সিভি লেখা",
-  "CV writing",
-  "ইন্টারভিউ টিপস",
-  "interview tips",
-  "cv banano",
-  "chakrir interview",
-  "resume"
- ],
- "text": "- CV (general guidance): 1 page for freshers (max 2), clear name + phone + email + district at top, then objective 2 lines, education (latest first, institute, year, result), skills with proof (projects, tools), experience/internship, language and computer skills. Use a professional email, recent formal photo only if asked, PDF file named YourName_CV.pdf. Never invent results, experience or certificates — employers verify. Tailor skills to the job circular; keep one master CV and edit copies. - Interview: research the organisation, prepare 'tell me about yourself' in 60 seconds, revise your subject basics and your own CV/projects, carry originals + copies listed in the call letter, dress formally, arrive early, answer honestly — say 'I don't know, but I will learn' instead of guessing wildly. For viva boards, know your district, your subject, and why you chose that post/cadre. - Never pay for a job offer letter; genuine employers do not sell jobs.",
- "source": "General career guidance (no official source); document/verification points follow standard Bangladesh government/private recruitment practice — check each call letter."
-},
-{
- "id": "jobs-freelancing-fiverr-upwork-payoneer",
- "topic": "jobs",
- "keywords": [
-  "ফ্রিল্যান্সিং",
-  "Fiverr",
-  "Upwork",
-  "Payoneer",
-  "freelancing Bangladesh",
-  "online income",
-  "fiverr gig",
-  "upwork connects",
-  "payoneer taka"
- ],
- "text": "- Freelancing basics (general, no income promise): Fiverr = buyers find your gig (service package); Upwork = you send proposals to client jobs using Connects (paid credits). Both take a service fee from earnings and have rules — one account per person, no fake reviews, no taking payment outside the platform, never open HTML attachments or unknown links from buyers (common scam). - Skill choice: pick ONE marketable skill you can prove (e.g. web development, WordPress, graphic design, video editing, data entry with Excel), build 3-5 portfolio samples first, start with a clear narrow gig/proposal, price honestly, reply fast and politely in simple English. First order can take weeks/months; income is never guaranteed. - Payment: Fiverr earnings clear after a waiting period, then withdraw via Payoneer (to Payoneer balance or local bank through Payoneer); Upwork pays via methods shown in your account (e.g. direct to local bank, Payoneer). Payoneer then transfers to your Bangladeshi bank (and bKash where supported) with conversion/fees. Fees, minimums and availability change — CHECK OFFICIAL help pages (help.fiverr.com, support.upwork.com, payoneer.com) and use accounts only in your own name.",
- "source": "Fiverr Help Center help.fiverr.com (withdrawing earnings, Payoneer payout methods); Upwork support/pricing pages (Connects, service fee, payout methods), checked Dec 2026. Practical advice is general guidance."
-},
-{
- "id": "study-english-learning-method",
- "topic": "study",
- "keywords": [
-  "ইংরেজি শেখা",
-  "English learning",
-  "spoken English",
-  "english shikha",
-  "ইংরেজি বলা",
-  "vocabulary"
- ],
- "text": "- English learning method (general guidance): daily 30-60 minutes beats rare long sessions. (1) Listening+reading: short videos/news with subtitles, read aloud 10 minutes. (2) Speaking: describe your day in English for 5 minutes, record on phone, repeat common sentences (self-introduction, asking price, directions, interview answers). (3) Vocabulary: learn 5-10 useful words/day in sentences, revise after 1 day and 1 week — not word lists alone. (4) Grammar: only core tenses, articles, prepositions, sentence structure first; fix one mistake type at a time. (5) Writing: 5-10 lines daily (diary, email, gig/proposal draft). - For jobs/freelancing, practise practical English: CV, email, client messages, interview answers. Mistakes are normal; fluency comes from daily use, not from a paid 'guaranteed fluent in 30 days' course.",
- "source": "General study guidance (no official source)."
-},
-{
- "id": "study-computer-basics-programming-start",
- "topic": "study",
- "keywords": [
-  "কম্পিউটার শেখা",
-  "টাইপিং",
-  "MS Office",
-  "Python শেখা",
-  "HTML শেখা",
-  "programming start",
-  "computer basics",
-  "internet safety",
-  "typing practice"
- ],
- "text": "- Computer basics (general guidance): (1) Typing: practise 15 min/day (English + Bangla Bijoy/Avro), aim accuracy first, then speed — needed for office/govt jobs. (2) MS Office / Google tools: Word (document, CV), Excel/Sheets (table, SUM, sorting, chart), PowerPoint (slides), email with attachment, PDF create/merge, file/folder organisation, printing/scanning. (3) Internet safety: strong unique passwords, 2-step verification, never share OTP/password/bank PIN, check website spelling before login/payment, do not download unknown .exe/.apk or open buyer attachments, keep software updated, back up important files. - Programming start: HTML+CSS first (make web pages), then JavaScript for web, OR Python for general programming/automation. Learn by building small projects (calculator, personal website, to-do app), use free official docs/tutorials (MDN for web, python.org tutorial), practise daily, save code on GitHub as portfolio. One language deeply beats five languages shallowly.",
- "source": "General guidance; official free references: MDN Web Docs (developer.mozilla.org), Python tutorial (docs.python.org)."
-},
-{
- "id": "jobs-linkedin-internship-portfolio",
- "topic": "jobs",
- "keywords": [
-  "LinkedIn প্রোফাইল",
-  "ইন্টার্নশিপ",
-  "internship Bangladesh",
-  "portfolio",
-  "linkedin profile banano",
-  "industrial attachment"
- ],
- "text": "- LinkedIn profile basics (general guidance): real name, clear formal photo, headline = role + skill (e.g. 'Computer Science Diploma Student | Web Development'), About section 3-4 lines (study, skills, goal), Education, Skills, Projects with links (GitHub/portfolio), correct location. Post occasionally about what you built/learned, connect with teachers, seniors and people in your field, comment helpfully — never spam or copy others' work as yours. Recruiters check consistency with your CV. - Internship/industrial attachment: apply through institute, company career pages, LinkedIn and seniors' referrals; prepare CV + project samples, ask about duration, mentor and certificate before joining, never pay large 'internship fees' to unknown agents. Even unpaid/short attachment is valuable if you learn real work and get a certificate/reference. - Portfolio: one page/link with your best 3-5 projects, what each does, tools used, screenshot/live link and code link. Update it after every project; it supports CV, LinkedIn, Fiverr and Upwork.",
- "source": "General career guidance (no official source); LinkedIn profile structure per linkedin.com standard profile sections."
-},
-{
- "id": "bd-history-ancient-mahasthangarh",
- "topic": "Bangladesh ancient history: Mahasthangarh and Pundranagara",
- "keywords": [
-  "মহাস্থানগড়",
-  "পুণ্ড্রনগর",
-  "প্রাচীন বাংলা",
-  "Mahasthangarh",
-  "Pundranagara",
-  "ancient Bangladesh",
-  "mahasthangarh",
-  "pundranagar",
-  "Bogura history",
-  "বগুড়া"
- ],
- "text": "Mahasthangarh (মহাস্থানগড়) in Shibganj upazila of Bogura district is the earliest urban archaeological site discovered so far in Bangladesh. It contains the remains of Pundranagara (Paundravardhanapura), an ancient city in the Pundravardhana territory on the Karatoya river. A limestone slab with six lines of Prakrit in Brahmi script, discovered in 1931, dates the site to at least the 3rd century BCE; it was an important city under the Maurya Empire and its fortified area remained in use for many centuries. Mahasthan means a place of great sanctity and garh means fort.",
- "source": "https://en.wikipedia.org/wiki/Pundranagar"
-},
-{
- "id": "bd-history-medieval-pala-sena-sultanate-mughal",
- "topic": "Bangladesh medieval history: Pala, Sena, Sultanate and Mughal Bengal",
- "keywords": [
-  "পাল সাম্রাজ্য",
-  "সেন বংশ",
-  "বাংলার সুলতানি আমল",
-  "মুঘল বাংলা",
-  "Pala Empire",
-  "Sena dynasty",
-  "Bengal Sultanate",
-  "Mughal Bengal",
-  "pala sen sultanate",
-  "moddhojug bangla"
- ],
- "text": "Medieval Bengal is conventionally traced from the Buddhist Pala Empire, founded by Gopala around 750 CE, through the Hindu Sena dynasty that followed it in the 11th-12th centuries. In 1204 Ikhtiyaruddin Muhammad Bakhtiyar Khalji's invasion began Muslim rule in much of Bengal; after a period under Delhi Sultanate governors, an independent Bengal Sultanate emerged in the 14th century (Shamsuddin Ilyas Shah united Bengal in 1352) and lasted until the Mughal conquest in 1576. Under the Mughals Bengal became a wealthy province (subah); governor Islam Khan made Dhaka its capital in 1610. Exact regnal years for early dynasties vary between sources, so give them as approximate (c.).",
- "source": "https://en.wikipedia.org/wiki/Medieval_Bengal"
-},
-{
- "id": "bd-history-partition-1905-1947",
- "topic": "Bangladesh history: British period and the partitions of Bengal 1905 and 1947",
- "keywords": [
-  "বঙ্গভঙ্গ",
-  "১৯০৫",
-  "১৯৪৭ দেশভাগ",
-  "পূর্ব বাংলা",
-  "Partition of Bengal",
-  "1905 partition",
-  "1947 partition",
-  "East Bengal",
-  "bongobhango",
-  "deshbhag",
-  "British Bengal"
- ],
- "text": "Bengal was partitioned twice under British rule. The first partition took effect on 16 October 1905, creating Eastern Bengal and Assam with Dhaka as capital; after widespread protest it was annulled in December 1911 (effective 1912) and Bengal was reunited. In 1947, as British rule ended, Bengal was divided again: Muslim-majority East Bengal became the eastern wing of Pakistan (later renamed East Pakistan in 1955-56) and West Bengal joined India. A July 1947 referendum in Sylhet voted to join East Bengal. East Bengal/East Pakistan is the territory that became independent Bangladesh in 1971.",
- "source": "https://en.banglapedia.org/index.php?title=Partition_of_Bengal,_1947&diff=4750&oldid=prev"
-},
-{
- "id": "bd-people-fazlul-huq-bhashani",
- "topic": "Notable people: Sher-e-Bangla A K Fazlul Huq and Maulana Bhashani",
- "keywords": [
-  "শেরে বাংলা",
-  "এ কে ফজলুল হক",
-  "মাওলানা ভাসানী",
-  "মজলুম জননেতা",
-  "Sher-e-Bangla",
-  "A K Fazlul Huq",
-  "Maulana Bhashani",
-  "Mazlum Jananeta",
-  "shere bangla",
-  "maolana bhashani"
- ],
- "text": "Abul Kasem Fazlul Huq (26 October 1873 - 27 April 1962), known as Sher-e-Bangla (Tiger of Bengal), was a lawyer and statesman: mayor of Calcutta (1935), first prime minister/chief minister of undivided Bengal (1937-1943), chief minister of East Bengal (1954) and governor of East Pakistan (1956-58); Sher-e-Bangla Nagar in Dhaka, where the National Parliament sits, is named for him. Maulana Abdul Hamid Khan Bhashani (born in Sirajganj, commonly dated 1880; died 17 November 1976 in Dhaka, buried at Santosh, Tangail) was a peasant leader known as Mazlum Jananeta (leader of the oppressed), a founder-president of the Awami Muslim League in 1949, later founder of the National Awami Party, and leader of the 1976 Farakka Long March for a fair share of Ganges water.",
- "source": "https://en.banglapedia.org/index.php?title=Huq,_AK_Fazlul"
-},
-{
- "id": "bd-people-shahidullah-shamsur-zainul-jahanara",
- "topic": "Notable people: Shahidullah, Shamsur Rahman, Zainul Abedin, Jahanara Imam",
- "keywords": [
-  "মুহম্মদ শহীদুল্লাহ",
-  "শামসুর রাহমান",
-  "জয়নুল আবেদিন",
-  "শিল্পাচার্য",
-  "জাহানারা ইমাম",
-  "শহীদ জননী",
-  "Muhammad Shahidullah",
-  "Shamsur Rahman",
-  "Zainul Abedin",
-  "Jahanara Imam",
-  "shilpacharya",
-  "shohid jononi",
-  "Ekattorer Dinguli"
- ],
- "text": "Dr Muhammad Shahidullah (10 July 1885 - 13 July 1969) was a Bengali linguist and philologist who earned a doctorate from the Sorbonne in Paris in 1928 for research on the Charyapada, argued early for Bangla as a state language, and was made professor emeritus by the University of Dhaka in 1967. Shamsur Rahman (23 October 1929 - 17 August 2006), born in old Dhaka, was a leading Bangladeshi poet and journalist; his first poetry book appeared in 1960. Zainul Abedin (29 December 1914 - 28 May 1976), called Shilpacharya (master of art), became famous for his 1943 Bengal famine sketches and founded the Government Art Institute in Dhaka in 1948, later the Faculty of Fine Arts. Jahanara Imam (3 May 1929 - 26 June 1994), known as Shaheed Janani (mother of martyrs), wrote the 1971 war diary Ekattorer Dinguli (published 1986) and convened the 1992 People's Court movement demanding trials of 1971 collaborators.",
- "source": "https://en.wikipedia.org/wiki/Muhammad_Shahidullah"
-},
-{
- "id": "bd-geography-haor-char-seasons",
- "topic": "Bangladesh geography: haor, char and the six seasons",
- "keywords": [
-  "হাওর",
-  "চর",
-  "ষড়ঋতু",
-  "ছয় ঋতু",
-  "haor",
-  "char land",
-  "six seasons Bangladesh",
-  "shadartu",
-  "chhoy ritu",
-  "haor char",
-  "monsoon climate"
- ],
- "text": "A haor (হাওর) is a bowl- or saucer-shaped shallow wetland depression, mainly in north-eastern Bangladesh (Sunamganj, Habiganj, Moulvibazar, Sylhet, Kishoreganj and Netrokona), which floods deeply in the monsoon and is important for fish, rice and migratory birds. A char (চর) is new land formed by sediment accretion in a river or estuary: island chars stay surrounded by water year-round, attached chars connect to the bank at normal flow; chars are used for settlement and farming but are highly vulnerable to erosion and flood. Bangladesh is traditionally the land of six seasons (shadartu): Grishmo (summer), Borsha (rainy/monsoon), Shorot (autumn), Hemonto (late autumn), Sheet (winter) and Boshonto (spring), two Bangla months each; climatically there are three main seasons - hot pre-monsoon (March-May), rainy monsoon (June-October, most of the year's rain) and cool dry winter (November-February).",
- "source": "https://en.banglapedia.org/index.php/Season"
-},
-{
- "id": "culture-baul-jamdani-nakshi-kantha",
- "topic": "Bangladesh culture: Baul songs, Jamdani GI and Nakshi Kantha",
- "keywords": [
-  "বাউল গান",
-  "লালন শাহ",
-  "জামদানি",
-  "জিআই পণ্য",
-  "নকশি কাঁথা",
-  "Baul songs",
-  "Lalon Shah",
-  "Jamdani GI",
-  "Nakshi Kantha",
-  "baul gaan",
-  "jamdani sharee",
-  "nokshi kantha"
- ],
- "text": "Baul songs are the mystic minstrel tradition of rural Bengal, associated above all with Lalon Shah of Kushtia, sung with instruments such as the ektara and dotara and drawing on Sufi and Vaishnava currents; UNESCO inscribed Baul songs on its Representative List of Intangible Cultural Heritage in 2008. Jamdani, the fine figured muslin woven around Dhaka and Narayanganj (Sonargaon/Rupganj on the Shitalakshya) with a discontinuous-weft technique, was inscribed by UNESCO in 2013 and in November 2016 became Bangladesh's first registered Geographical Indication (GI) product. Nakshi Kantha is the traditional embroidered quilt made by stitching layers of old saris/cloth with running stitch and folk motifs, celebrated in Jasimuddin's 1929 poem Nakshi Kanthar Math; it is a heritage craft, distinct from the UNESCO-listed items above.",
- "source": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_of_Bangladesh"
-},
-{
- "id": "economy-ports-shipbuilding",
- "topic": "Bangladesh economy: seaports and shipbuilding",
- "keywords": [
-  "চট্টগ্রাম বন্দর",
-  "মংলা বন্দর",
-  "পায়রা বন্দর",
-  "জাহাজ নির্মাণ",
-  "Chattogram Port",
-  "Mongla Port",
-  "Payra Port",
-  "shipbuilding Bangladesh",
-  "bondor",
-  "jahaj nirman",
-  "seaport"
- ],
- "text": "Bangladesh has three operating seaports, each run by its own port authority: Chattogram Port on the Karnaphuli river, the country's principal maritime gateway handling the great majority of seaborne and container trade; Mongla Port on the Pashur river in Bagerhat in the south-west, the second seaport serving the Khulna region; and Payra Port on the Rabnabad channel in Patuakhali, established under the Payra Port Authority Act 2013 and operating since 2016, the first seaport built in independent Bangladesh. A deep-sea port is under development at Matarbari in Cox's Bazar. Alongside the ports, Bangladesh has a shipbuilding and ship-recycling sector centred on Chattogram/Sitakunda and inland yards (e.g. Narayanganj) building ferries, tankers, trawlers and coastal vessels; exact trade shares and sector figures change by year, so check the port authorities / Ministry of Shipping for current numbers.",
- "source": "https://en.wikipedia.org/wiki/List_of_ports_in_Bangladesh"
-},
-{
- "id": "sports-kabaddi-archery-women",
- "topic": "Bangladesh sports: kabaddi, archery and women's achievements",
- "keywords": [
-  "কাবাডি",
-  "হা-ডু-ডু",
-  "জাতীয় খেলা",
-  "আর্চারি",
-  "রোমান সানা",
-  "নারী ফুটবল",
-  "নারী ক্রিকেট",
-  "kabaddi national game",
-  "ha-du-du",
-  "Ruman Shana archery",
-  "women football SAFF",
-  "women cricket Asia Cup",
-  "jatiyo khela"
- ],
- "text": "Ha-du-du, known internationally as kabaddi, is recognised as the national sport of Bangladesh and is played across the country, including at the Asian Games. In archery, Ruman Shana became the first Bangladeshi to win a World Archery Championships medal, taking men's individual recurve bronze in the Netherlands on 16 June 2019, and later competed at the Tokyo Olympics. Bangladesh's women have won major titles: the women's cricket team beat India by three wickets in Kuala Lumpur on 10 June 2018 to win the Women's T20 Asia Cup, and the women's football team won the SAFF Women's Championship in Kathmandu in 2022 (beating Nepal 3-1) and again in 2024 (beating Nepal 2-1), then qualified for the AFC Women's Asian Cup finals for the first time in July 2025.",
- "source": "https://en.wikipedia.org/wiki/Sport_in_Bangladesh"
-},
-{
- "id": "bd-history-liberation-sectors-commanders",
- "topic": "Liberation War 1971: the eleven sectors and sector commanders",
- "keywords": [
-  "মুক্তিযুদ্ধের সেক্টর",
-  "১১ সেক্টর",
-  "সেক্টর কমান্ডার",
-  "এম এ জি ওসমানী",
-  "eleven sectors",
-  "sector commanders 1971",
-  "M A G Osmani",
-  "muktijuddher sector",
-  "sector commander",
-  "নৌ কমান্ডো"
- ],
- "text": "During the 1971 Liberation War the Bangladesh Forces under Commander-in-Chief General M A G Osmani were organised, at the Sector Commanders Conference of 11-17 July 1971, into eleven geographical sectors, each with a sector commander and sub-sectors. Early commanders were: Sector 1 (Chattogram/Hill Tracts) Major Ziaur Rahman, then Captain Rafiqul Islam; Sector 2 (Dhaka-Cumilla-Faridpur) Major Khaled Mosharraf, then Major A T M Haider; Sector 3 Major K M Shafiullah, then Captain A N M Nuruzzaman; Sector 4 Major Chitta Ranjan Dutta; Sector 5 Major Mir Shawkat Ali; Sector 6 Wing Commander M Khademul Bashar; Sector 7 Major Nazmul Huq; Sector 8 Major Abu Osman Chowdhury; Sector 9 Major M A Jalil; Sector 10 was the naval commandos operating in the Bay of Bengal and coastal waterways, with no fixed land area; Sector 11 (Mymensingh-Tangail) Major Ziaur Rahman, then Major Abu Taher and Squadron Leader M Hamidullah Khan. Several sectors changed commander during the war, so always state which period is meant.",
- "source": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War"
-},
-{
- "id": "gov-social-allowances",
- "topic": "gov",
- "keywords": [
-  "বয়স্ক ভাতা",
-  "বিধবা ভাতা",
-  "প্রতিবন্ধী ভাতা",
-  "ভাতা আবেদন",
-  "সমাজসেবা",
-  "সুবর্ণ নাগরিক কার্ড",
-  "boyosko bhata",
-  "bidhoba bhata",
-  "protibondhi bhata",
-  "old age allowance",
-  "মাতৃত্বকালীন ভাতা",
-  "মা ও শিশু সহায়তা",
-  "গর্ভবতী ভাতা",
-  "maternity allowance",
-  "mother and child benefit",
-  "MCBP",
-  "matritto bhata",
-  "gorvoboti bhata",
-  "widow allowance",
-  "disability allowance",
-  "bhata application",
-  "dss.bhata.gov.bd"
- ],
- "text": "- Department of Social Services (DSS, সমাজসেবা অধিদপ্তর) runs old-age, widow/husband-abandoned and disability allowances. Official portal: dss.bhata.gov.bd (info: dss.gov.bd); application tracking on same portal with application/tracking ID. Applications are NOT open all year — DSS announces a window (2026-27 window was 1-31 Aug 2026); CHECK OFFICIAL for next round, never pay anyone to apply. - 2026-27 rates reported from DSS: old-age Tk 700/month, widow Tk 700/month, disability Tk 1,000/month — rates change by budget, CHECK OFFICIAL. - Old-age: men 65+, women 62+, permanent resident, birth registration/NID, average annual income not over Tk 45,000; oldest/landless/destitute get priority. Widow/husband-abandoned: women 18+, NID, income limit same; remarriage or regular other govt allowance/pension can disqualify. Disability: Suborno Nagorik (disability ID) card is compulsory — get recorded in disability identification survey via upazila/city social services office first. - Apply for permanent address area; need active mobile registered with own NID or bank account in own name (mobile still needed). If online is hard, go to upazila/city social services office. - Payment is G2P (Government to Person) directly to beneficiary's own mobile banking/bank account, usually quarterly; application/tracking/payment check and grievance on dss.bhata.gov.bd. No government fee to apply or be listed — never pay a middleman. - Mother and Child Benefit Programme (মা ও শিশু সহায়তা কর্মসূচি, formerly maternity + lactating mother allowances merged) is run by Department of Women Affairs (মহিলা বিষয়ক অধিদপ্তর, MoWCA mowca.gov.bd), NOT DSS: poor pregnant women age 20-35, first or second child only, NID compulsory, ANC card, own bank/mobile account; reported Tk 850/month for 36 months, G2P quarterly — CHECK OFFICIAL rate/window. Apply via union/pourashava digital centre or upazila women affairs office per notice. - Helplines: national 333; women/children violence 109. Fee/rate answers end: official site-এ যাচাই করে নিন: dss.gov.bd / mowca.gov.bd.",
- "source": "dss.gov.bd programme pages + dss.bhata.gov.bd portal as reported Dec 2026 (BSS 3 Jul 2026 application window); rates/ages cross-checked Dec 2026; MCBP Tk850/36mo age20-35 1st/2nd child from MoWCA 2024 directive via socialprotection.gov.bd + budget reports; G2P quarterly dss.bhata.gov.bd."
-},
-{
- "id": "money-universal-pension",
- "topic": "money",
- "keywords": [
-  "সর্বজনীন পেনশন",
-  "upension",
-  "প্রবাস স্কিম",
-  "প্রগতি স্কিম",
-  "সুরক্ষা স্কিম",
-  "সমতা স্কিম",
-  "universal pension",
-  "16131",
-  "পেনশন স্কিম",
-  "pension scheme bangladesh",
-  "sorbojonin pension",
-  "pension koto taka",
-  "পেনশন চাঁদা",
-  "কিস্তি মিস",
-  "missed pension instalment",
-  "পেনশন নমিনি",
-  "pension nominee",
-  "সরকারি পেনশন",
-  "government pension",
-  "PPO",
-  "ePPO",
-  "পেনশন EFT",
-  "pension eft",
-  "জাতীয় পেনশন কর্তৃপক্ষ",
-  "national pension authority",
-  "probash scheme",
-  "progoti scheme",
-  "surokkha scheme",
-  "somota scheme",
-  "সমতা ৫০০"
- ],
- "text": "- Universal Pension Scheme (সর্বজনীন পেনশন) under Universal Pension Management Act 2023, run by National Pension Authority (জাতীয় পেনশন কর্তৃপক্ষ, Finance Division); register/pay only at upension.gov.bd, helpline 16131 / +8809610900800 (9am-5pm reported). NOT for govt/semi-govt/autonomous employees unless gazette brings them in — they have separate govt pension. - Eligibility: Bangladeshi citizen with NID age 18-50; over 50 under special consideration, pension after minimum 10 years uninterrupted contribution. Minimum 10 years contribution for pension; lifelong monthly pension from age 60 (or after 10yr term if joined over 50). Amount depends on contribution years/amount + investment profit, probable chart only, not guaranteed; pension income-tax free, contribution counts as investment for tax rebate. - Four schemes (monthly options reported Dec 2026, rates change — CHECK OFFICIAL upension.gov.bd chart): Probash প্রবাস (Bangladeshis abroad, foreign currency, pension in BDT, can switch/pay BDT after return): Tk 1,000/2,000/5,000/7,500/10,000. Progoti প্রগতি (private employees/owners; if employer joins, 50% employee + 50% employer, solo also possible): Tk 500 (outsourcing only reported)/1,000/2,000/3,000/5,000/10,000/15,000. Surokkha সুরক্ষা (self-employed/informal: farmer, rickshaw puller, worker, fisher, weaver, shopkeeper, homemaker, freelancer): Tk 1,000/2,000/3,000/5,000. Somota সমতা (low income, annual income up to Tk 60,000): Tk 1,000 total = contributor 500 + government 500. - Pay monthly/quarterly/yearly, advance allowed; SMS on deposit. Missed instalment: next month without penalty, then late fee 1% per day (credited to own account); 3 consecutive missed = account suspended until arrears+late fee paid; insolvent/incapacitated subscriber account not suspended up to 12 months. Loan up to 50% of deposit repayable with fee (2026 amendment reported 30% lump-sum withdrawal at pension age — CHECK OFFICIAL current rule). - Nominee compulsory at registration (NID, DOB, mobile, relation, share %); if nominee dies, nominate new. Death before 10 years contribution: nominee gets deposit + profit. Death while on pension before age 75: nominee gets monthly pension until pensioner would have been 75. - Register: upension.gov.bd choose scheme, NID+DOB+mobile+email, nominee info, pay first contribution online banking/card/MFS; check account/history in portal. Never register/pay via Facebook/agent, never share PIN/OTP. - Government employees pension (সরকারি পেনশন) is separate: retirement benefits under service rules via own office/accounts office, ePPO (electronic Pension Payment Order) + NID-based centralized database, monthly pension by EFT (iBAS++) directly to pensioner's chosen bank account with SMS, life verification by app/office; help pension.gov.bd / finance.gov.bd / own accounts office. Fee/rate answers end: official site-এ যাচাই করে নিন: upension.gov.bd.",
- "source": "upension.gov.bd PensionBrief/Benefits + Universal Pension Management Act 2023 s.14 + Scheme Rules 2023 (schemes, age 18-50/>50 10yr, pension 60, nominee till 75, death<10yr refund, late fee 1%/day, 3-miss suspension, loan 50%) checked Dec 2026; Dec 2026 contribution tiers incl Probash 1000/Progoti up to 15000 reported vs NPA chart 10 Dec 2026 — CHECK OFFICIAL; govt pension ePPO/EFT iBAS++ pension.gov.bd/finance.gov.bd."
-},
-{
- "id": "gov-hajj-registration",
- "topic": "gov",
- "keywords": [
-  "হজ নিবন্ধন",
-  "হজে যাব",
-  "প্রাক-নিবন্ধন",
-  "hajj registration",
+ {
+  "id": "ssc-hsc-routine-result",
+  "topic": "education/exams",
+  "keywords": [
+   "SSC routine",
+   "HSC routine",
+   "এসএসসি রুটিন",
+   "এইচএসসি রুটিন",
+   "SSC পরীক্ষা কবে",
+   "HSC পরীক্ষা কবে",
+   "SSC result",
+   "HSC result",
+   "এসএসসি রেজাল্ট",
+   "পরীক্ষার রুটিন",
+   "ssc routine kobe",
+   "hsc routine"
+  ],
+  "text": "SSC/HSC routine is published by the Inter-Education Board Coordination Committee and posted on each education board website (9 general boards: Dhaka dhakaeducationboard.gov.bd, Rajshahi, Cumilla, Jashore, Chattogram, Barishal, Sylhet, Dinajpur, Mymensingh; Madrasah board bmeb.gov.bd for Dakhil/Alim; Technical board bteb.gov.bd for Vocational). Same routine for all general boards. DSHE (dshe.gov.bd) also posts notices. Results official: educationboardresults.gov.bd — choose exam, year, board, enter roll + registration number; also SMS/board site methods in board notice. Routine/result DATES change and can be revised — CHECK OFFICIAL board notice; never state an exam or result date unless it is in current search results from a board/official source, and even then tell user to confirm on their board site.",
+  "source": "dhakaeducationboard.gov.bd, dshe.gov.bd, educationboardresults.gov.bd (reachable, checked 2026-12-17); 11 boards per education-boards chunk"
+ },
+ {
+  "id": "gold-dollar-price-bd",
+  "topic": "economy/prices",
+  "keywords": [
+   "সোনার দাম",
+   "gold price",
+   "ভরি সোনা",
+   "BAJUS",
+   "ডলারের দাম",
+   "dollar rate",
+   "USD BDT",
+   "sonar dam",
+   "dollarer dam"
+  ],
+  "text": "Gold shop price in Bangladesh is per bhori (1 bhori = 11.664 grams) for 22K/21K/18K/traditional grades, announced by BAJUS (Bangladesh Jewellers Association, bajus.org) and changed with the market; making charge and VAT are added when buying jewellery, and selling back usually gets less. International spot conversion differs from BAJUS shop rate — say which one a search result shows. USD/BDT: reference rate differs slightly from bank/money-changer buying-selling rates; Bangladesh Bank (bb.org.bd) is the official source. Prices/rates change daily — state the date of any rate from search results, never quote an old rate as today's.",
+  "source": "BAJUS role/bhori 11.664g cross-checked in Dec 2026 gold-price reporting; bb.org.bd official"
+ },
+ {
+  "id": "tangail-institutions-overview",
+  "topic": "education/tangail",
+  "keywords": [
+   "টাঙ্গাইলের প্রতিষ্ঠান",
+   "tangail institutions",
+   "টাঙ্গাইল টেক্সটাইল",
+   "textile institute tangail",
+   "tangail textile",
+   "টাঙ্গাইল টিটিসি",
+   "tangail ttc",
+   "technical training centre tangail",
+   "টেকনিক্যাল ট্রেনিং সেন্টার টাঙ্গাইল",
+   "136245",
+   "133683",
+   "titangail"
+  ],
+  "text": "Tangail Sadar government technical institutions — FOUR different institutions, never mix their facts: (1) Tangail Polytechnic Institute — Diploma in Engineering (4-year, after SSC), est. 1991, Deula, Tangail-Mymensingh Road, EIIN 132682, tangail.polytech.gov.bd. (2) Tangail Government Technical School and College (TSC) — JSC/SSC/HSC (Vocational), Bajitpur Road, Adi Tangail, EIIN 133685, BTEB code 54029, tsc.tangail.gov.bd. (3) Textile Institute, Tangail — government textile diploma institute under Department of Textiles (dot.gov.bd), Bajitpur Road, Tangail Sadar, EIIN 136245, website titangail.gov.bd; diploma courses reported include Textile Engineering and Jute Technology (also Wet Processing/Apparel Manufacturing in BTEB admission lists) — CHECK current dot.gov.bd/BTEB admission circular for courses, seats, dates. (4) Tangail Technical Training Centre (TTC) — government skills training centre under BMET (Bureau of Manpower, Employment and Training), Nagor Jalfai, Tangail Sadar, EIIN 133683, BTEB code 54096; short skills courses (e.g. welding, electrical installation, graphics design, IT support, driving in SEIP/BMET lists) for jobs/overseas work — CHECK BMET/TTC notice for current courses and admission. Admission dates/fees/seats for all: CHECK official notice, never invent.",
+  "source": "EIINs: locator.eduportalbd.com ins=136245 (Textile, Bazidpur) + ins=133683 (TTC, Nagor Jalfai) + Tangail Sadar EIIN list (Polytechnic 132682, TSC 133685); Textile Bajitpur Road/titangail.gov.bd/dot.gov.bd diploma circular reports; TTC BMET partner + Nagor Jalfai: sp.seip-fd.gov.bd course pages, BTEB code 54096 btebcbt.gov.bd. Verified 2026-12-17."
+ },
+ {
+  "id": "bd-technical-education-system",
+  "topic": "education",
+  "keywords": [
+   "কারিগরি শিক্ষা",
+   "technical education",
+   "vocational",
+   "ভোকেশনাল",
+   "tsc ki",
+   "পলিটেকনিক কি",
+   "diploma ki",
+   "ডিপ্লোমা",
+   "bteb",
+   "কারিগরি শিক্ষা বোর্ড",
+   "techedu",
+   "dte",
+   "ssc vocational",
+   "hsc vocational",
+   "jsc vocational",
+   "karigori shikkha"
+  ],
+  "text": "Bangladesh technical education (TVET) — who does what: Directorate of Technical Education (DTE, techedu.gov.bd, est. 1980, under Technical and Madrasah Education Division, Ministry of Education) runs government technical institutions. Bangladesh Technical Education Board (BTEB, bteb.gov.bd) sets curriculum, gives affiliation, governs admission, conducts exams and awards certificates for SSC (Vocational), HSC (Vocational/BM) and 4-year Diploma programmes (Engineering, Textile, Agriculture, Medical Technology etc.). Institution types: Technical School and College (TSC) = school/college level JSC (Vocational, class 6-8 in TSCs), SSC (Vocational, class 9-10, entry after class 8) and HSC (Vocational, class 11-12) — general subjects + practical trade subjects. Polytechnic Institute = 4-year Diploma in Engineering after SSC, central online admission through btebadmission.gov.bd. Textile Institute = diploma in textile/jute under Department of Textiles (dot.gov.bd) + BTEB. Technical Training Centre (TTC) = short skills courses under BMET, mainly job/overseas-employment oriented, not SSC/HSC/diploma. HSC (BM/BMT) is business management at higher-secondary level, mostly private MPO institutions. Admission dates, GPA rules, fees and seats change yearly — CHECK official BTEB/DTE/DOT/BMET notice; never guess.",
+  "source": "en.banglapedia.org Technical and Vocational Education and Training (DTE 1980, TSC/Polytechnic counts, JSC Voc from 2021, SSC/HSC Voc structure); en.wikipedia Bangladesh Technical Education Board (curriculum/affiliation/admission/exams). Verified 2026-12-17."
+ },
+ {
+  "id": "eiin-banbeis",
+  "topic": "education",
+  "keywords": [
+   "eiin",
+   "ইআইআইএন",
+   "banbeis",
+   "ব্যানবেইস",
+   "eiin number ki",
+   "eiin ki",
+   "প্রতিষ্ঠান যাচাই",
+   "institution verify"
+  ],
+  "text": "EIIN = Educational Institution Identification Number: a unique six-digit number BANBEIS (Bangladesh Bureau of Educational Information and Statistics, banbeis.gov.bd, under Ministry of Education) assigns to recognised secondary/higher-secondary schools, colleges, madrasahs and technical institutions (not primary schools/kindergartens — they use other IDs). One institution, one EIIN; it stays even if the name changes. EIIN appears on admit/registration cards, board institution-result lookup (educationboardresults.gov.bd: exam + year + board + EIIN) and government circulars. To verify an institution: search its EIIN/name on BANBEIS/EMIS (apps.emis.gov.bd) or the board list and match name + district + upazila (many institutions share similar names); EIIN alone says nothing about quality. If an institution cannot be found by EIIN/name in official lists, say so plainly and advise checking with the education office before admission/payment.",
+  "source": "en.wikipedia Educational Institute Identification Number (BANBEIS, Ministry of Education, scope/exclusions); BANBEIS role/EIIN service summaries checked 2026-12-17."
+ },
+ {
+  "id": "gov-police-gd",
+  "topic": "gov",
+  "keywords": [
+   "জিডি",
+   "gd korbo",
+   "online gd",
+   "থানায় জিডি",
+   "হারানো ফোন",
+   "phone harano",
+   "document harano",
+   "general diary",
+   "gd.police"
+  ],
+  "text": "Online GD (General Diary) — Bangladesh Police: gd.police.gov.bd or the official Online GD app (publisher: Bangladesh Police). Register once with NID number + date of birth, live photo, mobile OTP; then choose GD type (lost/found document, phone, certificate etc.), district + police station, describe date/time/place/details, attach evidence if any, submit; accepted GD gives a digital copy with GD number + investigating officer details, downloadable/trackable in the account. All GD types at every police station online since September 2025 (Police Headquarters announcement). No government fee for a GD — online or at the station; never pay anyone. Help: 01320-001428, gd@police.gov.bd. A GD records information; a criminal case (FIR) is different — for theft/assault/cognizable offence or any emergency, go to the police station / call 999 first. Keep the GD copy for NID/passport/phone replacement steps.",
+  "source": "Bangladesh Police Online GD announcements reported BSS/Dhaka Tribune/bdnews24 + jagonews24 guide (gd.police.gov.bd, NID+mobile+live photo, digital copy), checked 2026-12-17."
+ },
+ {
+  "id": "gov-union-upazila-services",
+  "topic": "gov",
+  "keywords": [
+   "ইউনিয়ন পরিষদ",
+   "union parishad",
+   "নাগরিক সনদ",
+   "citizen certificate",
+   "চেয়ারম্যান সনদ",
+   "উপজেলা পরিষদ",
+   "upazila parishad",
+   "ওয়ারিশ সনদ",
+   "warish",
+   "union porishod"
+  ],
+  "text": "Union Parishad (village) / Pourashava (municipality) / City Corporation ward offices give local certificates: nationality/citizen certificate, character certificate, family/warish (inheritance) certificate, birth/death registration (registrar office — start at bdris.gov.bd, finish at the office), trade licence and holding-tax related services. Typical proof: NID or birth registration number + ward member clearance; fees and time are in the office citizen charter (সিটিজেন চার্টার) posted at the office — CHECK that chart and always take a money receipt; fees vary by union/pourashava, never quote a fee from memory. Upazila Parishad/UNO office coordinates upazila-level government offices (education, health, agriculture, land AC office, social services); many services now start online (bdris, mutation, NID, passport) and finish at the named office. Govt info/complaints helpline 333. Never pay a broker for a certificate; if asked extra money, ask for the citizen charter + receipt.",
+  "source": "Union Parishad citizen charters (e.g. mathiuraup.com citizen charter: nationality/character/family certificates, documents, 1-2 days) + BDRIS registrar-office process; checked 2026-12-17. Fees deliberately not quoted — they vary."
+ },
+ {
+  "id": "railway-ticket-refund",
+  "topic": "travel",
+  "keywords": [
+   "ট্রেন টিকিট ফেরত",
+   "ticket refund",
+   "train ticket cancel",
+   "টিকিট বাতিল",
+   "railway refund",
+   "train er ticket ferot"
+  ],
+  "text": "Bangladesh Railway domestic e-ticket refund (official e-ticket terms, eticket.railway.gov.bd / Rail Sheba app): deduction from fare by time before departure — 48h or more: Tk 40 or 10% (whichever more); 24-48h: Tk 40 or 25%; 12-24h: Tk 40 or 50%; 6-12h: Tk 40 or 75%; under 6h: no refund. Online service charge is never refunded. Eid advance tickets are non-refundable. Online cancel only for tickets bought online/app and NOT printed at a counter (printed/counter tickets: refund counter at departure station). Cancel in account Purchase History with OTP; confirming releases the seat. Refund goes back to the original payment method (bKash/Nagad/Rocket/card), up to 8 business days. Rules change, especially Eid — CHECK eticket.railway.gov.bd terms before cancelling; support@eticket.railway.gov.bd for e-ticket problems.",
+  "source": "Bangladesh Railway e-ticketing terms (train.shohoz.com terms page + eticket.railway.gov.bd refund table as read Nov-Dec 2026): deduction slabs, service charge, Eid non-refundable, 8 working days."
+ },
+ {
+  "id": "emergency-fire-ambulance",
+  "topic": "gov/safety",
+  "keywords": [
+   "আগুন লেগেছে",
+   "fire service",
+   "ফায়ার সার্ভিস",
+   "অ্যাম্বুলেন্স ডাকব",
+   "ambulance",
+   "জরুরি নম্বর",
+   "emergency number",
+   "16163"
+  ],
+  "text": "Fire/rescue/ambulance in Bangladesh: call 999 first (National Emergency Service — police, fire, ambulance; free, 24 hours) or Fire Service and Civil Defence hotline 102 (16163 also reaches Fire Service). Say clearly: what happened, exact place/address with landmark, anyone trapped/injured, your mobile number; do not hang up until the operator says so. Move people away from fire/smoke first, do not use lift in a burning building, do not re-enter for belongings. Ambulance itself may charge even though the 999 call is free — ask the operator. Health advice line 16263 (Shasthyo Batayon). Website fireservice.gov.bd for station information.",
+  "source": "National Portal/Fire Service emergency numbers (999, 102) as checked Oct-Dec 2026; 16163 Fire Service direct line in emergency guides. Existing gov-helplines chunk has the full list."
+ },
+ {
+  "id": "mobile-banking-safety",
+  "topic": "money/safety",
+  "keywords": [
+   "বিকাশ প্রতারণা",
+   "bkash scam",
+   "nagad scam",
+   "নগদ প্রতারণা",
+   "pin chaiche",
+   "otp chaiche",
+   "bkash pin",
+   "mobile banking safety"
+  ],
+  "text": "bKash/Nagad/Rocket safety: the company, bank or government NEVER calls/SMS asking for PIN, OTP or password — anyone asking is a fraud, hang up. Never dial a code someone tells you to 'receive' money, never send money to 'verify' an account, beware fake prize/lottery/job and look-alike Facebook pages. Check the number carefully before sending; money sent to a wrong number is hard to recover — contact the official helpline from the app/website immediately (type the official address yourself). Keep PIN secret, use app lock, update the app from Play Store/App Store only. If scammed: call official helpline at once, file a GD (gd.police.gov.bd / police station) with number, time, amount and screenshots, and call 999 if threatened.",
+  "source": "General mobile-banking fraud pattern + Bangladesh Bank/operator safety guidance; GD route gd.police.gov.bd. No fees/numbers quoted from memory — helpline from official app/site."
+ },
+ {
+  "id": "gov-legal-aid-16699",
+  "topic": "gov",
+  "keywords": [
+   "আইনি সহায়তা",
+   "ফ্রি আইনজীবী",
+   "legal aid",
+   "16430",
+   "16699",
+   "NLASO",
+   "aini sohayota",
+   "gorib aini sahajjo"
+  ],
+  "text": "- Government free legal aid for poor/disadvantaged people: National Legal Aid Services Organisation (NLASO) under Law and Justice Division; district legal aid offices usually in district judge court premises. - IMPORTANT number change: old toll-free helpline 16430 was replaced by new toll-free 16699 (BSS report 18 Nov 2025, NLASO notification). Do not present 16430 as current without checking; CHECK OFFICIAL NLASO/judiciary.gov.bd site for current number before calling. - Helpline gives initial legal advice/information and directs to district legal aid office for lawyer/mediation help if eligible. Emergency violence/threat: call 999 first; violence against women/children 109.",
+  "source": "https://www.bssnews.net/news/333144 (BSS 18 Nov 2025: NLASO helpline changed 16430 to 16699); NLASO/judiciary.gov.bd district legal aid offices."
+ },
+ {
+  "id": "gov-marriage-registration-nikah",
+  "topic": "gov",
+  "keywords": [
+   "বিবাহ নিবন্ধন",
+   "নিকাহ",
+   "কাবিননামা",
+   "কাজী",
+   "marriage registration",
+   "nikah registrar",
+   "kabinnama",
+   "biye registration"
+  ],
+  "text": "- Muslim marriage registration is compulsory in Bangladesh (Muslim Marriages and Divorces (Registration) Act 1974): licensed Nikah Registrar (kazi) for the area registers it; if kazi solemnises, registers at once; if someone else solemnises, bridegroom must report to kazi within 30 days. Non-registration is an offence but does not by itself void the marriage — proof problems arise for dower (denmohor), inheritance, visa. - Kabinnama/nikahnama records dower and whether divorce power is delegated to wife (talaq-e-tafweez) — read that column carefully. Collect attested copy + fee receipt. Minimum marriage age: 21 men, 18 women (Child Marriage Restraint Act 2017). - Fees by dower amount and online registration rollout change: CHECK OFFICIAL Law and Justice Division / local kazi office fee before paying; no nationwide online nikahnama verification assumed — verify entry with registering kazi.",
+  "source": "Muslim Marriages and Divorces (Registration) Act 1974 ss.3-5; Child Marriage Restraint Act 2017; fee/online rules CHECK OFFICIAL (2022/2025 amendments reported Dec 2026)."
+ },
+ {
+  "id": "gov-divorce-talaq-notice-90days",
+  "topic": "gov",
+  "keywords": [
+   "তালাক",
+   "ডিভোর্স",
+   "বিবাহ বিচ্ছেদ",
+   "divorce",
+   "talaq notice",
+   "90 days",
+   "talak notice chairman",
+   "khula"
+  ],
+  "text": "- Muslim talaq in Bangladesh does NOT take effect when spoken (Muslim Family Laws Ordinance 1961 s.7): husband must give written notice as soon as possible to Union Parishad Chairman / Pourashava Chairman / City Corporation Mayor (wife's area) and copy to wife. Chairman forms Arbitration Council within 30 days for reconciliation. Talaq takes effect 90 days after Chairman receives notice (or end of pregnancy if later), unless revoked before. No notice = 90-day clock does not start and is an offence. - Wife routes: delegated right in kabinnama (tafweez), khula by agreement, or Family Court suit — same notice/90-day route generally applies. After effective, register divorce with Nikah Registrar and collect certified copy. Fees/process CHECK OFFICIAL; take legal advice for own case, legal aid 16699 (check current).",
+  "source": "Muslim Family Laws Ordinance 1961 ss.7-8; Muslim Marriages and Divorces (Registration) Act 1974 s.6; Family Courts Act 2023."
+ },
+ {
+  "id": "gov-land-khatian-types-porcha",
+  "topic": "gov",
+  "keywords": [
+   "খতিয়ান",
+   "পর্চা",
+   "CS SA RS BS",
+   "khatian types",
+   "porcha",
+   "jomir khatian",
+   "dlrms",
+   "e-porcha",
+   "খতিয়ান অনলাইন",
+   "পর্চা অনলাইন",
+   "cs sa rs bs parthokko",
+   "khatian online copy",
+   "porcha kivabe pabo"
+  ],
+  "text": "- Khatian = record of rights for a mouza (who holds land, share, dag/plot numbers, class, area). Porcha in everyday speech = copy of khatian; strictly math porcha is draft copy given during survey for checking — final published/certified khatian counts. - Survey generations: CS Cadastral Survey (1888-1940, British, root record); SA State Acquisition (1956-early 1960s after zamindari abolition, many errors, not full field survey); RS Revisional Survey (from 1960s, district by district, often latest final); BS/BRS Bangladesh Survey (from 1990s, most recent in many districts, still finalising in places; Dhaka city survey separate). Mutation khatian is separate, opened by AC Land after transfer/inheritance. - Check/order copies: Ministry of Land DLRMS dlrms.land.gov.bd (older eporcha.gov.bd). District record room/settlement office also issues certified copies where online unavailable; copy fee CHECK OFFICIAL dlrms.land.gov.bd. Khatian alone is not deed of title — check deed chain + latest khatian + mutation + khajna before buying; take lawyer vetting for purchase.",
+  "source": "https://dlrms.land.gov.bd (Ministry of Land DLRMS); DLRS survey history CS/SA/RS/BS as summarised Dec 2026."
+ },
+ {
+  "id": "gov-deed-registration-vs-mutation",
+  "topic": "gov",
+  "keywords": [
+   "দলিল রেজিস্ট্রি",
+   "সাব রেজিস্ট্রি",
+   "সাফ কবলা",
+   "deed registration",
+   "sub registry",
+   "dolil registration",
+   "namjari vs dolil"
+  ],
+  "text": "- Two separate systems, need BOTH in order: (1) Deed registration at Sub-Registry Office for area where land lies (Registration Act 1908) — sale deed (saf kabala)/gift deed registered makes transfer legally effective/public record; stamp duty + registration fee + local tax etc. are % of deed value, rates vary by area/type: CHECK OFFICIAL sub-registry schedule before paying, never trust broker total. (2) Mutation/namjari at AC Land office / mutation.land.gov.bd after registration updates khatian to buyer name (fixed official fee, see mutation chunk). - Registered deed without mutation leaves record in seller name (problems selling/mortgage/khajna); mutation without registered deed does not cure missing registration. Sub-Registrar records transaction, does not guarantee clean title — vet khatian chain/deeds before paying.",
+  "source": "Registration Act 1908; mutation.land.gov.bd; sub-registry vs AC Land roles summarised Dec 2026, fees CHECK OFFICIAL."
+ },
+ {
+  "id": "gov-warish-succession-certificate",
+  "topic": "gov",
+  "keywords": [
+   "ওয়ারিশ সনদ",
+   "উত্তরাধিকার",
+   "warish certificate",
+   "succession certificate",
+   "warish sonod",
+   "heir certificate"
+  ],
+  "text": "- Warish (heirship) certificate: lists deceased person's heirs, issued by Union Parishad Chairman / Pourashava / City Corporation ward councillor office for area where deceased last lived. Apply with death registration certificate, deceased NID/birth cert, every heir's NID/birth cert, family list — include daughters and spouse, leave nobody out. Some offices via Prottoyon prottoyon.gov.bd / Union Digital Centre if that office is onboard. Fee local/varies: CHECK OFFICIAL office charter, take receipt. Used for inherited land mutation, pension, small balances. - Different: court Succession Certificate (Succession Act 1925 Part X, District/Joint District Judge where deceased lived) authorises collecting specified debts/securities — bank deposits, sanchayapatra, shares, PF without nominee. Bank may demand court certificate, warish alone may not suffice. Disputed heirship = civil court decides.",
+  "source": "https://prottoyon.gov.bd (warish service where onboard); Succession Act 1925 Part X ss.370-390; local office practice Dec 2026."
+ },
+ {
+  "id": "gov-epassport-lost-reissue",
+  "topic": "gov",
+  "keywords": [
+   "পাসপোর্ট হারানো",
+   "lost passport",
+   "passport reissue",
+   "GD passport",
+   "passport harale ki korbo",
+   "পাসপোর্ট হারালে",
+   "lost passport fee",
+   "পাসপোর্ট হারালে কী করব",
+   "lost passport gd",
+   "passport lost gd",
+   "হারানো পাসপোর্ট",
+   "পাসপোর্ট হারিয়েছে",
+   "হারালে কী করব",
+   "হারানো পাসপোর্টের GD",
+   "renewal passport"
+  ],
+  "text": "- Lost/stolen/damaged passport: report immediately online through Department of Immigration and Passports designated system AND file GD at nearest police station (Home Ministry circular 21 Sep, reported Sep 2026). Police verify GD and report within 72 hours; if not received, applicant may apply with GD copy after Lost Circular issued. Abroad: notify Bangladesh embassy/high commission, mission issues Lost Circular. - Re-issue via epassport.gov.bd (Apply Online for e-Passport/Re-Issue), biometric enrolment at passport office for present address, bring GD copy + previous passport copy if available + NID/birth cert. New passport marked previous passport reported lost; name/parents/DOB cannot be changed in lost reissue; recovered old passport is revoked, cannot travel on it. - Fees: normal e-passport fee CHECK OFFICIAL epassport.gov.bd fee page; reported circular: no extra penalty first loss, +Tk 10,000 from second loss onwards — CHECK OFFICIAL before paying. Renewal/expiry reissue also via same portal.",
+  "source": "https://www.epassport.gov.bd/ (re-issue, fees, offices); Dhaka Tribune report of Home Ministry circular 21 Sep 2026 on lost passport GD/72h/Tk10,000 repeat penalty."
+ },
+ {
+  "id": "gov-nid-voter-migration-form13",
+  "topic": "gov",
+  "keywords": [
+   "ভোটার স্থানান্তর",
+   "ঠিকানা পরিবর্তন",
+   "Form 13",
+   "voter migration",
+   "nid address change",
+   "voter elaka poriborton",
+   "smart card nid"
+  ],
+  "text": "- Moved to different voter area: voter migration/transfer with Form-13 at upazila/thana election office of NEW area where you now live, or address/voter-area change from account at services.nidw.gov.bd. Same voter area spelling/house/road correction is normal NID correction, not Form-13. Never-registered person = new voter registration, not migration. - Documents: NID copy + proof of new residence (utility bill, rent agreement/receipt, holding tax receipt, chairman/councillor/mayor certificate as form lists). Keep acknowledgement, verify new ward/union/voter area after. Transfer changes where you vote; before election transfers may close for a period — CHECK OFFICIAL election office notice. Fees for reprint/smart card change: CHECK OFFICIAL portal fee calculator; helpline 105. Transfer alone may not auto-issue new card with new address — ask office / apply reissue if card needed.",
+  "source": "https://services.nidw.gov.bd (Election Commission NID Wing, address/voter-area change); EC Form-13 voter transfer form."
+ },
+ {
+  "id": "gov-birth-registration-correction-deep",
+  "topic": "gov",
+  "keywords": [
+   "জন্ম নিবন্ধন সংশোধন",
+   "birth certificate correction",
+   "jonmo sonod vul",
+   "bdris correction",
+   "নাম ভুল জন্ম সনদ"
+  ],
+  "text": "- Do NOT register again for a mistake: correction application at bdris.gov.bd (Birth Registration correction, 17-digit number + date of birth), upload proof showing correct info (SSC/NID/passport/parents documents as applicable), get application ID, print and submit with originals at registrar office where birth was registered (Union Parishad/Pourashava/City Corporation/mission) within time stated on printout. - Fees reported under Births and Deaths Registration Rules 2018: Tk 100 date-of-birth correction, Tk 50 other corrections (name/parents/address); corrected copy free — CHECK OFFICIAL registrar/orgbdr.gov.bd before paying, payment channel varies. - Small spelling errors approved locally; day/month change higher approval (UNO/DC level), birth-year change Registrar General level and strict. Old handwritten/short-number certificate may need digitisation first; verify record at everify.bdris.gov.bd. Correction cannot freely override DOB already fixed on SSC/NID.",
+  "source": "https://bdris.gov.bd (correction application) and https://everify.bdris.gov.bd; Births and Deaths Registration Rules 2018 fee schedule as reported Dec 2026, CHECK OFFICIAL."
+ },
+ {
+  "id": "edu-ssc-hsc-form-fillup",
+  "keywords": [
+   "ফরম পূরণ",
+   "ফরম ফিলাপ",
+   "SSC form fill up",
+   "HSC form fill up",
+   "form fillup fee",
+   "form fill up kobe",
+   "নির্বাচনী পরীক্ষা",
+   "টেস্ট পরীক্ষা",
+   "বিলম্ব ফি",
+   "কেন্দ্র ফি"
+  ],
+  "source": "Dhaka Education Board SSC 2027 form fill-up notice 17 Oct 2026 as reported on teachers.gov.bd (gov.bd) blog details/853962, 855970 — fees/dates labelled year/board-specific, CHECK own board notice.",
+  "text": "SSC/HSC (দাখিল/আলিম/ভোকেশনালসহ) ফরম পূরণ নিজের শিক্ষাপ্রতিষ্ঠানের মাধ্যমে অনলাইনে হয়, বোর্ডের বিজ্ঞপ্তি অনুযায়ী। সাধারণ ধাপ: নির্বাচনী/টেস্ট পরীক্ষায় উত্তীর্ণদের সম্ভাব্য তালিকা বোর্ড প্রকাশ করে, তারপর বিলম্ব ফি ছাড়া একটি সময়, তারপর বিলম্ব ফিসহ সংক্ষিপ্ত সময় — তারিখ প্রতি বছর ও বোর্ডভেদে বদলায়, তাই নিজ বোর্ডের (যেমন dhakaeducationboard.gov.bd) সর্বশেষ বিজ্ঞপ্তিই চূড়ান্ত, অনুমান করে তারিখ বলা যাবে না। ফি বিভাগভেদে আলাদা (বোর্ড ফি + কেন্দ্র ফি, ব্যবহারিক থাকলে বেশি) এবং অনিয়মিত/জিপিএ উন্নয়ন পরীক্ষার্থীর হিসাব আলাদা; উদাহরণ হিসেবে ঢাকা বোর্ডের SSC 2027 বিজ্ঞপ্তিতে (অক্টোবর 2026) নিয়মিত বিজ্ঞান ২,৪৩৫ টাকা ও মানবিক/ব্যবসায় ২,৩১৫ টাকা, বিলম্ব ফি ১০০ টাকা ছিল — এটি শুধু ওই বছর/বোর্ডের উদাহরণ, CHECK OFFICIAL। ফরম পূরণের আগে নাম, বাবা-মায়ের নাম, জন্মতারিখ, বিষয় কোড ও ছবি রেজিস্ট্রেশন কার্ডের সঙ্গে মিলিয়ে নিতে হয়, কারণ ভুল থাকলে পরে সনদ সংশোধন কঠিন। বেতন/সেশন চার্জ বোর্ডের নির্ধারিত সীমার বেশি নেওয়া যাবে না বলে বিজ্ঞপ্তিতে থাকে; অতিরিক্ত টাকা চাইলে প্রতিষ্ঠান প্রধান/বোর্ডে লিখিত অভিযোগ ও রসিদ সংরক্ষণ করতে হবে।",
+  "topic": "শিক্ষা: SSC/HSC ফরম পূরণ (form fill-up)"
+ },
+ {
+  "id": "edu-board-challenge-rescrutiny",
+  "keywords": [
+   "বোর্ড চ্যালেঞ্জ",
+   "খাতা চ্যালেঞ্জ",
+   "পুনঃনিরীক্ষণ",
+   "board challenge",
+   "re-scrutiny",
+   "rescrutiny",
+   "RSC SMS",
+   "khata challenge",
+   "16222 challenge"
+  ],
+  "source": "educationboardresults.gov.bd SSC rescrutiny SMS method (RSC board roll subject code to 16222, Teletalk prepaid, PIN confirmation); teachers.gov.bd board-challenge guides Dec 2026 — fee conflicts noted, CHECK OFFICIAL.",
+  "text": "বোর্ড চ্যালেঞ্জ মানে পুরো খাতা নতুন করে মূল্যায়ন নয়; বোর্ড মূলত যোগফল, নম্বর তোলা/বাদ পড়া, উত্তরপত্রের সব অংশ দেখা হয়েছে কি না — এসব যাচাই করে, তাই ফল বদলানো নিশ্চিত নয়। আবেদন ফল প্রকাশের পর বোর্ডের ঘোষিত সংক্ষিপ্ত সময়ে (সাধারণত প্রায় এক সপ্তাহ) শুধু Teletalk prepaid SIM থেকে SMS-এ হয়: প্রথমে RSC <বোর্ডের প্রথম ৩ অক্ষর> <রোল> <বিষয় কোড> লিখে 16222 নম্বরে, ফিরতি SMS-এ ফি ও PIN এলে RSC YES <PIN> <যোগাযোগের মোবাইল> লিখে আবার 16222-এ পাঠিয়ে নিশ্চিত করতে হয়; দ্বিতীয় SMS না পাঠালে আবেদন সম্পূর্ণ হয় না। ফি প্রতি পত্র হিসেবে কাটা হয়, দুই পত্রের বিষয়ে দুই পত্রের ফি লাগতে পারে; ফির অঙ্ক বছরভেদে বদলেছে (আগে প্রতি পত্র ১২৫ টাকা পাওয়া গেছে, পরে বেশি বলেও প্রতিবেদন আছে) — CHECK OFFICIAL বোর্ড বিজ্ঞপ্তি ও ফিরতি SMS-এ দেখানো অঙ্ক, ব্যালেন্সে ফির চেয়ে কিছু বেশি রাখতে হয়। পরিবর্তিত ফল বোর্ড ওয়েবসাইটে প্রকাশ হয়; ফল বদলালে নতুন মার্কশিট/সনদের জন্য প্রতিষ্ঠান/বোর্ডের নির্দেশনা মানতে হয়।",
+  "topic": "শিক্ষা: বোর্ড চ্যালেঞ্জ / খাতা পুনঃনিরীক্ষণ"
+ },
+ {
+  "id": "edu-result-web-sms",
+  "keywords": [
+   "রেজাল্ট দেখা",
+   "SSC result",
+   "HSC result",
+   "result SMS",
+   "educationboardresults",
+   "eboardresults",
+   "মার্কশিট",
+   "result kivabe dekhbo",
+   "16222 result"
+  ],
+  "source": "educationboardresults.gov.bd official portal; SMS format/board codes and 16222/16140 variation cross-checked in Dec 2026 result guides — number CHECK board notice each year.",
+  "text": "SSC/HSC/দাখিল/আলিম/ভোকেশনালের অফিসিয়াল ফল দেখার ওয়েবসাইট educationboardresults.gov.bd (এবং eboardresults.com); পরীক্ষা, বোর্ড, বছর, রোল ও রেজিস্ট্রেশন নম্বর দিয়ে Individual/Detailed Result-এ বিষয়ভিত্তিক গ্রেড/মার্কশিট দেখা যায়, এটি বিনামূল্যে। রেজিস্ট্রেশন নম্বর রেজিস্ট্রেশন কার্ডে থাকে, হারালে নিজ প্রতিষ্ঠান থেকে জানতে হয়। SMS-এ সংক্ষিপ্ত ফলের সাধারণ ফরম্যাট: SSC/HSC <বোর্ডের প্রথম ৩ অক্ষর> <রোল> <বছর> (যেমন SSC DHA 123456 2026; দাখিলে Dakhil MAD, ভোকেশনালে SSC TEC) পাঠাতে হয় বোর্ডের ঘোষিত নম্বরে — ঐতিহ্যগতভাবে 16222, কোনো কোনো বছরে 16140-ও ব্যবহৃত হয়েছে, তাই ফল প্রকাশের আগে বোর্ড বিজ্ঞপ্তিতে নম্বর মিলিয়ে নিতে হবে, CHECK OFFICIAL। SMS-এ সাধারণত GPA/পাস-ফেল আসে, পুরো মার্কশিট নয় এবং প্রতি SMS-এ অপারেটর চার্জ কাটতে পারে। ফলের দিন ভুয়া সাইটে রোল/রেজিস্ট্রেশন ছাড়া ব্যক্তিগত তথ্য বা টাকা দেওয়া যাবে না।",
+  "topic": "শিক্ষা: SSC/HSC ফল ওয়েব ও SMS-এ দেখা"
+ },
+ {
+  "id": "edu-xi-migration-release-slip",
+  "keywords": [
+   "মাইগ্রেশন",
+   "অটো মাইগ্রেশন",
+   "রিলিজ স্লিপ",
+   "migration XI",
+   "release slip",
+   "college migration",
+   "nishchayon",
+   "নিশ্চায়ন",
+   "xiclassadmission migration"
+  ],
+  "source": "xiclassadmission.gov.bd XI admission system; migration/release-slip mechanics cross-checked Dec 2026 guides against portal rules — dates/fees CHECK yearly policy.",
+  "text": "একাদশ শ্রেণির কেন্দ্রীয় ভর্তিতে (xiclassadmission.gov.bd) মেধাতালিকায় কলেজ পেলে নির্ধারিত সময়ে নিশ্চায়ন ফি দিয়ে আসন নিশ্চিত করতে হয়; নিশ্চায়ন না করলে ওই আসন/আবেদন বাতিল হতে পারে। অটো-মাইগ্রেশন: নিশ্চায়ন করা শিক্ষার্থীর পছন্দক্রমের উপরের কোনো কলেজে আসন খালি হলে সিস্টেম নিজে থেকেই উপরের কলেজে তুলে দিতে পারে — মাইগ্রেশন শুধু উপরের দিকে, শুধু নিজের দেওয়া পছন্দতালিকার মধ্যেই, এবং নিশ্চিত আসন কেড়ে নেয় না; চাইলে পোর্টালে মাইগ্রেশন বন্ধ করা যায় কি না ও কয়টি মাইগ্রেশন হবে তা ওই বছরের নীতিমালা অনুযায়ী, CHECK OFFICIAL। যারা কোনো পর্যায়ে কলেজ পায়নি বা নিশ্চায়ন করেনি, তাদের জন্য পরের পর্যায়/রিলিজ স্লিপে শূন্য আসনে আবার পছন্দ দেওয়ার সুযোগ থাকতে পারে — তারিখ, ফি ও নিয়ম প্রতি বছর বদলায়। মাইগ্রেশনের পর চূড়ান্ত কলেজে গিয়ে মূল কাগজপত্র (SSC মার্কশিট/প্রশংসাপত্র, ছবি ইত্যাদি কলেজের তালিকা অনুযায়ী) দিয়ে ভর্তি সম্পন্ন করতে হয়; SMS দেরিতে আসতে পারে, পোর্টালের ফলই রেকর্ড।",
+  "topic": "শিক্ষা: একাদশ ভর্তি মাইগ্রেশন ও রিলিজ স্লিপ"
+ },
+ {
+  "id": "edu-university-admission-types-private-ugc",
+  "keywords": [
+   "বিশ্ববিদ্যালয় ভর্তি",
+   "ঢাকা বিশ্ববিদ্যালয় ভর্তি",
+   "BUET ভর্তি",
+   "কৃষি গুচ্ছ",
+   "agriculture cluster",
+   "private university",
+   "UGC list",
+   "besorkari biswabidyaloy",
+   "engineering cluster",
+   "জাতীয় বিশ্ববিদ্যালয় ভর্তি",
+   "National University admission",
+   "NU admission",
+   "second time admission",
+   "সেকেন্ড টাইম",
+   "উন্মুক্ত বিশ্ববিদ্যালয়",
+   "BOU admission",
+   "honours degree pass difference",
+   "অনার্স ডিগ্রি পার্থক্য",
+   "nu vorti"
+  ],
+  "source": "UGC private-university list ugc-universities.gov.bd/private-universities (approved courses via university name); UGC/public-university admission structure reporting Dec 2026 (GST, agriculture cluster, autonomous DU/BUET separate). NU test: NU notice 6 Mar 2025 (100 MCQ, merit 200, pass 35) + Prothom Alo/Daily Campus 2025-26 (fee 1000, no negative); second-time Daily Star/Daily Campus Jun 2026. Checked 17 Dec 2026.",
+  "text": "বাংলাদেশে সবার জন্য একটিমাত্র বিশ্ববিদ্যালয় ভর্তি পরীক্ষা নেই। পাবলিক বিশ্ববিদ্যালয়ে মূলত: (১) GST গুচ্ছ (সাধারণ/বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়সমূহের সম্মিলিত পরীক্ষা, gstadmission.ac.bd), (২) কৃষি গুচ্ছ (কৃষি/ভেটেরিনারি বিশ্ববিদ্যালয়সমূহের সম্মিলিত পরীক্ষা), (৩) প্রকৌশল গুচ্ছ/আলাদা পরীক্ষা (CUET/KUET/RUET ইত্যাদি বছরভেদে), এবং (৪) স্বায়ত্তশাসিত/বড় বিশ্ববিদ্যালয়ের নিজস্ব পরীক্ষা — যেমন ঢাকা বিশ্ববিদ্যালয়, BUET, জাহাঙ্গীরনগর, রাজশাহী, চট্টগ্রাম — প্রতিটিতে আলাদা আবেদন, ফি ও তারিখ। GPA শর্ত, ইউনিট, সিলেবাস ও তারিখ প্রতি বছর বদলায়, CHECK OFFICIAL প্রতিটি বিশ্ববিদ্যালয়/গুচ্ছের বিজ্ঞপ্তি; কেউ আসন নিশ্চিত করার কথা বললে প্রতারণা। বেসরকারি বিশ্ববিদ্যালয়ে ভর্তির আগে UGC-এর অফিসিয়াল তালিকায় (ugc-universities.gov.bd / ugc.gov.bd) বিশ্ববিদ্যালয়টির নাম, অনুমোদিত ক্যাম্পাস ও অনুমোদিত প্রোগ্রাম/কোর্স আছে কি না যাচাই করতে হয় — শুধু বিশ্ববিদ্যালয়ের নিজের ওয়েবসাইট দেখলেই হবে না; অননুমোদিত ক্যাম্পাস/প্রোগ্রামে ভর্তি হলে ডিগ্রি নিয়ে ঝুঁকি থাকে এবং UGC দায় নেবে না বলে সতর্ক করেছে। National University (NU, nu.ac.bd/admissions) honours admission is NO LONGER GPA-only: since 2024-25 there is an admission test — 100 MCQ in 1 hour by HSC stream; merit total 200 = test 100 + SSC GPA weight 40 + HSC GPA weight 60 (4th subject included); pass mark in test 35; 2025-26 had no negative marking and application fee Tk 1,000 — CHECK OFFICIAL nu.ac.bd yearly circular for fee/dates/GPA. Honours = 4-year subject-specialised bachelor; Degree (Pass) = generally 3-year general bachelor. Second-time: Dhaka University, BUET, Jagannath and engineering universities (KUET/RUET/CUET/BUTEX) generally do NOT allow second attempt (specified HSC year only); GST cluster and medical allowed previous-year candidates in recent circulars with conditions/deductions — rule changes yearly, CHECK OFFICIAL circular before planning a gap year. Study gap/professionals: Bangladesh Open University (bou.ac.bd) offers SSC/HSC/bachelor/masters by distance learning. Only UGC-approved university + approved campus/programme degree is valid for govt jobs.",
+  "topic": "শিক্ষা: বিশ্ববিদ্যালয় ভর্তির ধরন ও বেসরকারি বিশ্ববিদ্যালয় যাচাই"
+ },
+ {
+  "id": "edu-medical-mbbs-bds-dgme",
+  "keywords": [
+   "মেডিকেল ভর্তি",
+   "MBBS",
+   "BDS",
+   "DGME",
+   "medical admission",
+   "ডাক্তারি ভর্তি",
+   "medical vorti GPA",
+   "dgme.teletalk",
+   "মেডিকেল নেগেটিভ মার্কিং",
+   "medical negative marking",
+   "second timer medical",
+   "বেসরকারি মেডিকেল ফি",
+   "private medical fee",
+   "BMDC যাচাই",
+   "doctor verify",
+   "নার্সিং ভর্তি",
+   "nursing admission",
+   "medical pass mark"
+  ],
+  "source": "DGME MBBS/BDS admission circulars 2025-26/2026-27 via dgme.gov.bd and dgme.teletalk.com.bd, reported Dhaka Tribune/Daily Sun Dec 2026 — GPA/subject/merit formula, dates CHECK yearly circular. Medical marks/fees: Prothom Alo 2025-26 circular report (75 min, -0.25, pass 40, -3/-5, GPA x8/x12); private fee cap MOHFW notification via college fee pages 2025-26 (19.44L+1.8L+10k/mo, BDS 11L). Checked 17 Dec 2026.",
+  "text": "সরকারি ও বেসরকারি মেডিকেল/ডেন্টাল কলেজে MBBS/BDS ভর্তি একটিমাত্র জাতীয় ভর্তি পরীক্ষায় হয়, পরিচালনা করে স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME, dgme.gov.bd), আবেদন অনলাইনে dgme.teletalk.com.bd-তে এবং ফি সাধারণত Teletalk prepaid-এ দিতে হয়। সাধারণ যোগ্যতা (সাম্প্রতিক বিজ্ঞপ্তিগুলোতে): বিজ্ঞান বিভাগে HSC/সমমানে পদার্থ, রসায়ন ও জীববিজ্ঞান থাকতে হয়, SSC+HSC মিলিয়ে ন্যূনতম GPA ৮.৫০ ও HSC জীববিজ্ঞানে ন্যূনতম ৩.৫০ (পিছিয়ে পড়া/উপজাতি-পাহাড়ি প্রার্থীদের জন্য শিথিল শর্ত বিজ্ঞপ্তিতে থাকে)। পরীক্ষা সাধারণত ১০০ MCQ, ১০০ নম্বর, HSC সিলেবাসভিত্তিক — জীববিজ্ঞান ৩০, রসায়ন ২৫, পদার্থ ১৫, ইংরেজি ১৫, সাধারণ জ্ঞান/মানবিক গুণ ১৫; মেধা স্কোরে পরীক্ষার নম্বরের সঙ্গে SSC GPA×৮ (সর্বোচ্চ ৪০) + HSC GPA×১২ (সর্বোচ্চ ৬০) যোগ হয় এবং ভুল উত্তরে নম্বর কাটা ও ন্যূনতম পাস নম্বরের নিয়ম থাকে। আবেদনের বছর-সীমা, তারিখ, ফি, কাটা নম্বর (আগের বছরের HSC/সরকারিতে ভর্তি থাকলে) প্রতি বছর বদলায় — CHECK OFFICIAL DGME বিজ্ঞপ্তি, ফি ফেরতযোগ্য নয় ধরে যোগ্যতা যাচাই করে আবেদন করতে হয়। Test details (2025-26): 100 MCQ in 75 minutes, each wrong answer -0.25, pass mark 40 in the test itself — below 40 no MBBS/BDS admission anywhere, govt or private. Deductions from merit total: second-time candidate (previous HSC year) -3; already admitted to govt medical/dental last session -5 — amounts change yearly, CHECK OFFICIAL DGME circular. HSC Biology is mandatory; without Biology no MBBS/BDS application. Private colleges: same national test + pass 40 required, separate application round after govt allotment; govt-fixed fee cap (2025-26): MBBS admission fee Tk 19,44,000 + internship Tk 1,80,000 + tuition Tk 10,000/month (60 months Tk 6,00,000) = about Tk 27,24,000 core, hostel/food/books/exam fees extra; private BDS admission fee Tk 11,00,000. No college may charge above govt-fixed amount; pay through bank/official channel, keep receipts, CHECK OFFICIAL DGME private circular. Verify a doctor BMDC registration at bmdc.org.bd by registration number; only BMDC + ministry approved college degree + internship gives registration. Nursing admission is separate through BNMC (bnmc.gov.bd) circular. For any fee/date answer end with: official site-এ যাচাই করে নিন: dgme.gov.bd.",
+  "topic": "শিক্ষা: মেডিকেল MBBS/BDS ভর্তি (DGME)"
+ },
+ {
+  "id": "edu-madrasa-dakhil-alim-fazil-kamil",
+  "keywords": [
+   "মাদরাসা",
+   "দাখিল",
+   "আলিম",
+   "ফাজিল",
+   "কামিল",
+   "ইবতেদায়ি",
+   "madrasa",
+   "dakhil alim",
+   "fazil kamil",
+   "ebmeb",
+   "আলিম বিশ্ববিদ্যালয় ভর্তি",
+   "alim equivalent",
+   "কওমি আলিয়া পার্থক্য",
+   "qawmi alia difference",
+   "fazil result iau",
+   "আলিম পাস করে বিশ্ববিদ্যালয় ভর্তি",
+   "আলিম দিয়ে বিশ্ববিদ্যালয়"
+  ],
+  "source": "Bangladesh Madrasa Education Board (ebmeb.gov.bd) levels and Islamic Arabic University affiliation for Fazil/Kamil, cross-checked Dec 2026. Alim equivalence/Qawmi separation cross-checked Dec 2026.",
+  "text": "আলিয়া মাদরাসা ধারার ধাপ: ইবতেদায়ি (প্রাথমিক, ১ম–৫ম), দাখিল (মাধ্যমিক, SSC-সমমান), আলিম (উচ্চমাধ্যমিক, HSC-সমমান), ফাজিল (স্নাতক-সমমান) ও কামিল (স্নাতকোত্তর-সমমান)। ইবতেদায়ি, দাখিল ও আলিম স্তর বাংলাদেশ মাদরাসা শিক্ষা বোর্ডের (ebmeb.gov.bd) অধীনে, আর ফাজিল ও কামিল স্তর ইসলামি আরবি বিশ্ববিদ্যালয়ের অধিভুক্ত। দাখিল/আলিমে কুরআন-হাদিস-আরবির পাশাপাশি বাংলা, ইংরেজি, গণিত, বিজ্ঞানসহ সাধারণ বিষয়ও পড়ানো হয়, তাই দাখিলের পর সাধারণ কলেজে একাদশে বা আলিমের পর বিশ্ববিদ্যালয়ে আবেদনের পথ যোগ্যতা অনুযায়ী খোলা থাকে। ভর্তি, ফরম পূরণ, ফল ও সনদ সংশোধনের নিয়ম মাদরাসা বোর্ড/ইসলামি আরবি বিশ্ববিদ্যালয়ের নিজ বিজ্ঞপ্তি অনুযায়ী — সাধারণ বোর্ডের তারিখ ধরে নেওয়া যাবে না, CHECK OFFICIAL। কওমি মাদরাসা আলিয়া ধারা থেকে আলাদা ব্যবস্থা; কোন সনদ কোথায় সমমান হিসেবে গৃহীত হবে তা নির্দিষ্ট ভর্তি/চাকরির বিজ্ঞপ্তিতে যাচাই করতে হয়। Alim is full HSC equivalent and Dakhil full SSC equivalent for university admission and govt jobs, subject to each circular GPA/subject conditions. Qawmi madrasa is a separate system under its own boards (e.g. Al-Haiatul Ulya Lil-Jamiatil Qawmia), NOT the Madrasah Education Board; equivalence of a Qawmi certificate is decided by the specific admission/job circular. Fazil/Kamil notices and results: Islamic Arabic University iau.edu.bd.",
+  "topic": "শিক্ষা: মাদরাসা ধারা — দাখিল, আলিম, ফাজিল, কামিল"
+ },
+ {
+  "id": "edu-stipend-upobritti-pm-fellowship",
+  "keywords": [
+   "উপবৃত্তি",
+   "বৃত্তি",
+   "stipend",
+   "upobritti",
+   "প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্ট",
+   "PM fellowship",
+   "প্রধানমন্ত্রী ফেলোশিপ",
+   "মেধাবৃত্তি",
+   "dshe stipend",
+   "সমন্বিত উপবৃত্তি",
+   "HSP stipend",
+   "উপবৃত্তি ফি",
+   "stipend fee",
+   "বোর্ড বৃত্তি গেজেট",
+   "board scholarship gazette",
+   "ভর্তি সহায়তা",
+   "admission assistance pmeat",
+   "upobritti taka asheni"
+  ],
+  "source": "DSHE dshe.gov.bd scholarship/stipend notices (G2P EFT, MIS entry); PM Education Assistance Trust stipend reporting Dec 2026; pmfellowship.pmo.gov.bd portal — amounts/eligibility CHECK yearly notice. HSP/PMEAT G2P free application, board gazette, admission assistance amounts via PMEAT/BSS reports Nov-Dec 2026, amounts CHECK OFFICIAL.",
+  "text": "উপবৃত্তি/বৃত্তি একটিমাত্র কর্মসূচি নয়: প্রাথমিকে প্রাথমিক শিক্ষা উপবৃত্তি, মাধ্যমিক-উচ্চমাধ্যমিকে সমন্বিত উপবৃত্তি ও DSHE-র রাজস্ব খাতের মেধা/সাধারণ বৃত্তি, এবং প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের মাধ্যমে স্কুল-কলেজ-মাদরাসার বিভিন্ন স্তরে দরিদ্র ও মেধাবী শিক্ষার্থীদের উপবৃত্তি — কোন স্তরে ছাত্রী/ছাত্র কারা পাবেন, পরিমাণ ও শর্ত কর্মসূচি ও বছরভেদে বদলায়। টাকা সাধারণত G2P/EFT-তে শিক্ষার্থী/অভিভাবকের ব্যাংক বা মোবাইল ব্যাংকিং হিসাবে যায়, তথ্য এন্ট্রি হয় নিজ প্রতিষ্ঠানের মাধ্যমে, তাই প্রথম যোগাযোগ নিজ স্কুল/কলেজ/মাদরাসা ও উপজেলা শিক্ষা অফিস; dshe.gov.bd-তে বৃত্তি সংক্রান্ত নোটিশ দেখতে হয়, CHECK OFFICIAL। কেউ উপবৃত্তি পাইয়ে দেওয়ার নামে টাকা/OTP চাইলে প্রতারণা। প্রধানমন্ত্রী ফেলোশিপ আলাদা: বিদেশের শীর্ষ বিশ্ববিদ্যালয়ে মাস্টার্স/পিএইচডির জন্য প্রধানমন্ত্রীর কার্যালয়ের ফেলোশিপ (pmfellowship.pmo.gov.bd), যার চক্র/বিজ্ঞপ্তি সব বছর খোলা থাকে না — বিজ্ঞপ্তি না থাকলে আবেদন চলছে ধরা যাবে না। Integrated stipend (HSP, class 6-12 incl. madrasa equivalents) is run by PM Education Assistance Trust (pmeat.gov.bd) through institutions/HSP-MIS — student does not apply alone online; institution lists, verification committee checks, money goes G2P to guardian/student bank or mobile banking account. Application is FREE: anyone asking money/PIN/OTP for stipend is fraud. If money does not arrive, usual causes are wrong birth-registration number, guardian NID or mobile-banking account mismatch/inactive account — correct through own institution. Board merit/general scholarship (SSC/HSC) needs no separate application form: boards publish gazette from results; account details are given through institution to receive money; gazette on own board website notice/scholarship section. Admission assistance (one-time, PMEAT, online application in notice window; reported Tk 4,000 secondary / 6,000 higher secondary / 8,000 bachelor — CHECK OFFICIAL pmeat.gov.bd). Generally double govt stipend at same time is not allowed — CHECK programme policy. Polytechnic/madrasa students have separate DTE/DME stipend programmes. For any amount/date answer end with: official site-এ যাচাই করে নিন: pmeat.gov.bd / dshe.gov.bd.",
+  "topic": "শিক্ষা: উপবৃত্তি, বৃত্তি ও প্রধানমন্ত্রী ফেলোশিপ"
+ },
+ {
+  "id": "edu-nctb-textbook-free-books",
+  "keywords": [
+   "NCTB",
+   "পাঠ্যবই",
+   "বিনামূল্যে বই",
+   "textbook",
+   "nctb book",
+   "বোর্ড বই",
+   "পাঠ্যসূচি",
+   "syllabus NCTB"
+  ],
+  "source": "NCTB nctb.gov.bd homepage/functions pages (curriculum, free textbook distribution for declared levels, XI-XII marketed books) checked Dec 2026.",
+  "text": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB, nctb.gov.bd) প্রাক-প্রাথমিক থেকে উচ্চমাধ্যমিক পর্যন্ত শিক্ষাক্রম ও পাঠ্যবই তৈরি/পরিমার্জন করে। সরকার ঘোষিত শ্রেণি ও স্তরে (প্রাথমিক, মাধ্যমিক, ইবতেদায়ি, দাখিল, ভোকেশনালসহ) পাঠ্যবই বিনামূল্যে বিতরণ করা হয়, বই পাওয়া যায় নিজ শিক্ষাপ্রতিষ্ঠান থেকে; একাদশ-দ্বাদশের বই সাধারণত বাজার থেকে কিনতে হয় NCTB অনুমোদিত তালিকা অনুযায়ী। কোন বছরে কোন শ্রেণির পাঠ্যসূচি/বই বদলেছে তা NCTB-র নোটিশে জানানো হয়, তাই পুরনো বছরের বই/সিলেবাস ধরে পরীক্ষার প্রস্তুতি নেওয়ার আগে চলতি শিক্ষাবর্ষের পাঠ্যসূচি মিলিয়ে নিতে হয়, CHECK OFFICIAL nctb.gov.bd। পরীক্ষার প্রস্তুতিতে বোর্ড বই প্রথমে শেষ করে তারপর বোর্ড প্রশ্ন অনুশীলন করাই নিরাপদ পদ্ধতি; গাইড বই বোর্ড বইয়ের বিকল্প নয়। বই না পেলে প্রতিষ্ঠান প্রধান ও উপজেলা শিক্ষা অফিসে জানাতে হয়, বইয়ের জন্য কাউকে টাকা দেওয়ার কথা নয় যেখানে বিনামূল্যে বিতরণ ঘোষিত।",
+  "topic": "শিক্ষা: NCTB পাঠ্যবই ও বিনামূল্যে বই"
+ },
+ {
+  "id": "edu-certificate-correction-transcript-mofa-attestation",
+  "keywords": [
+   "সনদ সংশোধন",
+   "নাম সংশোধন সার্টিফিকেট",
+   "certificate correction",
+   "transcript",
+   "ট্রান্সক্রিপ্ট",
+   "MOFA attestation",
+   "সত্যায়ন",
+   "apostille",
+   "বিদেশে পড়াশোনা",
+   "study abroad attestation",
+   "ডুপ্লিকেট সনদ",
+   "duplicate certificate",
+   "সনদ হারিয়ে গেছে",
+   "certificate hariye geche",
+   "lost certificate",
+   "দ্বি-নকল",
+   "marksheet duplicate"
+  ],
+  "source": "Dhaka board certificate-correction process/fees via board citizen charter summaries Dec 2026; MOFA mission attestation pages (copenhagen/istanbul/manila.mofa.gov.bd: board/university → Ministry of Education → MOFA, e-Apostille since 29 July 2024) — CHECK own board/MOFA. Duplicate process/fees: Dhaka board online document form + posted fee list via Dec 2026 guides; GD/newspaper/institution papers cross-checked, board-specific CHECK.",
+  "text": "SSC/HSC সনদে নাম, বাবা-মায়ের নাম বা জন্মতারিখ ভুল থাকলে সংশোধনের আবেদন যে বোর্ডে পরীক্ষা দিয়েছেন সেই বোর্ডেই, সাধারণত নিজ শিক্ষাপ্রতিষ্ঠানের মাধ্যমে বোর্ডের অনলাইন ব্যবস্থায় (প্রতিষ্ঠানের EIIN লগইন লাগতে পারে) করতে হয়। কাগজপত্র সংশোধনের ধরন অনুযায়ী লাগে: জন্ম নিবন্ধন, বাবা-মায়ের NID, আগের সনদ/রেজিস্ট্রেশন কার্ড, এফিডেভিট ও পত্রিকায় বিজ্ঞাপন ইত্যাদি; নাম ও জন্মতারিখ একসঙ্গে নয়, আলাদা আবেদন লাগতে পারে এবং বয়স সংশোধনে সময়সীমা থাকতে পারে। ফি বোর্ডভেদে আলাদা (ঢাকা বোর্ডে নাম সংশোধনে প্রতি পরীক্ষায় ৫০০ টাকা ও বয়স সংশোধনে ১,০০০ টাকার তথ্য পাওয়া গেছে) — CHECK OFFICIAL নিজ বোর্ডের সিটিজেন চার্টার/অনলাইন নির্দেশিকা। অনুমোদনের পর সংশোধিত সনদ/ট্রান্সক্রিপ্টের ফ্রেশ কপির জন্য আলাদা আবেদন লাগতে পারে। বিদেশে পড়াশোনা/কাজের জন্য শিক্ষাগত সনদ সত্যায়নের সাধারণ ক্রম: সংশ্লিষ্ট বোর্ড/বিশ্ববিদ্যালয় → শিক্ষা মন্ত্রণালয় → পররাষ্ট্র মন্ত্রণালয় (MOFA) কনস্যুলার বিভাগ; বাংলাদেশ Apostille Convention-এ যোগ দেওয়ার পর e-Apostille অনলাইন ব্যবস্থাও আছে (mygov.bd/MOFA পোর্টাল), তবে গন্তব্য দেশ apostille গ্রহণ করে কি না আগে যাচাই করতে হয়, CHECK OFFICIAL mofa.gov.bd। Lost/damaged certificate or transcript: apply for duplicate (দ্বি-নকল) only to the board that issued it (Madrasah/Technical certificates to those boards, not a general board). Usual papers: police GD copy for the loss, newspaper lost notice where the board asks, institution head recommendation/permission, exam year/roll/registration; many boards now take the application online (Dhaka: efile.dhakaeducationboard.gov.bd document form). Dhaka board posted fee list: duplicate/fresh/English/provisional Tk 500, triplicate/quadruplicate Tk 700 — fees differ by board and change, CHECK OFFICIAL own board before paying, pay only official channel.",
+  "topic": "শিক্ষা: সনদ সংশোধন, ট্রান্সক্রিপ্ট ও বিদেশের জন্য সত্যায়ন"
+ },
+ {
+  "id": "tangail-12-upazilas-details",
+  "keywords": [
+   "টাঙ্গাইল উপজেলা",
+   "টাঙ্গাইলের ১২ উপজেলা",
+   "Tangail upazila list",
+   "Tangail 12 upazila",
+   "tangail koyti upazila",
+   "ঘাটাইল",
+   "মধুপুর",
+   "মির্জাপুর",
+   "কালিহাতী",
+   "সখিপুর"
+  ],
+  "source": "Banglapedia Tangail District https://en.banglapedia.org/index.php/Tangail_District ; Tangail District upazila/population 2022 table https://en.wikipedia.org/wiki/Tangail_District",
+  "text": "টাঙ্গাইল জেলায় মোট ১২টি উপজেলা: টাঙ্গাইল সদর, বাসাইল, ভূঞাপুর, দেলদুয়ার, ধনবাড়ী, ঘাটাইল, গোপালপুর, কালিহাতী, মধুপুর, মির্জাপুর, নাগরপুর ও সখিপুর। বাংলাপিডিয়া অনুযায়ী ঘাটাইল আয়তনে জেলার সবচেয়ে বড় উপজেলা (প্রায় ৪৫০.৭১ বর্গকিমি)। ২০২২ সালের জনশুমারির তালিকায় টাঙ্গাইল সদর সবচেয়ে জনবহুল উপজেলা (৬,০১,১৮৫ জন), তারপর মির্জাপুর, কালিহাতী ও ঘাটাইল। উপজেলা-ভিত্তিক সেবা, ইউএনও অফিস ও ইউনিয়নের তথ্যের জন্য সংশ্লিষ্ট উপজেলা পোর্টাল (tangail.gov.bd থেকে লিংক করা) দেখতে হয়; কর্মকর্তার নাম বদলাতে পারে বলে নাম মুখস্থ না করে পোর্টালে যাচাই করা উচিত।",
+  "topic": "Tangail local: 12 upazilas"
+ },
+ {
+  "id": "tangail-medical-college-general-hospital",
+  "keywords": [
+   "টাঙ্গাইল মেডিকেল কলেজ",
+   "টাঙ্গাইল জেনারেল হাসপাতাল",
+   "Tangail Medical College",
+   "Tangail General Hospital",
+   "tangail medical college hospital",
+   "কোদালিয়া হাসপাতাল",
+   "শেখ হাসিনা মেডিকেল কলেজ টাঙ্গাইল"
+  ],
+  "source": "Tangail Medical College https://en.wikipedia.org/wiki/Tangail_Medical_College ; Daily Star on 250-bed General Hospital est.1974 https://online-d11.thedailystar.net/health/healthcare/hospitals/news/tangail-hospital-crippled-manpower-crisis-4001921",
+  "text": "টাঙ্গাইল মেডিকেল কলেজ সরকারি মেডিকেল কলেজ, প্রতিষ্ঠিত ২০১৪ সালে, টাঙ্গাইল শহরের কোদালিয়া এলাকায় অবস্থিত এবং ঢাকা বিশ্ববিদ্যালয়ের অধিভুক্ত। আগে এর নাম ছিল শেখ হাসিনা মেডিকেল কলেজ, টাঙ্গাইল; স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় ৩০ অক্টোবর ২০২৪-এ নাম বদলে টাঙ্গাইল মেডিকেল কলেজ করে। সরকারি মেডিকেল কলেজের তালিকায় এর আসন ১২৫ দেখানো হয়েছে (ভর্তির বছরে আসন বদলাতে পারে, DGME বিজ্ঞপ্তি দেখতে হবে)। আলাদাভাবে টাঙ্গাইলের ২৫০ শয্যার জেনারেল হাসপাতাল ১৯৭৪ সালে ৫০ শয্যা নিয়ে শুরু হয়ে পরে ১০০ ও ২৫০ শয্যায় উন্নীত হয় বলে সংবাদ প্রতিবেদনে বলা হয়েছে। জরুরি সেবা, ICU, বেড বা ডাক্তারের বর্তমান অবস্থা সময়ের সঙ্গে বদলায়—হাসপাতালে যাওয়ার আগে সরাসরি যাচাই করতে হবে; এখানে কোনো ফোন নম্বর দেওয়া হয়নি কারণ অফিসিয়াল প্রকাশিত নম্বর যাচাই করা যায়নি।",
+  "topic": "Tangail local: medical college and general hospital"
+ },
+ {
+  "id": "tangail-mbstu-santosh-university",
+  "keywords": [
+   "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+   "ভাসানী বিশ্ববিদ্যালয় টাঙ্গাইল",
+   "MBSTU",
+   "Mawlana Bhashani Science and Technology University",
+   "mbstu tangail santosh",
+   "সন্তোষ বিশ্ববিদ্যালয়"
+  ],
+  "source": "MBSTU official SDG/about https://sdg.mbstu.ac.bd/ ; MBSTU history/departments https://en.wikipedia.org/wiki/Mawlana_Bhashani_Science_and_Technology_University",
+  "text": "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (MBSTU) টাঙ্গাইলের সন্তোষে অবস্থিত সরকারি বিশ্ববিদ্যালয়। ১৯৯৯ সালে সন্তোষে এর ভিত্তিপ্রস্তর স্থাপন হয় এবং ২৫ অক্টোবর ২০০৩-এ কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং (CSE) ও ইনফরমেশন অ্যান্ড কমিউনিকেশন টেকনোলজি (ICT)—এই দুই বিভাগে ৮৩ জন শিক্ষার্থী ও ৫ জন শিক্ষক নিয়ে পাঠদান শুরু হয়। পরে টেক্সটাইল ইঞ্জিনিয়ারিং, বায়োটেকনোলজি, ফার্মেসি, পরিবেশ বিজ্ঞান, ক্রিমিনোলজি, ব্যবসায় প্রশাসন, অর্থনীতি, ইংরেজিসহ অনেক বিভাগ চালু হয়েছে; বর্তমান তালিকায় ২০টি বিভাগের কথা বলা হয়। ভর্তি, বিভাগ ও সার্কুলারের সর্বশেষ তথ্যের জন্য অফিসিয়াল ওয়েবসাইট mbstu.ac.bd দেখতে হবে।",
+  "topic": "Tangail local: Mawlana Bhashani Science and Technology University"
+ },
+ {
+  "id": "tangail-major-govt-colleges-eiin",
+  "keywords": [
+   "সরকারি সা'দত কলেজ",
+   "করটিয়া কলেজ",
+   "কুমুদিনী সরকারি কলেজ",
+   "মাওলানা মোহাম্মদ আলী কলেজ",
+   "এম এম আলী কলেজ",
+   "Saadat College Tangail EIIN",
+   "Kumudini College EIIN",
+   "MM Ali College Kagmari",
+   "tangail college eiin"
+  ],
+  "source": "Saadat College official https://www.saadatcollege.gov.bd/en/about ; Kumudini College Banglapedia https://en.banglapedia.org/index.php?title=Kumudini_College and official https://kgc.ac.bd/about/ ; MM Ali College Banglapedia https://en.banglapedia.org/index.php?title=Maulana_Mohammad_Ali_College",
+  "text": "টাঙ্গাইলের তিনটি ঐতিহ্যবাহী সরকারি কলেজ: (১) সরকারি সা'দত কলেজ, করটিয়া—১৯২৬ সালে জমিদার ওয়াজেদ আলী খান পন্নী তাঁর দাদা সা'দত আলী খান পন্নীর নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ হয়, EIIN 114747, কলেজ কোড 5301, ঠিকানা করটিয়া, টাঙ্গাইল-১৯০৩ (কলেজের অফিসিয়াল সাইট অনুযায়ী)। (২) কুমুদিনী সরকারি কলেজ, টাঙ্গাইল শহরের বিশ্বাস বেতকায় অবস্থিত মহিলা কলেজ—১৯৪৩ সালে রণদা প্রসাদ সাহা (আর পি সাহা) মায়ের নামে প্রতিষ্ঠা করেন, ১৯৭৯ সালে জাতীয়করণ, EIIN 114743। (৩) সরকারি মাওলানা মোহাম্মদ আলী কলেজ (এম এম আলী কলেজ), কাগমারী—১৯৫৭ সালে মাওলানা আবদুল হামিদ খান ভাসানী খিলাফত নেতা মোহাম্মদ আলী জওহরের নামে প্রতিষ্ঠা করেন, ১৯৭৫ সালে জাতীয়করণ, EIIN 114744। ভর্তির জন্য EIIN ও কলেজ কোড জাতীয় বিশ্ববিদ্যালয়/শিক্ষা বোর্ডের চলতি বিজ্ঞপ্তিতে মিলিয়ে নিতে হবে।",
+  "topic": "Tangail local: Saadat, Kumudini and MM Ali colleges"
+ },
+ {
+  "id": "tangail-textile-engineering-college-kalihati",
+  "keywords": [
+   "টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ",
+   "টেক্সটাইল ইনস্টিটিউট টাঙ্গাইল",
+   "Tangail Textile Engineering College",
+   "TTEC Kalihati",
+   "tangail textile college admission",
+   "বুটেক্স অধিভুক্ত কলেজ টাঙ্গাইল"
+  ],
+  "source": "Tangail Textile Engineering College https://en.wikipedia.org/wiki/Tangail_Textile_Engineering_College ; BUTEX affiliated institutes https://newsite.butex.edu.bd/all-affiliate-institutes ; renaming Dhaka Tribune https://www.dhakatribune.com/bangladesh/government-affairs/373295/sheikh-family-names-removed-from-11-more",
+  "text": "টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ (TTEC) কালিহাতী উপজেলার বাঘুটিয়া, ধুনাইল এলাকায় অবস্থিত সরকারি টেক্সটাইল কলেজ। ২০০৭ সালে বাংলাদেশ ইনস্টিটিউট অব টেক্সটাইল টেকনোলজি (BITT) নামে টেক্সটাইল ইনস্টিটিউট, টাঙ্গাইলের অস্থায়ী ক্যাম্পাসে শুরু হয়; পরে বঙ্গবন্ধু টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ নাম ছিল, ২০২৫ সালের ফেব্রুয়ারিতে নাম বদলে টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ হয়। এটি বস্ত্র ও পাট মন্ত্রণালয়ের অধীন বস্ত্র অধিদপ্তরের নিয়ন্ত্রণে এবং ২০১৬-১৭ শিক্ষাবর্ষ থেকে বাংলাদেশ ইউনিভার্সিটি অব টেক্সটাইলসের (BUTEX) অধিভুক্ত। এখানে ৪ বছর মেয়াদি বি.এসসি. ইন টেক্সটাইল ইঞ্জিনিয়ারিংয়ে ইয়ার্ন, ফ্যাব্রিক, ওয়েট প্রসেস ও অ্যাপারেল—প্রতিটিতে ৩০টি করে মোট ১২০ আসনের তালিকা পাওয়া যায়; ভর্তি সাধারণত ডিপ্লোমা ইন টেক্সটাইল পটভূমির শিক্ষার্থীদের জন্য, চলতি সার্কুলার BUTEX/কলেজ সাইটে যাচাই করতে হবে।",
+  "topic": "Tangail local: textile engineering college and institute"
+ },
+ {
+  "id": "tangail-transport-railway-jamuna-bridge",
+  "keywords": [
+   "টাঙ্গাইল রেলওয়ে স্টেশন",
+   "যমুনা সেতু",
+   "বঙ্গবন্ধু সেতু",
+   "যমুনা রেল সেতু",
+   "Tangail railway station",
+   "Jamuna Bridge Tangail Bhuapur",
+   "tangail train station",
+   "ইব্রাহিমাবাদ স্টেশন"
+  ],
+  "source": "Banglapedia Jamuna Bridge https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge ; Tangail railway station https://en.wikipedia.org/wiki/Tangail_railway_station ; Daily Star Jamuna Rail Bridge March 2025 https://www.thedailystar.net/news/bangladesh/news/jamuna-rail-bridge-inaugurated-trains-run-120-kmh-3851231",
+  "text": "টাঙ্গাইল রেলওয়ে স্টেশন শহরের প্রধান স্টেশন, জামতৈল–জয়দেবপুর রেললাইনে অবস্থিত, ঢাকা থেকে প্রায় ৯৭ কিমি উত্তর-পশ্চিমে; স্টেশনটি ২০০৩ সালে চালু হয় এবং এতে ২টি প্ল্যাটফর্ম আছে। টাঙ্গাইল জেলার অন্য স্টেশনের মধ্যে মির্জাপুর, করটিয়া, মহেরা, ভূঞাপুর, হেমনগর ও ইব্রাহিমাবাদ উল্লেখযোগ্য। যমুনা বহুমুখী সেতু (আগের নাম বঙ্গবন্ধু সেতু) ভূঞাপুর, টাঙ্গাইল (পূর্ব তীর) ও সিরাজগঞ্জের (পশ্চিম তীর) মধ্যে যমুনা নদীর ওপর ৪.৮ কিমি দীর্ঘ; ২৩ জুন ১৯৯৮-এ যান চলাচলের জন্য খুলে দেওয়া হয় এবং ২৬ ফেব্রুয়ারি ২০২৫-এ নাম যমুনা সেতু করা হয়। এর প্রায় ৩০০ মিটার উজানে নতুন যমুনা রেলওয়ে সেতু (৪.৮ কিমি, ডাবল ট্র্যাক) দিয়ে ১২ ফেব্রুয়ারি ২০২৫ থেকে বাণিজ্যিক ট্রেন চলা শুরু হয় এবং মার্চ ২০২৫-এ আনুষ্ঠানিক উদ্বোধন হয়; টাঙ্গাইল পাশের স্টেশনের নাম ইব্রাহিমাবাদ। ট্রেনের সময়সূচি বদলায়—eticket.railway.gov.bd-তে যাচাই করতে হবে।",
+  "topic": "Tangail local: railway station and Jamuna bridges"
+ },
+ {
+  "id": "tangail-heritage-mohera-atia-dhanbari-pakutia",
+  "keywords": [
+   "মহেরা জমিদার বাড়ি",
+   "আতিয়া মসজিদ",
+   "ধনবাড়ী মসজিদ",
+   "ধনবাড়ী নবাব বাড়ি",
+   "পাকুটিয়া জমিদার বাড়ি",
+   "Mohera Zamindar Bari",
+   "Atia Mosque Tangail",
+   "Dhanbari Mosque",
+   "Pakutia Zamindar Bari",
+   "tangail dorshonio sthan"
+  ],
+  "source": "Banglapedia Atiya Mosque https://en.banglapedia.org/index.php?title=Atiya_Mosque ; Banglapedia Dhanbari Mosque https://en.banglapedia.org/index.php?title=Dhanbari_Mosque ; Mohera Zamindar Bari https://en.wikipedia.org/wiki/Mohera_Zamindar_Bari ; Pakutia https://en.wikipedia.org/wiki/Palace_of_Pakutia",
+  "text": "টাঙ্গাইলের বিখ্যাত ঐতিহাসিক জায়গা: (১) মহেরা জমিদার বাড়ি, মির্জাপুর—প্রায় ১৮৯০ সালে কলকাতা থেকে আসা দুই ভাই কালীচরণ সাহা ও আনন্দ সাহা গড়েন, টাঙ্গাইল শহর থেকে প্রায় ১৮ কিমি দূরে প্রায় ৮ একর জায়গায় চৌধুরী, আনন্দ, মহারাজ ও কালীচরণ লজ আছে; এখন এটি পুলিশ ট্রেনিং সেন্টার (১৯৯০ সালে স্কুল থেকে সেন্টারে উন্নীত)। (২) আতিয়া মসজিদ, দেলদুয়ার—টাঙ্গাইল শহর থেকে প্রায় ৬ কিমি দক্ষিণে আতিয়া গ্রামে; শিলালিপি অনুযায়ী ১৬১০-১১ সালে সম্রাট জাহাঙ্গীরের আমলে সৈয়দ খান পন্নী শাহ বাবা কাশ্মীরীর সম্মানে নির্মাণ করেন, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত স্থাপনা, একসময় ১০ টাকার নোটে এর ছবি ছিল বলে '১০ টাকার মসজিদ' নামেও পরিচিত। (৩) ধনবাড়ী মসজিদ ও নবাব মঞ্জিল, ধনবাড়ী—মসজিদে কোনো শিলালিপি নেই, প্রত্নতত্ত্ববিদদের মতে জাহাঙ্গীরের আমলের; নবাব সৈয়দ নওয়াব আলী চৌধুরী (১৮৬৩-১৯২৯) এটি সম্প্রসারণ করেন, পাশে তাঁর সমাধি। জনপ্রিয় '৭০০ বছরের পুরনো' দাবিটি বাংলাপিডিয়ার তথ্যের সঙ্গে মেলে না, তাই নিশ্চিত বলে বলা যাবে না। (৪) পাকুটিয়া জমিদার বাড়ি, নাগরপুর—রামকৃষ্ণ সাহা মণ্ডলের বংশধর তিন ভাইয়ের জন্য ১৯১৫ সালে তিনটি প্রাসাদ (বড়, মেজো ও ছোট তরফ) তৈরি হয়; বড় ভবনে এখন পাকুটিয়া বিসিআরজি ডিগ্রি কলেজ চলে।",
+  "topic": "Tangail local: famous heritage places"
+ },
+ {
+  "id": "tangail-madhupur-forest-pineapple-gi",
+  "keywords": [
+   "মধুপুর বন",
+   "মধুপুর জাতীয় উদ্যান",
+   "মধুপুরের আনারস",
+   "Madhupur pineapple GI",
+   "Madhupur forest Tangail",
+   "madhupur anaros",
+   "জলছত্র বাজার"
+  ],
+  "source": "Dhaka Tribune Madhupur pineapple GI 24 Sep 2024 https://www.dhakatribune.com/bangladesh/nation/359852/recommendation-made-for-gi-recognition-of-madhupur ; Dhaka Tribune GI pineapple/Jalchhatra https://www.dhakatribune.com/bangladesh/nation/414265/madhupur-pineapple-wins-countrywide-recognition-as",
+  "text": "মধুপুর টাঙ্গাইলের উত্তরের উপজেলা, লাল মাটির মধুপুর গড় ও শালবনের জন্য পরিচিত; মধুপুর জাতীয় উদ্যান এই শালবনের একটি সংরক্ষিত অংশ। মধুপুরের আনারস ২৪ সেপ্টেম্বর ২০২৪-এ বাংলাদেশের ভৌগোলিক নির্দেশক (GI) পণ্য হিসেবে নিবন্ধিত হয়। প্রধান জাত জলডুগি (হানিকুইন, ছোট ও খুব মিষ্টি, মূলত মে-জুনে ওঠে) ও ক্যালেন্ডার (জায়ান্ট কিউ, বড়, মূলত জুলাই-আগস্টে ওঠে)। জলছত্র মধুপুরের সবচেয়ে বড় আনারসের বাজার/হাট হিসেবে পরিচিত। দাম ও উৎপাদনের হিসাব প্রতি মৌসুমে বদলায়, তাই পুরনো দামকে বর্তমান দাম বলে বলা যাবে না।",
+  "topic": "Tangail local: Madhupur forest and pineapple"
+ },
+ {
+  "id": "tangail-saree-porabari-chomchom-karatia-haat",
+  "keywords": [
+   "টাঙ্গাইল শাড়ি",
+   "পাথরাইল শাড়ি",
+   "পোড়াবাড়ীর চমচম",
+   "করটিয়া হাট",
+   "Tangail saree GI UNESCO",
+   "Porabari chomchom",
+   "Karatia haat",
+   "tangail sari pathrail",
+   "porabari chomchom gi"
+  ],
+  "source": "TBS Tangail saree GI/Pathrail https://www.tbsnews.net/features/panorama/tangail-saree-fiasco-why-cry-over-gi-tag-when-we-cant-make-use-it-789718?amp ; New Age Porabari Chamcham GI 25 Apr 2024 https://www.newagebd.net/print/post/278989 ; Daily Star Karatia/Bajitpur haat https://www.thedailystar.net/news/bangladesh/news/made-tangail-3015471",
+  "text": "টাঙ্গাইল শাড়ি মূলত দেলদুয়ার ও টাঙ্গাইল সদরের পাথরাইল, নলশোধা, চণ্ডী, বাজিতপুরসহ তাঁতিপাড়ায় বোনা হয়; বসাক সম্প্রদায়সহ তাঁতিরা এই ঐতিহ্যের ধারক। বাংলাদেশে টাঙ্গাইল শাড়ি ২০২৪ সালের ফেব্রুয়ারিতে GI পণ্য হিসেবে স্বীকৃতি পায় (সনদ হস্তান্তর এপ্রিল ২০২৪) এবং ২০২৫ সালের ডিসেম্বরে টাঙ্গাইলের ঐতিহ্যবাহী শাড়ি বুনন শিল্প UNESCO-র বিমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় ওঠে। পোড়াবাড়ীর চমচম টাঙ্গাইল শহরের পশ্চিমে ধলেশ্বরী তীরের পোড়াবাড়ী গ্রামের বিখ্যাত মিষ্টি; টাঙ্গাইল জেলা প্রশাসনের আবেদনে ২৫ এপ্রিল ২০২৪-এ এটি GI পণ্য হিসেবে স্বীকৃতি পায়। শাড়ির পাইকারি বেচাকেনার বড় সাপ্তাহিক হাট করটিয়া হাট (টাঙ্গাইল শহর থেকে প্রায় ৭ কিমি) ও বাজিতপুর হাট; করটিয়া হাট সাধারণত মঙ্গলবার থেকে বৃহস্পতিবার পর্যন্ত চলে বলে প্রতিবেদনে বলা হয়—যাওয়ার আগে দিন যাচাই করা ভালো।",
+  "topic": "Tangail local: saree, Porabari chomchom and Karatia haat"
+ },
+ {
+  "id": "tangail-administration-municipality-rivers",
+  "keywords": [
+   "টাঙ্গাইল জেলা প্রশাসক",
+   "ডিসি অফিস টাঙ্গাইল",
+   "টাঙ্গাইল পৌরসভা",
+   "টাঙ্গাইলের নদী",
+   "লৌহজং নদী",
+   "Tangail DC office",
+   "Tangail municipality",
+   "Tangail rivers Louhajang",
+   "dc tangail email"
+  ],
+  "source": "Tangail district portal officers https://tangail.gov.bd/pages/officers ; Tangail city/municipality https://en.wikipedia.org/wiki/Tangail ; Tangail rivers/Louhajang https://en.wikipedia.org/wiki/Tangail_District and https://en.wikipedia.org/wiki/Louhajang_River",
+  "text": "টাঙ্গাইল জেলা প্রশাসকের কার্যালয়ের অফিসিয়াল ওয়েবসাইট tangail.gov.bd; সেখানে প্রকাশিত জেলা প্রশাসকের অফিসিয়াল ইমেইল dctangail@mopa.gov.bd ও অফিস ফোন ০২৯৯৭৭১৪৯০২ (কর্মকর্তা বদলালে নাম বদলায়, তাই বর্তমান ডিসি/এসপির নাম এই তথ্যে স্থায়ীভাবে বলা হয়নি—পোর্টালে যাচাই করতে হবে)। টাঙ্গাইল পৌরসভা প্রতিষ্ঠিত হয় ১ জুলাই ১৮৮৭-তে; বর্তমান কাঠামোয় শহর ১৮টি ওয়ার্ডে বিভক্ত (১৯৯৯ সালে পুনর্গঠন) এবং আয়তন প্রায় ৩৫.২২ বর্গকিমি, ওয়েবসাইট tangailpourashava.gov.bd। টাঙ্গাইলের প্রধান নদী যমুনা (জেলার পশ্চিম সীমানা), ধলেশ্বরী, বংশী, লৌহজং, ঝিনাই, এলেংজানি, ফটিকজানি, পুংলি ও তুরাগ। লৌহজং যমুনা থেকে ভূঞাপুরের গাবসাইন এলাকায় শাখা হয়ে টাঙ্গাইল শহর ও করটিয়ার পাশ দিয়ে বয়ে বংশীতে মেশে; নদীটি এখন অনেকটাই মৃতপ্রায় বলে বর্ণনা করা হয়।",
+  "topic": "Tangail local: administration, municipality and rivers"
+ },
+ {
+  "id": "life-mfs-bkash-nagad-cashout-charges",
+  "topic": "Daily life - mobile banking cash out",
+  "keywords": [
+   "বিকাশ ক্যাশ আউট চার্জ",
+   "নগদ ক্যাশ আউট",
+   "bkash cash out charge",
+   "nagad cash out",
+   "priyo agent",
+   "cash out khoroch koto",
+   "16247",
+   "16167"
+  ],
+  "text": "bKash agent Cash Out (official bKash page, checked 2026-12-17): from up to 2 Priyo Agents, 13.95 taka per 1,000 up to 50,000 taka per calendar month; from other agents 18.50 taka per 1,000, via app or *247#. If a Priyo transaction crosses the 50,000 limit, 18.50/thousand applies to that transaction. For Cash Out of 5,000 taka or more at an agent, bKash says to mention NID number and write account number/amount in agent register; always enter PIN yourself, check agent number, amount and confirmation SMS, never share PIN/OTP. Nagad published rates reported from its official pages in Nov-Dec 2026: Regular app 12.99 taka per 1,000 (VAT included), *167# USSD and Nagad Islamic 15 taka per 1,000; limits/charges change, so the amount shown on the app/USSD confirmation screen before PIN is final. Helplines: bKash 16247, Nagad 16167 / 096 096 16167. If someone calls claiming to be bKash/Nagad and asks PIN/OTP, hang up and call helpline yourself.",
+  "source": "bKash official https://www.bkash.com/en/products-services/cashout-from-agent ; Nagad official limits/charges via https://nagad.com.bd/en/services/experience_nagad/ (rates cross-checked Nov-Dec 2026 reports of Nagad page)"
+ },
+ {
+  "id": "life-railway-booking-classes",
+  "topic": "Daily life - railway booking",
+  "keywords": [
+   "ট্রেনের টিকিট",
+   "রেল সেবা",
+   "train ticket booking",
+   "rail sheba",
+   "shovan chair snigdha",
+   "ticket kobe pawa jay",
+   "eticket railway"
+  ],
+  "text": "Bangladesh Railway online tickets: buy only on eticket.railway.gov.bd or official Rail Sheba app published by Bangladesh Railway (fake apps: railway takes no liability). Official site says tickets can be bought online ten days in advance; pay by bKash, Nagad, Rocket, Upay, Tap or Mastercard/Visa/DBBL Nexus card. If money is deducted but ticket/confirmation not received, refund by bank/MFS within 8 business days; ticket copy can be downloaded from purchase history. Seat guide (official): AC-B = AC cabin berth (night), AC-S = AC cabin seat (day), Snigdha = AC chair, F-Berth/F-Seat/F-Chair = non-AC first class berth/seat/chair, S-Chair (Shovan Chair) = non-AC chair, Shovan = non-AC flat bench, Shulov = non-AC wooden bench. Extra-coach tickets: +20% Shovon, +30% Snigdha/upper class. Eid and special periods have separate notices - check official site that day. Refund rules are separate existing chunk; do not buy from black-market/social media sellers.",
+  "source": "Bangladesh Railway E-Ticketing Service official https://eticket.railway.gov.bd/ (checked 2026-12-17)"
+ },
+ {
+  "id": "life-consumer-dncrp-complaint",
+  "topic": "Daily life - consumer rights",
+  "keywords": [
+   "16121",
+   "DNCRP",
+   "DNCRP complaint",
+   "consumer complaint",
+   "consumer rights bangladesh",
+   "dam beshi",
+   "online shop refund complaint",
+   "online shopping ovijog",
+   "ovijog kivabe korbo",
+   "vokta odhikar ovijog",
+   "অভিযোগ",
+   "ভোক্তা অধিকার",
+   "ভোক্তা অধিকার অভিযোগ",
+   "মেয়াদোত্তীর্ণ পণ্য"
+  ],
+  "text": "Consumer complaint in Bangladesh: Directorate of National Consumers' Right Protection (DNCRP, জাতীয় ভোক্তা-অধিকার সংরক্ষণ অধিদপ্তর) hotline 16121 (24/7 guidance). Formal complaint should be in writing/online/email within 30 days of the problem under Consumers' Right Protection Act 2009 section 60 - keep receipt, photos, seller name/address, price proof. Online complaint portal dncrp.com (linked from dncrp.gov.bd), email nccc@dncrp.gov.bd, or district/head office (TCB Bhaban, Karwan Bazar, Dhaka). Examples: charging above fixed/MRP price, fake/adulterated/expired goods, short weight, false advertising, not delivering paid online order. If allegation is proved and seller is fined, complainant may receive 25% of the fine. A phone call alone may not complete formal filing, so submit written/online complaint and keep tracking/reference number. This is general information, not legal advice.",
+  "source": "DNCRP official dncrp.gov.bd / dncrp.com, hotline 16121; Consumers' Right Protection Act 2009 s.60 (cross-checked 2026)"
+ },
+ {
+  "id": "life-weather-cyclone-signals-bmd",
+  "topic": "Daily life - weather cyclone flood safety",
+  "keywords": [
+   "ঘূর্ণিঝড় সংকেত",
+   "cyclone signal koto",
+   "BMD signal",
+   "danger signal 8 9 10",
+   "1090 weather",
+   "bonna safety",
+   "আবহাওয়া সতর্কতা"
+  ],
+  "text": "Bangladesh cyclone signals (BMD, sea ports Chattogram/Cox's Bazar/Mongla/Payra): 1 Distant Cautionary, 2 Distant Warning (storm far at sea), 3 Local Cautionary (squally 40-50 km/h may affect port), 4 Local Warning (51-61 km/h), 5/6/7 Danger (62-88 km/h, crossing left/right/over-near port), 8/9/10 Great Danger (89+ km/h severe cyclone, left/right/over-near), 11 communication failure and local officials consider weather extremely dangerous. River ports use separate signals 1-4; do not mix them with sea-port numbers. Coastal flags: 1 flag cautionary, 2 danger, 3 great danger - go to cyclone shelter/pucca safe building with family when authorities/CPP volunteers say evacuate, do not wait to see water. Dial 1090 toll-free for disaster/weather warnings, follow BMD bulletin (bmd.gov.bd) and local administration, not Facebook rumours. For flood: move documents/medicine/dry food high, switch off electricity if water enters home, never walk/drive through fast floodwater, avoid fallen electric wires.",
+  "source": "Bangladesh Meteorological Department https://cap.bmd.gov.bd/bmd-cap-alerts/ and Standing Orders on Disaster signal definitions; DDM household guidance, 1090"
+ },
+ {
+  "id": "life-health-dengue-warning-signs",
+  "topic": "Health general - dengue",
+  "keywords": [
+   "ডেঙ্গু জ্বর",
+   "dengue warning signs",
+   "dengue hole ki korbo",
+   "platelet dengue",
+   "ডেঙ্গুতে প্যারাসিটামল",
+   "mosha dengue"
+  ],
+  "text": "General information only, not medical advice - see a doctor/health facility for fever in dengue season, especially children, pregnant people, elderly or chronic disease. Dengue has no specific antiviral medicine; rest, fluids and paracetamol/acetaminophen for fever as directed by a clinician/pharmacist. Do NOT take aspirin or ibuprofen/NSAID painkillers for suspected dengue unless a doctor says so, because bleeding risk can increase. Go to hospital/emergency immediately if warning signs appear, often 24-48 hours after fever falls: severe belly pain/tenderness, vomiting 3+ times in 24 hours or persistent vomiting, bleeding nose/gums, vomit blood or black/bloody stool, feeling very tired/restless/irritable, difficulty breathing, very little urine, cold/pale skin or fainting. Prevent: remove stagnant water in pots/tyres/roof, cover water containers, use mosquito net/repellent, wear long sleeves. Expert note: platelet number alone does not decide treatment; doctor assessment matters.",
+  "source": "CDC Dengue treatment/warning signs https://www.cdc.gov/dengue/treatment/index.html ; WHO dengue guidance"
+ },
+ {
+  "id": "life-health-diarrhoea-ors-zinc",
+  "topic": "Health general - diarrhoea ORS",
+  "keywords": [
+   "ডায়রিয়া ওরস্যালাইন",
+   "ORS saline",
+   "diarrhoea baccha",
+   "patla paykhana",
+   "zinc diarrhoea",
+   "ors kivabe banabo"
+  ],
+  "text": "General information only - seek care urgently for dehydration, blood in stool, repeated vomiting, high fever, very thirsty/dry mouth, sunken eyes, little/no urine, weakness/unconsciousness, or a small baby. Main danger in diarrhoea is dehydration. Give oral rehydration solution (ORS/ওরস্যালাইন) made exactly as packet says with clean water, in small frequent sips; continue breastfeeding and normal feeding. WHO/UNICEF: for children, ORS plus zinc supplement (commonly 20 mg/day over 6 months, 10 mg/day under 6 months, for 10-14 days) reduces duration/severity - dose/product should be confirmed by health worker/pharmacist, as formulations vary. Do not stop fluids because stool continues; ORS replaces lost water/salt, it does not instantly stop diarrhoea. Avoid self-starting antibiotics or anti-diarrhoea medicine for children without medical advice. Wash hands with soap, use safe water and clean toilet.",
+  "source": "WHO zinc/ORS https://www.who.int/tools/elena/bbc/zinc-diarrhoea ; UNICEF ORS and Zinc update"
+ },
+ {
+  "id": "life-health-snake-bite-first-aid",
+  "topic": "Health general - snake bite",
+  "keywords": [
+   "সাপে কামড়ালে",
+   "snake bite ki korbo",
+   "sap kamor first aid",
+   "ojha snake",
+   "antivenom hospital"
+  ],
+  "text": "General information only - snake bite is an emergency: call 999 / go to nearest hospital with antivenom capability immediately, do not wait for symptoms and do not go to ojha/traditional healer first. Keep person calm and still, keep bitten limb immobilised with splint/sling, remove rings/bangles/tight items/tabij before swelling, gently cover bite. Do NOT tie tight tourniquet/ligature, cut, suck venom, apply herbs/stone/chemicals/ice, or give aspirin/NSAID. If a tight band was already tied, do not release it before hospital staff/resuscitation are ready. Note time of bite and, only if safe, photo of snake - do not try to catch/kill it. Antivenom is hospital treatment decided by doctors after signs/tests; not every bite needs it, but only hospital assessment can decide. Expert note: painless night bite (possible krait) still needs urgent hospital care.",
+  "source": "Bangladesh DGHS Learner's Guide for Management of Snakebite (summary https://guidelines.abdullahdmc.com/topics/snake-bite/bd-dghs/ ); WHO snakebite first aid"
+ },
+ {
+  "id": "life-health-heatstroke-heatwave",
+  "topic": "Health general - heatstroke",
+  "keywords": [
+   "হিটস্ট্রোক",
+   "heatstroke lokkhon",
+   "gorome matha ghora",
+   "heatwave safety",
+   "rod e osustho"
+  ],
+  "text": "General information only. Heatwave safety: drink water regularly, stay shade/cool room, light loose clothes, avoid heavy work in hottest hours, never leave child/elderly in closed vehicle. Heatstroke is a medical emergency: faint/dizzy/nauseous, confusion/delirium, convulsions, unconsciousness, hot skin or stopping sweating in extreme heat - call 999/ambulance immediately, move person to shade/cool place, loosen/remove extra clothing, cool aggressively with cold wet cloths/towels, fanning, ice packs if available while waiting. WHO says do not give aspirin or paracetamol for heatstroke; position unconscious person on side and monitor breathing. If dizzy/weak/intense thirst/headache or muscle cramps: rest in cool place, drink water/ORS with electrolytes, seek medical help if cramps >1 hour, vomiting, symptoms persist, or person is elderly, pregnant, child or has heart/kidney disease. Expert note: cooling + emergency care first, do not delay for home remedies.",
+  "source": "WHO Heatwaves: How to stay cool https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool"
+ },
+ {
+  "id": "life-electricity-complaint-hotlines",
+  "topic": "Daily life - electricity bill complaint",
+  "keywords": [
+   "বিদ্যুৎ বিল অভিযোগ",
+   "load shedding complaint",
+   "DESCO 16120 DPDC 16116 NESCO 16603",
+   "16999 electricity",
+   "bidyut nai ovijog",
+   "prepaid meter problem"
+  ],
+  "text": "Electricity complaint Bangladesh: first check your bill/prepaid card for distributor name, customer/account and meter number. Integrated Power Division call centre 16999 can route to all distribution companies. Direct hotlines reported by Power Division/UNB: DPDC 16116 (south Dhaka/Narayanganj side), DESCO 16120 (north Dhaka/Tongi side), NESCO 16603 (Rajshahi/Rangpur urban), WZPDCL 16117, BPDB 16200, BREB/Palli Bidyut 16899. For load shedding/power cut, wrong bill, meter or prepaid token problem, call your distributor, note complaint/reference number, date and officer name; if unresolved, go to local NOCS/zonal office grievance officer, then government Grievance Redress System grs.gov.bd / BERC consumer complaint route. Do not pay anyone cash to 'fix bill' without official receipt. Emergency only: fallen live wire, sparking, fire or electric shock - keep distance and call 999 first, not billing hotline.",
+  "source": "Power Division hotlines via UNB https://unb.com.bd/category/Bangladesh/power-division-meeting-reviews-high-electricity-bill-complaints/189733 ; distributor hotlines cross-checked 2026"
+ },
+ {
+  "id": "life-sim-registration-nid-check",
+  "topic": "Daily life - SIM registration safety",
+  "keywords": [
+   "আমার এনআইডিতে কয়টা সিম",
+   "SIM check *16001#",
+   "nid diye sim check",
+   "biometric sim registration",
+   "ojana sim bondho",
+   "BTRC 100"
+  ],
+  "text": "Check SIMs registered under your NID (BTRC NEIR official method): from a mobile number registered with your NID, dial *16001#, enter last 4 digits of NID when asked; SMS lists mobile numbers registered under your NID across all operators. Compare with SIMs you actually own. Current enforced limit reported in 2025-2026 is 10 SIMs per NID across all operators combined (not per operator); proposals to reduce to 5 were reported but not to be treated as in force unless BTRC/operator official notice says so - check latest notice. If unknown/unused SIM appears: go to that operator's customer care centre with original NID, biometric verification, ask de-registration of specific number and keep reference; re-check *16001# after a few days. If operator does not help, BTRC hotline 100. Safety: *16001# needs only last 4 NID digits on your own phone; never give full NID photo, fingerprint, OTP/PIN to caller/shop for 'checking' or extra SIM registration. When buying SIM, confirm exactly one number is being registered with your fingerprint.",
+  "source": "BTRC NEIR Citizen official https://neir.btrc.gov.bd/ (*16001# method); BTRC/operator notices on 10-SIM limit cross-checked Dec 2026"
+ },
+ {
+  "id": "jobs-bcs-written-viva",
+  "topic": "jobs",
+  "keywords": [
+   "BCS লিখিত",
+   "BCS ভাইভা",
+   "বিসিএস রিটেন",
+   "BCS written",
+   "BCS viva",
+   "bcs likhito prostuti",
+   "cadre choice"
+  ],
+  "text": "- General BCS (BPSC, bpsc.gov.bd) has 3 stages: preliminary screening, written, viva. Preliminary marks do NOT count in final merit. - Written (general cadre): 900 marks — Bangla 200, English 200, Bangladesh Affairs 200, International Affairs 100, Mathematical Reasoning + Mental Ability 100, General Science & Technology 100. Technical/professional cadres have post-related subject papers and a different Bangla split; both-cadre candidates sit extra papers. - Viva: 100 marks in recent cycles (47th BCS onward; older cycles were 200). Final merit = written + viva (1000 for general cadre). Board asks about yourself, your subject, cadre choices, Bangladesh and current affairs. - Special BCS (e.g. health) can differ: MCQ written + viva, no descriptive written. - Age, qualification, fees, dates, syllabus and cadre list change per circular — CHECK OFFICIAL circular at bpsc.gov.bd / bpsc.teletalk.com.bd before applying or planning. Never pay anyone promising BCS selection.",
+  "source": "BPSC official site bpsc.gov.bd and bpsc.teletalk.com.bd (circular is final); cross-checked Dec 2026 reporting of 50th/51st BCS structure (written 900 + viva 100, prelim screening only)."
+ },
+ {
+  "id": "jobs-govt-circular-teletalk-verify",
+  "topic": "jobs",
+  "keywords": [
+   "সরকারি চাকরি সার্কুলার",
+   "টেলিটক আবেদন",
+   "govt job circular",
+   "teletalk apply",
+   "sorkari chakri abedon",
+   "alljobs teletalk",
+   "চাকরির বিজ্ঞপ্তি যাচাই"
+  ],
+  "text": "- Verify any government job circular on the recruiting organisation's official .gov.bd website first; Facebook/job sites only copy it and can be wrong or fake. Running Teletalk applications are listed at alljobs.teletalk.com.bd. - Most ministries/directorates take applications at <organisation>.teletalk.com.bd named in the circular (BPSC: bpsc.teletalk.com.bd). Typical flow: fill form exactly as on certificates, upload colour photo (commonly 300x300px, max 100KB) and signature (300x80px, max 60KB), submit, note User ID, then pay fee by 2 SMS from any Teletalk prepaid number to 16222 within the time in the circular (commonly 72 hours): 1st '<CODE> <UserID>', 2nd '<CODE> YES <PIN>' from the reply SMS. Keep applicant copy, User ID/password for admit card download from same site. - Photo/signature size, fee, age limit and deadline differ per circular — CHECK OFFICIAL circular. - Scam warning: government recruitment does not take bKash/Nagad personal-number payments, Facebook-agent fees, or money for 'confirming' a job. If asked, it is fraud.",
+  "source": "Teletalk application portals (alljobs.teletalk.com.bd, bpsc.teletalk.com.bd) and 2026 official circulars' standard instructions, cross-checked Dec 2026; each circular's terms are final."
+ },
+ {
+  "id": "jobs-bank-bangladesh-bank",
+  "topic": "jobs",
+  "keywords": [
+   "ব্যাংক চাকরি",
+   "বাংলাদেশ ব্যাংক চাকরি",
+   "সহকারী পরিচালক",
+   "bank job Bangladesh",
+   "Bangladesh Bank AD",
+   "bank chakri prostuti",
+   "erecruitment bb"
+  ],
+  "text": "- Bangladesh Bank (central bank, bb.org.bd) recruits its own officers (e.g. Assistant Director, grade 9) through its official e-recruitment portal erecruitment.bb.org.bd — create/update CV there, apply online, pay fee by the method in the circular (recent circulars: Bangla QR), complete payment verification, save Tracking ID. Selection is typically preliminary MCQ, written, then viva. - State-owned/commercial bank combined recruitment is separate, usually through Bangladesh Bank's Bankers' Selection Committee (BSC) circulars on bb.org.bd; private banks recruit on their own official career pages. - Eligibility (usually honours/masters), age, fee and dates change per circular — CHECK OFFICIAL circular at bb.org.bd / erecruitment.bb.org.bd, never a job-site copy alone. - Preparation (general): Bangla, English, maths, general knowledge/ICT for prelim; analytical/argumentative writing for written; practise timed MCQ and past bank questions. No one can guarantee a bank job for money.",
+  "source": "Bangladesh Bank official bb.org.bd and erecruitment.bb.org.bd; Dec 2026 Assistant Director circular process cross-checked (portal, Bangla QR fee, payment verification, tracking ID)."
+ },
+ {
+  "id": "jobs-primary-teacher",
+  "topic": "jobs",
+  "keywords": [
+   "প্রাইমারি শিক্ষক নিয়োগ",
+   "সহকারী শিক্ষক",
+   "primary teacher job",
+   "DPE circular",
+   "primary chakri",
+   "dpe teletalk"
+  ],
+  "text": "- Government primary school Assistant Teacher recruitment is run by the Directorate of Primary Education (DPE), Ministry of Primary and Mass Education. Official circular: dpe.gov.bd; application online only at dpe.teletalk.com.bd when a circular is open. - Recent (2025) recruitment rules: bachelor's/honours or equivalent with at least 2nd class / CGPA 2.25 (scale 4), age 21-32 on the date stated in the circular, permanent resident of the upazila/district area named; written MCQ + viva, then medical/police verification. Posts are area-based, so check whether your own upazila is included. - Number of posts, fee, age cut-off and dates change every recruitment — CHECK OFFICIAL DPE circular; news about 'upcoming' recruitment is not a circular. - DPE does not take money through bKash/Nagad personal numbers, Facebook pages or agents. Preparation (general): Bangla, English, maths, general knowledge — timed MCQ practice from past primary questions.",
+  "source": "DPE official dpe.gov.bd / dpe.teletalk.com.bd; Prothom Alo 8 Nov 2025 reporting 2025 Assistant Teacher circular (10,219 posts, eligibility, age 21-32, fee via Teletalk)."
+ },
+ {
+  "id": "jobs-diploma-engineer-paths",
+  "topic": "jobs",
+  "keywords": [
+   "ডিপ্লোমা ইঞ্জিনিয়ার চাকরি",
+   "সাব অ্যাসিস্ট্যান্ট ইঞ্জিনিয়ার",
+   "পলিটেকনিক চাকরি",
+   "diploma engineer job",
+   "sub assistant engineer",
+   "polytechnic chakri",
+   "computer diploma job"
+  ],
+  "text": "- Diploma in Engineering (4-year, polytechnic) job paths in Bangladesh: (1) Government: Sub-Assistant Engineer / Sub-Assistant Maintenance Engineer (usually grade 10) in departments like PWD, LGED, DPHE, BREB/palli bidyut, railways, passport/immigration, city corporations — recruited via BPSC non-cadre (bpsc.gov.bd) or the organisation's Teletalk portal; computer/software diploma holders are eligible where the circular lists Computer/Software. (2) Private: IT support, network technician, junior web/software developer, QA, data/entry and office IT roles — skills and portfolio matter more than certificate alone. (3) Further study: BSc in Engineering (public DUET and private universities have diploma-entry routes; check each university's official admission notice). (4) Freelancing/remote work with a proven skill. - Build proof while studying: projects on GitHub, internship/industrial attachment, typing + English, one strong skill (web, networking, or support). - Post, grade, age and eligibility differ per circular — CHECK OFFICIAL circular; a diploma alone does not guarantee a government job.",
+  "source": "BPSC non-cadre circulars at bpsc.gov.bd (e.g. 2026 Sub-Assistant Maintenance Engineer grade 10, Computer/Software diploma eligible); general career guidance for private/study paths."
+ },
+ {
+  "id": "jobs-cv-interview",
+  "topic": "jobs",
+  "keywords": [
+   "সিভি লেখা",
+   "CV writing",
+   "ইন্টারভিউ টিপস",
+   "interview tips",
+   "cv banano",
+   "chakrir interview",
+   "resume"
+  ],
+  "text": "- CV (general guidance): 1 page for freshers (max 2), clear name + phone + email + district at top, then objective 2 lines, education (latest first, institute, year, result), skills with proof (projects, tools), experience/internship, language and computer skills. Use a professional email, recent formal photo only if asked, PDF file named YourName_CV.pdf. Never invent results, experience or certificates — employers verify. Tailor skills to the job circular; keep one master CV and edit copies. - Interview: research the organisation, prepare 'tell me about yourself' in 60 seconds, revise your subject basics and your own CV/projects, carry originals + copies listed in the call letter, dress formally, arrive early, answer honestly — say 'I don't know, but I will learn' instead of guessing wildly. For viva boards, know your district, your subject, and why you chose that post/cadre. - Never pay for a job offer letter; genuine employers do not sell jobs.",
+  "source": "General career guidance (no official source); document/verification points follow standard Bangladesh government/private recruitment practice — check each call letter."
+ },
+ {
+  "id": "jobs-freelancing-fiverr-upwork-payoneer",
+  "topic": "jobs",
+  "keywords": [
+   "ফ্রিল্যান্সিং",
+   "Fiverr",
+   "Upwork",
+   "Payoneer",
+   "freelancing Bangladesh",
+   "online income",
+   "fiverr gig",
+   "upwork connects",
+   "payoneer taka"
+  ],
+  "text": "- Freelancing basics (general, no income promise): Fiverr = buyers find your gig (service package); Upwork = you send proposals to client jobs using Connects (paid credits). Both take a service fee from earnings and have rules — one account per person, no fake reviews, no taking payment outside the platform, never open HTML attachments or unknown links from buyers (common scam). - Skill choice: pick ONE marketable skill you can prove (e.g. web development, WordPress, graphic design, video editing, data entry with Excel), build 3-5 portfolio samples first, start with a clear narrow gig/proposal, price honestly, reply fast and politely in simple English. First order can take weeks/months; income is never guaranteed. - Payment: Fiverr earnings clear after a waiting period, then withdraw via Payoneer (to Payoneer balance or local bank through Payoneer); Upwork pays via methods shown in your account (e.g. direct to local bank, Payoneer). Payoneer then transfers to your Bangladeshi bank (and bKash where supported) with conversion/fees. Fees, minimums and availability change — CHECK OFFICIAL help pages (help.fiverr.com, support.upwork.com, payoneer.com) and use accounts only in your own name.",
+  "source": "Fiverr Help Center help.fiverr.com (withdrawing earnings, Payoneer payout methods); Upwork support/pricing pages (Connects, service fee, payout methods), checked Dec 2026. Practical advice is general guidance."
+ },
+ {
+  "id": "study-english-learning-method",
+  "topic": "study",
+  "keywords": [
+   "ইংরেজি শেখা",
+   "English learning",
+   "spoken English",
+   "english shikha",
+   "ইংরেজি বলা",
+   "vocabulary"
+  ],
+  "text": "- English learning method (general guidance): daily 30-60 minutes beats rare long sessions. (1) Listening+reading: short videos/news with subtitles, read aloud 10 minutes. (2) Speaking: describe your day in English for 5 minutes, record on phone, repeat common sentences (self-introduction, asking price, directions, interview answers). (3) Vocabulary: learn 5-10 useful words/day in sentences, revise after 1 day and 1 week — not word lists alone. (4) Grammar: only core tenses, articles, prepositions, sentence structure first; fix one mistake type at a time. (5) Writing: 5-10 lines daily (diary, email, gig/proposal draft). - For jobs/freelancing, practise practical English: CV, email, client messages, interview answers. Mistakes are normal; fluency comes from daily use, not from a paid 'guaranteed fluent in 30 days' course.",
+  "source": "General study guidance (no official source)."
+ },
+ {
+  "id": "study-computer-basics-programming-start",
+  "topic": "study",
+  "keywords": [
+   "কম্পিউটার শেখা",
+   "টাইপিং",
+   "MS Office",
+   "Python শেখা",
+   "HTML শেখা",
+   "programming start",
+   "computer basics",
+   "internet safety",
+   "typing practice"
+  ],
+  "text": "- Computer basics (general guidance): (1) Typing: practise 15 min/day (English + Bangla Bijoy/Avro), aim accuracy first, then speed — needed for office/govt jobs. (2) MS Office / Google tools: Word (document, CV), Excel/Sheets (table, SUM, sorting, chart), PowerPoint (slides), email with attachment, PDF create/merge, file/folder organisation, printing/scanning. (3) Internet safety: strong unique passwords, 2-step verification, never share OTP/password/bank PIN, check website spelling before login/payment, do not download unknown .exe/.apk or open buyer attachments, keep software updated, back up important files. - Programming start: HTML+CSS first (make web pages), then JavaScript for web, OR Python for general programming/automation. Learn by building small projects (calculator, personal website, to-do app), use free official docs/tutorials (MDN for web, python.org tutorial), practise daily, save code on GitHub as portfolio. One language deeply beats five languages shallowly.",
+  "source": "General guidance; official free references: MDN Web Docs (developer.mozilla.org), Python tutorial (docs.python.org)."
+ },
+ {
+  "id": "jobs-linkedin-internship-portfolio",
+  "topic": "jobs",
+  "keywords": [
+   "LinkedIn প্রোফাইল",
+   "ইন্টার্নশিপ",
+   "internship Bangladesh",
+   "portfolio",
+   "linkedin profile banano",
+   "industrial attachment"
+  ],
+  "text": "- LinkedIn profile basics (general guidance): real name, clear formal photo, headline = role + skill (e.g. 'Computer Science Diploma Student | Web Development'), About section 3-4 lines (study, skills, goal), Education, Skills, Projects with links (GitHub/portfolio), correct location. Post occasionally about what you built/learned, connect with teachers, seniors and people in your field, comment helpfully — never spam or copy others' work as yours. Recruiters check consistency with your CV. - Internship/industrial attachment: apply through institute, company career pages, LinkedIn and seniors' referrals; prepare CV + project samples, ask about duration, mentor and certificate before joining, never pay large 'internship fees' to unknown agents. Even unpaid/short attachment is valuable if you learn real work and get a certificate/reference. - Portfolio: one page/link with your best 3-5 projects, what each does, tools used, screenshot/live link and code link. Update it after every project; it supports CV, LinkedIn, Fiverr and Upwork.",
+  "source": "General career guidance (no official source); LinkedIn profile structure per linkedin.com standard profile sections."
+ },
+ {
+  "id": "bd-history-ancient-mahasthangarh",
+  "topic": "Bangladesh ancient history: Mahasthangarh and Pundranagara",
+  "keywords": [
+   "মহাস্থানগড়",
+   "পুণ্ড্রনগর",
+   "প্রাচীন বাংলা",
+   "Mahasthangarh",
+   "Pundranagara",
+   "ancient Bangladesh",
+   "mahasthangarh",
+   "pundranagar",
+   "Bogura history",
+   "বগুড়া"
+  ],
+  "text": "Mahasthangarh (মহাস্থানগড়) in Shibganj upazila of Bogura district is the earliest urban archaeological site discovered so far in Bangladesh. It contains the remains of Pundranagara (Paundravardhanapura), an ancient city in the Pundravardhana territory on the Karatoya river. A limestone slab with six lines of Prakrit in Brahmi script, discovered in 1931, dates the site to at least the 3rd century BCE; it was an important city under the Maurya Empire and its fortified area remained in use for many centuries. Mahasthan means a place of great sanctity and garh means fort.",
+  "source": "https://en.wikipedia.org/wiki/Pundranagar"
+ },
+ {
+  "id": "bd-history-medieval-pala-sena-sultanate-mughal",
+  "topic": "Bangladesh medieval history: Pala, Sena, Sultanate and Mughal Bengal",
+  "keywords": [
+   "পাল সাম্রাজ্য",
+   "সেন বংশ",
+   "বাংলার সুলতানি আমল",
+   "মুঘল বাংলা",
+   "Pala Empire",
+   "Sena dynasty",
+   "Bengal Sultanate",
+   "Mughal Bengal",
+   "pala sen sultanate",
+   "moddhojug bangla"
+  ],
+  "text": "Medieval Bengal is conventionally traced from the Buddhist Pala Empire, founded by Gopala around 750 CE, through the Hindu Sena dynasty that followed it in the 11th-12th centuries. In 1204 Ikhtiyaruddin Muhammad Bakhtiyar Khalji's invasion began Muslim rule in much of Bengal; after a period under Delhi Sultanate governors, an independent Bengal Sultanate emerged in the 14th century (Shamsuddin Ilyas Shah united Bengal in 1352) and lasted until the Mughal conquest in 1576. Under the Mughals Bengal became a wealthy province (subah); governor Islam Khan made Dhaka its capital in 1610. Exact regnal years for early dynasties vary between sources, so give them as approximate (c.).",
+  "source": "https://en.wikipedia.org/wiki/Medieval_Bengal"
+ },
+ {
+  "id": "bd-history-partition-1905-1947",
+  "topic": "Bangladesh history: British period and the partitions of Bengal 1905 and 1947",
+  "keywords": [
+   "বঙ্গভঙ্গ",
+   "১৯০৫",
+   "১৯৪৭ দেশভাগ",
+   "পূর্ব বাংলা",
+   "Partition of Bengal",
+   "1905 partition",
+   "1947 partition",
+   "East Bengal",
+   "bongobhango",
+   "deshbhag",
+   "British Bengal"
+  ],
+  "text": "Bengal was partitioned twice under British rule. The first partition took effect on 16 October 1905, creating Eastern Bengal and Assam with Dhaka as capital; after widespread protest it was annulled in December 1911 (effective 1912) and Bengal was reunited. In 1947, as British rule ended, Bengal was divided again: Muslim-majority East Bengal became the eastern wing of Pakistan (later renamed East Pakistan in 1955-56) and West Bengal joined India. A July 1947 referendum in Sylhet voted to join East Bengal. East Bengal/East Pakistan is the territory that became independent Bangladesh in 1971.",
+  "source": "https://en.banglapedia.org/index.php?title=Partition_of_Bengal,_1947&diff=4750&oldid=prev"
+ },
+ {
+  "id": "bd-people-fazlul-huq-bhashani",
+  "topic": "Notable people: Sher-e-Bangla A K Fazlul Huq and Maulana Bhashani",
+  "keywords": [
+   "শেরে বাংলা",
+   "এ কে ফজলুল হক",
+   "মাওলানা ভাসানী",
+   "মজলুম জননেতা",
+   "Sher-e-Bangla",
+   "A K Fazlul Huq",
+   "Maulana Bhashani",
+   "Mazlum Jananeta",
+   "shere bangla",
+   "maolana bhashani"
+  ],
+  "text": "Abul Kasem Fazlul Huq (26 October 1873 - 27 April 1962), known as Sher-e-Bangla (Tiger of Bengal), was a lawyer and statesman: mayor of Calcutta (1935), first prime minister/chief minister of undivided Bengal (1937-1943), chief minister of East Bengal (1954) and governor of East Pakistan (1956-58); Sher-e-Bangla Nagar in Dhaka, where the National Parliament sits, is named for him. Maulana Abdul Hamid Khan Bhashani (born in Sirajganj, commonly dated 1880; died 17 November 1976 in Dhaka, buried at Santosh, Tangail) was a peasant leader known as Mazlum Jananeta (leader of the oppressed), a founder-president of the Awami Muslim League in 1949, later founder of the National Awami Party, and leader of the 1976 Farakka Long March for a fair share of Ganges water.",
+  "source": "https://en.banglapedia.org/index.php?title=Huq,_AK_Fazlul"
+ },
+ {
+  "id": "bd-people-shahidullah-shamsur-zainul-jahanara",
+  "topic": "Notable people: Shahidullah, Shamsur Rahman, Zainul Abedin, Jahanara Imam",
+  "keywords": [
+   "মুহম্মদ শহীদুল্লাহ",
+   "শামসুর রাহমান",
+   "জয়নুল আবেদিন",
+   "শিল্পাচার্য",
+   "জাহানারা ইমাম",
+   "শহীদ জননী",
+   "Muhammad Shahidullah",
+   "Shamsur Rahman",
+   "Zainul Abedin",
+   "Jahanara Imam",
+   "shilpacharya",
+   "shohid jononi",
+   "Ekattorer Dinguli"
+  ],
+  "text": "Dr Muhammad Shahidullah (10 July 1885 - 13 July 1969) was a Bengali linguist and philologist who earned a doctorate from the Sorbonne in Paris in 1928 for research on the Charyapada, argued early for Bangla as a state language, and was made professor emeritus by the University of Dhaka in 1967. Shamsur Rahman (23 October 1929 - 17 August 2006), born in old Dhaka, was a leading Bangladeshi poet and journalist; his first poetry book appeared in 1960. Zainul Abedin (29 December 1914 - 28 May 1976), called Shilpacharya (master of art), became famous for his 1943 Bengal famine sketches and founded the Government Art Institute in Dhaka in 1948, later the Faculty of Fine Arts. Jahanara Imam (3 May 1929 - 26 June 1994), known as Shaheed Janani (mother of martyrs), wrote the 1971 war diary Ekattorer Dinguli (published 1986) and convened the 1992 People's Court movement demanding trials of 1971 collaborators.",
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Shahidullah"
+ },
+ {
+  "id": "bd-geography-haor-char-seasons",
+  "topic": "Bangladesh geography: haor, char and the six seasons",
+  "keywords": [
+   "হাওর",
+   "চর",
+   "ষড়ঋতু",
+   "ছয় ঋতু",
+   "haor",
+   "char land",
+   "six seasons Bangladesh",
+   "shadartu",
+   "chhoy ritu",
+   "haor char",
+   "monsoon climate"
+  ],
+  "text": "A haor (হাওর) is a bowl- or saucer-shaped shallow wetland depression, mainly in north-eastern Bangladesh (Sunamganj, Habiganj, Moulvibazar, Sylhet, Kishoreganj and Netrokona), which floods deeply in the monsoon and is important for fish, rice and migratory birds. A char (চর) is new land formed by sediment accretion in a river or estuary: island chars stay surrounded by water year-round, attached chars connect to the bank at normal flow; chars are used for settlement and farming but are highly vulnerable to erosion and flood. Bangladesh is traditionally the land of six seasons (shadartu): Grishmo (summer), Borsha (rainy/monsoon), Shorot (autumn), Hemonto (late autumn), Sheet (winter) and Boshonto (spring), two Bangla months each; climatically there are three main seasons - hot pre-monsoon (March-May), rainy monsoon (June-October, most of the year's rain) and cool dry winter (November-February).",
+  "source": "https://en.banglapedia.org/index.php/Season"
+ },
+ {
+  "id": "culture-baul-jamdani-nakshi-kantha",
+  "topic": "Bangladesh culture: Baul songs, Jamdani GI and Nakshi Kantha",
+  "keywords": [
+   "বাউল গান",
+   "লালন শাহ",
+   "জামদানি",
+   "জিআই পণ্য",
+   "নকশি কাঁথা",
+   "Baul songs",
+   "Lalon Shah",
+   "Jamdani GI",
+   "Nakshi Kantha",
+   "baul gaan",
+   "jamdani sharee",
+   "nokshi kantha"
+  ],
+  "text": "Baul songs are the mystic minstrel tradition of rural Bengal, associated above all with Lalon Shah of Kushtia, sung with instruments such as the ektara and dotara and drawing on Sufi and Vaishnava currents; UNESCO inscribed Baul songs on its Representative List of Intangible Cultural Heritage in 2008. Jamdani, the fine figured muslin woven around Dhaka and Narayanganj (Sonargaon/Rupganj on the Shitalakshya) with a discontinuous-weft technique, was inscribed by UNESCO in 2013 and in November 2016 became Bangladesh's first registered Geographical Indication (GI) product. Nakshi Kantha is the traditional embroidered quilt made by stitching layers of old saris/cloth with running stitch and folk motifs, celebrated in Jasimuddin's 1929 poem Nakshi Kanthar Math; it is a heritage craft, distinct from the UNESCO-listed items above.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_of_Bangladesh"
+ },
+ {
+  "id": "economy-ports-shipbuilding",
+  "topic": "Bangladesh economy: seaports and shipbuilding",
+  "keywords": [
+   "চট্টগ্রাম বন্দর",
+   "মংলা বন্দর",
+   "পায়রা বন্দর",
+   "জাহাজ নির্মাণ",
+   "Chattogram Port",
+   "Mongla Port",
+   "Payra Port",
+   "shipbuilding Bangladesh",
+   "bondor",
+   "jahaj nirman",
+   "seaport"
+  ],
+  "text": "Bangladesh has three operating seaports, each run by its own port authority: Chattogram Port on the Karnaphuli river, the country's principal maritime gateway handling the great majority of seaborne and container trade; Mongla Port on the Pashur river in Bagerhat in the south-west, the second seaport serving the Khulna region; and Payra Port on the Rabnabad channel in Patuakhali, established under the Payra Port Authority Act 2013 and operating since 2016, the first seaport built in independent Bangladesh. A deep-sea port is under development at Matarbari in Cox's Bazar. Alongside the ports, Bangladesh has a shipbuilding and ship-recycling sector centred on Chattogram/Sitakunda and inland yards (e.g. Narayanganj) building ferries, tankers, trawlers and coastal vessels; exact trade shares and sector figures change by year, so check the port authorities / Ministry of Shipping for current numbers.",
+  "source": "https://en.wikipedia.org/wiki/List_of_ports_in_Bangladesh"
+ },
+ {
+  "id": "sports-kabaddi-archery-women",
+  "topic": "Bangladesh sports: kabaddi, archery and women's achievements",
+  "keywords": [
+   "কাবাডি",
+   "হা-ডু-ডু",
+   "জাতীয় খেলা",
+   "আর্চারি",
+   "রোমান সানা",
+   "নারী ফুটবল",
+   "নারী ক্রিকেট",
+   "kabaddi national game",
+   "ha-du-du",
+   "Ruman Shana archery",
+   "women football SAFF",
+   "women cricket Asia Cup",
+   "jatiyo khela"
+  ],
+  "text": "Ha-du-du, known internationally as kabaddi, is recognised as the national sport of Bangladesh and is played across the country, including at the Asian Games. In archery, Ruman Shana became the first Bangladeshi to win a World Archery Championships medal, taking men's individual recurve bronze in the Netherlands on 16 June 2019, and later competed at the Tokyo Olympics. Bangladesh's women have won major titles: the women's cricket team beat India by three wickets in Kuala Lumpur on 10 June 2018 to win the Women's T20 Asia Cup, and the women's football team won the SAFF Women's Championship in Kathmandu in 2022 (beating Nepal 3-1) and again in 2024 (beating Nepal 2-1), then qualified for the AFC Women's Asian Cup finals for the first time in July 2025.",
+  "source": "https://en.wikipedia.org/wiki/Sport_in_Bangladesh"
+ },
+ {
+  "id": "bd-history-liberation-sectors-commanders",
+  "topic": "Liberation War 1971: the eleven sectors and sector commanders",
+  "keywords": [
+   "মুক্তিযুদ্ধের সেক্টর",
+   "১১ সেক্টর",
+   "সেক্টর কমান্ডার",
+   "এম এ জি ওসমানী",
+   "eleven sectors",
+   "sector commanders 1971",
+   "M A G Osmani",
+   "muktijuddher sector",
+   "sector commander",
+   "নৌ কমান্ডো"
+  ],
+  "text": "During the 1971 Liberation War the Bangladesh Forces under Commander-in-Chief General M A G Osmani were organised, at the Sector Commanders Conference of 11-17 July 1971, into eleven geographical sectors, each with a sector commander and sub-sectors. Early commanders were: Sector 1 (Chattogram/Hill Tracts) Major Ziaur Rahman, then Captain Rafiqul Islam; Sector 2 (Dhaka-Cumilla-Faridpur) Major Khaled Mosharraf, then Major A T M Haider; Sector 3 Major K M Shafiullah, then Captain A N M Nuruzzaman; Sector 4 Major Chitta Ranjan Dutta; Sector 5 Major Mir Shawkat Ali; Sector 6 Wing Commander M Khademul Bashar; Sector 7 Major Nazmul Huq; Sector 8 Major Abu Osman Chowdhury; Sector 9 Major M A Jalil; Sector 10 was the naval commandos operating in the Bay of Bengal and coastal waterways, with no fixed land area; Sector 11 (Mymensingh-Tangail) Major Ziaur Rahman, then Major Abu Taher and Squadron Leader M Hamidullah Khan. Several sectors changed commander during the war, so always state which period is meant.",
+  "source": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War"
+ },
+ {
+  "id": "gov-social-allowances",
+  "topic": "gov",
+  "keywords": [
+   "বয়স্ক ভাতা",
+   "বিধবা ভাতা",
+   "প্রতিবন্ধী ভাতা",
+   "ভাতা আবেদন",
+   "সমাজসেবা",
+   "সুবর্ণ নাগরিক কার্ড",
+   "boyosko bhata",
+   "bidhoba bhata",
+   "protibondhi bhata",
+   "old age allowance",
+   "মাতৃত্বকালীন ভাতা",
+   "মা ও শিশু সহায়তা",
+   "গর্ভবতী ভাতা",
+   "maternity allowance",
+   "mother and child benefit",
+   "MCBP",
+   "matritto bhata",
+   "gorvoboti bhata",
+   "widow allowance",
+   "disability allowance",
+   "bhata application",
+   "dss.bhata.gov.bd"
+  ],
+  "text": "- Department of Social Services (DSS, সমাজসেবা অধিদপ্তর) runs old-age, widow/husband-abandoned and disability allowances. Official portal: dss.bhata.gov.bd (info: dss.gov.bd); application tracking on same portal with application/tracking ID. Applications are NOT open all year — DSS announces a window (2026-27 window was 1-31 Aug 2026); CHECK OFFICIAL for next round, never pay anyone to apply. - 2026-27 rates reported from DSS: old-age Tk 700/month, widow Tk 700/month, disability Tk 1,000/month — rates change by budget, CHECK OFFICIAL. - Old-age: men 65+, women 62+, permanent resident, birth registration/NID, average annual income not over Tk 45,000; oldest/landless/destitute get priority. Widow/husband-abandoned: women 18+, NID, income limit same; remarriage or regular other govt allowance/pension can disqualify. Disability: Suborno Nagorik (disability ID) card is compulsory — get recorded in disability identification survey via upazila/city social services office first. - Apply for permanent address area; need active mobile registered with own NID or bank account in own name (mobile still needed). If online is hard, go to upazila/city social services office. - Payment is G2P (Government to Person) directly to beneficiary's own mobile banking/bank account, usually quarterly; application/tracking/payment check and grievance on dss.bhata.gov.bd. No government fee to apply or be listed — never pay a middleman. - Mother and Child Benefit Programme (মা ও শিশু সহায়তা কর্মসূচি, formerly maternity + lactating mother allowances merged) is run by Department of Women Affairs (মহিলা বিষয়ক অধিদপ্তর, MoWCA mowca.gov.bd), NOT DSS: poor pregnant women age 20-35, first or second child only, NID compulsory, ANC card, own bank/mobile account; reported Tk 850/month for 36 months, G2P quarterly — CHECK OFFICIAL rate/window. Apply via union/pourashava digital centre or upazila women affairs office per notice. - Helplines: national 333; women/children violence 109. Fee/rate answers end: official site-এ যাচাই করে নিন: dss.gov.bd / mowca.gov.bd.",
+  "source": "dss.gov.bd programme pages + dss.bhata.gov.bd portal as reported Dec 2026 (BSS 3 Jul 2026 application window); rates/ages cross-checked Dec 2026; MCBP Tk850/36mo age20-35 1st/2nd child from MoWCA 2024 directive via socialprotection.gov.bd + budget reports; G2P quarterly dss.bhata.gov.bd."
+ },
+ {
+  "id": "money-universal-pension",
+  "topic": "money",
+  "keywords": [
+   "সর্বজনীন পেনশন",
+   "upension",
+   "প্রবাস স্কিম",
+   "প্রগতি স্কিম",
+   "সুরক্ষা স্কিম",
+   "সমতা স্কিম",
+   "universal pension",
+   "16131",
+   "পেনশন স্কিম",
+   "pension scheme bangladesh",
+   "sorbojonin pension",
+   "pension koto taka",
+   "পেনশন চাঁদা",
+   "কিস্তি মিস",
+   "missed pension instalment",
+   "পেনশন নমিনি",
+   "pension nominee",
+   "সরকারি পেনশন",
+   "government pension",
+   "PPO",
+   "ePPO",
+   "পেনশন EFT",
+   "pension eft",
+   "জাতীয় পেনশন কর্তৃপক্ষ",
+   "national pension authority",
+   "probash scheme",
+   "progoti scheme",
+   "surokkha scheme",
+   "somota scheme",
+   "সমতা ৫০০"
+  ],
+  "text": "- Universal Pension Scheme (সর্বজনীন পেনশন) under Universal Pension Management Act 2023, run by National Pension Authority (জাতীয় পেনশন কর্তৃপক্ষ, Finance Division); register/pay only at upension.gov.bd, helpline 16131 / +8809610900800 (9am-5pm reported). NOT for govt/semi-govt/autonomous employees unless gazette brings them in — they have separate govt pension. - Eligibility: Bangladeshi citizen with NID age 18-50; over 50 under special consideration, pension after minimum 10 years uninterrupted contribution. Minimum 10 years contribution for pension; lifelong monthly pension from age 60 (or after 10yr term if joined over 50). Amount depends on contribution years/amount + investment profit, probable chart only, not guaranteed; pension income-tax free, contribution counts as investment for tax rebate. - Four schemes (monthly options reported Dec 2026, rates change — CHECK OFFICIAL upension.gov.bd chart): Probash প্রবাস (Bangladeshis abroad, foreign currency, pension in BDT, can switch/pay BDT after return): Tk 1,000/2,000/5,000/7,500/10,000. Progoti প্রগতি (private employees/owners; if employer joins, 50% employee + 50% employer, solo also possible): Tk 500 (outsourcing only reported)/1,000/2,000/3,000/5,000/10,000/15,000. Surokkha সুরক্ষা (self-employed/informal: farmer, rickshaw puller, worker, fisher, weaver, shopkeeper, homemaker, freelancer): Tk 1,000/2,000/3,000/5,000. Somota সমতা (low income, annual income up to Tk 60,000): Tk 1,000 total = contributor 500 + government 500. - Pay monthly/quarterly/yearly, advance allowed; SMS on deposit. Missed instalment: next month without penalty, then late fee 1% per day (credited to own account); 3 consecutive missed = account suspended until arrears+late fee paid; insolvent/incapacitated subscriber account not suspended up to 12 months. Loan up to 50% of deposit repayable with fee (2026 amendment reported 30% lump-sum withdrawal at pension age — CHECK OFFICIAL current rule). - Nominee compulsory at registration (NID, DOB, mobile, relation, share %); if nominee dies, nominate new. Death before 10 years contribution: nominee gets deposit + profit. Death while on pension before age 75: nominee gets monthly pension until pensioner would have been 75. - Register: upension.gov.bd choose scheme, NID+DOB+mobile+email, nominee info, pay first contribution online banking/card/MFS; check account/history in portal. Never register/pay via Facebook/agent, never share PIN/OTP. - Government employees pension (সরকারি পেনশন) is separate: retirement benefits under service rules via own office/accounts office, ePPO (electronic Pension Payment Order) + NID-based centralized database, monthly pension by EFT (iBAS++) directly to pensioner's chosen bank account with SMS, life verification by app/office; help pension.gov.bd / finance.gov.bd / own accounts office. Fee/rate answers end: official site-এ যাচাই করে নিন: upension.gov.bd.",
+  "source": "upension.gov.bd PensionBrief/Benefits + Universal Pension Management Act 2023 s.14 + Scheme Rules 2023 (schemes, age 18-50/>50 10yr, pension 60, nominee till 75, death<10yr refund, late fee 1%/day, 3-miss suspension, loan 50%) checked Dec 2026; Dec 2026 contribution tiers incl Probash 1000/Progoti up to 15000 reported vs NPA chart 10 Dec 2026 — CHECK OFFICIAL; govt pension ePPO/EFT iBAS++ pension.gov.bd/finance.gov.bd."
+ },
+ {
+  "id": "gov-hajj-registration",
+  "topic": "gov",
+  "keywords": [
+   "হজ নিবন্ধন",
+   "হজে যাব",
+   "প্রাক-নিবন্ধন",
+   "hajj registration",
    "hajj pre-registration",
    "how to register for hajj",
-  "16136",
-  "হজ প্যাকেজ"
- ],
- "text": "- Hajj from Bangladesh is managed by Ministry of Religious Affairs through official portal hajj.gov.bd (e-Hajj system), government and private (licensed agency) channels. Helpline 16136 in office hours (from abroad +8809602666707, except govt holidays). - Steps each year: pre-registration first (reported fee Tk 30,000, gives tracking/serial number; 18+ needs NID/passport), then ministry announces package/dates, primary registration with larger deposit, then final registration paying rest of package by deadline — unpaid primary registration is cancelled. Amounts, dates, age/health rules change every year by Saudi roadmap: CHECK OFFICIAL hajj.gov.bd notice for that year, never rely on last year's package price. - Government channel: register yourself on e-Hajj or via Union Digital Centre, Islamic Foundation offices, DC office, Dhaka Hajj Office (Ashkona). Private channel: only ministry-licensed Hajj agency — verify agency licence and pilgrim status on hajj.gov.bd before paying; pay through bank/official channel with receipt, never cash to an unknown person/Facebook page.",
- "source": "hajj.gov.bd official portal (pre-registration Tk 30,000, NID/passport, centres, helpline 16136) + Prothom Alo ministry notice report, checked Dec 2026; yearly amounts marked CHECK."
-},
-{
- "id": "agriculture-krishi-call-centre",
- "topic": "agriculture",
- "keywords": [
-  "কৃষি কল সেন্টার",
-  "16123",
-  "ফসলের রোগ",
-  "কৃষি পরামর্শ",
-  "krishi call centre",
+   "16136",
+   "হজ প্যাকেজ"
+  ],
+  "text": "- Hajj from Bangladesh is managed by Ministry of Religious Affairs through official portal hajj.gov.bd (e-Hajj system), government and private (licensed agency) channels. Helpline 16136 in office hours (from abroad +8809602666707, except govt holidays). - Steps each year: pre-registration first (reported fee Tk 30,000, gives tracking/serial number; 18+ needs NID/passport), then ministry announces package/dates, primary registration with larger deposit, then final registration paying rest of package by deadline — unpaid primary registration is cancelled. Amounts, dates, age/health rules change every year by Saudi roadmap: CHECK OFFICIAL hajj.gov.bd notice for that year, never rely on last year's package price. - Government channel: register yourself on e-Hajj or via Union Digital Centre, Islamic Foundation offices, DC office, Dhaka Hajj Office (Ashkona). Private channel: only ministry-licensed Hajj agency — verify agency licence and pilgrim status on hajj.gov.bd before paying; pay through bank/official channel with receipt, never cash to an unknown person/Facebook page.",
+  "source": "hajj.gov.bd official portal (pre-registration Tk 30,000, NID/passport, centres, helpline 16136) + Prothom Alo ministry notice report, checked Dec 2026; yearly amounts marked CHECK."
+ },
+ {
+  "id": "agriculture-krishi-call-centre",
+  "topic": "agriculture",
+  "keywords": [
+   "কৃষি কল সেন্টার",
+   "16123",
+   "ফসলের রোগ",
+   "কৃষি পরামর্শ",
+   "krishi call centre",
    "agriculture call centre",
    "farming advice helpline",
-  "সার বীজ পরামর্শ"
- ],
- "text": "- Krishi Call Centre 16123: farmers anywhere in Bangladesh can call from any mobile for expert advice on crop production, pest/disease control, fertilizer and seed management, weather and modern farming methods. Run under Ministry of Agriculture (Agriculture Information Service / DAE officers). - Charge reported 25 paisa/minute plus VAT/supplementary duty — not fully free; hours reported vary by period (office hours, except Friday/govt holidays in older guidance; newer summary 8am-8pm except Fri-Sat/holidays) — CHECK current hours if call does not connect, and use upazila agriculture office for field-level/complex problems (bring affected leaf/plant sample/photo). - Online: ais.gov.bd (Agriculture Information Service: production technology, e-books, videos, agro-weather) and dae.gov.bd (Department of Agricultural Extension). Do not buy pesticide/fertilizer only on a seller's word — confirm dose and waiting period with agriculture officer/call centre, follow label safety.",
- "source": "BSS 1 Jul 2026 (16123 call centre, AIS/DAE, crop/pest/fertilizer/weather advice) + AIS website rate 25p/min via Dhaka Tribune; hours conflict flagged."
-},
-{
- "id": "money-sanchayapatra",
- "topic": "money",
- "keywords": [
-  "সঞ্চয়পত্র",
-  "পরিবার সঞ্চয়পত্র",
-  "পেনশনার সঞ্চয়পত্র",
-  "sanchayapatra",
+   "সার বীজ পরামর্শ"
+  ],
+  "text": "- Krishi Call Centre 16123: farmers anywhere in Bangladesh can call from any mobile for expert advice on crop production, pest/disease control, fertilizer and seed management, weather and modern farming methods. Run under Ministry of Agriculture (Agriculture Information Service / DAE officers). - Charge reported 25 paisa/minute plus VAT/supplementary duty — not fully free; hours reported vary by period (office hours, except Friday/govt holidays in older guidance; newer summary 8am-8pm except Fri-Sat/holidays) — CHECK current hours if call does not connect, and use upazila agriculture office for field-level/complex problems (bring affected leaf/plant sample/photo). - Online: ais.gov.bd (Agriculture Information Service: production technology, e-books, videos, agro-weather) and dae.gov.bd (Department of Agricultural Extension). Do not buy pesticide/fertilizer only on a seller's word — confirm dose and waiting period with agriculture officer/call centre, follow label safety.",
+  "source": "BSS 1 Jul 2026 (16123 call centre, AIS/DAE, crop/pest/fertilizer/weather advice) + AIS website rate 25p/min via Dhaka Tribune; hours conflict flagged."
+ },
+ {
+  "id": "money-sanchayapatra",
+  "topic": "money",
+  "keywords": [
+   "সঞ্চয়পত্র",
+   "পরিবার সঞ্চয়পত্র",
+   "পেনশনার সঞ্চয়পত্র",
+   "sanchayapatra",
    "savings certificate bangladesh",
    "sanchayapatra interest rate",
-  "মুনাফার হার"
- ],
- "text": "- Sanchayapatra = government savings certificates under National Savings Directorate (জাতীয় সঞ্চয় অধিদপ্তর), bought/cashed at district savings offices, Bangladesh Bank designated branches, commercial banks and post offices. Four main types: 5-year Bangladesh Sanchayapatra, Family (পরিবার, 5-year, monthly profit), 3-monthly profit-based (3-year), Pensioner (পেনশনার, for retired govt employees). - Investment limits reported: combined single name max Tk 50 lakh for the first three types (joint Tk 1 crore); Family single name max Tk 45 lakh, no joint; Pensioner max Tk 50 lakh from gratuity/provident fund. Eligibility differs by type (e.g. Family mainly women/others by rules) — CHECK OFFICIAL current policy at bank/savings office before buying. - Profit rates are reset every 6 months and differ by type, amount slab and how long held (early encashment = lower rate); source tax deducted (reported 5% up to Tk 5 lakh total investment, 10% above; pensioner rules differ). Jul-Dec 2026 maturity rates reported around 11.8-12.0% — CHECK OFFICIAL current rate, never calculate from an old Facebook post. Keep certificate/NID/bank details safe; profit goes to bank account.",
- "source": "National Savings Directorate data via Ajker Patrika + rates summary Jul-Dec 2026 (types, limits, slabs, tax); rates marked CHECK OFFICIAL."
-},
-{
- "id": "jobs-overseas-bmet-boesl",
- "topic": "jobs",
- "keywords": [
-  "বিদেশে চাকরি",
-  "ম্যানপাওয়ার",
-  "BMET",
-  "BOESL",
-  "প্রবাসী হেল্পলাইন",
-  "16135",
-  "bideshe chakri",
-  "RL নম্বর"
- ],
- "text": "- Overseas job safety: genuine route is BMET-licensed recruiting agency (check agency name + RL recruiting licence number against BMET list at bmet.gov.bd) or state-owned BOESL (boesl.gov.bd, government-to-government programmes like EPS Korea). Recruitment is regulated by Overseas Employment and Migrants Act 2013. - Before flying a worker needs BMET registration (OEP platform employee.oep.gov.bd), pre-departure orientation (PDO) and BMET emigration clearance/smart card; written contract in a language understood (job, salary, hours, employer) and visa verifiable on destination country's official channel. - Red flags: no RL number, cash payment without receipt, tourist visa for work, salary/job changed after payment, passport kept by dalal, 'guaranteed visa' Facebook/WhatsApp offer. Keep every receipt/contract/message. - Help: Probash Bandhu call centre 16135 toll-free inside Bangladesh (+8809610102030 from abroad — CHECK probashi.gov.bd), District Employment and Manpower Office, or written complaint to BMET; fraud is also a police matter. Fees/costs change by country — CHECK OFFICIAL BMET/BOESL notice, never pay extra to a sub-agent.",
- "source": "Overseas Employment and Migrants Act 2013 + BMET/BOESL routes and 16135 as reported Dec 2026 (bdnews24 BOESL notice, BMET OEP guidance)."
-},
-{
- "id": "health-hypertension-diabetes-habits",
- "topic": "health",
- "keywords": [
-  "উচ্চ রক্তচাপ",
-  "ডায়াবেটিস প্রতিরোধ",
-  "প্রেসার বেশি",
-  "blood pressure",
-  "diabetes",
-  "লবণ কম খাওয়া"
- ],
- "text": "- High blood pressure and diabetes often have no symptoms early — only measurement finds them. Adults should check blood pressure and blood sugar periodically, more often if family history, overweight, age 40+, or doctor advises; one high reading is not a diagnosis, doctor confirms with repeat tests. - Habits that lower risk (WHO): less salt (under 5g/day, about 1 teaspoon total — watch processed food, pickle, restaurant food), more vegetables/fruit/whole grains, less sugar-sweetened drinks and tobacco (quit smoking/smokeless tobacco), limit alcohol, at least 150 minutes moderate activity/week for adults (e.g. brisk walking 30 min x 5 days), healthy weight, enough sleep. - If prescribed medicine, take regularly — do not stop because pressure/sugar 'feels normal', and do not change dose on pharmacy/Facebook advice. - Emergency warning: chest pain, breathlessness, weakness/numbness on one side, speech difficulty, very high reading with headache/vision change — call 999 / go to hospital immediately. General info only, not a prescription; health advice helpline 16263.",
- "source": "WHO hypertension/diabetes prevention guidance (salt <5g, activity, tobacco) summarised Dec 2026; emergency signs standard."
-}
+   "মুনাফার হার"
+  ],
+  "text": "- Sanchayapatra = government savings certificates under National Savings Directorate (জাতীয় সঞ্চয় অধিদপ্তর), bought/cashed at district savings offices, Bangladesh Bank designated branches, commercial banks and post offices. Four main types: 5-year Bangladesh Sanchayapatra, Family (পরিবার, 5-year, monthly profit), 3-monthly profit-based (3-year), Pensioner (পেনশনার, for retired govt employees). - Investment limits reported: combined single name max Tk 50 lakh for the first three types (joint Tk 1 crore); Family single name max Tk 45 lakh, no joint; Pensioner max Tk 50 lakh from gratuity/provident fund. Eligibility differs by type (e.g. Family mainly women/others by rules) — CHECK OFFICIAL current policy at bank/savings office before buying. - Profit rates are reset every 6 months and differ by type, amount slab and how long held (early encashment = lower rate); source tax deducted (reported 5% up to Tk 5 lakh total investment, 10% above; pensioner rules differ). Jul-Dec 2026 maturity rates reported around 11.8-12.0% — CHECK OFFICIAL current rate, never calculate from an old Facebook post. Keep certificate/NID/bank details safe; profit goes to bank account.",
+  "source": "National Savings Directorate data via Ajker Patrika + rates summary Jul-Dec 2026 (types, limits, slabs, tax); rates marked CHECK OFFICIAL."
+ },
+ {
+  "id": "jobs-overseas-bmet-boesl",
+  "topic": "jobs",
+  "keywords": [
+   "বিদেশে চাকরি",
+   "ম্যানপাওয়ার",
+   "BMET",
+   "BOESL",
+   "প্রবাসী হেল্পলাইন",
+   "16135",
+   "bideshe chakri",
+   "RL নম্বর"
+  ],
+  "text": "- Overseas job safety: genuine route is BMET-licensed recruiting agency (check agency name + RL recruiting licence number against BMET list at bmet.gov.bd) or state-owned BOESL (boesl.gov.bd, government-to-government programmes like EPS Korea). Recruitment is regulated by Overseas Employment and Migrants Act 2013. - Before flying a worker needs BMET registration (OEP platform employee.oep.gov.bd), pre-departure orientation (PDO) and BMET emigration clearance/smart card; written contract in a language understood (job, salary, hours, employer) and visa verifiable on destination country's official channel. - Red flags: no RL number, cash payment without receipt, tourist visa for work, salary/job changed after payment, passport kept by dalal, 'guaranteed visa' Facebook/WhatsApp offer. Keep every receipt/contract/message. - Help: Probash Bandhu call centre 16135 toll-free inside Bangladesh (+8809610102030 from abroad — CHECK probashi.gov.bd), District Employment and Manpower Office, or written complaint to BMET; fraud is also a police matter. Fees/costs change by country — CHECK OFFICIAL BMET/BOESL notice, never pay extra to a sub-agent.",
+  "source": "Overseas Employment and Migrants Act 2013 + BMET/BOESL routes and 16135 as reported Dec 2026 (bdnews24 BOESL notice, BMET OEP guidance)."
+ },
+ {
+  "id": "health-hypertension-diabetes-habits",
+  "topic": "health",
+  "keywords": [
+   "উচ্চ রক্তচাপ",
+   "ডায়াবেটিস প্রতিরোধ",
+   "প্রেসার বেশি",
+   "blood pressure",
+   "diabetes",
+   "লবণ কম খাওয়া"
+  ],
+  "text": "- High blood pressure and diabetes often have no symptoms early — only measurement finds them. Adults should check blood pressure and blood sugar periodically, more often if family history, overweight, age 40+, or doctor advises; one high reading is not a diagnosis, doctor confirms with repeat tests. - Habits that lower risk (WHO): less salt (under 5g/day, about 1 teaspoon total — watch processed food, pickle, restaurant food), more vegetables/fruit/whole grains, less sugar-sweetened drinks and tobacco (quit smoking/smokeless tobacco), limit alcohol, at least 150 minutes moderate activity/week for adults (e.g. brisk walking 30 min x 5 days), healthy weight, enough sleep. - If prescribed medicine, take regularly — do not stop because pressure/sugar 'feels normal', and do not change dose on pharmacy/Facebook advice. - Emergency warning: chest pain, breathlessness, weakness/numbness on one side, speech difficulty, very high reading with headache/vision change — call 999 / go to hospital immediately. General info only, not a prescription; health advice helpline 16263.",
+  "source": "WHO hypertension/diabetes prevention guidance (salt <5g, activity, tobacco) summarised Dec 2026; emergency signs standard."
+ }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
 function retrieveKnowledge(query, maxChunks){
