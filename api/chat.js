@@ -285,6 +285,7 @@ function rateLimited(req) {
 // access). Signed-in users send a Supabase access token; it is verified
 // against Supabase Auth before the limit is lifted.
 const crypto = require('crypto');
+const { knowledgeContext } = require('./knowledge');
 const GUEST_FREE_MESSAGES = 3;
 const GUEST_IP_DAILY_CAP = 60;
 const guestIpDay = new Map(); // ip -> {day, count}
@@ -396,6 +397,8 @@ const IDENTITY_LANGUAGE_RULES =
   '\nLANGUAGE: Understand Bangla script, English, mixed Bangla-English, and Banglish (Bangla in English letters, e.g. "ami ajke school e jabo na", "amar Physics er homework ta explain koro"). Reply following the user: Bangla -> Bangla script; English -> English; mixed -> natural mix; Banglish -> reply in Bangla script (keeping common English technical terms) unless the user asks otherwise. If the user explicitly asks for a language ("answer in English", "banglay bolo"), use that language and keep using it in later replies until they ask to change.';
 function buildSystemText(messages, searchContext) {
   let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n') + IDENTITY_LANGUAGE_RULES;
+  const lastUserMsg = [...messages].reverse().find((m) => m.role === 'user');
+  if (lastUserMsg) system += knowledgeContext(lastUserMsg.content);
   if (searchContext) {
     const contextBlock =
       'Web search results are provided below as reference material. ' +
