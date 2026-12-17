@@ -3,6 +3,40 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Remaining 22 districts verified and staged (193 chunks, NOT deployed)
+
+- Other-AI Barishal 6 + Sylhet 4 + Rangpur 8 + Mymensingh 4 verified vs district gov.bd/Banglapedia/current news, never as-is; staged on Khulna stage 171 -> 193, completing all 64 districts in stage (collect-all order, source/live untouched).
+- Upazila counts: Barishal 10, Patuakhali 8, Bhola 7, Pirojpur 7, Jhalokati 4, Barguna 6; Sylhet 13, Moulvibazar 7, Sunamganj 12, Habiganj 9; Rangpur 8, Dinajpur 13, Panchagarh 5, Thakurgaon 7 (Ruhia+Bhully approved 7 May 2026, older lists 5), Nilphamari 6, Lalmonirhat 5, Kurigram 9, Gaibandha 7; Mymensingh 13, Jamalpur 7, Sherpur 5, Netrokona 10.
+- Guards: Kuakata/Payra=Kalapara Patuakhali not Barishal, Barishal Division no operating railway (Bhanga-Kuakata planned only), Sreemangal/Lawachara/Madhabkunda=Moulvibazar, Satchari=Habiganj, Saidpur Airport=Nilphamari, Dinajpur Board serves Rangpur Division, Tangail/Kishoreganj=Dhaka Division not Mymensingh, Birishiri=Netrokona, Sherpur no rail, Kishoreganj upazila Nilphamari vs Kishoreganj district, Sherpur Bogura vs Sherpur district.
+- Renamed/current: Pirojpur STU + Jamalpur STU + Netrokona University + AAUB Lalmonirhat (2025), Dinajpur/Jamalpur Medical Colleges (2024), Thakurgaon Medical College new May 2026 50 seats 2026-27 no permanent campus CHECK, Sunamganj STU/Habiganj Agri/Kurigram Agri operating.
+- Retrieval tested twice: 25/25 top-1 BN/EN/Banglish incl. Tangail guard; syntax OK, no duplicate ids.
+
+## 2026-12-17 — Khulna division 10 districts verified and staged (171 chunks, NOT deployed)
+
+- Other-AI Khulna-division entry verified vs district gov.bd portals + UNESCO/iu.ac.bd/BLPA/current news, never as-is. 10 new district chunks staged only (collect-all-together order; source/live untouched at 161): Khulna, Bagerhat, Satkhira, Jashore, Narail, Magura, Jhenaidah, Kushtia, Chuadanga, Meherpur (161 -> 171 in stage). Upazila counts: Khulna 9, Bagerhat 9, Satkhira 7, Jashore 8, Narail 3, Magura 4, Jhenaidah 6, Kushtia 6, Chuadanga 4, Meherpur 3.
+- Guards: Mongla Port=Bagerhat not Khulna, Benapole=Sharsha Jashore not Satkhira, Bhomra=Satkhira Sadar not Jashore, Shilaidaha/Lalon Cheuria=Kumarkhali Kushtia not Pabna, Mujibnagar=Meherpur not Kushtia (oath 17 Apr 1971), IU Shantidanga-Dulalpur Kushtia-Jhenaidah border (24km S Kushtia/22km N Jhenaidah), Hardinge/Lalon Shah bridges Pabna-Kushtia shared, Narail/Magura/Jhenaidah/Chuadanga/Meherpur=Khulna Division.
+- Renamed/current: Khulna Medical University (ex-Sheikh Hasina Medical University Khulna, 2025), Meherpur University (ex-Mujibnagar University, Jan 2025, early stage CHECK), JUST spelling Jashore 2018, Khulna Agricultural University 2019. Corrections other AI missed: Narail rail station opened 24 Dec 2024 (not road-only), Khan Jahan Ali Airport planned/stalled at Rampal Bagerhat with no flights (not Khulna airport), Sixty Dome 77+4=81 domes/60 pillars UNESCO 1985, Mujibnagar memorial sculptures damaged Aug 2024 CHECK condition.
+- Retrieval tested twice: 15/15 top-1 BN/EN/Banglish incl. Tangail guard; syntax OK, no duplicate ids.
+
+## 2026-12-17 — Rajshahi division 8 districts verified and added (161 chunks)
+
+- Other-AI Rajshahi-division entry verified vs district gov.bd portals + Banglapedia/UNESCO/current news, never as-is. 8 new district chunks: Rajshahi, Chapai Nawabganj, Naogaon, Natore, Joypurhat, Bogura, Pabna, Sirajganj (153 -> 161). Upazila counts verified: Rajshahi 9, Chapai Nawabganj 5, Naogaon 11, Natore 7, Joypurhat 5, Bogura 12, Pabna 9, Sirajganj 9.
+- Guards: Puthia Rajbari=Rajshahi not Natore, Paharpur Somapura=Naogaon/Badalgachhi UNESCO 1985 not Bogura, Mahasthangarh=Bogura/Shibganj Pundravardhana tentative not World Heritage, Bogura/Joypurhat/Pabna/Sirajganj=Rajshahi Division not Rangpur/Dhaka, Choto Sona Mosque=Shibganj Chapai Nawabganj, kachagolla=Natore GI 2023 not rasmalai, Chalan Beel shared Natore/Sirajganj/Pabna, Faridpur upazila in Pabna vs Faridpur district.
+- Renamed/current: Jamuna Bridge (ex-Bangabandhu Bridge, 26 Feb 2025), Sirajganj Medical College (ex-Shahid M Mansur Ali, Dec 2026), Shaheed Ziaur Rahman Medical College Bogura current name confirmed DGHS Dec 2026, Pabna Mental Hospital still current name with upgrade project to Dec 2027.
+- Retrieval tested twice: 11/11 top-1 BN/EN/Banglish incl. Tangail guard; syntax OK.
+
+## 2026-12-17 — Chattogram division 11 districts verified and added (153 chunks)
+
+- Other-AI Chattogram-division entry verified vs district gov.bd portals + current news, never as-is. 11 new district chunks: Chattogram, Cox's Bazar, Rangamati, Bandarban, Khagrachhari, Cumilla, Brahmanbaria, Chandpur, Noakhali, Feni, Lakshmipur (142 -> 153).
+- Current rules added: Saint Martin 2026-27 season 1 Nov 2026-15 Mar 2027, overnight whole season, 3,500/day cap, QR travel pass, Tk100 conservation fee, Nuniyachhara ships only, Chhera Dwip closed (Environment Ministry 27 Oct 2026); Sajek tourist travel suspended from 22 Oct 2026 until further notice; Bandarban administration 10 Dec 2026 discourages Chimbuk-Thanchi + Rowangchhari/Ruma/Thanchi tourist spots until further notice.
+- Guards: Sajek=Rangamati/Baghaichhari not Khagrachhari, Cox's Bazar separate district, Noakhali HQ Maijdee, Muhuri Project=Feni/Sonagazi, Akhaura=Brahmanbaria, CU=Hathazari, Nijhum Dwip=Noakhali/Hatiya, Lakshmipur no railway / Khagrachhari no railway.
+- Renamed: Noakhali Medical College (ex-Abdul Malek Ukil, 2024); CSTU rename reported Sep 2026 marked CHECK. Upazila counts omitted (changing 2025-26, sources conflict).
+- Retrieval tested twice: 15/15 top-1 BN/EN/Banglish incl. Saint Martin/Sajek/Bandarban + Tangail guard.
+
+## 2026-12-17 — Dhaka division 13 districts verified and added (142 chunks)
+
+- Other-AI Dhaka-division entry verified vs district gov.bd portals + Banglapedia, never as-is. 12 new district chunks (Dhaka, Gazipur, Narayanganj, Narsingdi, Manikganj, Munshiganj, Faridpur, Rajbari, Gopalganj, Madaripur, Shariatpur, Kishoreganj); Tangail existing chunks kept + Mohera/Mirzapur keywords. Upazila counts verified (Madaripur 5 incl. Dasar 2021, Kishoreganj 13, Faridpur 9, Manikganj 7). Renamed institutions current names: Bangladesh Medical University (ex-BSMMU 2025), Gazipur Agricultural University (2025), Gazipur Safari Park, Manikganj/Faridpur/Gopalganj/Tangail Medical Colleges (2024), Gopalganj GSTU + Kishoreganj University (2025). Corrections: Sonargaon=Narayanganj, Joydebpur HQ but Gazipur Sadar upazila, Bikrampur historic Munshiganj, Daulatdia=Goalanda Rajbari, Baliati=Saturia, Paturia=Shivalaya, Mohera=Mirzapur (other AI said Nagarpur — wrong), Madaripur/Shariatpur Dhaka Division, Narsingdi no city corporation, MRT-6 not airport/Kamalapur. Retrieval tested twice: 14/14 top-1.
+
 ## 2026-12-17 — Education entry (5 parts) verified and merged (130 chunks)
 
 - Other-AI education entry verified vs boards/UGC/DGME/BTEB/DSHE-PMEAT, never as-is. Merged into existing chunks, no new chunk: grading table + 4th-subject GPA + original certificate (education-boards), duplicate certificate GD/newspaper/online + Dhaka fee 500/700 CHECK (certificate chunk), NU honours admission test since 2024-25 (100 MCQ, merit 200, pass 35) + second-time rules + BOU (university chunk), GST 20 universities 2025-26 (GST chunk), medical -0.25/pass 40/second -3/admitted -5 + private fee cap 19.44L+1.8L+10k/mo (medical chunk), polytechnic any-group/8 semesters/DUET (polytechnic chunk), Alim equivalence/Qawmi separation (madrasa chunk), HSP stipend free/G2P/board gazette/admission assistance CHECK (stipend chunk). Retrieval tested twice: 12/12 top-1 BN/EN/Banglish incl. Tangail guard.
