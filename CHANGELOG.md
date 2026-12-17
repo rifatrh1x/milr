@@ -3,6 +3,23 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Auto web search fix (no toggle)
+
+- Rifat's screenshot: "তুমি খোঁজ কর" about Tangail Government Technical
+  School and College got "web-search toggle is off, turn it on".
+- Milr now searches itself automatically: explicit search requests
+  (খোঁজ/খুঁজে/search/look up), fresh-info phrases, named
+  institutions/places, govt services, exam dates, Banglish factual and
+  specific-detail questions. Creative/jokes/translation/maths/casual/
+  personal/Rifav-how-to/style instructions still do not search.
+- Short follow-ups ("তুমি খোঁজ কর", "ভর্তি কবে?") search the previous
+  substantive topic from the chat.
+- All prompt/help/limitations wording telling users to turn on a toggle
+  removed; search failure = answer from knowledge + plain "could not
+  verify live". Verified-bank detail misses fall through to search.
+- `/api/search`: Bengali question/detail stopwords, Bengali→English
+  institution query, relevance ranking (official .gov.bd preferred).
+
 ## 2026-12-14 — Image watermark + download fix
 
 - Rifat's screenshot: generated river picture carried a visible
