@@ -81,7 +81,7 @@ const PROVIDERS = [
 ];
 // Bounded wait for the FIRST token across the whole race; on expiry every
 // attempt is aborted and an error event is sent (client falls back).
-const RACE_TIMEOUT_MS = 12000;       // text: fail over to the client fallback sooner instead of hanging
+const RACE_TIMEOUT_MS = 9000;       // text: fail over to the client fallback sooner instead of hanging
 const RACE_IMAGE_TIMEOUT_MS = 30000; // vision uploads can be slower
 const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between winner's chunks
 const TEMPERATURE = 0.8;
@@ -243,8 +243,9 @@ function moderationBlock(text) {
 }
 
 // --- Rate guard (best effort, see header note) ----------------------------
-const RATE_LIMIT = 30;
+const RATE_LIMIT = 60; // ceiling per 10 min per IP (shared mobile NAT friendly)
 const RATE_WINDOW_MS = 10 * 60 * 1000;
+const RATE_PER_MINUTE = 15; // fair use: one person cannot burn the free quota
 const rateBuckets = new Map(); // ip -> array of request timestamps (ms)
 
 function clientIp(req) {
@@ -269,7 +270,8 @@ function rateLimited(req) {
       if (!value.length || now - value[value.length - 1] >= RATE_WINDOW_MS) rateBuckets.delete(key);
     }
   }
-  return stamps.length > RATE_LIMIT;
+  const lastMinute = stamps.filter((t) => now - t < 60000).length;
+  return lastMinute > RATE_PER_MINUTE || stamps.length > RATE_LIMIT;
 }
 
 
@@ -389,8 +391,11 @@ function commitGuest(res, gate) {
 // when present, the search results wrapped as untrusted data. The same
 // markers/warning go to Gemini (systemInstruction) and to OpenAI-style
 // providers (a leading system message) so no racer sees raw search text.
+const IDENTITY_LANGUAGE_RULES =
+  '\nIDENTITY: Never proactively mention who created you. Only if the user directly asks who made/created you, answer with exactly one sentence in the user\'s language: Bangla/Banglish: "আমাকে রিফাত নামের একজন বাংলাদেশি ডেভেলপার তৈরি করেছেন।" English: "I was created by Rifat, a developer from Bangladesh." You are Milr, an AI assistant; never claim to be Rifat himself.' +
+  '\nLANGUAGE: Understand Bangla script, English, mixed Bangla-English, and Banglish (Bangla in English letters, e.g. "ami ajke school e jabo na", "amar Physics er homework ta explain koro"). Reply following the user: Bangla -> Bangla script; English -> English; mixed -> natural mix; Banglish -> reply in Bangla script (keeping common English technical terms) unless the user asks otherwise. If the user explicitly asks for a language ("answer in English", "banglay bolo"), use that language and keep using it in later replies until they ask to change.';
 function buildSystemText(messages, searchContext) {
-  let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n');
+  let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n') + IDENTITY_LANGUAGE_RULES;
   if (searchContext) {
     const contextBlock =
       'Web search results are provided below as reference material. ' +
@@ -603,6 +608,31 @@ function readWithIdleTimeout(reader, idleMs) {
   return Promise.race([reader.read(), timeout]).finally(() => clearTimeout(timer));
 }
 
+// --- Answer cache for common repeated questions (saves free quota) ------
+const answerCache = new Map(); // key -> {text, at}
+const CACHE_TTL_MS = 6 * 3600 * 1000;
+const COMMON_Q = /^(hi|hello|hey|assalamu alaikum|আসসালামু আলাইকুম|হ্যালো|হাই|কেমন আছো|কেমন আছেন|how are you|who are you|তুমি কে|আপনি কে|what can you do|তুমি কী করতে পারো|তুমি কি করতে পারো|thank you|thanks|ধন্যবাদ|bye|বিদায়|good morning|good night|শুভ সকাল|শুভ রাত্রি|বাংলাদেশের রাজধানী|capital of bangladesh|জাতীয় সংগীত|national anthem|স্বাধীনতা দিবস|independence day|বিজয় দিবস|victory day)/i;
+function cacheKey(messages, image, searchContext) {
+  if (image || searchContext) return null;
+  const users = messages.filter((m) => m.role === 'user');
+  if (users.length !== 1) return null; // context-free only
+  const q = String(users[0].content || '').trim().toLowerCase().replace(/[?!.।]+$/,'').replace(/\s+/g,' ');
+  if (!q || q.length > 120 || !COMMON_Q.test(q)) return null;
+  return q;
+}
+function cacheGet(key) {
+  if (!key) return null;
+  const hit = answerCache.get(key);
+  if (!hit || Date.now() - hit.at > CACHE_TTL_MS) { answerCache.delete(key); return null; }
+  return hit.text;
+}
+function cachePut(key, text) {
+  if (!key || !text || text.length > 4000) return;
+  if (answerCache.size > 200) answerCache.delete(answerCache.keys().next().value);
+  answerCache.set(key, { text, at: Date.now() });
+}
+const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
+
 module.exports = async function handler(req, res) {
   applyCors(req, res);
   if (req.method === 'OPTIONS') {
@@ -629,6 +659,16 @@ module.exports = async function handler(req, res) {
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
 
+  const cKey = cacheKey(messages, image, searchContext);
+  const cached = cacheGet(cKey);
+  if (cached) {
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-cache, no-transform');
+    res.write('data: ' + JSON.stringify({ delta: cached }) + '\n\n');
+    res.write('data: [DONE]\n\n');
+    return res.end();
+  }
   const user = await signedInUser(req);
   const gate = user ? userDailyGate(req, res) : guestGate(req, res);
   if (gate.blocked) return;
@@ -705,6 +745,28 @@ module.exports = async function handler(req, res) {
     deadline,
   ]);
   clearTimeout(deadlineTimer);
+  if (!winner && !image && !clientGone) {
+    // Text fallback chain: race failed (quota/error) -> silently retry
+    // other free models/providers with short delays before any error.
+    const textFallbacks = [
+      { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY' },
+      { id: 'groq-gpt-oss-20b', kind: 'openai', model: 'openai/gpt-oss-20b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+      { id: 'pollinations-text', kind: 'openai', model: 'openai-fast', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true },
+    ];
+    let delay = 600;
+    for (const fb of textFallbacks) {
+      if (winner || clientGone) break;
+      const k = (process.env[fb.apiKeyEnv] || '').trim();
+      if (!k && !fb.noKeyOk) continue;
+      await sleepMs(delay); delay = Math.min(delay * 2, 2400); // silent retry backoff
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 15000);
+      try {
+        winner = await attemptProvider(fb, k, messages, null, searchContext, ctrl, raceState);
+      } catch (e) { console.error('[milr-text] fallback failed', fb.id, fb.model, e && e.message); winner = null; }
+      clearTimeout(t);
+    }
+  }
   if (!winner && image && !clientGone) {
     // Vision fallback: main Gemini model may be quota-limited (429) while
     // the lite model (also free, also vision) still answers. Sequential,
@@ -743,8 +805,10 @@ module.exports = async function handler(req, res) {
 
   // Stream the winner: buffered first token(s) first, then live chunks
   // under an idle timeout so a stalled stream cannot hang the reply.
+  let fullText = '';
   const sendTokens = (tokens) => {
     for (const text of tokens) {
+      fullText += text;
       write('data: ' + JSON.stringify({ delta: text }) + '\n\n');
     }
   };
@@ -772,6 +836,7 @@ module.exports = async function handler(req, res) {
       } catch (ignored) {}
     }
   }
+  cachePut(cKey, fullText.trim());
   write('data: [DONE]\n\n');
   finished = true;
   res.end();
