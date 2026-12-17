@@ -3,6 +3,31 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Exact-entity search answers (final23)
+
+- **Institution conflation fix**: a chat test asking about Tangail
+  Government Technical School and College answered with Tangail
+  Polytechnic Institute facts (1991, Deula, 7 technologies) — two
+  different institutions. `api/chat.js` search instruction now requires
+  answering only about the exact named entity, ignoring results and
+  background knowledge about similar entities, and saying plainly in
+  the user's language when an exact detail (establishment, courses,
+  admission, address, contact) could not be confirmed from sources,
+  pointing to the official website instead of filling from a similar
+  institution. The Tangail Technical School vs Polytechnic pair is an
+  explicit example there and in the client SYSTEM_PROMPT.
+- **Knowledge**: new verified chunk `tangail-technical-school`
+  (official site tsc.tangail.gov.bd, NOT the Polytechnic; establishment/
+  courses/admission/address/contact = CHECK official site, nothing
+  invented). Retrieval now never injects the Polytechnic chunk into
+  Technical School questions or vice versa (partial "টাঙ্গাইল" word
+  overlap caused it), unless the user named both.
+- **SSC/HSC search expansion**: SSC and HSC are no longer both expanded
+  as SSC; the year (English or Bengali digits) and routine intent are
+  carried into the board query. Local handler test still weak for SSC
+  routine (Wikipedia/junk from this IP; live Bing differs) — honest
+  limit kept, no further churn.
+
 ## 2026-12-17 — Session refresh + Bing search (final22)
 
 - **Session refresh bug**: `milr_session` access token (~1h) was never
