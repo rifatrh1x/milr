@@ -949,7 +949,44 @@ const CHUNKS = [
   ],
   "text": "Hill, tea and heritage places: Sajek Valley in Rangamati (Chattogram Hill Tracts) is famous for clouds over green hills; Bandarban and Rangamati have hills, waterfalls and Kaptai Lake — some hill areas need administration permission for foreign visitors and access rules can change, CHECK before travel. Sreemangal in Moulvibazar, Sylhet division, is known for tea gardens and Lawachara rainforest; Sylhet also has haor wetlands (such as Tanguar Haor) and Jaflong/Ratargul. Bangladesh has three UNESCO World Heritage Sites: the Sundarbans (1997), Historic Mosque City of Bagerhat with the Sixty Dome Mosque (1985), and Ruins of the Buddhist Vihara at Paharpur/Somapura Mahavihara (1985). In Dhaka visitors see Lalbagh Fort, Ahsan Manzil by the Buriganga, National Parliament House and Shaheed Minar. Entry fees/opening hours change — CHECK site authorities.",
   "source": "https://wikibangla.org/tourism-industry-in-bangladesh (three UNESCO sites, Bagerhat/Paharpur 1985, Sajek/Bandarban/Kaptai, hill permit note) ; https://en.wikipedia.org/wiki/Tourism_in_Bangladesh"
- }
+ },
+{
+ "id": "ssc-hsc-routine-result",
+ "topic": "education/exams",
+ "keywords": [
+  "SSC routine",
+  "HSC routine",
+  "এসএসসি রুটিন",
+  "এইচএসসি রুটিন",
+  "SSC পরীক্ষা কবে",
+  "HSC পরীক্ষা কবে",
+  "SSC result",
+  "HSC result",
+  "এসএসসি রেজাল্ট",
+  "পরীক্ষার রুটিন",
+  "ssc routine kobe",
+  "hsc routine"
+ ],
+ "text": "SSC/HSC routine is published by the Inter-Education Board Coordination Committee and posted on each education board website (9 general boards: Dhaka dhakaeducationboard.gov.bd, Rajshahi, Cumilla, Jashore, Chattogram, Barishal, Sylhet, Dinajpur, Mymensingh; Madrasah board bmeb.gov.bd for Dakhil/Alim; Technical board bteb.gov.bd for Vocational). Same routine for all general boards. DSHE (dshe.gov.bd) also posts notices. Results official: educationboardresults.gov.bd — choose exam, year, board, enter roll + registration number; also SMS/board site methods in board notice. Routine/result DATES change and can be revised — CHECK OFFICIAL board notice; never state an exam or result date unless it is in current search results from a board/official source, and even then tell user to confirm on their board site.",
+ "source": "dhakaeducationboard.gov.bd, dshe.gov.bd, educationboardresults.gov.bd (reachable, checked 2026-12-17); 11 boards per education-boards chunk"
+},
+{
+ "id": "gold-dollar-price-bd",
+ "topic": "economy/prices",
+ "keywords": [
+  "সোনার দাম",
+  "gold price",
+  "ভরি সোনা",
+  "BAJUS",
+  "ডলারের দাম",
+  "dollar rate",
+  "USD BDT",
+  "sonar dam",
+  "dollarer dam"
+ ],
+ "text": "Gold shop price in Bangladesh is per bhori (1 bhori = 11.664 grams) for 22K/21K/18K/traditional grades, announced by BAJUS (Bangladesh Jewellers Association, bajus.org) and changed with the market; making charge and VAT are added when buying jewellery, and selling back usually gets less. International spot conversion differs from BAJUS shop rate — say which one a search result shows. USD/BDT: reference rate differs slightly from bank/money-changer buying-selling rates; Bangladesh Bank (bb.org.bd) is the official source. Prices/rates change daily — state the date of any rate from search results, never quote an old rate as today's.",
+ "source": "BAJUS role/bhori 11.664g cross-checked in Dec 2026 gold-price reporting; bb.org.bd official"
+}
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
 function retrieveKnowledge(query, maxChunks){

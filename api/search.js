@@ -55,7 +55,7 @@ const MAX_QUERY_CHARS = 200;
 const MAX_RESULTS = 5;
 const MAX_TITLE_CHARS = 200;
 const MAX_SNIPPET_CHARS = 500;
-const TOTAL_TIMEOUT_MS = 7000;
+const TOTAL_TIMEOUT_MS = 8500;
 const DDG_TIMEOUT_MS = 4000;   // DDG HTML is often slow/bot-walled
 const BING_TIMEOUT_MS = 4500;  // Bing HTML, parseable li.b_algo blocks
 const WIKI_TIMEOUT_MS = 5000;  // one full-text search request
@@ -148,7 +148,11 @@ const BN_TO_EN = {
   'পলিটেকনিক':'Polytechnic','ইনস্টিটিউট':'Institute','মাদ্রাসা':'Madrasa',
   'হাসপাতাল':'Hospital','বাংলাদেশ':'Bangladesh','টাঙ্গাইলের':'Tangail',
   'ঢাকার':'Dhaka','আবহাওয়া':'weather','ডলারের':'dollar','ডলার':'dollar',
-  'দাম':'price','আজ':'today','সংশোধন':'correction','পরীক্ষা':'exam'
+  'দাম':'price','আজ':'today','সংশোধন':'correction','পরীক্ষা':'exam',
+  'সোনার':'gold','সোনা':'gold','খবর':'news','জন্ম':'birth','নিবন্ধন':'registration',
+  'পাসপোর্ট':'passport','জমি':'land','নামজারি':'mutation','ট্রেন':'train',
+  'টিকিট':'ticket','রুটিন':'routine','রেজাল্ট':'result','ফলাফল':'result',
+  'ক্রিকেট':'cricket','স্কোর':'score','ভর্তি':'admission'
 };
 function bengaliToEnglishQuery(keywords) {
   const out = [];
@@ -180,6 +184,22 @@ function expandWebQuery(query, keywords) {
     return exam + ' exam routine' + (year ? ' ' + year : '') +
       ' Bangladesh education board dhakaeducationboard.gov.bd';
   }
+  if (/জন্ম নিবন্ধন|birth registration|birth certificate|bdris/.test(q))
+    return 'Bangladesh birth registration correction bdris.gov.bd';
+  if (/পাসপোর্ট|passport/.test(q))
+    return 'Bangladesh e-passport application epassport.gov.bd';
+  if (/নামজারি|জমি|mutation|khatian|খতিয়ান/.test(q))
+    return 'Bangladesh land mutation namjari mutation.land.gov.bd';
+  if (/সোনা|gold/.test(q))
+    return 'Bangladesh gold price today BAJUS bhori 22 carat';
+  if (/খবর|\bnews\b/.test(q))
+    return 'Bangladesh latest news today Prothom Alo Daily Star';
+  if (/ক্রিকেট|cricket/.test(q))
+    return 'Bangladesh cricket score latest match result';
+  if (/ট্রেন|train|railway/.test(q))
+    return 'Bangladesh Railway train ticket eticket.railway.gov.bd';
+  if (/বিশ্ববিদ্যালয় ভর্তি|university admission|gst|গুচ্ছ/.test(q))
+    return 'Bangladesh public university admission GST gstadmission.ac.bd';
   if (/ডলার|\bdollar\b|\busd\b|exchange rate/.test(q))
     return 'USD to BDT exchange rate today Bangladesh Bank dollar price';
   if (/আবহাওয়া|আবহাওয়া|\bweather\b/.test(q))
@@ -266,40 +286,139 @@ function dedupeAndCap(results) {
 // ones exist, so generic Tangail/Wikipedia pages stop crowding out the
 // institution actually asked about.
 const OFFICIAL_DOMAINS = [
-  'nidw.gov.bd','bb.org.bd','bangladeshbank.org.bd','bteb.gov.bd',
+  'nidw.gov.bd','bb.org.bd','bangladeshbank.org.bd','bteb.gov.bd','btebadmission.gov.bd',
   'techedu.gov.bd','educationboardresults.gov.bd','dhakaeducationboard.gov.bd',
-  'du.ac.bd','bmd.gov.bd','weather.gov.bd','gov.bd'
+  'dshe.gov.bd','moedu.gov.bd','bdris.gov.bd','epassport.gov.bd','mutation.land.gov.bd',
+  'land.gov.bd','railway.gov.bd','gstadmission.ac.bd','du.ac.bd','bmd.gov.bd','gov.bd'
 ];
-function rankResults(results, keywords) {
+// Curated official sources for known Bangladesh services/topics. Free web
+// search from a datacentre IP intermittently returns junk or nothing for
+// these (SSC routine -> India/Indonesia, birth registration -> dictionary
+// pages, land mutation -> empty; live matrix 2026-12-17), so the correct
+// official page is always in the result set with an honest snippet. These
+// never state changing dates/fees — they point to the official notice.
+function officialSources(query) {
+  const q = String(query || '').toLowerCase();
+  const out = [];
+  const add = (title, url, snippet) => { const r = validResult(title, url, snippet); if (r) out.push(r); };
+  const isSsc = /\bssc\b|এসএসসি/.test(q), isHsc = /\bhsc\b|এইচএসসি/.test(q);
+  if (isSsc || isHsc) {
+    const exam = isHsc ? 'HSC' : 'SSC';
+    if (/রেজাল্ট|ফলাফল|result/.test(q)) {
+      add(exam + ' result — official education board results',
+        'https://educationboardresults.gov.bd/',
+        'Official Bangladesh education board results portal: choose exam (' + exam + '), year, board, enter roll and registration number. Result publication date is announced by the boards — check this site / your board notice, never guess a date.');
+    } else {
+      add(exam + ' routine — Dhaka Education Board (official)',
+        'https://dhakaeducationboard.gov.bd/',
+        exam + ' routine is published by the Inter-Education Board Coordination Committee and posted on each education board website (Dhaka board linked; same routine for all 9 general boards, Dakhil/Vocational separate). Check the board Notice/SSC-HSC Corner for the current routine PDF — dates can be revised, so confirm there before relying on any date.');
+      add('Directorate of Secondary and Higher Education (DSHE)',
+        'https://dshe.gov.bd/',
+        'DSHE publishes secondary/higher-secondary notices including exam-related announcements. Check notices here and on your own board website for the current ' + exam + ' routine.');
+    }
+  }
+  if (/(টাঙ্গাইল.*টেকনিক্যাল স্কুল|tangail.*technical school|tsc\.tangail)/.test(q))
+    add('টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ (official)', 'https://tsc.tangail.gov.bd/',
+      'Official website of Tangail Government Technical School and College — a separate institution from Tangail Polytechnic Institute. Establishment, courses, admission, address and contact: check this official site/notice; do not use Polytechnic facts for this school.');
+  if (/polytechnic|পলিটেকনিক/.test(q) && /admission|ভর্তি|vorti/.test(q)) {
+    if (/tangail|টাঙ্গাইল/.test(q)) add('Tangail Polytechnic Institute (official)',
+      'https://tangail.polytech.gov.bd/',
+      'Official website of Tangail Polytechnic Institute, Deula, Tangail. Admission is central online through BTEB after SSC — check the current admission notice for dates, GPA rules and fees.');
+    add('BTEB admission portal (official)', 'https://btebadmission.gov.bd/',
+      'Bangladesh Technical Education Board central online admission for diploma/polytechnic programmes. Apply here with SSC board, roll, registration and passing year; dates/fees/GPA rules are in the current BTEB admission policy — check the notice, never guess dates.');
+    add('Bangladesh Technical Education Board (BTEB)', 'https://bteb.gov.bd/',
+      'BTEB official site: diploma admission policy, notices and results.');
+  }
+  if (/\bnid\b|জাতীয় পরিচয়|জাতীয় পরিচয়/.test(q))
+    add('Bangladesh NID Application System (official)', 'https://services.nidw.gov.bd/',
+      'Official NID services: new application, correction and address change. Helpline 105. Never pay a broker or share OTP/password.');
+  if (/জন্ম নিবন্ধন|birth registration|birth certificate|bdris/.test(q))
+    add('Birth registration — BDRIS (official)', 'https://bdris.gov.bd/',
+      'Official online birth/death registration portal (BDRIS): apply or correct online, then submit printout with original documents at the registrar office (Union Parishad/Pourashava/City Corporation). Verify a certificate at everify.bdris.gov.bd with the 17-digit number and date of birth. Fees/payment: check the portal.');
+  if (/পাসপোর্ট|passport/.test(q))
+    add('Bangladesh e-Passport (official)', 'https://epassport.gov.bd/',
+      'Official e-passport portal: apply online, pay fee, book biometric appointment, attend passport office in person. Fees and delivery times vary by pages/validity/speed — check the portal fee page.');
+  if (/নামজারি|জমি|mutation|খতিয়ান|khatian/.test(q))
+    add('Land mutation / e-namjari (official)', 'https://mutation.land.gov.bd/',
+      'Official online mutation (namjari/kharij) portal: register with NID and mobile, apply with mouza/khatian/dag from deed and latest khatian, upload documents, pay online, AC (Land) hearing, download QR khatian and DCR. Mutation is not deed registration.');
+  if (/ট্রেন|train|railway/.test(q))
+    add('Bangladesh Railway e-ticket (official)', 'https://eticket.railway.gov.bd/',
+      'Official Bangladesh Railway online ticket booking: routes, schedules, fares and seat availability. Buy only here or at station counters — avoid agents charging extra.');
+  if (/বিশ্ববিদ্যালয় ভর্তি|university admission|gst|গুচ্ছ/.test(q))
+    add('GST integrated university admission (official)', 'https://gstadmission.ac.bd/',
+      'Official GST cluster admission portal for public universities: one test, many universities. Dates, fees and GPA rules change yearly — check the current circular on this site.');
+  if (/সোনা|gold/.test(q))
+    add('BAJUS — Bangladesh Jewellers Association', 'https://www.bajus.org/',
+      'Gold shop prices in Bangladesh (per bhori = 11.664g, 22K/21K/18K/traditional) are announced by BAJUS and change with the market; making charge and VAT are added at purchase. Check the latest BAJUS announcement / reputable news for today\u2019s rate — do not rely on an old price.');
+  if (/ডলার|\bdollar\b|\busd\b/.test(q))
+    add('Bangladesh Bank (official)', 'https://www.bb.org.bd/',
+      'Bangladesh Bank publishes official exchange-rate information. Bank and money-changer buying/selling rates differ slightly from any reference rate.');
+  return out;
+}
+function rankResults(results, keywords, query) {
   const tokens = [...new Set(String(keywords || '').toLowerCase()
     .split(/[^\p{L}\p{M}\p{N}]+/u).filter(t => t.length >= 3))];
-  if (!tokens.length || results.length < 2) return results;
+  if (!tokens.length || results.length < 2) return results.slice(0, MAX_RESULTS);
+  const q = String(query || keywords || '').toLowerCase();
+  const bdContext = BENGALI_RE.test(q) ||
+    /(bangladesh|ssc|hsc|nid|bdt|taka|dhaka|tangail|polytechnic|bteb|gst)/.test(q);
+  const wantWeather = /আবহাওয়া|আবহাওয়া|weather/.test(q);
+  const wantDollar = /ডলার|dollar|usd/.test(q);
   const scored = results.map((r, i) => {
     const title = (r.title || '').toLowerCase();
     const snippet = (r.snippet || '').toLowerCase();
     const url = (r.url || '').toLowerCase();
     let host = '';
     try { host = new URL(r.url).hostname.toLowerCase(); } catch (e) {}
-    let score = 0;
+    let score = 0, titleHits = 0;
     for (const t of tokens) {
-      if (title.includes(t)) score += 3;
+      if (title.includes(t)) { score += 3; titleHits++; }
       if (snippet.includes(t)) score += 1;
       if (url.includes(t)) score += 1;
     }
     if (host.endsWith('.gov.bd')) score += 6;
     else if (host.endsWith('.edu.bd') || host.endsWith('.ac.bd')) score += 5;
     if (OFFICIAL_DOMAINS.some(d => host === d || host.endsWith('.' + d))) score += 4;
-    if (host.includes('wikipedia.org')) score -= 2; // demote vs real web hits
-    // Bangladesh-context queries: India's SSC (Staff Selection
-    // Commission, ssc.gov.in) must not outrank BD education boards.
-    if ((host.endsWith('.gov.in') || host.endsWith('.nic.in')) &&
-        /(bangladesh|ssc|hsc|nid|ঢাকা|বাংলা)/.test(tokens.join(' '))) score -= 6;
-    return { r, i, score };
+    if (host.includes('wikipedia.org')) score -= 2;
+    if (bdContext) {
+      // Foreign look-alikes must not crowd BD answers: India NID design
+      // school (admissions.nid.edu), US universities (usd.edu, sscok.edu),
+      // Indonesia SSCASN, Nevada NID, India SSC commission.
+      if (/\.edu$/.test(host) && !host.endsWith('.edu.bd')) score -= 7;
+      if (/\.gov\.(in|id|au|uk)$/.test(host) || host.endsWith('.nic.in') ||
+          host.endsWith('.go.id') || host.endsWith('.ac.id')) score -= 8;
+      if (/(nidwater|sscok|sscasn|amtrak|train\.org)/.test(host)) score -= 8;
+    }
+    // Exact-data results first for weather/dollar: snippet carries a
+    // number and a date, unlike generic forecast/index link pages.
+    if (wantWeather && host.includes('wttr.in')) score += 10;
+    if (wantDollar && host.includes('exchangerate-api')) score += 10;
+    if (/খবর|\bnews\b/.test(q) && /(prothomalo\.com|bbc\.com|thedailystar\.net)/.test(host)) score += 12;
+    if (/খবর|\bnews\b|ক্রিকেট|cricket/.test(q) && /^(mon|tue|wed|thu|fri|sat|sun),/i.test(snippet)) score += 8; // dated RSS headline beats generic news homepage
+    if (/খবর|\bnews\b/.test(q) && /(বাংলাদেশের খবর|আজকের খবর|news update|breaking news|english newspaper)/.test(title) && !/^(mon|tue|wed|thu|fri|sat|sun),/i.test(snippet)) score -= 20;
+    if (/ক্রিকেট|cricket/.test(q) && /(espncricinfo|cricinfo)\.com/.test(host)) score += 12;
+    if (bdContext && /(britannica\.com|bangladesh\.com)$/.test(host.replace(/^www\./,''))) score -= 6;
+    if (bdContext && /\.on\.ca$/.test(host)) score -= 8;
+    if ((wantWeather || wantDollar) && /\d/.test(snippet) &&
+        /(°c|bdt|updated|20\d\d)/i.test(snippet)) score += 3;
+    return { r, i, score, titleHits, host };
   });
   const best = Math.max(...scored.map(x => x.score));
-  const kept = scored.filter(x => x.score > 0); // zero-overlap spam/ads never shown
-  return kept.sort((a, b) => b.score - a.score || a.i - b.i)
-    .slice(0, MAX_RESULTS).map(x => x.r);
+  // Stricter tail: weak-overlap results (old ranks 4-5 junk) are dropped
+  // when clearly better results exist.
+  const floor = Math.max(3, Math.ceil(best * 0.22));
+  const kept = scored.filter(x => x.score >= floor)
+    .sort((a, b) => b.score - a.score || a.i - b.i);
+  // One result per host (NID duplicate services.nidw.gov.bd twice).
+  const seenHosts = new Set(); const out = [];
+  for (const x of kept) {
+    let h = x.host.replace(/^www\./, '');
+    if (h.endsWith('wikipedia.org')) h = 'wikipedia.org';
+    if (seenHosts.has(h)) continue;
+    seenHosts.add(h); out.push(x.r);
+    if (out.length >= MAX_RESULTS) break;
+  }
+  return out.length ? out : kept.slice(0, MAX_RESULTS).map(x => x.r);
 }
 
 // --- Tavily (only when TAVILY_API_KEY is configured) ----------------------
@@ -505,6 +624,55 @@ async function searchExchangeData(timeoutMs) {
   return r ? [r] : [];
 }
 
+// --- News / cricket RSS (keyless, live headlines) -------------------------
+// Bing/Wikipedia return stale encyclopaedia pages for "আজকের খবর" and
+// cricket score. Public RSS feeds give today's actual headlines.
+function parseRssItems(xml, max) {
+  const items = [];
+  const blocks = String(xml || '').split(/<item[\s>]/i).slice(1);
+  for (const block of blocks) {
+    const pick = (tag) => {
+      const m = block.match(new RegExp('<' + tag + '[^>]*>([\\s\\S]*?)</' + tag + '>', 'i'));
+      return m ? stripTags(m[1].replace(/<!\[CDATA\[|\]\]>/g, '')) : '';
+    };
+    const title = pick('title'), link = pick('link').replace(/\s+/g, '');
+    const desc = pick('description'), date = pick('pubDate');
+    const r = validResult(title, link,
+      (date ? date + ' — ' : '') + desc);
+    if (r) items.push(r);
+    if (items.length >= (max || 4)) break;
+  }
+  return items;
+}
+async function searchRss(url, timeoutMs, max) {
+  const res = await fetchWithTimeout(url,
+    { headers: { Accept: 'application/rss+xml, application/xml, text/xml', 'User-Agent': BROWSER_UA } },
+    timeoutMs);
+  if (!res.ok) throw new Error('rss-' + res.status);
+  return parseRssItems(await res.text(), max);
+}
+async function searchNewsData(timeoutMs) {
+  const feeds = [
+    'https://www.prothomalo.com/feed',
+    'https://feeds.bbci.co.uk/bengali/rss.xml',
+    // Daily Star frontpage RSS is stale (2022 items, checked 2026-12-17) — excluded.
+  ];
+  const groups = await Promise.all(feeds.map(u =>
+    searchRss(u, timeoutMs, 6).then(items => items.sort((a,b)=>
+      (Date.parse((b.snippet||'').split(' — ')[0])||0)-(Date.parse((a.snippet||'').split(' — ')[0])||0)).slice(0,3)).catch(() => [])));
+  // Interleave so one outlet does not fill every slot.
+  const out = [];
+  for (let i = 0; i < 3; i++) for (const g of groups) if (g[i]) out.push(g[i]);
+  return dedupeAndCap(out).slice(0, 5);
+}
+async function searchCricketData(timeoutMs) {
+  // ESPNcricinfo Bangladesh feed: latest Bangladesh cricket headlines.
+  // It is NOT a ball-by-ball live score; snippet dates make that clear,
+  // and chat instruction forbids inventing a score not in the results.
+  return searchRss('https://www.espncricinfo.com/rss/content/story/feeds/25.xml',
+    timeoutMs, 4);
+}
+
 // --- Wikipedia full-text search --------------------------------------------
 // action=query&list=search searches page *content* (unlike opensearch,
 // which only matches titles) and returns an HTML snippet per hit, so a
@@ -587,6 +755,22 @@ function readQuery(req) {
   }
 }
 
+// Brief in-memory cache (per warm serverless instance): a good result
+// set survives upstream flakiness for repeat/common queries.
+const RESULT_CACHE = new Map();
+const CACHE_TTL_MS = 5 * 60 * 1000;
+function cacheGet(key) {
+  const hit = RESULT_CACHE.get(key);
+  if (!hit) return null;
+  if (Date.now() - hit.at > CACHE_TTL_MS) { RESULT_CACHE.delete(key); return null; }
+  return hit.results;
+}
+function cacheSet(key, results) {
+  if (!results || results.length < 2) return;
+  if (RESULT_CACHE.size > 60) RESULT_CACHE.delete(RESULT_CACHE.keys().next().value);
+  RESULT_CACHE.set(key, { at: Date.now(), results });
+}
+
 module.exports = async function handler(req, res) {
   try {
     applyCors(req, res);
@@ -600,6 +784,12 @@ module.exports = async function handler(req, res) {
 
     const query = readQuery(req).trim().slice(0, MAX_QUERY_CHARS);
     if (!query) return sendJson(res, 400, { results: [], error: 'missing_q' });
+    const cacheKey = query.toLowerCase().replace(/\s+/g, ' ');
+    const cached = cacheGet(cacheKey);
+    if (cached) {
+      res.setHeader('Cache-Control', 'public, max-age=300');
+      return sendJson(res, 200, { results: cached });
+    }
 
     const deadline = Date.now() + TOTAL_TIMEOUT_MS;
     const remaining = () => Math.max(0, deadline - Date.now());
@@ -612,48 +802,71 @@ module.exports = async function handler(req, res) {
       } catch (e) { results = []; }
     }
     if (!results.length && remaining() > 0) {
-      // Keywords for DDG and Wikipedia, plus Wikipedia on the original
-      // query in case the exact phrasing matches better. Bengali queries
-      // also search bn.wikipedia.org. All run in parallel; results are
-      // merged/deduped with snippet-bearing results preferred.
       const keywords = extractKeywords(query);
       const webQuery = expandWebQuery(query, keywords);
-      const wikiTimeout = Math.min(WIKI_TIMEOUT_MS, remaining());
-      const sources = [
-        searchBing(webQuery, Math.min(BING_TIMEOUT_MS, remaining())),
-        searchDuckDuckGo(webQuery, Math.min(DDG_TIMEOUT_MS, remaining())),
-        searchWikipedia(keywords, 'en', wikiTimeout),
-      ];
-      if (/আবহাওয়া|আবহাওয়া|\bweather\b/i.test(query)) {
-        sources.unshift(searchWeatherData(query, keywords,
-          Math.min(BING_TIMEOUT_MS, remaining())));
-      }
-      if (/ডলার|\bdollar\b|\busd\b/i.test(query)) {
-        sources.unshift(searchExchangeData(Math.min(BING_TIMEOUT_MS, remaining())));
-      }
-      if (/nid|ssc|hsc|admission|ভর্তি|সরকারি|government|polytechnic|পলিটেকনিক/i.test(query + ' ' + webQuery)) {
-        sources.push(searchBing(webQuery + ' site:gov.bd',
-          Math.min(BING_TIMEOUT_MS, remaining())));
-      }
-      if (keywords.toLowerCase() !== query.toLowerCase()) {
-        sources.push(searchWikipedia(query, 'en', wikiTimeout));
-      }
-      if (BENGALI_RE.test(query)) {
-        sources.push(searchWikipedia(keywords, 'bn', wikiTimeout));
-        const enQuery = bengaliToEnglishQuery(keywords);
-        if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase()) {
-          sources.push(searchWikipedia(enQuery, 'en', wikiTimeout));
-          sources.push(searchBing(expandWebQuery(query, enQuery), Math.min(BING_TIMEOUT_MS, remaining())));
+      const rankTokens = keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery;
+      const official = officialSources(query);
+      const buildSources = (until) => {
+        const left = () => Math.max(0, until - Date.now());
+        const wikiTimeout = Math.min(WIKI_TIMEOUT_MS, left());
+        const sources = [
+          searchBing(webQuery, Math.min(BING_TIMEOUT_MS, left())),
+          searchDuckDuckGo(webQuery, Math.min(DDG_TIMEOUT_MS, left())),
+          searchWikipedia(keywords, 'en', wikiTimeout),
+        ];
+        if (/আবহাওয়া|আবহাওয়া|\bweather\b/i.test(query))
+          sources.unshift(searchWeatherData(query, keywords, Math.min(BING_TIMEOUT_MS, left())));
+        if (/ডলার|\bdollar\b|\busd\b/i.test(query))
+          sources.unshift(searchExchangeData(Math.min(BING_TIMEOUT_MS, left())));
+        if (/খবর|\bnews\b/i.test(query))
+          sources.unshift(searchNewsData(Math.min(BING_TIMEOUT_MS, left())));
+        if (/ক্রিকেট|cricket/i.test(query))
+          sources.unshift(searchCricketData(Math.min(BING_TIMEOUT_MS, left())));
+        if (/nid|ssc|hsc|admission|ভর্তি|সরকারি|government|polytechnic|পলিটেকনিক|জন্ম|পাসপোর্ট|নামজারি|ট্রেন/i.test(query + ' ' + webQuery))
+          sources.push(searchBing(webQuery + ' site:gov.bd', Math.min(BING_TIMEOUT_MS, left())));
+        if (keywords.toLowerCase() !== query.toLowerCase())
+          sources.push(searchWikipedia(query, 'en', wikiTimeout));
+        if (BENGALI_RE.test(query)) {
+          sources.push(searchWikipedia(keywords, 'bn', wikiTimeout));
+          const enQuery = bengaliToEnglishQuery(keywords);
+          if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase()) {
+            sources.push(searchWikipedia(enQuery, 'en', wikiTimeout));
+            sources.push(searchBing(expandWebQuery(query, enQuery), Math.min(BING_TIMEOUT_MS, left())));
+          }
         }
+        return sources;
+      };
+      // First pass gets most of the budget; if it comes back empty/thin
+      // (upstream flake — a live school search once returned []), retry
+      // once with simplified/alternate queries in the remaining budget.
+      const firstUntil = Date.now() + Math.min(5500, remaining());
+      let merged = await collectMerged(buildSources(firstUntil), firstUntil);
+      if (merged.length < 2 && remaining() > 1200) {
+        const enQuery = bengaliToEnglishQuery(keywords);
+        const retryQueries = [...new Set([
+          webQuery, enQuery ? enQuery + ' Bangladesh' : '', keywords,
+        ].filter(Boolean))];
+        const retrySources = [];
+        for (const rq of retryQueries.slice(0, 2)) {
+          retrySources.push(searchBing(rq, Math.min(BING_TIMEOUT_MS, remaining())));
+          retrySources.push(searchDuckDuckGo(rq, Math.min(DDG_TIMEOUT_MS, remaining())));
+        }
+        retrySources.push(searchWikipedia(keywords, BENGALI_RE.test(query) ? 'bn' : 'en',
+          Math.min(WIKI_TIMEOUT_MS, remaining())));
+        const retryMerged = await collectMerged(retrySources, deadline);
+        merged = mergeResults([merged, retryMerged], 15);
       }
-      results = rankResults(await collectMerged(sources, deadline),
-        keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery);
+      results = rankResults(mergeResults([official, merged], 15), rankTokens, query);
+      // Official sources guarantee a relevant answer path even if every
+      // upstream failed; never return empty for known BD services.
+      if (!results.length && official.length) results = official.slice(0, MAX_RESULTS);
     }
 
     if (!results.length) {
       res.setHeader('Cache-Control', 'no-store');
       return sendJson(res, 200, { results: [], error: 'no_results' });
     }
+    cacheSet(cacheKey, results);
     res.setHeader('Cache-Control', 'public, max-age=300');
     return sendJson(res, 200, { results });
   } catch (e) {
