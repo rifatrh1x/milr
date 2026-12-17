@@ -87,8 +87,14 @@ const STREAM_IDLE_TIMEOUT_MS = 20000; // max gap between winner's chunks
 const TEMPERATURE = 0.8;
 const MAX_OUTPUT_TOKENS = 1024;
 const MAX_MESSAGES = 24;
-const MAX_MESSAGE_CHARS = 24000; // system prompt (knowledge+accuracy) is ~9.8k chars
-const MAX_TOTAL_CHARS = 45000;
+// Client system prompt alone is ~24.1k chars (knowledge+accuracy+abilities
+// +persona, measured 2026-12-17) and grows as knowledge is added, so the
+// old 24000 per-message cap rejected EVERY request with 400 bad_messages.
+// Lengths are now sanitized by truncation (below), never rejected: caps
+// here only bound provider token cost.
+const MAX_SYSTEM_CHARS = 30000;
+const MAX_MESSAGE_CHARS = 8000; // per non-system message, truncated
+const MAX_TOTAL_CHARS = 70000; // oldest history dropped to fit
 const MAX_IMAGE_DATA_CHARS = 2500000; // ~2.5M base64 chars ≈ 1.9 MB binary
 const IMAGE_MIMES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const MAX_SEARCH_CONTEXT_CHARS = 6000;
@@ -130,20 +136,39 @@ function readBody(req) {
 }
 
 function validateMessages(input) {
-  if (!Array.isArray(input) || input.length === 0 || input.length > MAX_MESSAGES) return null;
-  let total = 0;
+  if (!Array.isArray(input) || input.length === 0) return null;
+  // Sanitize instead of rejecting on length: an over-long system prompt or
+  // a long chat history must never 400 the whole request (that broke every
+  // live answer when the system prompt passed 24000 chars, 2026-12-17).
+  // Only a payload with no usable user message at all is invalid.
   const messages = [];
-  for (const m of input) {
-    if (!m || typeof m !== 'object') return null;
+  for (const m of input.slice(-MAX_MESSAGES)) {
+    if (!m || typeof m !== 'object') continue;
     const role = m.role;
-    const content = typeof m.content === 'string' ? m.content : '';
-    if (!['system', 'user', 'assistant', 'model'].includes(role)) return null;
-    if (!content || content.length > MAX_MESSAGE_CHARS) return null;
-    total += content.length;
-    if (total > MAX_TOTAL_CHARS) return null;
+    if (!['system', 'user', 'assistant', 'model'].includes(role)) continue;
+    let content = typeof m.content === 'string' ? m.content : '';
+    if (!content.trim()) continue; // skip empty turns, don't fail the chat
+    const cap = role === 'system' ? MAX_SYSTEM_CHARS : MAX_MESSAGE_CHARS;
+    if (content.length > cap) {
+      // Keep head+tail of an over-long system prompt (rules at both ends);
+      // plain head truncation for chat turns.
+      content = role === 'system'
+        ? content.slice(0, cap - 2000) + '\n' + content.slice(-2000)
+        : content.slice(0, cap);
+    }
     messages.push({ role, content });
   }
   if (!messages.some((m) => m.role === 'user')) return null;
+  // Fit the total budget by dropping oldest non-system turns first; the
+  // system prompt and the latest user message always survive.
+  let total = messages.reduce((n, m) => n + m.content.length, 0);
+  while (total > MAX_TOTAL_CHARS) {
+    const idx = messages.findIndex((m, i) =>
+      m.role !== 'system' && i < messages.length - 1);
+    if (idx === -1) break;
+    total -= messages[idx].content.length;
+    messages.splice(idx, 1);
+  }
   return messages;
 }
 
@@ -398,7 +423,10 @@ const IDENTITY_LANGUAGE_RULES =
 function buildSystemText(messages, searchContext) {
   let system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n') + IDENTITY_LANGUAGE_RULES;
   const lastUserMsg = [...messages].reverse().find((m) => m.role === 'user');
-  if (lastUserMsg) system += knowledgeContext(lastUserMsg.content);
+  if (lastUserMsg) {
+    try { system += knowledgeContext(lastUserMsg.content); }
+    catch (e) { console.error('[milr-knowledge] retrieval failed', e && e.message); }
+  }
   if (searchContext) {
     const contextBlock =
       'Web search results are provided below as reference material. ' +
