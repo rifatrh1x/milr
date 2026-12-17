@@ -3830,7 +3830,168 @@ const CHUNKS = [
   ],
   "text": "- Bangladeshi everyday cooking: rice, dal, fish curry/bhuna (rui, katla, ilish), meat, vegetables, khichuri, bhorta, pitha-payesh. Core ingredients onion, garlic, ginger, turmeric, chilli, coriander, cumin, garam masala (cardamom, cinnamon, clove, bay leaf), mustard/soybean oil, salt. Taste comes from right proportion, heat control and fresh ingredients — more oil/spice does not automatically mean tastier or healthier. - Method tips: wash hands and ingredients; koshano (frying spices properly) removes raw smell and blends colour/flavour in fish/meat; fluffy rice needs washed rice, measured water, right heat and resting covered after cooking. - Budget: make weekly/monthly list (rice, dal, oil, flour, spices, fish/meat, vegetables) before market, buy seasonal produce, cook needed quantity, reduce waste. - Food safety: keep raw fish/meat separate from cooked food, dry food in airtight container, fridge does not keep food forever, cool leftovers quickly and store properly, throw spoiled/expired food. Adulteration complaint: Bangladesh Food Safety Authority bfsa.gov.bd / DNCRP dncrp.gov.bd, helpline 333; CHECK current complaint process.",
   "source": "BFSA bfsa.gov.bd + DNCRP dncrp.gov.bd portals; general cooking/food-safety guidance verified 2026-12-17."
- }
+ },
+{
+ "id": "disaster-flood-lightning-earthquake",
+ "topic": "disaster",
+ "keywords": [
+  "বন্যা হলে কী করব",
+  "বজ্রপাত থেকে বাঁচার উপায়",
+  "ভূমিকম্প হলে কী করব",
+  "flood safety bangladesh",
+  "lightning safety bangladesh",
+  "earthquake drop cover hold",
+  "bonna hole ki korbo",
+  "bojropat theke bachar upay",
+  "vumikompo hole ki korbo"
+ ],
+ "text": "- Flood: listen to BMD/DDM warnings and local administration; move people, documents, medicines, dry food and safe water to high ground/shelter early; never walk/drive through fast flood water; switch off electricity if water enters home; drink boiled/safe water, watch for snakes, wash hands; emergency 999, disaster warning 1090, govt info 333. - Lightning: thunder heard = go indoors to a substantial building, stay away from open fields, water, tall lone trees, metal fences/poles and wired appliances; do not shelter under a lone tree; wait at least 30 minutes after last thunder before going out (general safety rule). Lightning kills about 200-300 people a year in Bangladesh (Disaster Minister, Dec 2026) — take warnings seriously, especially haor/northern open fields. - Earthquake (Fire Service and Civil Defence guideline, Nov 2025): stay calm; ground floor exit quickly to open space; multi-storey Drop-Cover-Hold under sturdy table/desk, or beside column/under beam, protect head with pillow/cushion; never use lift; stay away from balcony/window/bookshelf/heavy hanging objects; outdoors move away from trees, tall buildings, electric poles; in vehicle stop in open place away from flyover/poles and stay inside till shaking stops; after shaking switch off gas/electricity if safe, expect aftershocks, Fire Service 102, emergency 999. Keep torch, helmet, essential medicine, whistle reachable.",
+ "source": "Fire Service and Civil Defence earthquake guideline Nov 2025 via UNB/BSS/New Age; DDM household disaster guide; Daily Star/UNB Dec 2026 lightning deaths 200-300/yr; BMD/DDM warning lines. Verified 2026-12-17."
+},
+{
+ "id": "agriculture-fisheries-pond",
+ "topic": "agriculture",
+ "keywords": [
+  "পুকুরে মাছ চাষ",
+  "মৎস্য অধিদপ্তর সেবা",
+  "মাছ চাষের পরামর্শ কোথায়",
+  "fish farming pond bangladesh",
+  "fisheries department service",
+  "pukure mach chas",
+  "mach chas poramorsho"
+ ],
+ "text": "- Department of Fisheries (fisheries.gov.bd), Ministry of Fisheries and Livestock: upazila/district fisheries offices give free advice and training on improved fish/shrimp farming and aquatic resource management (citizen charter: advice within 1 working day, in person/phone/email/apps). - Services include pond visit with free soil/water test advice, fish/shrimp disease prevention advice, training materials, safe fish production/marketing awareness, fisher registration/ID, help with bank-loan process for fish farmers, and enforcement of jatka/mother hilsa bans. - Practical start: prepare pond (dry, lime, fertilise as advised), stock healthy fingerlings from trusted hatchery at right density, feed by body weight, monitor water colour/oxygen, do not overfeed, keep records of cost/feed. Exact stocking/feed/lime dose depends on pond size, species and water — ask upazila fisheries officer before spending; never follow a random dose from social media. - Fish feed/hatchery business needs licence/registration under Fish Feed and Animal Feed Act 2010 / Fish Hatchery Act 2010 — CHECK OFFICIAL fisheries.gov.bd / upazila office for current fee and form.",
+ "source": "Upazila Fisheries Office citizen charters fisheries.sadar.gazipur.gov.bd and fisheries.shibchar.madaripur.gov.bd (free advice, pond soil/water test, disease, jatka/hilsa, licence laws); verified 2026-12-17."
+},
+{
+ "id": "agriculture-livestock-dls",
+ "topic": "agriculture",
+ "keywords": [
+  "গরু ছাগল টিকা কোথায়",
+  "প্রাণিসম্পদ অধিদপ্তর সেবা",
+  "পশু অসুস্থ হলে কোথায় যাব",
+  "livestock vaccination bangladesh",
+  "cattle vaccine dls",
+  "goru chagol tika kothay",
+  "poshu osustho hole",
+   "গরু ছাগলের টিকা",
+   "cattle goat vaccine",
+   "livestock vaccine centre"
+ ],
+ "text": "- Department of Livestock Services (dls.gov.bd), Ministry of Fisheries and Livestock: upazila livestock office / district veterinary hospital / Central Veterinary Hospital Dhaka (48 Kazi Alauddin Road) treat sick cattle and poultry free and give prescriptions; sample (dung/blood) tests may take up to 3 days with lab. - Vaccination: bring animals to vaccination centre/upazila livestock office or union animal welfare centre; vaccines at government-fixed price (price list CHECK OFFICIAL, changes); different diseases need different vaccines, at least about 15 days gap between one disease vaccine and another; emergency vaccination during outbreak. Common cattle/goat vaccines include FMD (khura), anthrax (torka), black quarter (badla), HS (golaphula), PPR and goat pox for goats; poultry RDV/BCRDV, fowl pox, duck plague etc. - Artificial insemination at district AI centre/upazila office/union AI point for a small fee — CHECK current fee. - Livestock helpline 16358 for advice by phone/SMS (reported Dec 2026); serious illness still needs a veterinary doctor examining the animal — phone advice is not a diagnosis. Never give human medicine/antibiotic dose by guess.",
+ "source": "Ministry of Fisheries and Livestock mofl.gov.bd field services page (treatment free, vaccination, AI, vaccine price list); DLS helpline 16358 JagoNews Dec 2026; verified 2026-12-17, fees CHECK OFFICIAL."
+},
+{
+ "id": "science-solar-system",
+ "topic": "science",
+ "keywords": [
+  "সৌরজগতের গ্রহ কয়টি",
+  "আটটি গ্রহের নাম",
+  "solar system eight planets",
+  "planets in order from sun",
+  "souro jogoter groho koyti",
+  "pluto dwarf planet",
+   "গ্রহ কয়টি",
+   "eight planets names",
+   "সৌরজগৎ গ্রহ"
+ ],
+ "text": "- Solar system: the Sun plus eight planets in order from the Sun — Mercury (Budh), Venus (Shukra), Earth (Prithibi), Mars (Mangal), Jupiter (Brihospoti), Saturn (Shoni), Uranus, Neptune. Mercury is closest and smallest; Neptune is farthest; Jupiter is largest. - Earth takes about 365 days (1 year) to orbit the Sun; Mercury about 88 days. Mercury and Venus have no moons; Earth has 1, Mars 2; giant planets have many moons (counts keep rising as new ones are confirmed — do not memorise an old count as final). - Pluto is NOT counted as a planet since 2006; it is a dwarf planet (others: Ceres, Makemake, Haumea, Eris). Inner four planets are rocky; Jupiter/Saturn are gas giants, Uranus/Neptune ice giants.",
+ "source": "NASA Science Our Solar System / About the Planets, science.nasa.gov, checked 2026-12-17."
+},
+{
+ "id": "health-mental-health",
+ "topic": "health",
+ "keywords": [
+  "মানসিক স্বাস্থ্য ভালো রাখার উপায়",
+  "মন খারাপ হলে কী করব",
+  "উদ্বেগ বিষণ্ণতা সাহায্য",
+  "mental health self care",
+  "anxiety depression help bangladesh",
+  "mon kharap hole ki korbo",
+  "manosik shastho"
+ ],
+ "text": "- Mental health is part of health: long sadness, anxiety/worry that is hard to control, loss of interest, sleep/appetite change, or trouble doing daily work for weeks needs care — it is not weakness or shame. Milr cannot diagnose; see a doctor/mental-health professional, start at upazila/district hospital or Shasthyo Batayon 16263 for guidance. - WHO self-care that supports treatment: regular physical activity (even short daily walk), regular meals and sleep/wake routine, slow breathing/relaxation, brief mindfulness, reduce alcohol and avoid drugs (they worsen anxiety over time), stay connected with trusted people. Psychological talk therapy (especially CBT-based) is effective for anxiety/depression; medicine only if a doctor prescribes — never self-start/stop psychiatric medicine. - If someone may harm themselves: do not leave them alone, remove means if safe, call 999 or go to nearest hospital emergency immediately, tell a trusted family member. Listen without judging; do not promise secrecy when life is at risk.",
+ "source": "WHO mental health / anxiety fact sheet and psychological self-help guidance who.int, checked 2026-12-17; Bangladesh helplines 16263/999 existing verified chunk."
+},
+{
+ "id": "life-dhaka-wasa-water",
+ "topic": "daily-life",
+ "keywords": [
+  "ঢাকা ওয়াসা পানির বিল অভিযোগ",
+  "ওয়াসা হটলাইন ১৬১৬২",
+  "dhaka wasa water bill complaint",
+  "wasa hotline 16162",
+  "dhaka wasa panir bill",
+  "wasa ovijog kothay",
+   "ওয়াসা পানির বিল",
+   "dhaka wasa complaint",
+   "পানির বিল অভিযোগ ওয়াসা"
+ ],
+ "text": "- Dhaka WASA (Dhaka Water Supply and Sewerage Authority, dwasa.org.bd) supplies piped water and sewerage in Dhaka (and Narayanganj area); head office WASA Bhaban, 98 Kazi Nazrul Islam Avenue, Karwan Bazar, Dhaka-1215. - Complaints/information (water supply, sewerage, billing): hotline 16162; also zonal complaint centres / website. Keep consumer/account number, address, bill copy and complaint reference; for contaminated water, engineers may visit and collect sample. - Pay bill only through official bank/MFS bill-pay channels shown on bill/website, keep receipt/transaction ID; never pay cash to a stranger claiming to be WASA. New connection fee/demand note depends on pipe size/distance — CHECK OFFICIAL dwasa.org.bd / zonal office before paying. Outside Dhaka, your city WASA/pourashava/DPHE route differs — do not use Dhaka WASA for Tangail etc.",
+ "source": "Dhaka WASA dsip.dwasa.org.bd FAQ (hotline 16162, head office, complaint mechanism); Daily Star WASA helpline/billing reports; verified 2026-12-17, fees CHECK OFFICIAL."
+},
+{
+ "id": "tech-facebook-account-recovery",
+ "topic": "technology",
+ "keywords": [
+  "ফেসবুক আইডি হ্যাক হলে কী করব",
+  "ফেসবুক অ্যাকাউন্ট ফিরে পাওয়ার উপায়",
+  "facebook hacked recover account",
+  "facebook.com/hacked",
+  "facebook id hack hole ki korbo",
+  "two factor authentication facebook"
+ ],
+ "text": "- Facebook hacked: go to facebook.com/hacked on a phone/computer you have logged in from before and follow Meta steps, even if not fully sure. If email was changed, check old inbox for Meta message with link to reverse the change. If email/phone both lost, use facebook.com/login/identify on a familiar device, find account, choose no longer have access, complete identity check Meta asks (ID/selfie may be asked). - Secure email first if email also hacked. After recovery: change password, log out unknown devices (Accounts Centre > Password and security > Where you are logged in), turn on two-factor authentication (authenticator app preferred, or SMS), check Page/admin roles. - Safety: Meta has no general support phone number for personal hacked accounts; anyone asking money/password/OTP to recover account is a scammer. Never share password, OTP or 2FA code with anyone, including someone claiming to be Facebook/Meta.",
+ "source": "Meta/Facebook Help Centre hacked-account steps (facebook.com/hacked, login/identify, Accounts Centre 2FA) summarised in checked guides Oct-Dec 2026; verified 2026-12-17."
+},
+{
+ "id": "kids-foundational-learning-home",
+ "topic": "education",
+ "keywords": [
+  "বাচ্চার পড়া শেখানোর উপায় বাড়িতে",
+  "শিশুর বাংলা পড়া ও গণিত শেখা",
+  "children reading numeracy home bangladesh",
+  "kids foundational learning parents",
+  "bacchar pora shekhanor upay",
+  "shishur gonit shekha",
+   "foundational reading numeracy",
+   "children reading home",
+   "বাচ্চার পড়া শেখানো"
+ ],
+ "text": "- Foundational learning = reading with understanding + basic numeracy. UNICEF Bangladesh data (MICS 2025): only about 50.2% of children 7-14 have foundational reading skills and 39.2% foundational numeracy — early home practice matters. - At home, short daily routine beats long pressure: read aloud together 15-20 minutes, let child read small Bangla/English text and retell in own words, ask questions; count real objects, money, time and measure while cooking/shopping; write letters/numbers and simple sentences; praise effort, correct gently, keep a few children's books/story books at home if possible. - Watch: if child cannot recognise letters/numbers or read simple text well below class level, talk to class teacher early for remedial help; hearing/vision problems should be checked at hospital. Play, sleep and school attendance are part of learning — do not only depend on coaching.",
+ "source": "UNICEF Bangladesh data page unicef.org/bangladesh (MICS 2025: reading 50.2%, numeracy 39.2%, age 7-14); UNICEF parental engagement research; verified 2026-12-17."
+},
+{
+ "id": "science-photosynthesis-plants",
+ "topic": "science",
+ "keywords": [
+  "সালোকসংশ্লেষণ কাকে বলে",
+  "গাছ কীভাবে খাবার তৈরি করে",
+  "photosynthesis definition equation",
+  "how plants make food",
+  "salok songshleshon kake bole",
+  "gach kivabe khabar toiri kore"
+ ],
+ "text": "- Photosynthesis (salok-songshleshon): green plants (and algae/some bacteria) use sunlight energy captured by chlorophyll in leaves to convert carbon dioxide and water into glucose (food/energy) and oxygen. Equation: 6CO2 + 6H2O + light -> C6H12O6 + 6O2. - Water comes from roots, CO2 enters leaves through tiny pores (stomata), process happens in chloroplasts; oxygen is released to air. This is why plants are producers in food chains and almost all atmospheric oxygen comes from photosynthesis. - Do not confuse: plants also respire (use oxygen) day and night; photosynthesis needs light, so it happens in daytime/light.",
+ "source": "Encyclopaedia Britannica Photosynthesis britannica.com/science/Photosynthesis, checked 2026-12-17."
+},
+{
+ "id": "transport-dhaka-metro-rail",
+ "topic": "transport",
+ "keywords": [
+  "ঢাকা মেট্রোরেল ভাড়া কত",
+  "মেট্রোরেল স্টেশন উত্তরা মতিঝিল",
+  "dhaka metro rail fare stations",
+  "mrt line 6 fare 20 100",
+  "metro rail vara koto",
+  "uttara motijheel metro",
+   "মেট্রোরেল ভাড়া",
+   "dhaka metro fare",
+   "mrt line 6 stations"
+ ],
+ "text": "- Dhaka Metro Rail MRT Line-6 (DMTCL, dmtcl.gov.bd): only operating metro line, 16 elevated stations Uttara North -> Uttara Center -> Uttara South -> Pallabi -> Mirpur 11 -> Mirpur 10 -> Kazipara -> Shewrapara -> Agargaon -> Bijoy Sarani -> Farmgate -> Karwan Bazar -> Shahbag -> Dhaka University -> Bangladesh Secretariat -> Motijheel. Kamalapur extension is not open yet (target reported July 2027 — CHECK OFFICIAL before travel). - Fare single journey Tk 20-100 by distance (Uttara North-Motijheel Tk 100); MRT Pass/Rapid Pass 10% discount. Fares/timings can change — CHECK OFFICIAL dmtcl.gov.bd / station fare board. Tap card in and out; keep ticket/card till exit; follow station security and do not cross yellow line before train stops.",
+ "source": "DMTCL/DTCA fare chart and route via checked guides Oct 2026 (16 stations, Tk20-100, pass 10% off, Kamalapur not open); verified 2026-12-17, fare/time CHECK OFFICIAL."
+}
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
 function retrieveKnowledge(query, maxChunks){
