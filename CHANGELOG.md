@@ -1,3 +1,14 @@
+## 2026-12-17 — Ten topics verified and staged (199 chunks, NOT deployed)
+
+- Other-AI 10 topics (Tangail deep, SSC/HSC, BCS/jobs, English, CS, expat, business, religion, cooking, sports) verified vs official/trusted sources, never as-is; staged only on 193 base (collect-all order, source/live untouched): 6 new chunks + expansions, 193 -> 199.
+- Tangail: EIIN verified BANBEIS-register (Bindubasini Boys 114680 vs Girls 114681 separate, Mirzapur Cadet 133861, Madhupur Shahid Smrity 114460; Saadat 114747/MM Ali 114744 already present); 201 Dome Mosque Gopalpur/South Pathalia modern mosque not ancient site; Dhaka-Tangail bus/train fares NOT official-verified, marked CHECK OFFICIAL (other-AI Tk figures not stored as current); private clinic phones excluded unverified, 999/16263/DGHS instead.
+- SSC/HSC: new CQ chunk (ka1/kha2/ga3/gha4=10, maths/English exceptions), SSC 2026 revised pattern CQ+short-answer, HSC split, MCQ method, core formulas, routine; CHECK NCTB/board year pattern.
+- BCS/jobs: CORRECTION old 35/35/30/20 distribution replaced by 50th BCS (BPSC 9 Dec 2025) Bangla30/English30/BD25/Intl25/Geo10/Sci15/CS15/Maths20/Mental15/Ethics15; BSC committee vs BSCS secretariat naming clarified (BSCS is not fake, portal erecruitment.bb.org.bd only); DPE/NTRCA portals.
+- English/CS: new grammar chunk (tense/voice/narration, I am agree/discuss about/one of the boys errors) and CS chunk (C/Python/HTML-CSS/SQL/network/OS, HTML not programming language, MDN/Python docs).
+- Expat/business: BMET OEP employee.oep.gov.bd, smart card free since Dec 2024, welfare/insurance fees CHECK OFFICIAL, Probash Bandhu 16135; new online-business chunk (COD, e-TIN free NBR, trade licence yearly local authority, BIN/DBID CHECK, separate accounts, profit formula).
+- Religion/cooking/sports: new respectful Islam basics chunk with NO-FATWA guard (zakat 2.5%, nisab gold/silver value varies, Quran 9:60 eight categories, hajj.gov.bd/16136, fees CHECK); new cooking/home chunk (proportion/heat, koshano, fluffy rice, budget list, food safety BFSA/DNCRP); sports rules expanded, kabaddi national sport 1972 guard vs cricket, BCB/BFF/moysports CHECK current squad/ranking.
+- Retrieval tested twice: 24/24 top-1 BN/EN/Banglish incl. Tangail Technical School guard; syntax OK, duplicate ids 0, chunks without English keyword 0.
+
 # Milr Changelog
 
 All notable changes to Milr, Rifat's own AI (standalone app + special
