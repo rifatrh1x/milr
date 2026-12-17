@@ -4,9 +4,14 @@
 //   1. If TAVILY_API_KEY is set in the Vercel project env, Tavily is tried
 //      first (the key is read only from the environment, never logged and
 //      never returned to the client).
-//   2. Otherwise (or if Tavily fails/returns nothing): DuckDuckGo's HTML
-//      results page AND Wikipedia full-text search run in parallel and
-//      their results are merged/deduped (results with snippets first).
+//   2. Otherwise (or if Tavily fails/returns nothing): Bing HTML,
+//      DuckDuckGo's HTML results page AND Wikipedia full-text search run
+//      in parallel and their results are merged/deduped/ranked (official
+//      .gov.bd/.edu.bd boosted). Bengali/service queries get Bangladesh
+//      context expansion for Bing/DDG (NID -> nidw.gov.bd, SSC/HSC ->
+//      education board, dollar -> USD/BDT Bangladesh Bank, weather ->
+//      forecast), because bare Bengali queries returned irrelevant
+//      Wikipedia pages (2026-12-17 live matrix).
 //
 // Full questions ("What is the capital of Bangladesh?") used to return
 // nothing: Wikipedia opensearch matches page *titles*, so a whole question
@@ -52,11 +57,12 @@ const MAX_TITLE_CHARS = 200;
 const MAX_SNIPPET_CHARS = 500;
 const TOTAL_TIMEOUT_MS = 7000;
 const DDG_TIMEOUT_MS = 4000;   // DDG HTML is often slow/bot-walled
+const BING_TIMEOUT_MS = 4500;  // Bing HTML, parseable li.b_algo blocks
 const WIKI_TIMEOUT_MS = 5000;  // one full-text search request
 const TAVILY_TIMEOUT_MS = 3500;
 // Once one source returns results, wait this long for the parallel sources
 // so their results can be merged in, instead of hanging on a slow loser.
-const MERGE_GRACE_MS = 900;
+const MERGE_GRACE_MS = 2800; // Bing (~1-2s) must not be cut off by fast Wikipedia
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
   '(KHTML, like Gecko) Chrome/126.0 Safari/537.36';
@@ -92,6 +98,8 @@ function validResult(title, url, snippet) {
   const cleanTitle = cleanText(title, MAX_TITLE_CHARS);
   const cleanUrl = typeof url === 'string' ? url.trim() : '';
   if (!cleanTitle || !/^https?:\/\//i.test(cleanUrl)) return null;
+  // Adult/spam domains have leaked into DDG results for Bengali queries.
+  if (/(xvideos|xnxx|pornhub|xhamster|redtube|youporn)/i.test(cleanUrl)) return null;
   return { title: cleanTitle, url: cleanUrl, snippet: cleanText(snippet, MAX_SNIPPET_CHARS) };
 }
 
@@ -124,7 +132,7 @@ const BENGALI_RE = /[\u0980-\u09FF]/;
 // "টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ কোথায়?" searches the institution
 // name, not the question words (2026-12-17 relevance fix).
 const BENGALI_STOPWORDS = new Set((
-  'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই ' +
+  'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই কীভাবে কিভাবে কেমনে ' +
   'তথ্য দাও দিন খোঁজ কর খুঁজে খুঁজুন সার্চ গুগল ও এবং এর এতে আছে হয় হয় ' +
   'প্রতিষ্ঠা প্রতিষ্ঠিত ভর্তি কোর্স ঠিকানা যোগাযোগ অবস্থিত ওয়েবসাইট ' +
   'আমি তুমি আপনি আমার তোমার আপনার একটা একটি এই সেই'
@@ -138,7 +146,9 @@ const BN_TO_EN = {
   'গাজীপুর':'Gazipur','সরকারি':'Government','টেকনিক্যাল':'Technical',
   'স্কুল':'School','কলেজ':'College','বিশ্ববিদ্যালয়':'University',
   'পলিটেকনিক':'Polytechnic','ইনস্টিটিউট':'Institute','মাদ্রাসা':'Madrasa',
-  'হাসপাতাল':'Hospital','বাংলাদেশ':'Bangladesh'
+  'হাসপাতাল':'Hospital','বাংলাদেশ':'Bangladesh','টাঙ্গাইলের':'Tangail',
+  'ঢাকার':'Dhaka','আবহাওয়া':'weather','ডলারের':'dollar','ডলার':'dollar',
+  'দাম':'price','আজ':'today','সংশোধন':'correction','পরীক্ষা':'exam'
 };
 function bengaliToEnglishQuery(keywords) {
   const out = [];
@@ -147,6 +157,29 @@ function bengaliToEnglishQuery(keywords) {
     else if (!BENGALI_RE.test(token) && token) out.push(token);
   }
   return out.join(' ').trim();
+}
+
+// Bangladesh-context expansion for Bing/DDG. Bare Bengali service
+// questions ("NID সংশোধন কীভাবে", "ডলারের দাম আজ") matched irrelevant
+// Wikipedia pages; adding the official context steers real web results.
+function expandWebQuery(query, keywords) {
+  const q = String(query || '').toLowerCase();
+  const en = bengaliToEnglishQuery(keywords);
+  const base = (en && en.length >= 3) ? en : keywords;
+  if (/\bnid\b|জাতীয় পরিচয়|জাতীয় পরিচয়|ভোটার/.test(q))
+    return keywords + ' Bangladesh NID correction nidw.gov.bd';
+  if (/\b(ssc|hsc|jsc|psc)\b|পরীক্ষা|exam/.test(q))
+    return 'SSC exam Bangladesh education board routine Secondary School Certificate dhakaeducationboard.gov.bd';
+  if (/ডলার|\bdollar\b|\busd\b|exchange rate/.test(q))
+    return 'USD to BDT exchange rate today Bangladesh Bank dollar price';
+  if (/আবহাওয়া|আবহাওয়া|\bweather\b/.test(q))
+    return base.replace(/\b(weather|today|price)\b/gi,'').trim() + ' weather forecast Bangladesh';
+  if (/ভর্তি|\badmission/.test(q))
+    return base + (/polytechnic/i.test(base) && !/institute/i.test(base) ? ' Institute' : '') + ' admission Bangladesh bteb.gov.bd';
+  if (/সরকারি|\bgovernment\b|স্কুল|কলেজ|বিশ্ববিদ্যালয়|পলিটেকনিক|school|college|university|polytechnic/.test(q))
+    return base + ' Bangladesh';
+  if (BENGALI_RE.test(q)) return keywords + ' Bangladesh';
+  return keywords;
 }
 
 function extractKeywords(query) {
@@ -222,6 +255,11 @@ function dedupeAndCap(results) {
 // official .gov.bd pages; drop results with zero overlap when better
 // ones exist, so generic Tangail/Wikipedia pages stop crowding out the
 // institution actually asked about.
+const OFFICIAL_DOMAINS = [
+  'nidw.gov.bd','bb.org.bd','bangladeshbank.org.bd','bteb.gov.bd',
+  'techedu.gov.bd','educationboardresults.gov.bd','dhakaeducationboard.gov.bd',
+  'du.ac.bd','bmd.gov.bd','weather.gov.bd','gov.bd'
+];
 function rankResults(results, keywords) {
   const tokens = [...new Set(String(keywords || '').toLowerCase()
     .split(/[^\p{L}\p{M}\p{N}]+/u).filter(t => t.length >= 3))];
@@ -229,16 +267,27 @@ function rankResults(results, keywords) {
   const scored = results.map((r, i) => {
     const title = (r.title || '').toLowerCase();
     const snippet = (r.snippet || '').toLowerCase();
+    const url = (r.url || '').toLowerCase();
+    let host = '';
+    try { host = new URL(r.url).hostname.toLowerCase(); } catch (e) {}
     let score = 0;
     for (const t of tokens) {
       if (title.includes(t)) score += 3;
       if (snippet.includes(t)) score += 1;
+      if (url.includes(t)) score += 1;
     }
-    if (/\.gov\.bd(\/|$)/.test(r.url || '')) score += 4;
+    if (host.endsWith('.gov.bd')) score += 6;
+    else if (host.endsWith('.edu.bd') || host.endsWith('.ac.bd')) score += 5;
+    if (OFFICIAL_DOMAINS.some(d => host === d || host.endsWith('.' + d))) score += 4;
+    if (host.includes('wikipedia.org')) score -= 2; // demote vs real web hits
+    // Bangladesh-context queries: India's SSC (Staff Selection
+    // Commission, ssc.gov.in) must not outrank BD education boards.
+    if ((host.endsWith('.gov.in') || host.endsWith('.nic.in')) &&
+        /(bangladesh|ssc|hsc|nid|ঢাকা|বাংলা)/.test(tokens.join(' '))) score -= 6;
     return { r, i, score };
   });
   const best = Math.max(...scored.map(x => x.score));
-  const kept = best > 0 ? scored.filter(x => x.score > 0) : scored;
+  const kept = scored.filter(x => x.score > 0); // zero-overlap spam/ads never shown
   return kept.sort((a, b) => b.score - a.score || a.i - b.i)
     .slice(0, MAX_RESULTS).map(x => x.r);
 }
@@ -338,6 +387,114 @@ async function searchDuckDuckGo(query, timeoutMs) {
   return parseDdgHtml(await res.text());
 }
 
+// --- Bing HTML -------------------------------------------------------------
+// Bing result links are /ck/a redirects whose u= param is the target,
+// base64url-encoded, usually with an "a1" prefix. Decode it; never
+// return the bing.com redirect itself as a source.
+function unwrapBingUrl(href) {
+  if (!href) return '';
+  const decoded = decodeEntities(href).trim();
+  try {
+    const url = new URL(decoded, 'https://www.bing.com');
+    if (/bing\.com$/i.test(url.hostname) && url.pathname.includes('/ck/a')) {
+      let u = url.searchParams.get('u') || '';
+      if (!u) return '';
+      if (/^https?:\/\//i.test(u)) return u;
+      if (u.startsWith('a1')) u = u.slice(2);
+      u = u.replace(/-/g, '+').replace(/_/g, '/');
+      while (u.length % 4) u += '=';
+      const target = Buffer.from(u, 'base64').toString('utf8').trim();
+      return /^https?:\/\//i.test(target) ? target : '';
+    }
+    if (/bing\.com$/i.test(url.hostname)) return ''; // internal link
+    return url.toString();
+  } catch (e) {
+    return '';
+  }
+}
+
+function parseBingHtml(html) {
+  const results = [];
+  const blocks = String(html || '').split(/<li[^>]*class="[^"]*\bb_algo\b[^"]*"[^>]*>/i).slice(1);
+  for (const block of blocks) {
+    const link = block.match(/<h2[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i) ||
+                 block.match(/<h2[^>]*>[\s\S]*?<a[^>]*href='([^']+)'[^>]*>([\s\S]*?)<\/a>/i);
+    if (!link) continue;
+    const snip = block.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
+    const result = validResult(stripTags(link[2]), unwrapBingUrl(link[1]),
+      snip ? stripTags(snip[1]) : '');
+    if (result) results.push(result);
+    if (results.length >= MAX_RESULTS + 3) break;
+  }
+  return dedupeAndCap(results);
+}
+
+async function searchBing(query, timeoutMs) {
+  const res = await fetchWithTimeout(
+    'https://www.bing.com/search?q=' + encodeURIComponent(query), // cc=BD returns no b_algo markup (tested 2026-12-17)
+    {
+      headers: {
+        'User-Agent': BROWSER_UA,
+        Accept: 'text/html',
+        'Accept-Language': 'en-US,en;q=0.9', // bn locale also strips result markup
+      },
+    },
+    timeoutMs
+  );
+  if (!res.ok) throw new Error('bing-' + res.status);
+  return parseBingHtml(await res.text());
+}
+
+// --- Deterministic free data sources (weather / exchange rate) -----------
+// Bing from a US datacentre IP returns junk for "Tangail weather" and
+// USD/BDT (tested 2026-12-17). wttr.in weather and
+// ExchangeRate-API open endpoint (reference rates) are free, keyless, and exact.
+async function searchWeatherData(query, keywords, timeoutMs) {
+  const place = bengaliToEnglishQuery(keywords)
+    .replace(/\b(weather|today|forecast|bangladesh|price)\b/gi, '').trim();
+  if (!place || place.length < 3) return [];
+  // wttr.in JSON (keyless). Open-Meteo was tried first but its free
+  // daily limit was already exhausted on shared IPs (2026-12-17).
+  const res = await fetchWithTimeout(
+    'https://wttr.in/' + encodeURIComponent(place) + '?format=j1',
+    { headers: { Accept: 'application/json', 'User-Agent': 'MilrSearch/1.0' } },
+    timeoutMs);
+  if (!res.ok) throw new Error('wttr-' + res.status);
+  const data = await res.json();
+  const cur = data && Array.isArray(data.current_condition) && data.current_condition[0];
+  if (!cur) return [];
+  const area = data.nearest_area && data.nearest_area[0];
+  const areaName = area && area.areaName && area.areaName[0] && area.areaName[0].value;
+  const country = area && area.country && area.country[0] && area.country[0].value;
+  const desc = cur.weatherDesc && cur.weatherDesc[0] && cur.weatherDesc[0].value;
+  let snippet = (areaName || place) + (country ? ', ' + country : '') + ' now: ' +
+    cur.temp_C + '°C (feels ' + cur.FeelsLikeC + '°C), ' + (desc || '') +
+    ', humidity ' + cur.humidity + '%, wind ' + cur.windspeedKmph + ' km/h.';
+  const today = data.weather && data.weather[0];
+  if (today) {
+    snippet += ' Today max ' + today.maxtempC + '°C, min ' + today.mintempC + '°C.';
+  }
+  const r = validResult((areaName || place) + ' weather forecast',
+    'https://wttr.in/' + encodeURIComponent(place), snippet);
+  return r ? [r] : [];
+}
+
+async function searchExchangeData(timeoutMs) {
+  const res = await fetchWithTimeout(
+    'https://open.er-api.com/v6/latest/USD', // frankfurter.app moved/broke 2026-12
+    { headers: { Accept: 'application/json' } }, timeoutMs);
+  if (!res.ok) throw new Error('fx-' + res.status);
+  const data = await res.json();
+  const rate = data && data.rates && data.rates.BDT;
+  if (!rate) return [];
+  const r = validResult('USD to BDT exchange rate',
+    'https://www.exchangerate-api.com/',
+    'Reference rate: 1 USD = ' + rate + ' BDT' +
+      (data.time_last_update_utc ? ' (updated ' + data.time_last_update_utc + ')' : '') +
+      '. Bank/money-changer rates in Bangladesh may differ slightly.');
+  return r ? [r] : [];
+}
+
 // --- Wikipedia full-text search --------------------------------------------
 // action=query&list=search searches page *content* (unlike opensearch,
 // which only matches titles) and returns an HTML snippet per hit, so a
@@ -379,7 +536,7 @@ function collectMerged(promises, deadline) {
       if (finished) return;
       finished = true;
       if (timer) clearTimeout(timer);
-      resolve(mergeResults(groups, 12)); // rankResults caps to MAX after scoring
+      resolve(mergeResults(groups, 15)); // rankResults caps to MAX after scoring
     };
     const schedule = () => {
       if (finished) return;
@@ -450,11 +607,24 @@ module.exports = async function handler(req, res) {
       // also search bn.wikipedia.org. All run in parallel; results are
       // merged/deduped with snippet-bearing results preferred.
       const keywords = extractKeywords(query);
+      const webQuery = expandWebQuery(query, keywords);
       const wikiTimeout = Math.min(WIKI_TIMEOUT_MS, remaining());
       const sources = [
-        searchDuckDuckGo(keywords, Math.min(DDG_TIMEOUT_MS, remaining())),
+        searchBing(webQuery, Math.min(BING_TIMEOUT_MS, remaining())),
+        searchDuckDuckGo(webQuery, Math.min(DDG_TIMEOUT_MS, remaining())),
         searchWikipedia(keywords, 'en', wikiTimeout),
       ];
+      if (/আবহাওয়া|আবহাওয়া|\bweather\b/i.test(query)) {
+        sources.unshift(searchWeatherData(query, keywords,
+          Math.min(BING_TIMEOUT_MS, remaining())));
+      }
+      if (/ডলার|\bdollar\b|\busd\b/i.test(query)) {
+        sources.unshift(searchExchangeData(Math.min(BING_TIMEOUT_MS, remaining())));
+      }
+      if (/nid|ssc|hsc|admission|ভর্তি|সরকারি|government|polytechnic|পলিটেকনিক/i.test(query + ' ' + webQuery)) {
+        sources.push(searchBing(webQuery + ' site:gov.bd',
+          Math.min(BING_TIMEOUT_MS, remaining())));
+      }
       if (keywords.toLowerCase() !== query.toLowerCase()) {
         sources.push(searchWikipedia(query, 'en', wikiTimeout));
       }
@@ -463,11 +633,11 @@ module.exports = async function handler(req, res) {
         const enQuery = bengaliToEnglishQuery(keywords);
         if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase()) {
           sources.push(searchWikipedia(enQuery, 'en', wikiTimeout));
-          sources.push(searchDuckDuckGo(enQuery, Math.min(DDG_TIMEOUT_MS, remaining())));
+          sources.push(searchBing(expandWebQuery(query, enQuery), Math.min(BING_TIMEOUT_MS, remaining())));
         }
       }
       results = rankResults(await collectMerged(sources, deadline),
-        keywords + ' ' + bengaliToEnglishQuery(keywords));
+        keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery);
     }
 
     if (!results.length) {
