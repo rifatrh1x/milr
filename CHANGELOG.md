@@ -3,6 +3,15 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Health, agriculture, jobs/study, money entries verified and staged (193 chunks, NOT deployed)
+
+- Other-AI entries 4-7 verified vs DGHS/EPI/BMDC, DAE/MoA/BMD, BPSC/Bangladesh Bank, BB/MFS/NSD, never as-is; expanded existing chunks only, total stays 193. Stage only (collect-all order, source/live untouched).
+- Health: care levels CC->UHFWC->UHC->district->medical/specialised, outdoor ticket often Tk10 varies CHECK, eappointment.dghs.gov.bd some hospitals, free listed medicine subject to stock, BMDC verify.bmdc.org.bd, EPI + HPV girls 10 + Td women 15-49, rabies wash 15 min + district rabies centre free vaccine/RIG with shortage warning, antivenom district+UHC supplied Jul 2026 with local shortage warning, antibiotic/NSAID myths, no-diagnosis disclaimer.
+- Agriculture: Kharif-1/2/Rabi mapping, fertilizer fixed price only urea/TSP/DAP/MOP (gypsum/zinc market), soil test SRDI fee CHECK (Tk25 was Nov 2024 campaign), beneficial insects/PHI, BMD/1090 menu, NEW Farmer Card 2026 (farmerscard.gov.bd, no online form, SAAO listing, free, landless/marginal/small Tk2,500/yr, phase rollout Dec 2026) replacing generic krishi-card text.
+- Jobs: BCS age 21-32 (Act 2026), NO attempt limit in gazette rules (3/4-attempt claims not in final rules, CHECK circular), quota 93/5/1/1 gazette 23 Jul 2024, Bankers' Selection Committee BSC (not BSCS), fake-circular signs, DYD 64-district freelancing batches + metro project ECNEC 8 Dec 2026.
+- Money: MFS helplines bKash 16247/Nagad 16167/Rocket 16216/Upay 16268, wrong-number steps, BB CIPC 16236 office hours, bank account documents + e-KYC 2026, Sanchayapatra corrections (BB offices stopped selling Nov 2025 reported; e-TIN+PSR only above Tk10 lakh; Family eligibility women 18+/disability/65+; tax 10% advance CHECK), remittance 2.5% incentive continued FY2026-27, hundi illegal. OTP/PIN safety throughout; changing rates/fees/limits CHECK OFFICIAL.
+- Retrieval tested twice: 20/20 top-1 BN/EN/Banglish incl. Tangail guard; syntax OK, no duplicate ids.
+
 ## 2026-12-17 — Remaining 22 districts verified and staged (193 chunks, NOT deployed)
 
 - Other-AI Barishal 6 + Sylhet 4 + Rangpur 8 + Mymensingh 4 verified vs district gov.bd/Banglapedia/current news, never as-is; staged on Khulna stage 171 -> 193, completing all 64 districts in stage (collect-all order, source/live untouched).
