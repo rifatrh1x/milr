@@ -3,6 +3,26 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Allowance/social safety entry verified and merged (130 chunks)
+
+- Other-AI allowance entry verified vs DSS/MoWCA: MCBP maternity Tk850/36mo, G2P quarterly, dss.bhata portal, no fee, 333/109 added to gov-social-allowances.
+
+## 2026-12-17 — Land/khatian entry verified and merged (130 chunks)
+
+Other-AI land entry forwarded by Rifat verified claim by claim against
+mutation.land.gov.bd / ldtax.gov.bd / land.gov.bd / dlrms.land.gov.bd
++ bhumipedia.land.gov.bd + bangladesh.gov.bd before adding (never
+as-is; entry was generic, exact official figures added). Merged into
+gov-land-mutation (fee Tk 1,170 = 70 filing + 1,100 after approval,
+28 working days, documents incl. warish, hearing originals, status
+portal/SMS, rejection review/appeal ADC Revenue 30 days, mis case,
+helpline 16122 24/7 not toll-free, abroad +8809612316122),
+life-govt-land-khajna (arrears 6.25%/yr + certificate case after 3
+years, 25 bigha farm exemption, dakhila re-download/reconciliation,
+official-site check line), gov-land-khatian-types-porcha (CS/SA/RS/BS
+already present, certified copy/record room, copy fee CHECK).
+Retrieval tested twice: 10/10 top-1 BN/EN/Banglish incl. Tangail guard.
+
 ## 2026-12-17 — Birth/death registration entry verified and merged (130 chunks)
 
 Other-AI birth registration entry forwarded by Rifat verified claim by
