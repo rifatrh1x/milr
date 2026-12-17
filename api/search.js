@@ -114,17 +114,47 @@ const STOPWORDS = new Set((
   'my your his our their mine yours ours theirs ' +
   'please tell explain give list find show search ' +
   'much many more most other another same own ' +
+  'established founded admission admissions course courses address contact located website ' +
   'have has had having get got make made'
 ).split(' '));
 
 const BENGALI_RE = /[\u0980-\u09FF]/;
+
+// Bengali question/instruction words stripped like English stopwords, so
+// "টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ কোথায়?" searches the institution
+// name, not the question words (2026-12-17 relevance fix).
+const BENGALI_STOPWORDS = new Set((
+  'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই ' +
+  'তথ্য দাও দিন খোঁজ কর খুঁজে খুঁজুন সার্চ গুগল ও এবং এর এতে আছে হয় হয় ' +
+  'প্রতিষ্ঠা প্রতিষ্ঠিত ভর্তি কোর্স ঠিকানা যোগাযোগ অবস্থিত ওয়েবসাইট ' +
+  'আমি তুমি আপনি আমার তোমার আপনার একটা একটি এই সেই'
+).split(' '));
+// Common Bengali institution/place words -> English, so an English
+// Wikipedia/DDG query can be built from a Bengali institution question.
+const BN_TO_EN = {
+  'টাঙ্গাইল':'Tangail','ঢাকা':'Dhaka','চট্টগ্রাম':'Chattogram','খুলনা':'Khulna',
+  'রাজশাহী':'Rajshahi','বরিশাল':'Barishal','সিলেট':'Sylhet','রংপুর':'Rangpur',
+  'ময়মনসিংহ':'Mymensingh','কুমিল্লা':'Cumilla','নারায়ণগঞ্জ':'Narayanganj',
+  'গাজীপুর':'Gazipur','সরকারি':'Government','টেকনিক্যাল':'Technical',
+  'স্কুল':'School','কলেজ':'College','বিশ্ববিদ্যালয়':'University',
+  'পলিটেকনিক':'Polytechnic','ইনস্টিটিউট':'Institute','মাদ্রাসা':'Madrasa',
+  'হাসপাতাল':'Hospital','বাংলাদেশ':'Bangladesh'
+};
+function bengaliToEnglishQuery(keywords) {
+  const out = [];
+  for (const token of String(keywords || '').split(/\s+/)) {
+    if (BN_TO_EN[token]) out.push(BN_TO_EN[token]);
+    else if (!BENGALI_RE.test(token) && token) out.push(token);
+  }
+  return out.join(' ').trim();
+}
 
 function extractKeywords(query) {
   const tokens = String(query || '').match(/[\p{L}\p{M}\p{N}]+(?:['’][\p{L}]+)?/gu) || [];
   const kept = [];
   tokens.forEach((token, index) => {
     if (BENGALI_RE.test(token)) {
-      kept.push(token); // never strip Bengali words
+      if (!BENGALI_STOPWORDS.has(token)) kept.push(token);
       return;
     }
     const lower = token.toLowerCase().replace(/['’].*$/, '');
@@ -160,7 +190,7 @@ function dedupeKey(url) {
 // Merge result groups (in source-priority order) into at most MAX_RESULTS:
 // duplicates collapse to one entry keeping the longest snippet, and
 // results that have a snippet rank ahead of bare title-only results.
-function mergeResults(groups) {
+function mergeResults(groups, cap) {
   const byKey = new Map();
   let order = 0;
   for (const group of groups) {
@@ -180,12 +210,37 @@ function mergeResults(groups) {
       const snippetDiff = (b.result.snippet ? 1 : 0) - (a.result.snippet ? 1 : 0);
       return snippetDiff !== 0 ? snippetDiff : a.order - b.order;
     })
-    .slice(0, MAX_RESULTS)
+    .slice(0, cap || MAX_RESULTS)
     .map((entry) => entry.result);
 }
 
 function dedupeAndCap(results) {
   return mergeResults([results]);
+}
+
+// Rank merged results by query-token overlap (title weighted), preferring
+// official .gov.bd pages; drop results with zero overlap when better
+// ones exist, so generic Tangail/Wikipedia pages stop crowding out the
+// institution actually asked about.
+function rankResults(results, keywords) {
+  const tokens = [...new Set(String(keywords || '').toLowerCase()
+    .split(/[^\p{L}\p{M}\p{N}]+/u).filter(t => t.length >= 3))];
+  if (!tokens.length || results.length < 2) return results;
+  const scored = results.map((r, i) => {
+    const title = (r.title || '').toLowerCase();
+    const snippet = (r.snippet || '').toLowerCase();
+    let score = 0;
+    for (const t of tokens) {
+      if (title.includes(t)) score += 3;
+      if (snippet.includes(t)) score += 1;
+    }
+    if (/\.gov\.bd(\/|$)/.test(r.url || '')) score += 4;
+    return { r, i, score };
+  });
+  const best = Math.max(...scored.map(x => x.score));
+  const kept = best > 0 ? scored.filter(x => x.score > 0) : scored;
+  return kept.sort((a, b) => b.score - a.score || a.i - b.i)
+    .slice(0, MAX_RESULTS).map(x => x.r);
 }
 
 // --- Tavily (only when TAVILY_API_KEY is configured) ----------------------
@@ -324,7 +379,7 @@ function collectMerged(promises, deadline) {
       if (finished) return;
       finished = true;
       if (timer) clearTimeout(timer);
-      resolve(mergeResults(groups));
+      resolve(mergeResults(groups, 12)); // rankResults caps to MAX after scoring
     };
     const schedule = () => {
       if (finished) return;
@@ -405,8 +460,14 @@ module.exports = async function handler(req, res) {
       }
       if (BENGALI_RE.test(query)) {
         sources.push(searchWikipedia(keywords, 'bn', wikiTimeout));
+        const enQuery = bengaliToEnglishQuery(keywords);
+        if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase()) {
+          sources.push(searchWikipedia(enQuery, 'en', wikiTimeout));
+          sources.push(searchDuckDuckGo(enQuery, Math.min(DDG_TIMEOUT_MS, remaining())));
+        }
       }
-      results = await collectMerged(sources, deadline);
+      results = rankResults(await collectMerged(sources, deadline),
+        keywords + ' ' + bengaliToEnglishQuery(keywords));
     }
 
     if (!results.length) {
