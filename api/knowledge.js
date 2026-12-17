@@ -2092,6 +2092,111 @@ const CHUNKS = [
  ],
  "text": "During the 1971 Liberation War the Bangladesh Forces under Commander-in-Chief General M A G Osmani were organised, at the Sector Commanders Conference of 11-17 July 1971, into eleven geographical sectors, each with a sector commander and sub-sectors. Early commanders were: Sector 1 (Chattogram/Hill Tracts) Major Ziaur Rahman, then Captain Rafiqul Islam; Sector 2 (Dhaka-Cumilla-Faridpur) Major Khaled Mosharraf, then Major A T M Haider; Sector 3 Major K M Shafiullah, then Captain A N M Nuruzzaman; Sector 4 Major Chitta Ranjan Dutta; Sector 5 Major Mir Shawkat Ali; Sector 6 Wing Commander M Khademul Bashar; Sector 7 Major Nazmul Huq; Sector 8 Major Abu Osman Chowdhury; Sector 9 Major M A Jalil; Sector 10 was the naval commandos operating in the Bay of Bengal and coastal waterways, with no fixed land area; Sector 11 (Mymensingh-Tangail) Major Ziaur Rahman, then Major Abu Taher and Squadron Leader M Hamidullah Khan. Several sectors changed commander during the war, so always state which period is meant.",
  "source": "https://en.wikipedia.org/wiki/List_of_sectors_in_the_Bangladesh_Liberation_War"
+},
+{
+ "id": "gov-social-allowances",
+ "topic": "gov",
+ "keywords": [
+  "বয়স্ক ভাতা",
+  "বিধবা ভাতা",
+  "প্রতিবন্ধী ভাতা",
+  "ভাতা আবেদন",
+  "সমাজসেবা",
+  "সুবর্ণ নাগরিক কার্ড",
+  "boyosko bhata",
+  "bidhoba bhata",
+  "protibondhi bhata",
+  "old age allowance"
+ ],
+ "text": "- Department of Social Services (DSS, সমাজসেবা অধিদপ্তর) runs old-age, widow/husband-abandoned and disability allowances. Official portal: dss.bhata.gov.bd (info: dss.gov.bd); application tracking on same portal with application/tracking ID. Applications are NOT open all year — DSS announces a window (2026-27 window was 1-31 Aug 2026); CHECK OFFICIAL for next round, never pay anyone to apply. - 2026-27 rates reported from DSS: old-age Tk 700/month, widow Tk 700/month, disability Tk 1,000/month — rates change by budget, CHECK OFFICIAL. - Old-age: men 65+, women 62+, permanent resident, birth registration/NID, average annual income not over Tk 45,000; oldest/landless/destitute get priority. Widow/husband-abandoned: women 18+, NID, income limit same; remarriage or regular other govt allowance/pension can disqualify. Disability: Suborno Nagorik (disability ID) card is compulsory — get recorded in disability identification survey via upazila/city social services office first. - Apply for permanent address area; need active mobile registered with own NID or bank account in own name (mobile still needed). If online is hard, go to upazila/city social services office.",
+ "source": "dss.gov.bd programme pages + dss.bhata.gov.bd portal as reported Dec 2026 (BSS 3 Jul 2026 application window); rates/ages cross-checked in two Dec 2026 summaries of DSS data."
+},
+{
+ "id": "money-universal-pension",
+ "topic": "money",
+ "keywords": [
+  "সর্বজনীন পেনশন",
+  "upension",
+  "প্রবাস স্কিম",
+  "প্রগতি স্কিম",
+  "সুরক্ষা স্কিম",
+  "সমতা স্কিম",
+  "universal pension",
+  "16131"
+ ],
+ "text": "- Universal Pension Scheme (সর্বজনীন পেনশন স্কিম) under Universal Pension Management Act 2023, run by National Pension Authority; register and pay online only at upension.gov.bd (online banking/card/MFS), helpline 16131 or +8809610900800, 9am-5pm. Voluntary monthly contribution, lifelong monthly pension from pensionable age. - Four schemes by occupation: Probash (Bangladeshis abroad, pay in foreign currency), Pragati (private-sector employees/owners), Surokkha (self-employed/informal sector — farmer, rickshaw puller, worker, fisher, weaver, shopkeeper, homemaker, freelancer), Somota (low income, annual income up to Tk 60,000: Tk 1,000/month of which contributor Tk 500 + government Tk 500). - Official benefits page: citizens aged 18-50 can join; over-50 can still get lifelong pension after 10 years uninterrupted contribution. Contribution options/rates change by rules (2026 amendment reported) — CHECK OFFICIAL upension.gov.bd chart before choosing amount; pension amount is not a guaranteed bank deposit return. Never register/pay through a Facebook page or agent asking PIN/OTP.",
+ "source": "upension.gov.bd official PensionBriefBn + Benefits pages (schemes, Somota 500+500, age 18-50, helpline 16131) checked Dec 2026."
+},
+{
+ "id": "gov-hajj-registration",
+ "topic": "gov",
+ "keywords": [
+  "হজ নিবন্ধন",
+  "হজে যাব",
+  "প্রাক-নিবন্ধন",
+  "hajj registration",
+  "16136",
+  "হজ প্যাকেজ"
+ ],
+ "text": "- Hajj from Bangladesh is managed by Ministry of Religious Affairs through official portal hajj.gov.bd (e-Hajj system), government and private (licensed agency) channels. Helpline 16136 in office hours (from abroad +8809602666707, except govt holidays). - Steps each year: pre-registration first (reported fee Tk 30,000, gives tracking/serial number; 18+ needs NID/passport), then ministry announces package/dates, primary registration with larger deposit, then final registration paying rest of package by deadline — unpaid primary registration is cancelled. Amounts, dates, age/health rules change every year by Saudi roadmap: CHECK OFFICIAL hajj.gov.bd notice for that year, never rely on last year's package price. - Government channel: register yourself on e-Hajj or via Union Digital Centre, Islamic Foundation offices, DC office, Dhaka Hajj Office (Ashkona). Private channel: only ministry-licensed Hajj agency — verify agency licence and pilgrim status on hajj.gov.bd before paying; pay through bank/official channel with receipt, never cash to an unknown person/Facebook page.",
+ "source": "hajj.gov.bd official portal (pre-registration Tk 30,000, NID/passport, centres, helpline 16136) + Prothom Alo ministry notice report, checked Dec 2026; yearly amounts marked CHECK."
+},
+{
+ "id": "agriculture-krishi-call-centre",
+ "topic": "agriculture",
+ "keywords": [
+  "কৃষি কল সেন্টার",
+  "16123",
+  "ফসলের রোগ",
+  "কৃষি পরামর্শ",
+  "krishi call centre",
+  "সার বীজ পরামর্শ"
+ ],
+ "text": "- Krishi Call Centre 16123: farmers anywhere in Bangladesh can call from any mobile for expert advice on crop production, pest/disease control, fertilizer and seed management, weather and modern farming methods. Run under Ministry of Agriculture (Agriculture Information Service / DAE officers). - Charge reported 25 paisa/minute plus VAT/supplementary duty — not fully free; hours reported vary by period (office hours, except Friday/govt holidays in older guidance; newer summary 8am-8pm except Fri-Sat/holidays) — CHECK current hours if call does not connect, and use upazila agriculture office for field-level/complex problems (bring affected leaf/plant sample/photo). - Online: ais.gov.bd (Agriculture Information Service: production technology, e-books, videos, agro-weather) and dae.gov.bd (Department of Agricultural Extension). Do not buy pesticide/fertilizer only on a seller's word — confirm dose and waiting period with agriculture officer/call centre, follow label safety.",
+ "source": "BSS 1 Jul 2026 (16123 call centre, AIS/DAE, crop/pest/fertilizer/weather advice) + AIS website rate 25p/min via Dhaka Tribune; hours conflict flagged."
+},
+{
+ "id": "money-sanchayapatra",
+ "topic": "money",
+ "keywords": [
+  "সঞ্চয়পত্র",
+  "পরিবার সঞ্চয়পত্র",
+  "পেনশনার সঞ্চয়পত্র",
+  "sanchayapatra",
+  "মুনাফার হার"
+ ],
+ "text": "- Sanchayapatra = government savings certificates under National Savings Directorate (জাতীয় সঞ্চয় অধিদপ্তর), bought/cashed at district savings offices, Bangladesh Bank designated branches, commercial banks and post offices. Four main types: 5-year Bangladesh Sanchayapatra, Family (পরিবার, 5-year, monthly profit), 3-monthly profit-based (3-year), Pensioner (পেনশনার, for retired govt employees). - Investment limits reported: combined single name max Tk 50 lakh for the first three types (joint Tk 1 crore); Family single name max Tk 45 lakh, no joint; Pensioner max Tk 50 lakh from gratuity/provident fund. Eligibility differs by type (e.g. Family mainly women/others by rules) — CHECK OFFICIAL current policy at bank/savings office before buying. - Profit rates are reset every 6 months and differ by type, amount slab and how long held (early encashment = lower rate); source tax deducted (reported 5% up to Tk 5 lakh total investment, 10% above; pensioner rules differ). Jul-Dec 2026 maturity rates reported around 11.8-12.0% — CHECK OFFICIAL current rate, never calculate from an old Facebook post. Keep certificate/NID/bank details safe; profit goes to bank account.",
+ "source": "National Savings Directorate data via Ajker Patrika + rates summary Jul-Dec 2026 (types, limits, slabs, tax); rates marked CHECK OFFICIAL."
+},
+{
+ "id": "jobs-overseas-bmet-boesl",
+ "topic": "jobs",
+ "keywords": [
+  "বিদেশে চাকরি",
+  "ম্যানপাওয়ার",
+  "BMET",
+  "BOESL",
+  "প্রবাসী হেল্পলাইন",
+  "16135",
+  "bideshe chakri",
+  "RL নম্বর"
+ ],
+ "text": "- Overseas job safety: genuine route is BMET-licensed recruiting agency (check agency name + RL recruiting licence number against BMET list at bmet.gov.bd) or state-owned BOESL (boesl.gov.bd, government-to-government programmes like EPS Korea). Recruitment is regulated by Overseas Employment and Migrants Act 2013. - Before flying a worker needs BMET registration (OEP platform employee.oep.gov.bd), pre-departure orientation (PDO) and BMET emigration clearance/smart card; written contract in a language understood (job, salary, hours, employer) and visa verifiable on destination country's official channel. - Red flags: no RL number, cash payment without receipt, tourist visa for work, salary/job changed after payment, passport kept by dalal, 'guaranteed visa' Facebook/WhatsApp offer. Keep every receipt/contract/message. - Help: Probash Bandhu call centre 16135 toll-free inside Bangladesh (+8809610102030 from abroad — CHECK probashi.gov.bd), District Employment and Manpower Office, or written complaint to BMET; fraud is also a police matter. Fees/costs change by country — CHECK OFFICIAL BMET/BOESL notice, never pay extra to a sub-agent.",
+ "source": "Overseas Employment and Migrants Act 2013 + BMET/BOESL routes and 16135 as reported Dec 2026 (bdnews24 BOESL notice, BMET OEP guidance)."
+},
+{
+ "id": "health-hypertension-diabetes-habits",
+ "topic": "health",
+ "keywords": [
+  "উচ্চ রক্তচাপ",
+  "ডায়াবেটিস প্রতিরোধ",
+  "প্রেসার বেশি",
+  "blood pressure",
+  "diabetes",
+  "লবণ কম খাওয়া"
+ ],
+ "text": "- High blood pressure and diabetes often have no symptoms early — only measurement finds them. Adults should check blood pressure and blood sugar periodically, more often if family history, overweight, age 40+, or doctor advises; one high reading is not a diagnosis, doctor confirms with repeat tests. - Habits that lower risk (WHO): less salt (under 5g/day, about 1 teaspoon total — watch processed food, pickle, restaurant food), more vegetables/fruit/whole grains, less sugar-sweetened drinks and tobacco (quit smoking/smokeless tobacco), limit alcohol, at least 150 minutes moderate activity/week for adults (e.g. brisk walking 30 min x 5 days), healthy weight, enough sleep. - If prescribed medicine, take regularly — do not stop because pressure/sugar 'feels normal', and do not change dose on pharmacy/Facebook advice. - Emergency warning: chest pain, breathlessness, weakness/numbness on one side, speech difficulty, very high reading with headache/vision change — call 999 / go to hospital immediately. General info only, not a prescription; health advice helpline 16263.",
+ "source": "WHO hypertension/diabetes prevention guidance (salt <5g, activity, tobacco) summarised Dec 2026; emergency signs standard."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
