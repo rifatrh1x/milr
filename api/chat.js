@@ -751,7 +751,9 @@ module.exports = async function handler(req, res) {
     const textFallbacks = [
       { id: 'gemini-2.5-flash-lite', kind: 'gemini', model: 'gemini-2.5-flash-lite', apiKeyEnv: 'GEMINI_API_KEY' },
       { id: 'groq-gpt-oss-20b', kind: 'openai', model: 'openai/gpt-oss-20b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens' },
+      { id: 'groq-qwen38-text', kind: 'openai', model: 'qwen/qwen3.8-27b', apiKeyEnv: 'GROQ_API_KEY', url: 'https://api.groq.com/openai/v1/chat/completions', maxTokensField: 'max_completion_tokens', extraBody: { reasoning_effort: 'none' } },
       { id: 'pollinations-text', kind: 'openai', model: 'openai-fast', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true },
+      { id: 'pollinations-text-2', kind: 'openai', model: 'openai', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true },
     ];
     let delay = 600;
     for (const fb of textFallbacks) {
@@ -760,7 +762,7 @@ module.exports = async function handler(req, res) {
       if (!k && !fb.noKeyOk) continue;
       await sleepMs(delay); delay = Math.min(delay * 2, 2400); // silent retry backoff
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 15000);
+      const t = setTimeout(() => ctrl.abort(), 9000);
       try {
         winner = await attemptProvider(fb, k, messages, null, searchContext, ctrl, raceState);
       } catch (e) { console.error('[milr-text] fallback failed', fb.id, fb.model, e && e.message); winner = null; }
