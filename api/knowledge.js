@@ -16,10 +16,18 @@ const CHUNKS = [
    "হারানো কার্ড",
    "reissue",
    "nid card harale",
-   "nid songshodhon"
+   "nid songshodhon",
+   "lost nid",
+   "nid reissue fee",
+   "nid correction fee",
+   "হারানো এনআইডি",
+   "এনআইডি সংশোধন ফি",
+   "nid gd",
+   "nid download",
+   "nid helpline 105"
   ],
-  "text": "- Official portal: services.nidw.gov.bd (Election Commission NID Wing). Registered voters register an account there to apply for correction, address/voter-area change, reprint of lost card, download copy, and track application status. Corrections can also be filed at upazila/ thana/district election office or NID Registration Wing. - Helpline 105 (also +88 01708-501261), Sun–Thu 9am–5pm; email info@nidw.gov.bd. Expatriate applicants get verification codes by email. - Name/date-of-birth correction proof: SSC/equivalent certificate first; otherwise service book/MPO (govt employees) or attested passport, birth registration, driving licence, trade licence or marriage certificate. - Fees change: CHECK OFFICIAL fee calculator on the portal before paying; pay only through official channels (bKash/Nagad/Rocket Govt Fees). Never pay a broker, never share OTP/password.",
-  "source": "https://sydney.mofa.gov.bd/pages/static-pages/national-identity-registration-nid-kr4j2g-69e5817e78cad8785864c514 (gov.bd consulate page listing portal/helpline); portal FAQ summaries checked Dec 2026."
+  "text": "- Authority: Election Commission Secretariat, National Identity Registration Wing (NID Wing), Nirbachan Bhaban, Agargaon, Dhaka-1207; 514 upazila/thana election offices nationwide. Official portal services.nidw.gov.bd, site nidw.gov.bd. Helpline 105 (also +88 01708-501261), Sun-Thu 9am-5pm, email info@nidw.gov.bd. - Lost/damaged card reissue: GD at police station is NOT mandatory — EC removed the GD condition in September 2025 (decision 4 Sep, notice 9 Sep 2025); GD only optional for own protection against misuse. Steps: log in / claim account on portal (NID number + date of birth + mobile/email; NID Wallet face verification may be needed) -> reissue application -> choose regular/urgent, pay fee -> keep receipt -> approval message by mobile/email -> download online copy. - Reissue fees (EC letter 30 Jul 2026, incl. 15% VAT): 1st time regular Tk 115, urgent Tk 345; 2nd time regular 345, urgent 575; 3rd time onwards regular 575, urgent 1,150. - Correction fees (same 30 Jul 2026 letter, VAT incl.): printed/visible info (name, parents name, date of birth) 1st Tk 230, 2nd 345, later 460; non-printed info (profession, education etc.) 1st 115, 2nd 230, later 345. - Lost-card reissue and correction cannot be done together: reissue first, then correction. - Correction categories: office order 5 Jul 2026 stopped correction service at Dhaka Electoral Training Institute building for categories Ka-1, Ka, Kha-1, Kha, Ga-1, Ga (only Gha category stays with Director General); those categories are now settled by field officers (assistant upazila/thana, upazila/thana, additional district, district, additional regional, regional election officers) — service is NOT closed, go to own area election office / apply online. Applications that can be done online are no longer taken as hard copy. Whether central ETI service resumed: নিশ্চিত না — check 105 or local election office. - Name/date-of-birth correction proof: SSC/equivalent certificate first; otherwise service book/MPO (govt employees) or attested passport, birth registration, driving licence, trade licence or marriage certificate. - Online copy download from services.nidw.gov.bd is free; use only this official portal, never look-alike sites/apps. - Penalty (nidw.gov.bd offences page): false information or taking more than one NID — up to 1 year imprisonment or Tk 20,000 fine or both. - Safety: never share OTP, password or NID number/photo with anyone who asks by phone/Facebook; EC never asks OTP. Pay only official channels (bKash/Nagad/Rocket Govt Fees), never a broker. - For any fee/rule/date answer end with: official site-এ যাচাই করে নিন: services.nidw.gov.bd. - Myths: GD ছাড়া হারানো কার্ড তোলা যায় না = ভুল; হারানো ও সংশোধন একসাথে হয় = ভুল; যেকোনো সাইট থেকে NID ডাউনলোড নিরাপদ = ভুল; NID আর জন্ম নিবন্ধন একই সেবা = না, আলাদা.",
+  "source": "services.nidw.gov.bd + nidw.gov.bd official (helpline 105, Agargaon, 514 offices, offences page); EC GD removal Sep 2025 + fee letter 30 Jul 2026 + correction office order 5 Jul 2026 reported Dhaka Tribune/Ittefaq/Daily Campus; verified 2026-12-17 against official + news, other-AI entry not added as-is."
  },
  {
   "id": "gov-birth-registration",
@@ -568,10 +576,14 @@ const CHUNKS = [
    "voter registration",
    "nidw",
    "voter hobo kivabe",
-   "nid card fee"
+   "nid card fee",
+   "১৬ বছর",
+   "১৭ বছর",
+   "16 years nid",
+   "17 years nid"
   ],
   "source": "Election Commission NID service portal https://services.nidw.gov.bd (ec.gov.bd); age 18, Form-2, biometrics at upazila/thana election office, first NID free, helpline 105",
-  "text": "বাংলাদেশি নাগরিকের বয়স ১৮ বছর পূর্ণ হলে ভোটার হিসেবে নিবন্ধন করে জাতীয় পরিচয়পত্র (NID) পাওয়া যায়; ভোটার নিবন্ধন আর NID একই প্রক্রিয়া। আবেদন শুরু হয় নির্বাচন কমিশনের NID সেবা পোর্টাল services.nidw.gov.bd-এ নতুন নিবন্ধন ফরম পূরণ করে; ফরমের প্রিন্ট ও কাগজপত্র নিয়ে উপজেলা বা থানা নির্বাচন অফিসে গিয়ে ছবি, আঙুলের ছাপ ও চোখের আইরিস (বায়োমেট্রিক) দিতে হয়। সাধারণত অনলাইন জন্ম নিবন্ধন সনদ, SSC/সমমানের সনদ (থাকলে), ঠিকানার প্রমাণ (বিদ্যুৎ বিল/ভাড়ার রসিদ/হোল্ডিং ট্যাক্স রসিদ) এবং বাবা-মায়ের NID-এর কপি লাগে। প্রথমবার ভোটার নিবন্ধন ও NID বিনামূল্যে। আগে নিবন্ধিত হয়ে থাকলে আবার আবেদন করা যাবে না—দ্বৈত নিবন্ধন শাস্তিযোগ্য। নিবন্ধন শেষ হলে SMS আসে এবং পোর্টাল থেকে অনলাইন NID কপি ডাউনলোড করা যায়। সাহায্যের জন্য নির্বাচন কমিশনের হেল্পলাইন ১০৫।",
+  "text": "EC পরিপত্র ২২ ফেব্রুয়ারি ২০২৬ অনুযায়ী আবেদনের দিনে বয়স ১৬ বা ১৭ বছর পূর্ণ হলেও NID নিবন্ধন করে NID পাওয়া যায়; ভোট দেওয়া যাবে না, ১৮ বছর পূর্ণ হলে নাম স্বয়ংক্রিয়ভাবে ভোটার তালিকায় উঠবে। বাংলাদেশি নাগরিকের বয়স ১৮ বছর পূর্ণ হলে ভোটার হিসেবে নিবন্ধন করে জাতীয় পরিচয়পত্র (NID) পাওয়া যায়; ভোটার নিবন্ধন আর NID একই প্রক্রিয়া। আবেদন শুরু হয় নির্বাচন কমিশনের NID সেবা পোর্টাল services.nidw.gov.bd-এ নতুন নিবন্ধন ফরম পূরণ করে; ফরমের প্রিন্ট ও কাগজপত্র নিয়ে উপজেলা বা থানা নির্বাচন অফিসে গিয়ে ছবি, আঙুলের ছাপ ও চোখের আইরিস (বায়োমেট্রিক) দিতে হয়। সাধারণত অনলাইন জন্ম নিবন্ধন সনদ, SSC/সমমানের সনদ (থাকলে), ঠিকানার প্রমাণ (বিদ্যুৎ বিল/ভাড়ার রসিদ/হোল্ডিং ট্যাক্স রসিদ) এবং বাবা-মায়ের NID-এর কপি লাগে। প্রথমবার ভোটার নিবন্ধন ও NID বিনামূল্যে। আগে নিবন্ধিত হয়ে থাকলে আবার আবেদন করা যাবে না—দ্বৈত নিবন্ধন শাস্তিযোগ্য। নিবন্ধন শেষ হলে SMS আসে এবং পোর্টাল থেকে অনলাইন NID কপি ডাউনলোড করা যায়। সাহায্যের জন্য নির্বাচন কমিশনের হেল্পলাইন ১০৫।",
   "topic": "সরকারি সেবা: নতুন ভোটার ও NID"
  },
  {
