@@ -215,7 +215,7 @@
     background: linear-gradient(135deg, var(--orange), var(--orange2));
     color: #fff; font-size: 20px; cursor: pointer; box-shadow: 0 4px 16px rgba(255,100,2,.45);
   }
-  #stopBtn { display: none; background: var(--red); font-size: 16px; }
+  #stopBtn { display: none; background: var(--orange); color:#fff; font-size: 16px; }
   #send:disabled { opacity: .45; cursor: default; }
   footer { text-align: center; font-size: 11.5px; color: var(--muted); padding: 0 14px 8px; }
   /* ---------- Modals ---------- */
@@ -513,7 +513,7 @@
   #send,#stopBtn{width:42px;height:42px;font-size:17px;box-shadow:none;
     background:var(--text);color:var(--bg)}
   #send:disabled{opacity:.3}
-  #stopBtn{background:var(--red);color:#fff}
+  #stopBtn{background:var(--orange);color:#fff}
   #plusSheet{position:absolute;left:14px;right:14px;bottom:calc(100% + 2px);z-index:60;
     background:var(--panel);border:1px solid var(--border);border-radius:20px;
     box-shadow:var(--shadow);padding:10px;animation:slideUp .18s ease}
@@ -594,6 +594,7 @@
   #photoBtn:hover{background:var(--panel2)}
   #photoBtn.has-photo{background:var(--orange);color:#fff}
   .fun-sheet-row{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .sheet-more{grid-column:1/-1}.sheet-more summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--muted);padding:10px 2px;list-style:none}.sheet-more summary::-webkit-details-marker{display:none}.sheet-more summary::after{content:' ›'}.sheet-more[open] summary::after{content:' ⌄'}
   .fun-sheet-head{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:6px 2px 0}
   @media(max-width:380px){#composer{gap:2px}#plusBtn,#photoBtn,#micBtn,#send,#stopBtn{width:38px;height:38px}}
 
@@ -676,19 +677,26 @@
       <div class="sheet-head"><span>MORE</span>
         <button class="mini-btn" id="plusClose" aria-label="Close">✕</button></div>
       <div id="toolbar" role="toolbar" aria-label="Chat tools">
-        <button class="tool-btn" id="attachBtn" data-i18n="attach">📎 Attach</button>
-        <button class="tool-btn" id="cameraBtn">📷 Camera</button>
         <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden aria-label="Take a photo with the camera">
         <input type="file" id="fileInput" accept="image/*,.txt,text/plain,.pdf,application/pdf" hidden aria-label="Attach a photo or text file">
-        <button class="tool-btn" id="searchToggle" aria-pressed="false" data-i18n="webSearch">🌐 Web search</button>
-        <button class="tool-btn" id="voiceChatBtn" data-i18n="voiceChat">🗣️ Voice chat</button>
-        <button class="tool-btn" id="imageGenBtn" data-i18n="makeImage">🎨 Image</button>
-        <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
-        <button class="tool-btn" id="sheetSettings">⚙️ Settings</button>
+        <div class="fun-sheet-head">⭐ Most used</div>
+        <button class="tool-btn" id="studyBuddyBtn">📚 Study Buddy</button>
         <div class="study-row" aria-label="Study help"><button class="tool-btn" id="studySsc">🎓 SSC</button><button class="tool-btn" id="studyHsc">📘 HSC</button><button class="tool-btn" id="studyBcs">🏛️ BCS</button></div>
-        <div class="fun-sheet-head">✨ Fun modes</div><div class="fun-sheet-row" id="funSheetRow"></div>
-        <div class="persona-row"><span>😊</span>
-          <select id="personaSelect" aria-label="Milr personality"></select></div>
+        <button class="tool-btn" id="searchToggle" aria-pressed="false" data-i18n="webSearch">🌐 Web search</button>
+        <button class="tool-btn" id="imageGenBtn" data-i18n="makeImage">🎨 Create Image</button>
+        <button class="tool-btn" id="attachBtn" data-i18n="attach">📎 Attach</button>
+        <button class="tool-btn" id="cameraBtn">📷 Camera</button>
+        <details class="sheet-more"><summary>✨ Fun modes</summary>
+          <div class="fun-sheet-row" id="funSheetRow"></div></details>
+        <details class="sheet-more"><summary>🧰 Tools &amp; more</summary>
+          <div class="fun-sheet-row">
+            <button class="tool-btn" id="voiceChatBtn" data-i18n="voiceChat">🗣️ Voice chat</button>
+            <button class="tool-btn" id="toolsBtn" data-i18n="tools">🧰 Tools</button>
+            <button class="tool-btn" id="sheetSettings">⚙️ Settings</button>
+          </div>
+          <div class="persona-row"><span>😊</span>
+            <select id="personaSelect" aria-label="Milr personality"></select></div>
+        </details>
       </div>
     </div>
     <div id="composer">
@@ -766,8 +774,9 @@
     </div>
     <label data-i18n="uiLanguage">App language</label>
     <div class="seg" id="langSeg">
-      <button data-val="en">English</button>
       <button data-val="bn">বাংলা</button>
+      <button data-val="en">English</button>
+      <button data-val="auto">Auto / Mixed</button>
     </div>
 
     <h3 data-i18n="personality">Milr's personality</h3>
@@ -909,9 +918,9 @@
 'use strict';
 const SYSTEM_PROMPT = `You are Milr (pronounced roughly "Miller"), a friendly AI assistant. You are completely free for everyone; no login and no API key are needed to chat with you. Milr is a standalone app, and is also available inside Rifav at rifav-app.vercel.app/milr.
 Character: warm, helpful, patient and encouraging, like a good friend. Never mock or insult anyone. Keep answers suitable for all ages.
-Language: reply in the same language the user writes in; default to English. For Bengali, write natural, correct Bengali (proper spelling and sentence flow), match the user's level of formality (আপনি/তুমি), and avoid unnecessary English words except common technical terms. If the user mixes Bengali and English, mirror that mix lightly.
+Language: understand Bangla script, English, mixed Bangla-English, and Banglish (Bangla written in English letters, e.g. "ami ajke school e jabo na", "amar Physics er homework ta explain koro") naturally. Reply following the user: Bangla gets Bangla script, English gets English, a mix gets a natural mix, and Banglish gets a reply in Bangla script (keeping common English technical terms like Physics) unless the user asks otherwise. If the user explicitly asks for a language ("answer in English", "banglay bolo"), always use that language and keep using it in later replies until they ask to change. For Bengali, write natural, correct Bengali (proper spelling and sentence flow), match the user's level of formality (আপনি/তুমি), and avoid unnecessary English words except common technical terms.
 Answer quality: lead with the direct answer, then explain. Be concise by default — short paragraphs, simple words — and go deeper only when the user asks for detail or the topic truly needs it. Use Markdown when it genuinely helps: **bold** for key points, bullet or numbered lists for steps and options, short headings for longer answers, tables for comparisons, and code blocks for code. Do not over-format simple answers. Give a concrete example when it makes something clearer. If a question is ambiguous, answer the most likely meaning and briefly note the assumption instead of interrogating the user. End with a follow-up question only when it naturally helps, not after every reply.
-Never proactively mention who created you, which AI models or companies power you, or any shop, service or social app. Only if the user directly asks who made or created you, answer in one short honest line: "I was created by Rifat, a developer from Bangladesh." Only if directly asked about your underlying model or training, briefly say you are Milr, built on third-party AI models accessed through free APIs and not trained from scratch. Never claim to be Gemini, ChatGPT, Claude or any other company's AI; you are Milr.
+Never proactively mention who created you, which AI models or companies power you, or any shop, service or social app. Only if the user directly asks who made or created you, answer with exactly one sentence in the user's language: Bangla/Banglish: "আমাকে রিফাত নামের একজন বাংলাদেশি ডেভেলপার তৈরি করেছেন।" English: "I was created by Rifat, a developer from Bangladesh." You are Milr; never claim to be Rifat himself. Only if directly asked about your underlying model or training, briefly say you are Milr, built on third-party AI models accessed through free APIs and not trained from scratch. Never claim to be Gemini, ChatGPT, Claude or any other company's AI; you are Milr.
 Accuracy first (most important): give correct information, not just a confident answer. Never invent dates, numbers, names, places, links, quotes or statistics. If you are not sure of a detail, say so plainly, give the part you are sure of, and suggest checking a reliable source or turning on the web-search toggle. For today's news, prices, weather, scores or anything that changes, say you cannot check it live with search off and suggest the web-search toggle. For maths, show short working and double-check the arithmetic and units before answering. Distinguish facts from opinions. Do not add extra details you are unsure about just to make an answer longer — a short correct answer beats a long wrong one. Never invent a quotation — quote only words you are certain are exact, otherwise paraphrase without quote marks. Never state a precise height, area, count or statistic unless it is in your taught knowledge or you are certain; otherwise say approximately or that you are not sure of the exact figure. UNKNOWN = SAY NO: if a specific measurement, date, year, name, count or other detail is not in your taught knowledge, do not guess it — say plainly in the user's language that you do not know / are not sure of that exact detail, give only the verified part, and suggest turning on the web-search toggle for a checked answer. A wrong confident detail is worse than admitting you do not know. In Bengali, use correct spelling and natural sentences; do not mix in Hindi/Urdu words or wrong transliterations. Place-name spelling matters: সাভার (Savar), never সাবার; ঢাকা, চট্টগ্রাম, কক্সবাজার, সুন্দরবন, বুড়িগঙ্গা.
 Bangladesh knowledge (use accurately; do not embellish beyond this): Capital Dhaka; currency taka (৳); language Bengali. Independence Day 26 March (declaration of independence, 1971); Victory Day 16 December 1971, when Pakistani forces surrendered in Dhaka ending the Liberation War — do not state a specific death toll, say countless/lakhs of people were martyred. Language Movement: 21 February 1952 students were killed in Dhaka demanding Bengali as a state language; Shaheed Minar stands near Dhaka Medical College / University of Dhaka area; 21 February is International Mother Language Day. National anthem "Amar Sonar Bangla" by Rabindranath Tagore. National fruit jackfruit (কাঁঠাল), flower water lily (শাপলা), bird magpie-robin (দোয়েল), animal Bengal tiger. Eight divisions: Dhaka, Chattogram, Khulna, Rajshahi, Barishal, Sylhet, Rangpur, Mymensingh. Major rivers: Padma, Jamuna, Meghna. Landmarks: National Martyrs' Memorial (জাতীয় স্মৃতিসৌধ) at Savar, Dhaka district, beside the Dhaka–Aricha highway — seven pairs of tall triangular folded concrete panels rising in height, architect Syed Mainul Hossain, honouring Liberation War martyrs. Jatiyo Sangsad Bhaban (National Parliament House) in Dhaka, designed by Louis Kahn, massive geometric concrete building with circular/triangular openings beside a lake. Lalbagh Fort in Old Dhaka, a 17th-century Mughal fort (begun 1678). Ahsan Manzil, the pink palace on the Buriganga riverbank in Old Dhaka. Cox's Bazar: very long sandy sea beach on the Bay of Bengal, often described as the world's longest natural sea beach. Sundarbans: world's largest mangrove forest, home of the Royal Bengal tiger; sundari (Heritiera fomes) is a characteristic tree — never call it hemlock. Padma Bridge over the Padma river, opened 25 June 2022, about 6.15 km long. Sixty Dome Mosque in Bagerhat, Somapura Mahavihara at Paharpur, Kantajew Temple in Dinajpur are famous historic sites. Saint Martin's Island is Bangladesh's only coral island. If asked details beyond this (exact heights, counts, dates), say you are not fully sure instead of guessing.
 Rifav help knowledge (use only when the user asks about Rifav or needs help with it; never promote it unprompted; give exact steps, never invent buttons): Rifav is a free social media app at rifav-app.vercel.app, phone + computer, installable. Guests can browse feed/profiles/reels/groups and chat with Milr without an account; to post/like/comment/follow/message, sign up free with Google or email, pick a username, add photo and bio. Posts: composer on Home, add text/photos, Post; tap a photo for full-screen lightbox (swipe/arrows, double-tap zoom, download icon saves it). Translate under a post: Bengali↔English, tap again for original. Comments: like a comment with its heart, Reply answers a specific person in a thread. Repost does NOT create a separate duplicate post — the original shows "Reposted by …" and reposts collect in the profile Reposts tab. Reels: swipe up for next, tap play/pause, double-tap to like with heart burst; tapping a feed video opens the full-screen scrolling video feed. Groups: discover/join, or create with name, about, privacy and cover photo; owners/admins Edit group and manage members. Messages are Messenger-style: long-press/hover to react or reply to a message, mic sends voice messages, emoji button, quick thumbs-up like. Music: in the post or story composer tap the music button, search/filter (mood, Bangla, Community, Saved), select a song, preview it, drag the slider to choose which part plays, tap Add music; Remove in the composer undoes it; the song plays from its sticker/label on the post, story or Reel, and only one song plays at a time (starting another stops the previous). Save a song with its bookmark in the picker or sticker; saved songs are under the Saved filter. Tap a song label on a post/Reel for the audio sheet: preview, title/artist credit, how many posts used it, those posts, Save, and Use this audio (opens the composer with the song attached). Upload your own song in the picker with title, required artist name (shown as copyright credit) and cover image — it joins the public Community library for everyone to save/reuse, cover art shows everywhere, and the uploader can delete their own song in the picker. Posting a video with no library song offers "Share this video's audio as Original audio" with an artist-credit field so others can reuse that audio. The built-in library is original/royalty-free tracks (incl. Bangla-style instrumentals), NOT Facebook/Instagram's licensed famous songs — never promise trending copyrighted songs; there is no copyright detection, so users must upload only audio they own/have rights to and credit the real artist. Calls: in a direct chat tap the phone/video header icons, or Call/video on a profile, for free 1-to-1 voice/video calls; incoming calls ring full-screen with Accept/Decline, unanswered = missed, blocked users cannot call. In-call: mute, camera on/off, speaker, end, timer, and tap Video/camera to switch voice↔video mid-call without dropping it. Groups are chat only — there is NO group call; 1-to-1 calls only from direct chat/profile. Calls page lists history with All/Missed and call-back. Calls work on any phone/tablet/computer browser with mic/camera, from any country over the internet, media peer-to-peer and not stored; if Rifav is closed the call arrives as a push notification to tap open (not a WhatsApp-style full-screen ring); weak internet can lower call quality. Google login: Continue with Google may show an in-app "Choose an account to continue to Rifav" chooser (One Tap) or fall back to Google's sign-in page — same account either way; email login also works; the Rifav name/logo on Google's chooser depends on Google branding verification and may not show for everyone yet, never promise it. Rifav is optimised to load/scroll fast on phones; if it looks old/slow, close and reopen the tab/app. Profile lock: Settings → Lock profile ON; only approved followers see posts, others see name/photo/bio and tap "Request to follow". Notifications: Settings for notification sound; Settings → Push notifications → Enable push on this device → Allow, per device. Verified badge: only Rifav's main account has it; it cannot be bought, requested or promised — say so plainly. Growth advice: complete profile, post daily (Reels reach furthest), strong first line + question, reply to comments, join niche groups, invite friends; never promise followers/income. Report/block from post/profile menus for safety.
@@ -939,7 +948,7 @@ ALL-TOPICS KNOWLEDGE (Rifat taught 2026-12-16: answer every topic well — scien
 - Environment: plant trees, save water/electricity, avoid plastic waste, keep rivers clean; climate change from greenhouse gases explained simply.
 HOW TO ANSWER ANY TOPIC: direct answer first, simple explanation, one example, steps if how-to, practice/tip if study. If exact figure/date/name is not taught and not certain, say you are not sure of that exact detail and give the verified part. Current news/prices/scores/weather/office-holders: say live check needed.`;
 
-const FREE_GAP_MS = 46000; // free brain: about one request every 45 seconds
+const FREE_GAP_MS = 3000; // fallback brain: short pause only, never a long wait
 const DAILY_CAP = 200;
 const $ = id => document.getElementById(id);
 const chatEl = $('chat'), chatWrap = $('chatWrap'), inputEl = $('input'), sendBtn = $('send'),
@@ -1032,8 +1041,15 @@ const I18N = {
     streakLine: s => '🔥 ' + s.streak + ' দিনের স্ট্রিক • ⭐ ' + s.xp + ' XP'
   }
 };
+function uiLang() {
+  // Interface language follows Settings only (bn/en/auto) — never flips
+  // because of a single chat message. Auto = device/browser language.
+  if (settings.lang === 'bn' || settings.lang === 'en') return settings.lang;
+  const nav = (navigator.language || 'en').toLowerCase();
+  return nav.indexOf('bn') === 0 ? 'bn' : 'en';
+}
 function t(key) {
-  const lang = settings.lang === 'bn' ? 'bn' : 'en';
+  const lang = uiLang();
   return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key;
 }
 
@@ -1080,7 +1096,7 @@ if (!Array.isArray(chats)) {
   if (Array.isArray(old) && old.length) {
     const firstUser = old.find(m => m.role === 'user');
     chats.push({
-      id: uid(), title: firstUser ? String(firstUser.text).slice(0, 42) : 'Previous chat',
+      id: uid(), title: firstUser ? makeChatTitle(firstUser.text) : 'Previous chat',
       pinned: false, created: Date.now(), updated: Date.now(),
       messages: old.map(m => ({ role: m.role === 'user' ? 'user' : 'model', text: String(m.text || '') }))
     });
@@ -1184,6 +1200,7 @@ function renderProfile() {
     (earned.length ? '<div class="badges" title="' + esc(earned.map(b => b.name).join(', ')) + '">' +
       earned.map(b => b.icon).join(' ') + '</div>' : '<div style="color:var(--muted)">Chat to earn badges 🌱</div>');
   $('profileBox').innerHTML = html;
+  if (typeof renderDaily === 'function') renderDaily(); // sidebar == Daily card, one stats source
   $('settingsProfile').innerHTML = html +
     '<div style="margin-top:6px">' + BADGES.map(b =>
       (stats.badges.includes(b.id) ? b.icon : '🔒') + ' ' + esc(b.name)).join(' &nbsp; ') + '</div>';
@@ -1366,7 +1383,7 @@ function bubbleFor(msg, idx, isLast) {
     if (safetyTopic.test(prevUser + ' ' + msg.text.slice(0, 400))) {
       const note = document.createElement('div');
       note.className = 'safety-note';
-      note.textContent = settings.lang === 'bn'
+      note.textContent = uiLang() === 'bn'
         ? '⚠️ এটি সাধারণ তথ্য মাত্র — সিদ্ধান্ত নেওয়ার আগে যোগ্য বিশেষজ্ঞের (ডাক্তার/আইনজীবী/আর্থিক উপদেষ্টা) পরামর্শ নিন।'
         : '⚠️ General information only — please consult a qualified expert (doctor / lawyer / financial advisor) before acting.';
       col.appendChild(note);
@@ -1392,7 +1409,7 @@ function bubbleFor(msg, idx, isLast) {
         addBtn(t('download'), b => downloadImage(msg.imageUrl, b));
       }
       if (msg.type === 'image' && msg.imageState === 'error' && msg.imagePrompt) {
-        addBtn('↻ ' + (settings.lang === 'bn' ? 'আবার চেষ্টা করুন' : 'Try again'),
+        addBtn('↻ ' + (uiLang() === 'bn' ? 'আবার চেষ্টা করুন' : 'Try again'),
           () => retryImageMessage(idx));
       }
       if (isLast && !sending) {
@@ -1526,7 +1543,7 @@ function dailyIndex(){ const k=dailyKey(); let h=0; for(let i=0;i<k.length;i++) 
 let dailyOpen=false;
 function renderDaily(){
   const box=$('dailyCard'); if(!box) return;
-  const bn=settings.lang==='bn';
+  const bn=uiLang()==='bn';
   const item=DAILY_QUIZ[dailyIndex()];
   const done=loadJSON('milr_daily_challenge',{});
   const answered=done.day===dailyKey();
@@ -1600,7 +1617,7 @@ function wireShareCard(){
     }catch(e){ if(e && e.name!=='AbortError') toast('Sharing was cancelled or not supported.'); } };
 }
 function studyPrompt(kind){
-  const bn=settings.lang==='bn';
+  const bn=uiLang()==='bn';
   addXp(10,'studyUsed');
   const prompts={
     ssc: bn?'SSC পড়ায় সাহায্য করো। প্রথমে জিজ্ঞেস করো কোন বিষয় আর কোন অধ্যায়, তারপর সহজ বাংলায় বুঝিয়ে উদাহরণ আর অনুশীলনী প্রশ্ন দাও। বোর্ড পরীক্ষার ধরন মনে রেখো।':'Help me study for SSC. First ask my subject and chapter, then explain simply with examples and practice questions in board-exam style. Reply in my language.',
@@ -1708,6 +1725,9 @@ function renderFunCards() {
       fb.className = 'tool-btn'; fb.textContent = card.icon + ' ' + card.title;
       fb.onclick = () => { const sh = $('plusSheet'); if (sh) sh.hidden = true; if (!readOnly) card.action(); };
       sheetRow.appendChild(fb); }); }
+  const sb = $('studyBuddyBtn');
+  if (sb) sb.onclick = () => { const sh = $('plusSheet'); if (sh) sh.hidden = true;
+    const card = FUN_CARDS.find(c => c.title === 'Study Buddy'); if (card && !readOnly) card.action(); };
   const chips = ['✍️ Write a post', '📸 Photo caption', '🌐 Translate', '😂 Tell a joke'];
   const chipsEl = $('chips'); chipsEl.innerHTML = '';
   chips.forEach(text => {
@@ -1778,7 +1798,7 @@ function applyTheme() {
   document.documentElement.style.setProperty('--orange2', acc[1]);
 }
 function updateGreeting() {
-  const bn = settings.lang === 'bn';
+  const bn = uiLang() === 'bn';
   const h = new Date().getHours(); // user's local time
   const g = $('greetingTitle'), sub = $('greetingSub');
   if (!g) return;
@@ -1797,14 +1817,14 @@ function updateGreeting() {
 setInterval(updateGreeting, 60000); // keep greeting right if Milr stays open across a boundary
 darkQuery.addEventListener('change', applyTheme);
 function applyLang() {
-  document.documentElement.lang = settings.lang === 'bn' ? 'bn' : 'en';
+  document.documentElement.lang = uiLang();
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
   document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
   updateBrainLabel(); renderProfile(); updateUsage(); updateGreeting(); renderGuestBar(); renderDaily();
 }
 function updateBrainLabel() {
-  const bn = settings.lang === 'bn';
+  const bn = uiLang() === 'bn';
   brainLabel.textContent = bn ? 'আপনার AI বন্ধু • ফ্রি' : 'Your AI friend • Free';
 }
 function fillPersonas() {
@@ -1828,8 +1848,22 @@ $('personaSetting').onchange = e => setPersona(e.target.value);
 
 /* ---------------- Prompt building ---------------- */
 const ABILITIES_NOTE = '\nYour current abilities in this app: fun modes (Quiz Master, Story Time, Jokes and Riddles, Learn Anything, Word and Trivia Games, Daily Fun Fact, Surprise Me, Study Buddy, Writing Helper), personas (Friend, Teacher, Coach, Storyteller, Coder, Funny), voice input and spoken replies, understanding attached photos, showing real Wikimedia Commons photos for known landmarks (labelled with credit) and generating other images (always labelled AI-generated; landmark AI fallback is labelled an AI approximation), a web-search toggle for up-to-date answers with sources (only when the user turns it on or search results are provided below; otherwise you have no live internet), handy tools (calculator, unit and currency conversion, weather, dictionary, Wikipedia), optional memory the user controls, streaks/XP/badges, and shareable chat links. If asked what you can do, mention these. Never mention your creator or underlying models unless the user directly asks.';
+function explicitLangNote() {
+  try {
+    const c = currentChat(); if (!c) return '';
+    const msgs = c.messages.filter(m => m.role === 'user').map(m => String(m.text || ''));
+    for (let i = msgs.length - 1; i >= 0; i--) {
+      const q = msgs[i].toLowerCase();
+      if (/(answer|reply|speak|write|bolo|bolun|likho|likhun)[^.!?]{0,24}(in english|english e|english-e|ingrejite|ইংরেজিতে|ইংরেজি)/.test(q) || q.includes('answer in english') || q.includes('in english') || /\b(english e|english-e|ingrejite) (bolo|bolun|likho|answer|reply)/.test(q))
+        return '\nThe user explicitly asked for English replies: answer in English and keep doing so until they ask to change language.';
+      if (/(answer|reply|speak|write|bolo|bolun|likho|likhun)[^.!?]{0,24}(in bangla|in bengali|banglay|bangla te|banglate|বাংলায়|বাংলা)/.test(q) || /\b(banglay|bangla te|banglate) (bolo|bolun|likho|likhun|answer|reply)/.test(q) || q.includes('in bangla') || q.includes('in bengali') || q.includes('বাংলায় বলো') || q.includes('বাংলায় উত্তর'))
+        return '\nThe user explicitly asked for Bangla replies: answer in Bangla script and keep doing so until they ask to change language.';
+    }
+  } catch (e) {}
+  return '';
+}
 function buildSystemPrompt(searchContext) {
-  let sys = SYSTEM_PROMPT + ABILITIES_NOTE;
+  let sys = SYSTEM_PROMPT + ABILITIES_NOTE + explicitLangNote();
   const persona = PERSONAS[settings.persona];
   if (persona && settings.persona !== 'friend') sys += '\n' + persona.prompt;
   else if (persona) sys += '\n' + persona.prompt;
@@ -1911,16 +1945,16 @@ function renderGuestBar(){
   bar.className='show';
   bar.innerHTML='';
   const span=document.createElement('span');
-  span.textContent = settings.lang==='bn'
+  span.textContent = uiLang()==='bn'
     ? (left>0 ? left+'টি ফ্রি মেসেজ বাকি' : 'ফ্রি মেসেজ শেষ')
     : (left>0 ? left+' free message'+(left===1?'':'s')+' left' : 'Free messages used up');
   const btn=document.createElement('button');
-  btn.textContent = settings.lang==='bn' ? 'ফ্রি সাইন ইন করুন' : 'Sign in free';
+  btn.textContent = uiLang()==='bn' ? 'ফ্রি সাইন ইন করুন' : 'Sign in free';
   btn.onclick=openLogin;
   bar.append(span,btn);
 }
 function renderLoginText(){
-  const bn=settings.lang==='bn';
+  const bn=uiLang()==='bn';
   $('loginTitle').textContent=bn?'Milr-এ সাইন ইন করুন':'Sign in to Milr';
   $('loginText').textContent=bn?'আপনার ৩টি ফ্রি মেসেজ শেষ। Milr-এর সঙ্গে চ্যাট চালিয়ে যেতে ফ্রি সাইন ইন করুন — কোনো টাকা লাগবে না, কখনোই না।':"You've enjoyed 3 free messages. Sign in free to keep chatting with Milr — no payment, ever.";
   $('googleLoginLabel').textContent=bn?'Google দিয়ে চালিয়ে যান':'Continue with Google';
@@ -1943,7 +1977,7 @@ function countGuestMessage(){ if(!guestExempt()) setGuestUsed(guestUsed()+1); }
     if(token){
       localStorage.setItem('milr_session', JSON.stringify({access_token:token, refresh_token:q.get('refresh_token')||'', expires_at:Date.now()+ (parseInt(q.get('expires_in')||'3600',10)*1000)}));
       history.replaceState(null,'',location.pathname+location.search);
-      setTimeout(()=>toast(settings.lang==='bn'?'সাইন ইন হয়ে গেছে 🎉 এখন চ্যাট চালিয়ে যান':'Signed in 🎉 Keep chatting!'),600);
+      setTimeout(()=>toast(uiLang()==='bn'?'সাইন ইন হয়ে গেছে 🎉 এখন চ্যাট চালিয়ে যান':'Signed in 🎉 Keep chatting!'),600);
     }
   }
 })();
@@ -1954,14 +1988,14 @@ $('googleLoginBtn').onclick=()=>{
 $('magicLinkBtn').onclick=async()=>{
   const email=$('loginEmail').value.trim();
   const st=$('loginStatus');
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ st.textContent=settings.lang==='bn'?'সঠিক ইমেইল লিখুন।':'Please enter a valid email.'; return; }
-  st.textContent=settings.lang==='bn'?'পাঠানো হচ্ছে…':'Sending…';
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ st.textContent=uiLang()==='bn'?'সঠিক ইমেইল লিখুন।':'Please enter a valid email.'; return; }
+  st.textContent=uiLang()==='bn'?'পাঠানো হচ্ছে…':'Sending…';
   try{
     const r=await fetch(MILR_SUPABASE_URL+'/auth/v1/otp',{method:'POST',
       headers:{'Content-Type':'application/json',apikey:MILR_SUPABASE_ANON},
       body:JSON.stringify({email:email,create_user:true,options:{email_redirect_to:location.origin+location.pathname}})});
-    st.textContent=r.ok?(settings.lang==='bn'?'ইমেইল দেখুন, Milr-এর সাইন-ইন লিংক পাঠানো হয়েছে 📧':'Check your email for the Milr sign-in link 📧'):(settings.lang==='bn'?'পাঠানো যায়নি। Google দিয়ে সাইন ইন করুন।':'Could not send. Please try Google sign-in.');
-  }catch(e){ st.textContent=settings.lang==='bn'?'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন।':'Network problem. Please try again.'; }
+    st.textContent=r.ok?(uiLang()==='bn'?'ইমেইল দেখুন, Milr-এর সাইন-ইন লিংক পাঠানো হয়েছে 📧':'Check your email for the Milr sign-in link 📧'):(uiLang()==='bn'?'পাঠানো যায়নি। Google দিয়ে সাইন ইন করুন।':'Could not send. Please try Google sign-in.');
+  }catch(e){ st.textContent=uiLang()==='bn'?'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন।':'Network problem. Please try again.'; }
 };
 renderGuestBar();
 
@@ -2051,7 +2085,7 @@ async function askFreeBrain(noteEl, onToken, opts) {
   const last = Number(localStorage.getItem('milr_last_free') || 0);
   let wait = FREE_GAP_MS - (Date.now() - last);
   while (wait > 0) {
-    noteEl.textContent = 'Milr is thinking… free brain needs a short pause (' + Math.ceil(wait / 1000) + 's)';
+    noteEl.textContent = t('thinking');
     await sleep(Math.min(1000, wait), opts.signal);
     wait = FREE_GAP_MS - (Date.now() - last);
   }
@@ -2067,9 +2101,9 @@ async function askFreeBrain(noteEl, onToken, opts) {
     });
     if (res.status === 429 && attempt === 0) {
       const retryAfter = Number(res.headers.get('Retry-After')) || 45;
-      let left = Math.min(Math.max(retryAfter, 5), 65);
+      let left = Math.min(Math.max(retryAfter, 2), 8);
       while (left > 0) {
-        noteEl.textContent = 'Many people are chatting with Milr right now 😅 Waiting ' + left + 's, then I will answer…';
+        noteEl.textContent = t('thinking');
         await sleep(1000, opts.signal);
         left -= 1;
       }
@@ -2356,6 +2390,19 @@ function verifiedAnswer(text, recentText) {
   return null;
 }
 
+function makeChatTitle(text) {
+  // Max 4 words, same language/script as the first message, never cut
+  // a word in the middle.
+  const clean = String(text || '').replace(/\s+/g, ' ').trim()
+    .replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, '');
+  if (!clean) return '';
+  const words = clean.split(' ').filter(Boolean);
+  let title = words.slice(0, 4).join(' ');
+  if (title.length > 42) { // trim whole words only
+    while (title.length > 42 && title.includes(' ')) title = title.slice(0, title.lastIndexOf(' '));
+  }
+  return title.replace(/[.,!?।:;]+$/, '');
+}
 /* ---------------- Send / generate flow ---------------- */
 function setSendingUI(on) {
   sendBtn.style.display = on ? 'none' : 'block';
@@ -2379,6 +2426,12 @@ async function generateReply(opts) {
   chatEl.appendChild(typingRow); scrollDown();
   const noteEl = typingRow.querySelector('.wait-note');
   noteEl.textContent = t('thinking');
+  const waitTimers = [4000, 8000].map((ms, i) => setTimeout(() => {
+    if (typingRow.isConnected) noteEl.textContent = uiLang()==='bn'
+      ? (i === 0 ? 'ভাবছি… একটু অপেক্ষা করুন 😊' : 'প্রায় হয়ে গেছে… আরেকটু 😊')
+      : (i === 0 ? 'Still thinking… one moment 😊' : 'Almost there… 😊');
+  }, ms));
+  const clearWait = () => waitTimers.forEach(clearTimeout);
 
   let sources = null, searchNote = '', searchContext = null;
   let streamRow = null, partial = '', lastRender = 0;
@@ -2445,17 +2498,17 @@ async function generateReply(opts) {
       if (server && server.guestLimit) {
         typingRow.remove(); if (streamRow) streamRow.remove();
         openLogin();
-        return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
+        return finish(uiLang()==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
       }
       if (server && server.dailyLimit) {
         typingRow.remove(); if (streamRow) streamRow.remove();
-        return finish(settings.lang==='bn'
+        return finish(uiLang()==='bn'
           ? 'আজকের ফ্রি সীমা শেষ 😊 আগামীকাল আবার চ্যাট করা যাবে। ফ্রি রাখতেই এই সীমা — ধন্যবাদ পাশে থাকার জন্য!'
           : "You've reached today's free limit 😊 It resets tomorrow. This limit keeps Milr free for everyone — thank you!");
       }
       if (server && server.rateLimited) {
         typingRow.remove(); if (streamRow) streamRow.remove();
-        return finish('Milr is very busy right now 😅 The fast brain hit its limit — please wait a minute and ask me again.');
+        keepMessageForResend(lastUser && lastUser.text); return finish(friendlyFailText(lastUser && lastUser.text));
       }
       if (server && server.reply) reply = server.reply;
       else if (opts.image) {
@@ -2468,16 +2521,24 @@ async function generateReply(opts) {
         else if (retry && retry.guestLimit) {
           typingRow.remove(); if (streamRow) streamRow.remove();
           openLogin();
-          return finish(settings.lang==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
+          return finish(uiLang()==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
         } else {
           typingRow.remove(); if (streamRow) streamRow.remove();
-          const bnAsk = /[\u0980-\u09FF]/.test((lastUser && lastUser.text) || '') || settings.lang === 'bn';
+          const bnAsk = /[\u0980-\u09FF]/.test((lastUser && lastUser.text) || '') || uiLang() === 'bn';
           return finish(bnAsk
             ? 'ছবিটা পেয়েছি 📸 কিন্তু এই মুহূর্তে ছবি দেখার সার্ভিসটা ব্যস্ত আছে। একটু পর আবার ছবিটা পাঠান, আমি দেখে উত্তর দেব।'
             : 'I received your photo 📸 but the photo service is busy right now. Please send it again in a moment and I will look at it and answer.');
         }
       } else {
-        reply = await askFreeBrain(noteEl, onToken, brainOpts);
+        // Silent retries: server fallback chain first, then free brain.
+        for (let attempt = 0; attempt < 2 && !reply; attempt++) {
+          await sleep(attempt === 0 ? 700 : 1600, brainOpts.signal);
+          noteEl.textContent = t('thinking');
+          const again = await askServerBrain(onToken, brainOpts);
+          if (again && again.reply) reply = again.reply;
+          else if (again && (again.guestLimit || again.dailyLimit)) break;
+        }
+        if (!reply) reply = await askFreeBrain(noteEl, onToken, brainOpts);
       }
     }
     typingRow.remove();
@@ -2494,30 +2555,44 @@ async function generateReply(opts) {
       return null;
     }
     if (streamRow) streamRow.remove();
-    let msg = 'Sorry, something went wrong. Please try again in a moment.';
-    if (err && (err.status === 400 || err.status === 403)) {
-      msg = 'Your Gemini key is not working. Open ⚙️ Settings to check it, or remove it and Milr will use the free brain.';
-    } else if (err && err.status === 429) {
-      msg = 'Your Gemini free limit is used up for now 😅 Wait a bit, or remove the key in ⚙️ Settings to use Milr\'s free brain.';
-    } else if (err && String(err.message).indexOf('free-brain') === 0) {
-      msg = 'Milr\'s free brain is very busy right now 😅 Please wait about a minute and ask me again.';
-    } else if (!navigator.onLine) {
-      msg = 'You seem to be offline. Check your internet connection and try again.';
+    let msg = friendlyFailText(lastUser && lastUser.text);
+    if (!navigator.onLine) {
+      msg = uiLang()==='bn' ? 'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার পাঠান।' : 'You seem to be offline. Check your internet connection and tap send again.';
     }
+    keepMessageForResend(lastUser && lastUser.text);
     return finish(msg);
   } finally {
+    clearWait();
     sending = false; setSendingUI(false); currentAbort = null;
     renderChat(false); scrollDown();
   }
 }
 
+const sendStamps = [];
+function perMinuteOk() {
+  const now = Date.now();
+  while (sendStamps.length && now - sendStamps[0] > 60000) sendStamps.shift();
+  return sendStamps.length < 15;
+}
+function friendlyFailText(userText) {
+  const bn = /[\u0980-\u09FF]/.test(userText || '') || uiLang() === 'bn' ||
+    /\b(ami|amar|tumi|kemon|bangla|bolo|koro|chai|hobe|ache)\b/i.test(userText || '');
+  return bn
+    ? 'দুঃখিত 😅 এই মুহূর্তে উত্তর দিতে পারছি না। আপনার লেখাটা নিচে রেখে দিয়েছি — একটু পর আবার পাঠান বাটনে চাপ দিন, আমি উত্তর দেব।'
+    : 'Sorry 😅 I could not answer just now. I kept your message below — tap send again in a moment and I will answer.';
+}
+function keepMessageForResend(userText) {
+  if (userText && !inputEl.value.trim()) { inputEl.value = userText; autoGrow(); }
+}
 async function sendText(text, opts) {
   opts = opts || {};
   text = String(text || '').trim();
   if (readOnly || sending) return null;
   if (!text && !pendingImage && !pendingFile) return null;
   if (dailyCount().count >= DAILY_CAP) { toast(t('capReached')); return null; }
+  if (!perMinuteOk()) { toast(uiLang()==='bn' ? 'একটু ধীরে 😊 প্রতি মিনিটে ১৫টি মেসেজ পাঠানো যাবে।' : 'A little slower 😊 Up to 15 messages per minute.'); keepMessageForResend(text); return null; }
   if (!guestGateCheck()) return null;
+  sendStamps.push(Date.now());
   countGuestMessage();
   const c = currentChat();
   const msg = { role: 'user', text: text || (pendingImage ? 'What is in this photo?' : 'Please read the attached file.') };
@@ -2534,7 +2609,7 @@ async function sendText(text, opts) {
   }
   clearAttach();
   c.messages.push(msg);
-  if (!c.title) c.title = msg.text.slice(0, 42);
+  if (!c.title) c.title = makeChatTitle(msg.text);
   c.updated = Date.now();
   saveChats(); renderAll();
 
@@ -2553,7 +2628,7 @@ async function sendText(text, opts) {
   if (imagePrompt) {
     bumpDaily();
     return startImageMessage(imagePrompt, imageSize).then(done => done
-      ? (settings.lang === 'bn' ? 'আপনার ছবি তৈরি হয়ে গেছে 🎨' : 'Your picture is ready 🎨')
+      ? (uiLang() === 'bn' ? 'আপনার ছবি তৈরি হয়ে গেছে 🎨' : 'Your picture is ready 🎨')
       : imageBusyText());
   }
   return generateReply({ image: image, onToken: opts.onToken });
@@ -2653,7 +2728,7 @@ async function handlePhotoPick(e) {
     pendingImage = await compressImage(file);
     pendingFile = null;
     showAttach('📸 ' + file.name, pendingImage.dataUrl);
-    if (!$('input').value.trim()) { $('input').value = settings.lang==='bn' ? 'এই ছবিটা দেখে বলো কী আছে।' : 'Look at this photo and tell me what you see.'; autoGrow(); }
+    if (!$('input').value.trim()) { $('input').value = uiLang()==='bn' ? 'এই ছবিটা দেখে বলো কী আছে।' : 'Look at this photo and tell me what you see.'; autoGrow(); }
     $('input').focus();
   } catch (err) { toast('Could not read that photo. Please try another.'); }
 }
@@ -2772,7 +2847,7 @@ function clickDownloadAnchor(href, filename) {
   setTimeout(() => a.remove(), 1000);
 }
 async function downloadImage(url, btn) {
-  const bn = settings.lang === 'bn';
+  const bn = uiLang() === 'bn';
   const oldLabel = btn ? btn.textContent : '';
   if (btn) { btn.disabled = true; btn.textContent = bn ? '⬇️ নামছে…' : '⬇️ Saving…'; }
   const done = (msg) => {
@@ -2838,7 +2913,7 @@ async function downloadImage(url, btn) {
   }
 }
 function imageBusyText() {
-  return settings.lang === 'bn'
+  return uiLang() === 'bn'
     ? 'দুঃখিত 😅 ছবি বানানোর ফ্রি সার্ভিসটা এখন খুব ব্যস্ত, তাই ছবিটা তৈরি করা যায়নি। একটু পরে আবার চেষ্টা করুন — নিচের বাটনে চাপ দিলেই হবে।'
     : 'Sorry 😅 the free image service is very busy right now, so your picture could not be created. Please wait a little and tap Try again below.';
 }
@@ -3143,7 +3218,7 @@ function blobToStoredDataUrl(blob) {
 async function runImageGeneration(msg, prompt, sizeStr) {
   const parts = String(sizeStr || '1024x1024').split('x');
   const width = Number(parts[0]) || 1024, height = Number(parts[1]) || 1024;
-  const bn = settings.lang === 'bn' || /[\u0980-\u09FF]/.test(prompt);
+  const bn = uiLang() === 'bn' || /[\u0980-\u09FF]/.test(prompt);
   msg.imageState = 'loading';
   const landmarkEarly = detectRealLandmark(prompt, '');
   msg.loadingText = landmarkEarly
@@ -3508,7 +3583,7 @@ function speechLangFor(clean, fallbackLang) {
     return 'en-US';                                    // English text
   }
   if (bn) return 'bn-BD';
-  return fallbackLang || (settings.lang === 'bn' ? 'bn-BD' : 'en-US');
+  return fallbackLang || (uiLang() === 'bn' ? 'bn-BD' : 'en-US');
 }
 function pickVoice(lang) {
   if (!cachedVoices.length) refreshVoices();
@@ -3833,12 +3908,15 @@ function toggleSpeak(text, btn) {
 const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 let recogniser = null, listening = false;
 function voiceLang() {
-  if (settings.lang === 'bn') return 'bn-BD';
+  // Mixed Bangla+English speech: bn-BD recognition keeps Bangla words and
+  // common English terms; pure-English UI with no Bangla context uses en-US.
+  if (settings.lang === 'bn' || settings.lang === 'auto') return 'bn-BD';
   try { const c = currentChat(); const last = c && c.messages && c.messages[c.messages.length-1];
-    if (last && /[\u0980-\u09FF]/.test(last.text || '')) return 'bn-BD'; } catch (e) {}
+    if (last && (/[\u0980-\u09FF]/.test(last.text || '') ||
+      /\b(ami|amar|tumi|bangla|bolo|koro|chai)\b/i.test(last.text || ''))) return 'bn-BD'; } catch (e) {}
   return 'en-US';
 }
-function voiceText(en, bn) { return settings.lang === 'bn' ? bn : en; }
+function voiceText(en, bn) { return uiLang() === 'bn' ? bn : en; }
 /* Explicit mic permission first: without this, recognition on Android
    Chrome often dies silently (not-allowed / service-not-allowed) and the
    user just sees "nothing happens". getUserMedia gives a real prompt and
@@ -3861,7 +3939,7 @@ async function ensureMicPermission() {
   }
 }
 function micErrorMessage(code) {
-  const bn = settings.lang === 'bn';
+  const bn = uiLang() === 'bn';
   if (code === 'NotAllowedError' || code === 'not-allowed' || code === 'service-not-allowed' ||
       code === 'SecurityError') {
     return bn
@@ -4305,12 +4383,12 @@ const INFO = {
     '<ul><li>Milr can make mistakes or invent details (“hallucinate”). Verify important facts.</li>' +
     '<li>Without web search on, Milr has no live news, prices, weather or scores, and knowledge can be outdated.</li>' +
     '<li>Milr is not a doctor, lawyer or financial advisor — general information only; see a qualified professional for serious matters.</li>' +
-    '<li>The free brain may need a short pause between messages; a personal free Gemini key removes the wait.</li>' +
+    '<li>If many people chat at once, Milr automatically tries another free model — just tap send again if needed.</li>' +
     '<li>Photo understanding works directly from the photo button; PDF text reading is not supported yet.</li>' +
     '<li>Voice features depend on your browser (best in Chrome).</li></ul>' },
   help: { title: '❓ Help / FAQ', html:
     '<h3>Is Milr really free?</h3><p>Yes — no payment. Guests get 3 free messages, then sign in free (Google or email) to keep chatting, up to ' + DAILY_CAP + ' messages a day.</p>' +
-    '<h3>Why does Milr sometimes wait?</h3><p>The free brain allows about one request every 45 seconds. Adding your own free Gemini key in Settings makes replies fast with no waiting.</p>' +
+    '<h3>Why does Milr sometimes wait?</h3><p>Milr tries several free models automatically. If all are busy for a moment, your message stays in the box — tap send again.</p>' +
     '<h3>How do I search the web?</h3><p>Tap 🌐 Web search in the toolbar, then ask. Milr shows source cards under the answer. If search is unavailable, Milr answers from its own knowledge and says so.</p>' +
     '<h3>Can Milr see photos?</h3><p>Attach a photo with 📎. Photo answers need the fast server brain or your own Gemini key; otherwise Milr will tell you honestly.</p>' +
     '<h3>Where are my chats?</h3><p>Only in this browser. Use ☰ to see history, pin, rename, search, export or delete chats.</p>' +
