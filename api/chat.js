@@ -22,6 +22,15 @@
 // OPENROUTER_API_KEY optional but each one added makes replies faster and
 // more reliable), then redeploy. Never put a key in code or chat.
 //
+// Compact payload (final26): the standalone client no longer uploads the
+// ~25 KB system prompt on every message (that upload timed out on slow
+// mobile data). It sends {prompt:'milr-v1', persona, memory, lang,
+// searchFailed, requestId} + recent messages only, and the prompt is
+// assembled server-side from api/prompt.js. Old cached clients and
+// Rifav-embedded still send their own system message — used unchanged.
+// requestId makes client retries idempotent for the guest/daily counters
+// (a retry after a network failure must not burn another free message).
+//
 // Optional payload fields (all validated below):
 //   image:         { mime: 'image/jpeg'|'image/png'|'image/webp',
 //                    data: '<base64, <= ~2.5M chars, no data: prefix>' }
@@ -190,6 +199,41 @@ function validateSearchContext(input) {
   return input.slice(0, MAX_SEARCH_CONTEXT_CHARS);
 }
 
+// Compact-payload flags from the new standalone client. Anything invalid
+// is dropped, never rejected: a bad flag must not break the chat.
+function validatePromptOpts(payload) {
+  if (!payload || payload.prompt !== 'milr-v1') return null;
+  const memory = Array.isArray(payload.memory)
+    ? payload.memory.filter((n) => typeof n === 'string' && n.trim())
+        .slice(0, 20).map((n) => n.trim().slice(0, 300))
+    : [];
+  return {
+    persona: PERSONAS[payload.persona] ? payload.persona : 'friend',
+    memory,
+    lang: payload.lang === 'en' || payload.lang === 'bn' ? payload.lang : null,
+    searchFailed: payload.searchFailed === true,
+  };
+}
+function validateRequestId(input) {
+  return typeof input === 'string' && /^[A-Za-z0-9_-]{8,64}$/.test(input) ? input : '';
+}
+// Idempotency for guest/daily counters: same IP + requestId within
+// 10 minutes counts once, however many times the client retries.
+const countedRequests = new Map(); // ip|requestId -> timestamp
+function countedBefore(req, requestId) {
+  if (!requestId) return false;
+  const seen = countedRequests.get(clientIp(req) + '|' + requestId);
+  return !!seen && Date.now() - seen < 10 * 60 * 1000;
+}
+function markCounted(req, requestId) {
+  if (!requestId) return;
+  const now = Date.now();
+  if (countedRequests.size > 5000) {
+    for (const [k, t] of countedRequests) if (now - t > 10 * 60 * 1000) countedRequests.delete(k);
+  }
+  countedRequests.set(clientIp(req) + '|' + requestId, now);
+}
+
 // --- Moderation guard -----------------------------------------------------
 // Tight phrase patterns: an intent verb/instruction phrase must appear near
 // the harmful object, so normal discussion ("the bomb scene in that movie",
@@ -311,6 +355,7 @@ function rateLimited(req) {
 // against Supabase Auth before the limit is lifted.
 const crypto = require('crypto');
 const { knowledgeContext } = require('./knowledge');
+const { PERSONAS, buildServerSystemPrompt } = require('./prompt');
 const GUEST_FREE_MESSAGES = 3;
 const GUEST_IP_DAILY_CAP = 60;
 const guestIpDay = new Map(); // ip -> {day, count}
@@ -337,23 +382,33 @@ function readGuestCount(req) {
   const n = parseInt(parts[0], 10);
   return Number.isFinite(n) && n >= 0 ? n : GUEST_FREE_MESSAGES;
 }
-async function signedInUser(req) {
+// Returns {user} for a verified token, {tokenRejected:true} when a token
+// was sent but Supabase rejected it (expired/invalid — the client then
+// refreshes and retries; it must NOT be treated as a guest, which showed
+// signed-in users "Free messages used up"), or {} for a plain guest.
+// A network failure verifying the token is NOT a rejection: the user is
+// probably signed in and the path to Supabase hiccuped, so we answer as
+// signed-in rather than punishing them with the guest limit. (Worst case
+// a forged token gets the 200/day signed-in cap instead of 3 guest
+// messages during a Supabase outage; the per-IP rate limit still applies.)
+async function authState(req) {
   const auth = (req.headers && req.headers.authorization) || '';
   const token = auth.startsWith('Bearer ') ? auth.slice(7).trim() : '';
-  if (!token) return null;
+  if (!token) return {};
   const url = (process.env.SUPABASE_URL || 'https://jkihhncmgsnxkvvpqhug.supabase.co').trim(); // public project URL
   const anon = (process.env.SUPABASE_ANON_KEY || 'sb_publishable_PCf6vmzjBCwEfYKnJwsL9w_UE5e-a5m').trim(); // public anon key (RLS-protected)
-  if (!url || !anon) return null; // cannot verify -> treat as guest, never fake
+  if (!url || !anon) return { tokenRejected: true };
   try {
     const r = await fetch(url.replace(/\/$/, '') + '/auth/v1/user', {
       headers: { apikey: anon, Authorization: 'Bearer ' + token },
     });
-    if (!r.ok) return null;
+    if (r.status === 401 || r.status === 403) return { tokenRejected: true };
+    if (!r.ok) return { user: { id: 'unverified-transient' } }; // 5xx etc: transient
     const u = await r.json();
-    return u && u.id ? u : null;
-  } catch (e) { return null; }
+    return u && u.id ? { user: u } : { tokenRejected: true };
+  } catch (e) { return { user: { id: 'unverified-transient' } }; }
 }
-function guestGate(req, res) {
+function guestGate(req, res, requestId) {
   // Returns {blocked:true} after sending 403, else {count} to commit later.
   const origin = req.headers && req.headers.origin;
   if (origin && ALLOWED_ORIGINS.has(origin)) return { exempt: true };
@@ -362,11 +417,17 @@ function guestGate(req, res) {
   const day = new Date().toISOString().slice(0, 10);
   let rec = guestIpDay.get(ip);
   if (!rec || rec.day !== day) { rec = { day, count: 0 }; guestIpDay.set(ip, rec); }
+  // Retry of an already-counted request: answer without counting again
+  // (and without re-setting the cookie — the first attempt set it).
+  // Checked BEFORE the limit: the first attempt may have been the 3rd
+  // free message and then died on the network; its retry must still work.
+  if (countedBefore(req, requestId)) return { exempt: true };
   if (count >= GUEST_FREE_MESSAGES || rec.count >= GUEST_IP_DAILY_CAP) {
     res.setHeader('X-Milr-Guest-Remaining', '0');
     sendJson(res, 403, { error: 'guest_limit', remaining: 0, limit: GUEST_FREE_MESSAGES });
     return { blocked: true };
   }
+  markCounted(req, requestId);
   rec.count += 1;
   return { count };
 }
@@ -389,14 +450,16 @@ function readDayCount(req) {
   const n = parseInt(parts[1], 10);
   return { day: today, count: Number.isFinite(n) && n >= 0 ? n : USER_DAILY_CAP };
 }
-function userDailyGate(req, res) {
+function userDailyGate(req, res, requestId) {
   const origin = req.headers && req.headers.origin;
   if (origin && ALLOWED_ORIGINS.has(origin)) return { exempt: true };
   const rec = readDayCount(req);
+  if (countedBefore(req, requestId)) return { exempt: true };
   if (rec.count >= USER_DAILY_CAP) {
     sendJson(res, 429, { error: 'daily_limit', limit: USER_DAILY_CAP });
     return { blocked: true };
   }
+  markCounted(req, requestId);
   const next = rec.count + 1;
   const payload = rec.day + '.' + next;
   const sig = crypto.createHmac('sha256', guestSecret()).update(payload).digest('base64url');
@@ -695,12 +758,20 @@ module.exports = async function handler(req, res) {
   } catch (e) {
     return sendJson(res, 400, { error: 'bad_json' });
   }
-  const messages = validateMessages(payload && payload.messages);
+  let messages = validateMessages(payload && payload.messages);
   if (!messages) return sendJson(res, 400, { error: 'bad_messages' });
 
   const image = validateImage(payload && payload.image);
   if (image === false) return sendJson(res, 400, { error: 'bad_image' });
   const searchContext = validateSearchContext(payload && payload.searchContext);
+  const requestId = validateRequestId(payload && payload.requestId);
+  // Compact payload: assemble the system prompt server-side. Only when
+  // the client sent no system message of its own — old cached clients
+  // and Rifav-embedded keep their exact prompt (backward compatible).
+  const promptOpts = validatePromptOpts(payload);
+  if (promptOpts && !messages.some((m) => m.role === 'system')) {
+    messages = [{ role: 'system', content: buildServerSystemPrompt(promptOpts) }].concat(messages);
+  }
 
   const lastUser = [...messages].reverse().find((m) => m.role === 'user');
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
@@ -716,8 +787,16 @@ module.exports = async function handler(req, res) {
     res.write('data: [DONE]\n\n');
     return res.end();
   }
-  const user = await signedInUser(req);
-  const gate = user ? userDailyGate(req, res) : guestGate(req, res);
+  const auth = await authState(req);
+  const origin = req.headers && req.headers.origin;
+  if (auth.tokenRejected && !(origin && ALLOWED_ORIGINS.has(origin))) {
+    // Expired/invalid session token: tell the client to refresh + retry.
+    // Never fall through to the guest gate — that is what showed a
+    // signed-in user "Free messages used up / Sign in free".
+    return sendJson(res, 401, { error: 'session_expired' });
+  }
+  const user = auth.user || null;
+  const gate = user ? userDailyGate(req, res, requestId) : guestGate(req, res, requestId);
   if (gate.blocked) return;
   if (!user) commitGuest(res, gate);
 
@@ -766,6 +845,12 @@ module.exports = async function handler(req, res) {
     });
   }
   write(': connected\n\n');
+  // Heartbeat comments while providers race/fall back (can take ~60s in
+  // the worst chain): the client resets its idle timer on any byte, so a
+  // slow-but-alive answer is never aborted as if the network had died.
+  const heartbeat = setInterval(() => write(': ping\n\n'), 5000);
+  const stopHeartbeat = () => clearInterval(heartbeat);
+  if (typeof res.on === 'function') res.on('close', stopHeartbeat);
 
   // Race: all attempts start together; first real token wins. The
   // deadline bounds the total wait — on expiry every attempt is aborted.
@@ -846,6 +931,7 @@ module.exports = async function handler(req, res) {
   }
 
   if (!winner) {
+    stopHeartbeat();
     write('data: ' + JSON.stringify({ error: 'all_providers_failed', status: raceState.lastStatus }) + '\n\n');
     write('data: [DONE]\n\n');
     finished = true;
@@ -886,6 +972,7 @@ module.exports = async function handler(req, res) {
     }
   }
   cachePut(cKey, fullText.trim());
+  stopHeartbeat();
   write('data: [DONE]\n\n');
   finished = true;
   res.end();
