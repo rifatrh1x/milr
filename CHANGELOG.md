@@ -3,6 +3,48 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Milr researches + verified knowledge grows (final27)
+
+Rifat: "শুধু এই স্কুল না এখন থেকে Milr রিসার্চ করবে" — after seeing
+ChatGPT's researched profile of Tangail Govt Technical School and
+College (photo, table, EIIN 133685, code 54029, Bajitpur Road), Milr
+must research like that for any institution/place/service, and Muse
+keeps adding verified information.
+
+- **Tangail TSC verified profile**: knowledge chunk now carries the
+  researched facts (government, co-education, DTE/BTEB, Bajitpur Road
+  Adi Tangail 1900, EIIN 133685, BTEB code 54029, JSC/SSC/HSC
+  Vocational, admission classes 6/7/8/9/11 subject to seats — CHECK
+  official notice; establishment year/trades/contact still honestly
+  unconfirmed). Sources: BANBEIS-register directory
+  (locator.eduportalbd.com ins=133685), BTEB institute list
+  (btebcbt.gov.bd, code 54029), bn.wikipedia govt TSC list.
+- **Research answer format** (api/prompt.js, the only prompt copy):
+  institution/place/organisation/person/service questions get a
+  researched profile — intro, Markdown table of verified fields only
+  (name/type/district/upazila/address/EIIN/code/postcode/website),
+  classes/courses or services, admission/how-to with official site,
+  sources named; unverified field = plainly "confirm করতে পারিনি",
+  never filled from a similar institution.
+- **New verified chunks** (56 -> 64): Tangail institutions overview
+  (Polytechnic/TSC/Textile EIIN 136245/TTC EIIN 133683 separated),
+  Bangladesh technical education system (TSC vs Polytechnic vs
+  Textile vs TTC, DTE/BTEB roles, JSC/SSC/HSC Vocational, Diploma),
+  EIIN/BANBEIS, Online GD (gd.police.gov.bd), Union Parishad/local
+  certificates, Railway ticket refund slabs, Fire/ambulance
+  emergency, mobile-banking (bKash/Nagad) fraud safety. Official
+  sources only; changing dates/fees marked CHECK OFFICIAL.
+- **Search research angles**: institution queries expand with
+  "EIIN institute code address official Bangladesh" (TSC queries add
+  techedu/bteb), EIIN/BANBEIS expansion, curated official results for
+  Textile Institute Tangail, Tangail TTC, BANBEIS, Online GD, richer
+  TSC official snippet; official-domain ranking adds banbeis/emis/
+  police/fireservice/dot/bmet. Client auto-search triggers add
+  EIIN, GD, Union Parishad, ticket refund, fire/emergency, technical
+  education. Compact payload/slow-data behaviour unchanged.
+- **Mix-up guards extended**: naming one Tangail institution drops
+  the other single-institution chunks (TSC/Polytechnic/Textile/TTC).
+
 ## 2026-12-17 — Slow-data answers + session kept (final26)
 
 Rifat's phone on 0.08 KB/s data opened Milr from cache but answering

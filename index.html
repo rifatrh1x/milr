@@ -2354,6 +2354,9 @@ function needsAutoSearch(text) {
   if (/(ssc|hsc|bcs|এসএসসি|এইচএসসি|পরীক্ষা|exam)/.test(q) && /(কবে|কখন|তারিখ|ফলাফল|রেজাল্ট|when|date|result|routine|রুটিন)/.test(q)) return true;
   if (/(polytechnic|school|college|university|স্কুল|কলেজ)/.test(q) && /(vorti|bhorti|admission|kivabe|kobe|kothay|ভর্তি)/.test(q)) return true;
   if (/(train ticket|ট্রেনের টিকিট|ট্রেন টিকিট|university admission|বিশ্ববিদ্যালয় ভর্তি|gst admission|গুচ্ছ ভর্তি|cricket score|ক্রিকেট স্কোর|খেলার স্কোর|gold price|সোনার দাম)/.test(q)) return true;
+  // Research questions: EIIN/institution verification, GD, local govt
+  // services, ticket refund, emergency numbers — always search.
+  if (/(eiin|ইআইআইএন|banbeis|ব্যানবেইস|জিডি|online gd|general diary|ইউনিয়ন পরিষদ|union parishad|নাগরিক সনদ|ওয়ারিশ|টিকিট ফেরত|ticket refund|ticket cancel|ফায়ার সার্ভিস|fire service|জরুরি নম্বর|emergency number|কারিগরি শিক্ষা|technical education|vocational|ভোকেশনাল)/.test(q)) return true;
   const question = /(কোথায়|কোথায়|কবে|কখন|কী|কি|কে|কেন|কত|কোন|কেমন|সম্পর্কে|জানতে চাই|তথ্য|where|what|when|who|why|which|how many|how much|tell me about|information about|details about|\?)/;
   if (!question.test(q)) return false;
   // Named institutions / organisations / places.
