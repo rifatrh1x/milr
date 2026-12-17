@@ -102,10 +102,10 @@ const CHUNKS = [
    "DCR",
    "AC Land",
    "namjari",
-   "jomir namjari"
+   "jomir namjari","নামজারি ফি","নামজারি কত টাকা","নামজারি নামঞ্জুর","নামজারি আপিল","ওয়ারিশ নামজারি","mutation fee","namjari koto taka","namjari appeal","warish namjari","land mutation rejected"
   ],
-  "text": "- Mutation (namjari/kharij) = land office updates record of rights (khatian) to new owner after sale/gift/inheritance/decree. It is NOT deed registration (that is sub-registry); both steps matter. - Official portal: mutation.land.gov.bd. Register with NID + mobile, new application, enter mouza/khatian/dag exactly as deed + latest khatian, upload deed/khatian/khajna receipt/NID/photo, pay online, union land office report, AC (Land) hearing (notice by SMS), approval, pay remaining fee online, download QR-coded khatian + DCR. - Official fee total Tk 1,170 (Tk 70 at filing: 20 court + 50 notice; Tk 1,100 after approval: 1,000 record correction + 100 khatian), Ministry of Land citizen charter / Feb 2026 directive. Target 28 days for complete application. Land helpline 16122. CHECK OFFICIAL — rules/fees can change; confirm portal/AC Land office. Pay online only, no cash to brokers.",
-  "source": "mutation.land.gov.bd; Ministry of Land citizen charter summaries checked Nov–Dec 2026."
+  "text": "- Mutation (namjari/kharij) = land office updates record of rights (khatian) to new owner after sale/gift/inheritance/decree. It is NOT deed registration (that is sub-registry); both steps matter. - Official portal: mutation.land.gov.bd. Register with NID + mobile, new application, enter mouza/khatian/dag exactly as deed + latest khatian, upload deed/khatian/khajna receipt/NID/photo, pay online, union land office report, AC (Land) hearing (notice by SMS), approval, pay remaining fee online, download QR-coded khatian + DCR. - Official fee total Tk 1,170 (Tk 70 at filing: 20 court + 50 notice; Tk 1,100 after approval: 1,000 record correction + 100 khatian), Ministry of Land citizen charter / Feb 2026 directive. Target 28 working days for complete application (shorter targets expatriate/freedom fighter/priority industry; objection/paper mismatch takes longer); status on portal + SMS updates, keep application number. Documents: deed (sale/gift/heba/partition as applicable), latest/previous khatian, updated khajna dakhila, NID + photo; inheritance adds warish/succession certificate + partition deed if any; court decree cases decree copy. Hearing: attend AC (Land) office on SMS notice date with originals. Deed registration alone does NOT auto-mutate — separate application needed. If rejected: read AC (Land) order reason first; missing/wrong paper = fresh application; review to same AC (Land) or appeal to ADC (Revenue) within 30 days of order date, then Divisional Commissioner / Land Appeal Board stages — lawyer/AC Land guidance, deadlines count from order date. Wrong mutation in another name: mis case to AC (Land). Land helpline 16122 (24/7, not toll-free; abroad +8809612316122), complaint hotline.land.gov.bd. CHECK OFFICIAL — rules/fees can change; confirm portal/AC Land office. Pay online only, no cash to brokers.",
+  "source": "mutation.land.gov.bd; Ministry of Land Jan/Feb 2026 fee directive (Tk 1,170 no extra), bhumipedia.land.gov.bd, bangladesh.gov.bd helpline 16122; appeal SAT Act stages, checked 17 Dec 2026."
  },
  {
   "id": "gov-egp-tender",
@@ -574,10 +574,10 @@ const CHUNKS = [
    "ldtax",
    "dakhila",
    "jomir khajna online",
-   "khajna kivabe dibo"
+   "khajna kivabe dibo","খাজনা বকেয়া","খাজনা জরিমানা","২৫ বিঘা","land tax arrears","khajna bokeya","dakhila download"
   ],
   "source": "Ministry of Land land development tax portal https://ldtax.gov.bd / land.gov.bd; Land Development Tax Act 2023 (tax year 1 July-30 June); helpline 16122",
-  "text": "জমির খাজনার সরকারি নাম ভূমি উন্নয়ন কর, যা এখন অনলাইনে ভূমি মন্ত্রণালয়ের পোর্টাল ldtax.gov.bd-এ (land.gov.bd থেকেও যাওয়া যায়) পরিশোধ করা হয়; ভূমি অফিসে নগদ টাকা নেওয়া হয় না। ধাপগুলো হলো: মোবাইল নম্বর, NID ও জন্মতারিখ দিয়ে নাগরিক নিবন্ধন করা, জেলা-উপজেলা-মৌজা ও খতিয়ান নম্বর দিয়ে হোল্ডিং যোগ করা, ইউনিয়ন ভূমি অফিস হোল্ডিং অনুমোদন করলে দাবির পরিমাণ দেখে বিকাশ/নগদ/রকেট/কার্ডসহ পোর্টালের মাধ্যমে টাকা দেওয়া, তারপর QR কোডসহ অনলাইন দাখিলা ডাউনলোড করে সংরক্ষণ করা। করবছর ১ জুলাই থেকে ৩০ জুন; চলতি বছরের কর ৩০ জুনের মধ্যে দিলে জরিমানা এড়ানো যায়। দাবির পরিমাণ বা জমির তথ্য ভুল মনে হলে টাকা দেওয়ার আগেই আপত্তি জানাতে হয়। সাহায্যের জন্য ভূমি সেবা হটলাইন ১৬১২২।",
+  "text": "জমির খাজনার সরকারি নাম ভূমি উন্নয়ন কর, যা এখন অনলাইনে ভূমি মন্ত্রণালয়ের পোর্টাল ldtax.gov.bd-এ (land.gov.bd থেকেও যাওয়া যায়) পরিশোধ করা হয়; ভূমি অফিসে নগদ টাকা নেওয়া হয় না। ধাপগুলো হলো: মোবাইল নম্বর, NID ও জন্মতারিখ দিয়ে নাগরিক নিবন্ধন করা, জেলা-উপজেলা-মৌজা ও খতিয়ান নম্বর দিয়ে হোল্ডিং যোগ করা, ইউনিয়ন ভূমি অফিস হোল্ডিং অনুমোদন করলে দাবির পরিমাণ দেখে বিকাশ/নগদ/রকেট/কার্ডসহ পোর্টালের মাধ্যমে টাকা দেওয়া, তারপর QR কোডসহ অনলাইন দাখিলা ডাউনলোড করে সংরক্ষণ করা। করবছর ১ জুলাই থেকে ৩০ জুন; চলতি বছরের কর ৩০ জুনের মধ্যে দিলে জরিমানা এড়ানো যায়। দাবির পরিমাণ বা জমির তথ্য ভুল মনে হলে টাকা দেওয়ার আগেই আপত্তি জানাতে হয়। বকেয়া: ৩০ জুনের মধ্যে না দিলে বকেয়া; টানা তিন বছর বকেয়া থাকলে বার্ষিক ৬.২৫% জরিমানাসহ আদায় ও সার্টিফিকেট মামলা হতে পারে (ভূমি উন্নয়ন কর আইন ২০২৩), বকেয়া দাবি তামাদি হয় না। কৃষিনির্ভর ব্যক্তি/পরিবারের মোট কৃষিজমি ২৫ বিঘা (৮.২৫ একর) পর্যন্ত কর মওকুফ, বেশি হলে পুরো জমির কর; হার এলাকা/শ্রেণি অনুযায়ী পোর্টালই হিসাব দেখায়। দাখিলা হারালে ldtax অ্যাকাউন্টের দাখিলা মেনু থেকে আবার ডাউনলোড করা যায়; টাকা কেটে দাখিলা না এলে আবার না দিয়ে পেমেন্ট রিকনসিলিয়েশন। দাখিলা কর পরিশোধের প্রমাণ, একা মালিকানার চূড়ান্ত প্রমাণ নয়। ফি/হারের উত্তর শেষে: official site-এ যাচাই করে নিন: ldtax.gov.bd। সাহায্যের জন্য ভূমি সেবা হটলাইন ১৬১২২ (২৪/৭, টোল-ফ্রি নয়; বিদেশ থেকে +৮৮০৯৬১২৩১৬১২২)।",
   "topic": "সরকারি সেবা: জমির খাজনা (ভূমি উন্নয়ন কর)"
  },
  {
@@ -1260,9 +1260,9 @@ const CHUNKS = [
   "porcha",
   "jomir khatian",
   "dlrms",
-  "e-porcha"
+  "e-porcha","খতিয়ান অনলাইন","পর্চা অনলাইন","cs sa rs bs parthokko","khatian online copy","porcha kivabe pabo"
  ],
- "text": "- Khatian = record of rights for a mouza (who holds land, share, dag/plot numbers, class, area). Porcha in everyday speech = copy of khatian; strictly math porcha is draft copy given during survey for checking — final published/certified khatian counts. - Survey generations: CS Cadastral Survey (1888-1940, British, root record); SA State Acquisition (1956-early 1960s after zamindari abolition, many errors, not full field survey); RS Revisional Survey (from 1960s, district by district, often latest final); BS/BRS Bangladesh Survey (from 1990s, most recent in many districts, still finalising in places; Dhaka city survey separate). Mutation khatian is separate, opened by AC Land after transfer/inheritance. - Check/order copies: Ministry of Land DLRMS dlrms.land.gov.bd (older eporcha.gov.bd). Khatian alone is not deed of title — check deed chain + latest khatian + mutation + khajna before buying; take lawyer vetting for purchase.",
+ "text": "- Khatian = record of rights for a mouza (who holds land, share, dag/plot numbers, class, area). Porcha in everyday speech = copy of khatian; strictly math porcha is draft copy given during survey for checking — final published/certified khatian counts. - Survey generations: CS Cadastral Survey (1888-1940, British, root record); SA State Acquisition (1956-early 1960s after zamindari abolition, many errors, not full field survey); RS Revisional Survey (from 1960s, district by district, often latest final); BS/BRS Bangladesh Survey (from 1990s, most recent in many districts, still finalising in places; Dhaka city survey separate). Mutation khatian is separate, opened by AC Land after transfer/inheritance. - Check/order copies: Ministry of Land DLRMS dlrms.land.gov.bd (older eporcha.gov.bd). District record room/settlement office also issues certified copies where online unavailable; copy fee CHECK OFFICIAL dlrms.land.gov.bd. Khatian alone is not deed of title — check deed chain + latest khatian + mutation + khajna before buying; take lawyer vetting for purchase.",
  "source": "https://dlrms.land.gov.bd (Ministry of Land DLRMS); DLRS survey history CS/SA/RS/BS as summarised Dec 2026."
 },
 {
@@ -2182,10 +2182,22 @@ const CHUNKS = [
   "boyosko bhata",
   "bidhoba bhata",
   "protibondhi bhata",
-  "old age allowance"
+  "old age allowance",
+  "মাতৃত্বকালীন ভাতা",
+  "মা ও শিশু সহায়তা",
+  "গর্ভবতী ভাতা",
+  "maternity allowance",
+  "mother and child benefit",
+  "MCBP",
+  "matritto bhata",
+  "gorvoboti bhata",
+  "widow allowance",
+  "disability allowance",
+  "bhata application",
+  "dss.bhata.gov.bd"
  ],
- "text": "- Department of Social Services (DSS, সমাজসেবা অধিদপ্তর) runs old-age, widow/husband-abandoned and disability allowances. Official portal: dss.bhata.gov.bd (info: dss.gov.bd); application tracking on same portal with application/tracking ID. Applications are NOT open all year — DSS announces a window (2026-27 window was 1-31 Aug 2026); CHECK OFFICIAL for next round, never pay anyone to apply. - 2026-27 rates reported from DSS: old-age Tk 700/month, widow Tk 700/month, disability Tk 1,000/month — rates change by budget, CHECK OFFICIAL. - Old-age: men 65+, women 62+, permanent resident, birth registration/NID, average annual income not over Tk 45,000; oldest/landless/destitute get priority. Widow/husband-abandoned: women 18+, NID, income limit same; remarriage or regular other govt allowance/pension can disqualify. Disability: Suborno Nagorik (disability ID) card is compulsory — get recorded in disability identification survey via upazila/city social services office first. - Apply for permanent address area; need active mobile registered with own NID or bank account in own name (mobile still needed). If online is hard, go to upazila/city social services office.",
- "source": "dss.gov.bd programme pages + dss.bhata.gov.bd portal as reported Dec 2026 (BSS 3 Jul 2026 application window); rates/ages cross-checked in two Dec 2026 summaries of DSS data."
+ "text": "- Department of Social Services (DSS, সমাজসেবা অধিদপ্তর) runs old-age, widow/husband-abandoned and disability allowances. Official portal: dss.bhata.gov.bd (info: dss.gov.bd); application tracking on same portal with application/tracking ID. Applications are NOT open all year — DSS announces a window (2026-27 window was 1-31 Aug 2026); CHECK OFFICIAL for next round, never pay anyone to apply. - 2026-27 rates reported from DSS: old-age Tk 700/month, widow Tk 700/month, disability Tk 1,000/month — rates change by budget, CHECK OFFICIAL. - Old-age: men 65+, women 62+, permanent resident, birth registration/NID, average annual income not over Tk 45,000; oldest/landless/destitute get priority. Widow/husband-abandoned: women 18+, NID, income limit same; remarriage or regular other govt allowance/pension can disqualify. Disability: Suborno Nagorik (disability ID) card is compulsory — get recorded in disability identification survey via upazila/city social services office first. - Apply for permanent address area; need active mobile registered with own NID or bank account in own name (mobile still needed). If online is hard, go to upazila/city social services office. - Payment is G2P (Government to Person) directly to beneficiary's own mobile banking/bank account, usually quarterly; application/tracking/payment check and grievance on dss.bhata.gov.bd. No government fee to apply or be listed — never pay a middleman. - Mother and Child Benefit Programme (মা ও শিশু সহায়তা কর্মসূচি, formerly maternity + lactating mother allowances merged) is run by Department of Women Affairs (মহিলা বিষয়ক অধিদপ্তর, MoWCA mowca.gov.bd), NOT DSS: poor pregnant women age 20-35, first or second child only, NID compulsory, ANC card, own bank/mobile account; reported Tk 850/month for 36 months, G2P quarterly — CHECK OFFICIAL rate/window. Apply via union/pourashava digital centre or upazila women affairs office per notice. - Helplines: national 333; women/children violence 109. Fee/rate answers end: official site-এ যাচাই করে নিন: dss.gov.bd / mowca.gov.bd.",
+ "source": "dss.gov.bd programme pages + dss.bhata.gov.bd portal as reported Dec 2026 (BSS 3 Jul 2026 application window); rates/ages cross-checked Dec 2026; MCBP Tk850/36mo age20-35 1st/2nd child from MoWCA 2024 directive via socialprotection.gov.bd + budget reports; G2P quarterly dss.bhata.gov.bd."
 },
 {
  "id": "money-universal-pension",
