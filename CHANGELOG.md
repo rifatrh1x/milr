@@ -3,6 +3,10 @@
 All notable changes to Milr, Rifat's own AI (standalone app + special
 feature inside Rifav). Dates are Asia/Dhaka.
 
+## 2026-12-17 — Pension entry verified and merged (130 chunks)
+
+- Other-AI pension entry verified vs upension.gov.bd / Act 2023 / Rules 2023 / pension.gov.bd: four schemes with Dec 2026 tiers, age 18-50/>50 10yr, pension from 60, missed instalment late fee/suspension, nominee till 75 / death<10yr refund, govt pension ePPO+EFT added to money-universal-pension. Rates CHECK OFFICIAL.
+
 ## 2026-12-17 — Allowance/social safety entry verified and merged (130 chunks)
 
 - Other-AI allowance entry verified vs DSS/MoWCA: MCBP maternity Tk850/36mo, G2P quarterly, dss.bhata portal, no fee, 333/109 added to gov-social-allowances.
