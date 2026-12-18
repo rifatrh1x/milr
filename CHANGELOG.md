@@ -1,3 +1,8 @@
+## 2026-12-18 — Morning research batch (221 chunks)
+
+- Daily research (morning): 12 new verified chunks, 209 -> 221: women/children helpline 109 + child helpline 1098 (MoWCA/DSS, guards vs 999/16699), Bangladesh Post EMS/registered tracking (bdpost.gov.bd, S10, CHECK fees), NTRCA teacher registration two-step (ntrca.gov.bd, 18th pattern, 2025 rules, no guessed 19th date/fee), Dhaka HSIA airport (CAAB/hsia.gov.bd, DAC, 13600, terminal CHECK), Bangladesh Open University BOU/OSAPS (bou.ac.bd, CHECK dates/fees), pregnancy antenatal 8 contacts + danger signs (WHO, 16263/999), child nutrition first 1000 days (UNICEF/WHO/NIPORT), bank DPS vs FDR basics (Bangladesh Bank, rates/tax CHECK), Google account recovery (accounts.google.com/signin/recovery, no paid recovery scam), water cycle (NASA), deshi poultry Ranikhet BCRDV/RDV vaccination (DLS, dose CHECK upazila office), Titas gas leak/complaint 16496 + fake-officer fraud guard (CHECK titasgas.gov.bd).
+- Retrieval tested twice: 26/26 top-1 BN/EN/Banglish incl. Tangail Technical School/Polytechnic guards; syntax OK, duplicate ids 0. Staged ~/workspace/milr-research-2026-12-18-am/.
+
 ## 2026-12-17 — Ten topics verified and staged (199 chunks, NOT deployed)
 
 - Other-AI 10 topics (Tangail deep, SSC/HSC, BCS/jobs, English, CS, expat, business, religion, cooking, sports) verified vs official/trusted sources, never as-is; staged only on 193 base (collect-all order, source/live untouched): 6 new chunks + expansions, 193 -> 199.
