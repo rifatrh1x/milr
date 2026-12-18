@@ -4174,6 +4174,180 @@ const CHUNKS = [
  ],
  "text": "- Smell gas / suspected leak: do not light matches, stove, or switch electrical items on/off in that room; if safe, close the riser/meter valve, open doors/windows for ventilation, move people out, then call from outside: Titas Gas call centre 16496 (also 09612316496 reported) or emergency 999. Titas safety notices (Mar 2026) also gave emergency leak numbers 01955-500497 to 01955-500500 — CHECK current numbers on titasgas.gov.bd. Repair only by skilled/authorised technician, never self-repair pipeline/meter. - Titas Gas (state-owned, Petrobangla) serves Dhaka metro and surrounding districts; other areas have different gas distribution companies — check which company supplies your area before calling. Bill/complaint: customer portal via titasgas.gov.bd with customer code, zone office, or 16496; keep complaint reference number. - Fraud guard: Titas warned (Jul 2026) about fake 'officers' threatening disconnection and demanding money to personal bKash — never pay personal numbers; verify dues on official portal/16496 and pay only official channels. Rates/bill rules change — CHECK OFFICIAL.",
  "source": "Titas call centre 16496 launch reports + Daily Sun 24 Mar 2026 Titas safety alert (riser valve, leak numbers) + Dec 2026 bill/fraud guides; verified 2026-12-18, numbers/rates CHECK titasgas.gov.bd."
+},
+{
+ "id": "gov-police-clearance-certificate",
+ "topic": "gov",
+ "keywords": [
+  "পুলিশ ক্লিয়ারেন্স ফি",
+  "police clearance fee",
+  "pcc fee koto",
+  "police clearance certificate fee",
+  "পুলিশ ক্লিয়ারেন্স সার্টিফিকেট",
+  "police clearance certificate bangladesh pcc",
+  "police clearance kivabe pabo",
+  "বিদেশের জন্য পুলিশ ক্লিয়ারেন্স"
+ ],
+ "text": "- Police Clearance Certificate (PCC) online portal: pcc.police.gov.bd only. Issued through this system only to Bangladeshi nationals going abroad/residing abroad and foreign nationals who returned abroad after staying in Bangladesh. For a job/work inside Bangladesh do NOT use the portal — contact district DSB office, or City Special Branch in a metropolitan area. - Conditions: passport valid minimum 3 months; present address under same Metropolitan/District police jurisdiction as permanent/emergency address in passport; if passport has no address, support present address with NID/Birth ID/ward councillor certificate attested by Class One gazetted officer. Applying from abroad: passport attested by Bangladesh High Commission there. Expatriates upload authorization letter naming collector (name + NID). - Documents: online application, attested passport bio+address pages, fee payment proof. Fee shown on portal Tk 1,500 by Treasury Challan code 1-7301-0001-2681 via Sonali Bank/Bangladesh Bank or online card + charges — CHECK OFFICIAL portal before paying, fees change (older Tk 500 is outdated). - Steps: register -> log in -> Apply -> personal details + present/permanent address -> upload scans -> review (final submission cannot be edited) -> pay fee. Certificate issues from District/Metropolitan Police of present address. Processing time not stated on portal — do not promise days, CHECK OFFICIAL. Guard: never pay a broker for PCC; apply only on pcc.police.gov.bd.",
+ "source": "pcc.police.gov.bd official portal terms/how-to-apply (eligibility, documents, Tk 1,500 challan code) opened 2026-12-18; processing time/validity not on portal, omitted."
+},
+{
+ "id": "edu-nursing-admission-bnmc",
+ "topic": "education",
+ "keywords": [
+  "নার্সিং ভর্তি",
+  "নার্সিং যোগ্যতা",
+  "nursing gpa requirement",
+  "bnmc nursing admission",
+  "নার্সিং ভর্তি যোগ্যতা",
+  "nursing admission bangladesh bnmc",
+  "nursing vorti hobo kivabe",
+  "বিএসসি নার্সিং ডিপ্লোমা নার্সিং"
+ ],
+ "text": "- Nursing courses in Bangladesh: 4-year BSc in Nursing, 3-year Diploma in Nursing Science & Midwifery, 3-year Diploma in Midwifery (female only), in government/autonomous/private institutions through one central admission process. Authorities: Bangladesh Nursing & Midwifery Council bnmc.gov.bd, Directorate General of Nursing & Midwifery dgnm.gov.bd; application bnmc.teletalk.com.bd, fee by Teletalk prepaid. - Eligibility pattern (2025-26 circular — CHECK OFFICIAL current circular, years/GPA/fees change): permanent citizen; recent SSC+HSC passing years with gap max 3 years. BSc: Science in both SSC+HSC, combined GPA at least 6.50, neither below 3.00, HSC Biology at least 2.50. Diploma courses: any group, combined GPA at least 6.00, neither below 2.50. - Admission test: separate 100-mark MCQ per course, pass 40; merit total 150 = SSC GPA x5 + HSC GPA x5 + MCQ 100. Allocation by merit + choice order. Fees/dates change every session (2025-26 reported BSc Tk 700, Diploma Tk 500) — CHECK OFFICIAL circular, never reuse old dates. Guard: old college pages show different GPA/pass marks — follow only current BNMC/DGNM circular; private tuition not fixed, ask institution in writing.",
+ "source": "BNMC/DGNM 2025-26 circular reproductions cross-checked 2026-12-18 (bnmc.gov.bd, dgnm.gov.bd, bnmc.teletalk.com.bd); conflicting old BANC figures rejected, all session figures CHECK OFFICIAL."
+},
+{
+ "id": "jobs-defence-army-navy-airforce",
+ "topic": "jobs",
+ "keywords": [
+  "সেনাবাহিনী চাকরি",
+  "সৈনিক নিয়োগ বয়স",
+  "army sainik job",
+  "navy sailor job",
+  "air force airman job",
+  "senabahini sainik",
+  "সেনাবাহিনীতে চাকরি সৈনিক",
+  "army navy air force job bangladesh sainik",
+  "senabahini chakri kivabe pabo",
+  "বিমান বাহিনী নৌবাহিনী নিয়োগ"
+ ],
+ "text": "- Defence entry routes: commissioned officer (cadet -> academy -> commission, ISSB assessment for shortlisted candidates in all three services) and other ranks — Army Sainik (soldier), Navy Sailor/Nabik, Air Force Airman. Official sites: army.mil.bd (join.army.mil.bd officer, sainik.teletalk.com.bd Sainik), joinnavy.navy.mil.bd, joinairforce.baf.mil.bd. Eligibility age/education/height/marital status is set in each circular — CHECK OFFICIAL circular. - Army Sainik pattern (army.mil.bd/Soldier): General Trade age 17-20, Technical 17-21, Driver 18-21; SSC GPA 3.0 (technical: SSC Vocational trade), unmarried, Bangladeshi by birth, must know swimming; register by Teletalk SMS then online for admit card. Selection: screening/documents+preliminary medical -> written (Bangla, English, Maths, GK, IQ) -> final medical -> final selection; 1 year training. - Army officer BMA Long Course pattern: age 16.5-21, unmarried, SSC+HSC GPA 4.5 each (DSSC/special courses 3.5); DSSC exists for degree holders in medical/dental/education/JAG/engineers etc. Navy/Air Force officer typically HSC Science, age about 16.5-21/22 — exact GPA/fee/dates CHECK OFFICIAL batch circular, do not hard-code. - FRAUD GUARD: recruitment is merit-based; apart from official application fee in the circular, no broker/relative can buy a place — never pay anyone money for Army/Navy/Air Force job; payment/fraud recruitment can mean dismissal at any stage. Pay only official portal/Teletalk/bank channel named in circular.",
+ "source": "army.mil.bd/Soldier + army.mil.bd/Officer official pages; navy/air force official recruitment domains + circular reproductions cross-checked 2026-12-18; fees/batch figures CHECK OFFICIAL."
+},
+{
+ "id": "bd-national-symbols-days",
+ "topic": "history",
+ "keywords": [
+  "বাংলাদেশের জাতীয় প্রতীক ফুল ফল",
+  "national symbols of bangladesh anthem flag",
+  "jatiyo protik ki ki",
+  "আমার সোনার বাংলা জাতীয় সংগীত পতাকা"
+ ],
+ "text": "- Constitution Article 4: national anthem = first ten lines of 'Amar Sonar Bangla' by Rabindranath Tagore (words+music); national flag = red circle on green background, proportion length:width 10:6; national emblem = Shapla (water lily) on water with ear of paddy each side, three connected jute leaves above and four stars. Anthem/flag/emblem order 1972. - Commonly listed national symbols: flower Shapla, fruit jackfruit (kathal), tree mango tree, fish hilsa (ilish), animal Bengal tiger, bird doel (oriental magpie-robin), game kabaddi. Guard: several of these have no single legal instrument found — present as commonly listed, do not invent declaration dates; flag designer name and anthem composition year are disputed in sources, do not state as certain. - National days: 21 February Shaheed Dibash + International Mother Language Day (1952 Language Movement, UNESCO recognition 1999); 26 March Independence Day (declared 1971); 16 December Bijoy Dibash/Victory Day (surrender in Dhaka 16 Dec 1971); Pahela Baishakh Bangla New Year (14 April). Yearly holiday list changes — CHECK OFFICIAL notification.",
+ "source": "Constitution Art.4 + National Anthem/Flag/Emblem Order 1972 via bdlaws.minlaw.gov.bd; Banglapedia national days; MFA country profile; verified 2026-12-18, disputed designer/year omitted."
+},
+{
+ "id": "tech-whatsapp-hacked-recovery",
+ "topic": "tech",
+ "keywords": [
+  "হোয়াটসঅ্যাপ হ্যাক হয়েছে কোড",
+  "whatsapp hacked registration code recovery",
+  "whatsapp hack hole ki korbo",
+  "হোয়াটসঅ্যাপ টু স্টেপ পিন ভুলে গেছি"
+ ],
+ "text": "- NEVER share WhatsApp 6-digit registration code with anyone, even friends/family. Common scam: message from a friend's hijacked account says a code was sent to you by mistake, forward it — that code registers YOUR number on attacker's phone. - Recovery = re-register your own number: SIM in your phone, Log back in > Continue, enter full international number, enter 6-digit code from SMS/call. Re-registering automatically logs out all other devices — only way to remove intruder; there is no password change that removes them. - If asked for two-step verification PIN you never set, attacker may have set it: if you had added recovery email, use Forgot PIN > Send Email reset link (CHECK in app, wording varies); without PIN/email, WhatsApp says wait 7 days and try again — intruder is still logged out once you enter SMS code. No outside service can bypass this; anyone asking money/code is scam. - After recovery: turn on Settings > Account > Two-step verification with email you control, check Linked devices and log out unknown ones, warn friends/family about impersonation. Recover before reporting your own account (reporting may get it banned). WhatsApp cannot tell who accessed it; past chats are end-to-end encrypted on your device.",
+ "source": "WhatsApp Help Center faq.whatsapp.com/1131652977717250 official compromised-account recovery opened 2026-12-18; email-reset steps secondary, marked CHECK."
+},
+{
+ "id": "health-blood-donation-bd",
+ "topic": "health",
+ "keywords": [
+  "রক্তদান কে করতে পারবে বয়স ওজন",
+  "blood donation bangladesh who can donate",
+  "rokto dan korte parbo ki",
+  "রক্ত দিলে ক্ষতি হয় কি"
+ ],
+ "text": "- Who can usually donate whole blood: age 18-65 by WHO (Bangladeshi centres commonly 18-60, CHECK centre), weight at least 50 kg (some centres 45 kg for smaller volume, CHECK), good health on the day — cannot donate with cold/flu/sore throat/infection. Centre tests haemoglobin and makes final decision; thresholds vary (WHO >=12.0 g/dL female, >=13.0 male; some BD sources 12.5) so do not self-certify. - How often (BD centre practice): men every 3 months, women every 4 months for whole blood; follow centre advice. Deferrals include recent tattoo/piercing (WHO 6 months), major dental work, pregnancy/breastfeeding period, recent illness/medicines — tell staff honestly about medicines, illness, pregnancy, recent donation/tattoo. - Where: treating hospital blood bank first, Bangladesh Red Crescent blood centres, Sandhani (medical college units), Badhan (university donors), Quantum Foundation blood services; confirm group stock/procedure before travelling, contacts/stock change CHECK. - Safety: licensed centre uses sterile single-use equipment and screens donated blood — you cannot catch infection from donating at a proper centre. Never buy/sell blood through unknown brokers; use hospital/voluntary organisation channels. Guard: donation does not 'purify blood' or cure disease.",
+ "source": "WHO who-can-give-blood page opened 2026-12-18 + bdnews24/MediaBangladesh BD centre practice (Red Crescent/Sandhani/Badhan, 3/4-month interval); ranges marked CHECK centre."
+},
+{
+ "id": "health-tb-jokkha-dots",
+ "topic": "health",
+ "keywords": [
+  "jokkha treatment",
+  "jokkha kashi",
+  "tb kashi dui soptaho",
+  "যক্ষ্মা কাশি",
+  "যক্ষ্মা লক্ষণ চিকিৎসা ফ্রি",
+  "tb tuberculosis treatment bangladesh dots",
+  "jokkha hole ki korbo kashi",
+  "দুই সপ্তাহের বেশি কাশি"
+ ],
+ "text": "- TB (jokkha) is infectious, usually lungs, spreads through air when patient coughs/sneezes; preventable and curable, fatal if untreated (WHO). Symptoms: prolonged cough (sometimes blood), chest pain, weakness, fatigue, weight loss, fever, night sweats, loss of appetite. Cough 2 weeks or more = get tested for TB, do not keep taking cough syrup/antibiotics repeatedly. - In Bangladesh TB diagnosis and treatment are FREE under National TB Control Programme (NTP), DGHS: go to government health facility/upazila health complex/district or chest disease hospital/DOTS centre and ask to be linked with NTP (ntp.gov.bd). Tests may include sputum exam, rapid molecular GeneXpert test, chest X-ray — centre decides, CHECK local availability. - Treatment: special antibiotics daily for 4-6 months (WHO); Bangladesh standard new drug-sensitive course is 6-month DOTS with health-worker support. Drug-resistant TB needs longer specialised treatment, also under national programme. - NEVER stop medicine early because you feel better: disease returns, infects others, bacteria become drug-resistant. Complete full course + follow-up tests; report side effects to doctor instead of stopping. Cover cough, mask early in treatment, ventilate rooms. General health helpline 16263 CHECK, emergency 999. This is general information, not diagnosis.",
+ "source": "WHO TB fact sheet + NTP Bangladesh ntp.gov.bd/faq official opened 2026-12-18 (outdated 9-month FAQ figure rejected, WHO 4-6mo/BD 6mo DOTS used)."
+},
+{
+ "id": "life-lpg-cylinder-safety",
+ "topic": "life",
+ "keywords": [
+  "এলপিজি সিলিন্ডার নিরাপত্তা লিক",
+  "lpg cylinder safety leak soap test",
+  "gas cylinder leak hole ki korbo",
+  "সিলিন্ডার গ্যাসের গন্ধ"
+ ],
+ "text": "- Placement: LPG cylinder upright on flat floor, well-ventilated place, away from sunlight/heat/flames; never on side/upside down, never dragged/rolled, not in closed unventilated cabinet. LPG is heavier than air and settles near floor, so low ventilation matters. Safety cap on when not connected; check rubber O-ring in valve. - Regulator/hose: compatible regulator fitted firmly, buy only from authorised distributor; turn off regulator/valve after cooking and overnight/leaving home, not just stove knob. Replace hose/regulator if cracked/hardened/damaged/leaking or past printed expiry (CHECK date on hose/regulator/cylinder collar); refuse dented/rusted/expired/gas-smelling cylinder. - Leak check ONLY with soap water: apply soapy water on valve/regulator joint/hose connections, bubbles = leak. NEVER check with match/lighter/candle. - Smell gas: do not operate electrical switches/appliances, do not light anything, turn off regulator/burner if safe, open doors/windows, move people outside; if smell strong/leak cannot stop, evacuate and call distributor or emergency 999 (Fire Service hotline 16163 reported, CHECK). Do not move a burning/strongly leaking cylinder if unsafe. LPG price changes monthly, CHECK OFFICIAL.",
+ "source": "Dept of Explosives precautions via BSS/Financial Express + Daily Star/UNB LPG safety + United Aygaz BD safety page, cross-checked 2026-12-18; hose interval/company hotlines CHECK."
+},
+{
+ "id": "transport-brta-vehicle-papers",
+ "topic": "transport",
+ "keywords": [
+  "মোটরসাইকেল রেজিস্ট্রেশন",
+  "বাইক রেজিস্ট্রেশন কাগজ",
+  "motorcycle registration brta",
+  "bike registration papers",
+  "মোটরসাইকেল রেজিস্ট্রেশন বিআরটিএ কাগজ",
+  "brta vehicle registration tax token fitness",
+  "bike registration korte ki lage",
+  "গাড়ির ফিটনেস ট্যাক্স টোকেন"
+ ],
+ "text": "- Do not mix up papers: Registration certificate (digital/smart card, old blue book) = vehicle + owner record. Tax token = proof motor-vehicle tax paid, renewed after paying prescribed fee. Fitness certificate = vehicle inspected and roadworthy, renewal needs physical inspection at BRTA circle office. Driving licence = authorises the DRIVER, not vehicle; learner licence is practice only, then written/oral/practical test + biometrics for smart-card licence. Driving without/expired tax token or fitness is an offence under Road Transport Act 2018. - Official portal: BRTA Service Portal bsp.brta.gov.bd for applications/fees/fee calculator/fitness appointment; brta.gov.bd for notices. Check domain exactly before login/payment, look-alike sites exist. - New motorcycle registration typical documents: dealer sales receipt/invoice, gate pass/delivery challan, customs or local assembly papers, VAT invoice, attested NID, e-TIN, photos, address proof, signed application, fee receipt, vehicle presented for chassis/engine verification. Fitness renewal: application, fee receipt, original fitness, attested tax token copy, TIN/AIT papers where applicable. - ALL fees/validity periods CHECK OFFICIAL on BSP fee calculator — secondary sites conflict, never quote a registration/fitness fee as current. Processing-time claims unverified, do not promise.",
+ "source": "bsp.brta.gov.bd/brta.gov.bd official portal role + Road Transport Act 2018 summaries + dealer/BRTA document checklists cross-checked 2026-12-18; all fees CHECK OFFICIAL, none stored."
+},
+{
+ "id": "money-bank-loan-cib",
+ "topic": "money",
+ "keywords": [
+  "cib report loan",
+  "bank loan rejected cib",
+  "লোন বাতিল সিআইবি",
+  "cib kharap loan",
+  "সিআইবি রিপোর্ট ব্যাংক লোন",
+  "cib report bangladesh bank loan rejected",
+  "bank loan pabo na keno cib",
+  "ব্যাংক ঋণ নিতে কী লাগে"
+ ],
+ "text": "- CIB = Credit Information Bureau of Bangladesh Bank (bb.org.bd), collects credit information including credit cards, positive+negative, from all scheduled banks and NBFIs, and supplies reports to lenders for loan/card decisions. It is not a public credit score anyone can look up; it shows facilities elsewhere, outstanding/overdue, repayment/classification status and guarantor exposure, with 2 years history. - Loan rejection common reasons: classified/overdue loan in CIB (including being guarantor of defaulter), unprovable/unstable income, too many instalments vs income, incomplete/mismatched documents, weak cash flow/bank activity, disputed collateral. Clean CIB does not guarantee loan. - Documents banks commonly ask (varies, CHECK bank): NID, photos, e-TIN, bank statements, address proof; salaried: salary certificate/pay slips, appointment letter/ID; business: updated trade licence, business statements, financial statements, TIN/BIN. Proof of tax return submission may be required above threshold — CHECK bank, figures conflict. - Wrong CIB record: start with reporting bank/NBFI branch with proof (closure letter/receipts/statements), then its complaint cell, then Bangladesh Bank customer protection (16236 reported, CHECK). Interest/processing/early-settlement fees vary — get Schedule of Charges + sanction letter in writing, CHECK OFFICIAL. Fraud guard: advance money to 'arrange' loan or unauthorised loan apps demanding payment/contacts/photos = fraud; never share PIN/OTP; verify lender authorised by Bangladesh Bank. General information, not personal financial advice.",
+ "source": "Bangladesh Bank official CIB department page bb.org.bd opened 2026-12-18 + consistent secondary loan-document guides; rates/thresholds CHECK, none stored."
+},
+{
+ "id": "agriculture-homestead-vegetable",
+ "topic": "agriculture",
+ "keywords": [
+  "বাড়িতে সবজি চাষ কোন মৌসুমে",
+  "homestead vegetable gardening bangladesh season",
+  "bashay shobji chash korbo",
+  "শীতকালীন সবজি বীজ"
+ ],
+ "text": "- Homestead vegetable gardening: grow on unused homestead land for family food/nutrition with family labour and organic waste as manure; use sunny beds, fence/trellis (bitter gourd, yardlong bean, gourds, country bean), roof (bottle/ash gourd), boundary (papaya, drumstick), marshy corner (kachu/aroid), partial shade (ginger, turmeric). Practical: high land not waterlogged, raised beds about 1m wide with drains, bamboo fence against cattle/goats/poultry, quality seed in season, weeding/watering/mulch. - Seasons: Rabi winter (about Nov-Mar/Apr) widest choice — tomato, cauliflower, cabbage, carrot, radish, bean, broccoli, potato, leafy shak. Kharif-1 (late Mar-May): okra, bitter gourd, pointed gourd, yardlong bean, brinjal, chilli, red amaranth, water spinach. Kharif-2 monsoon (May-Oct): ridge/snake/sponge gourd, sweet pumpkin, ash gourd, taro, Malabar spinach. Brinjal/pumpkin/okra/red amaranth most of year. Exact sowing month varies by district/variety — check upazila DAE office/Agriculture Information Service calendar. - Seed: BADC (badc.gov.bd) produces/distributes quality vegetable seed; BARI develops varieties; DAE upazila office gives local advice. Buy labelled seed with variety+season, keep packet. - Pest IPM: cultural/mechanical/biological first, pesticide last resort by label+DAE advice; remove infested shoots/fruits and diseased leaves, rotate crops, pheromone/yellow sticky traps, neem-based options per DAE package. Do not use random spray doses from social media; wash vegetables before eating.",
+ "source": "FAO/DAE homestead guideline + DAE IPM plan (gov.bd) + BARI homestead model + BADC role, cross-checked 2026-12-18; doses/prices omitted CHECK local DAE."
+},
+{
+ "id": "study-ssc-percentage-profit-interest",
+ "topic": "study",
+ "keywords": [
+  "shotkora onko",
+  "labh khoti formula",
+  "percentage profit formula",
+  "সরল মুনাফা অঙ্ক",
+  "শতকরা লাভ ক্ষতি সরল মুনাফা অঙ্ক",
+  "ssc percentage profit loss simple interest formula",
+  "shotkora labh khoti onko",
+  "সরল মুনাফার সূত্র"
+ ],
+ "text": "- Percentage means per hundred: part = whole x rate / 100; rate% = (part/whole) x 100. Example: 15% of Tk 800 = 800x15/100 = Tk 120. Percentage increase/decrease = (change/original) x 100 — base is ORIGINAL value, not new value. - Profit = Selling Price - Cost Price (SP>CP); Loss = CP - SP (SP<CP). Profit% = (Profit/CP) x 100; Loss% = (Loss/CP) x 100 — always on COST price (discount is on marked price, different). SP at profit r%: CP x (1+r/100); at loss r%: CP x (1-r/100). Example: CP Tk 500, SP Tk 600, profit 100, profit% = 100/500x100 = 20%. CP 500 SP 450 loss% = 10%. - Simple interest/profit: I = P x R x T / 100 (P principal, R % per year, T years); Amount A = P+I. Convert months to years (months/12) first. Example: P Tk 10,000, R 8%, T 3 years, I = 10000x8x3/100 = Tk 2,400, amount Tk 12,400. - Common mistakes: profit% on selling price, months used directly as T, percentage change on new value. Standard math consistent with NCTB Class 9-10 Mathematics; chapter/marks weight CHECK current NCTB book.",
+ "source": "NCTB Classes 9-10 Mathematics content (percentage/profit/simple profit) + standard formula summaries, examples computed/checked 2026-12-18."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
