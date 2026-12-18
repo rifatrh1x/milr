@@ -3991,6 +3991,189 @@ const CHUNKS = [
  ],
  "text": "- Dhaka Metro Rail MRT Line-6 (DMTCL, dmtcl.gov.bd): only operating metro line, 16 elevated stations Uttara North -> Uttara Center -> Uttara South -> Pallabi -> Mirpur 11 -> Mirpur 10 -> Kazipara -> Shewrapara -> Agargaon -> Bijoy Sarani -> Farmgate -> Karwan Bazar -> Shahbag -> Dhaka University -> Bangladesh Secretariat -> Motijheel. Kamalapur extension is not open yet (target reported July 2027 — CHECK OFFICIAL before travel). - Fare single journey Tk 20-100 by distance (Uttara North-Motijheel Tk 100); MRT Pass/Rapid Pass 10% discount. Fares/timings can change — CHECK OFFICIAL dmtcl.gov.bd / station fare board. Tap card in and out; keep ticket/card till exit; follow station security and do not cross yellow line before train stops.",
  "source": "DMTCL/DTCA fare chart and route via checked guides Oct 2026 (16 stations, Tk20-100, pass 10% off, Kamalapur not open); verified 2026-12-17, fare/time CHECK OFFICIAL."
+},
+{
+ "id": "law-women-children-helpline-109-1098",
+ "topic": "law",
+ "keywords": [
+  "নারী নির্যাতন হেল্পলাইন ১০৯",
+  "বাল্যবিবাহ অভিযোগ ১০৯",
+   "বাল্যবিবাহ",
+   "নারী নির্যাতন",
+   "শিশু নির্যাতন অভিযোগ",
+  "শিশু হেল্পলাইন ১০৯৮",
+  "women violence helpline 109 bangladesh",
+  "child marriage report 109",
+  "child helpline 1098",
+  "nari nirjaton helpline 109",
+  "balyo bibaho ovijog kothay",
+  "shishu helpline 1098"
+ ],
+ "text": "- Immediate danger to life/safety: call 999 first. - 109: National Helpline Centre for preventing violence against women and children, Ministry of Women and Children Affairs; toll-free, 24/7 (started 2012 as 10921, changed to 109 in 2017). Victim, family or neighbour can call for domestic violence, dowry, sexual harassment, child marriage, custody etc.; operators advise and connect to local administration/police, hospital One-Stop Crisis Centre (OCC) and legal support; child-marriage intervention goes through UNO/local administration. - 1098: Child Helpline (Department of Social Services) for a lost/alone child, child abuse, hazardous child labour or a child at risk. - Government legal aid is a different service: 16699. Do not confuse 109 (women/children violence), 1098 (child helpline), 999 (emergency), 16699 (legal aid). - Never pay anyone who promises help after calling; these helplines are free.",
+ "source": "MoWCA 109 helpline via Daily Star 12 May 2024 + 2025 supplement (toll-free 24/7, OCC, child marriage via UNO), national portal listing 109/1098, OHCHR MoWCA report (109 toll-free 24/7); verified 2026-12-18."
+},
+{
+ "id": "gov-bangladesh-post-ems-tracking",
+ "topic": "gov",
+ "keywords": [
+  "ডাকঘরে পার্সেল পাঠানো",
+  "ইএমএস ট্র্যাকিং বাংলাদেশ পোস্ট",
+  "bangladesh post ems tracking",
+  "bd post parcel tracking number",
+  "dakghore parcel pathabo kivabe",
+  "ems tracking bd post",
+  "রেজিস্টার্ড চিঠি ট্র্যাকিং"
+ ],
+ "text": "- Bangladesh Post (Directorate of Posts, bdpost.gov.bd) is the national postal operator: domestic letters/parcels, registered mail, Guaranteed Express Post (GEP) domestically, and international letters/parcels + EMS express abroad. - Tracking: keep the posting receipt; international/EMS items use a 13-character UPU S10 number (2 letters + 9 digits + country code; EMS starts with E, registered with R; items posted from Bangladesh end in BD, items sent TO Bangladesh keep the origin country code). Track on the official bdpost.gov.bd tracking pages (domestic item ID vs international search are separate); after an EMS item leaves Bangladesh the destination country's post usually has the latest status. An online-shop order number is NOT a postal tracking number. - Fees, weight limits, EMS destination countries and delivery times change — CHECK OFFICIAL bdpost.gov.bd or the booking post office before posting; no single delivery-time promise applies to all items. - Missing/late item: first ask the booking office with the receipt; international/EMS enquiries go to the International Postal Inquiry Centre, Dhaka (contacts on bdpost.gov.bd). Customs declaration may be needed for goods sent abroad — ask the counter. - Guard: use only bdpost.gov.bd; look-alike tracking sites are not Bangladesh Post.",
+ "source": "Bangladesh Post service/tracking pages via bdpost.gov.bd summaries checked 2026-12-18 (EMS/GEP/registered, S10 13-char, domestic vs international tracking, Inquiry Centre); fees/times CHECK OFFICIAL."
+},
+{
+ "id": "jobs-ntrca-teacher-registration",
+ "topic": "jobs",
+ "keywords": [
+  "এনটিআরসিএ শিক্ষক নিবন্ধন",
+  "বেসরকারি স্কুলে শিক্ষক হতে চাই",
+  "ntrca teacher registration exam",
+  "non government teacher job bangladesh",
+  "ntrca nibondhon porikkha",
+  "besorkari school e shikkhok hobo kivabe",
+  "শিক্ষক নিবন্ধন পরীক্ষা পদ্ধতি"
+ ],
+ "text": "- NTRCA = Non-Government Teachers' Registration and Certification Authority (বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষ), statutory body under Ministry of Education (NTRCA Act 2005), official site ntrca.gov.bd, application portal ntrca.teletalk.com.bd. - Two separate steps: (1) pass the teacher registration exam and get the certificate, (2) then apply in NTRCA recruitment (mass) circulars for actual vacant posts in non-government schools/colleges/madrasas — registration alone is NOT a job/appointment. Levels: school (assistant teacher class 6-10), school-2 (trade instructor/junior teacher), college (lecturer/instructor). - Exam pattern in the 18th exam (2023): preliminary MCQ 100 (Bangla/English/maths/general knowledge 25 each), written 100 in own subject, viva 20. Rules were revised in 2025, so pattern/age/fee/eligibility for the next exam are only final in its official circular — CHECK OFFICIAL ntrca.gov.bd; many job sites publish guessed 19th-exam dates/fees, do not trust or pay based on them. - Apply online only through the Teletalk portal when a circular is open, fee by Teletalk SMS as the circular says; name/date of birth/parents' names must match SSC certificate. Never pay any person/agent for registration or recommendation — that is fraud.",
+ "source": "ntrca.gov.bd structure via checked Dec 2026 guides (Act 2005, two-step registration then recruitment, 18th exam pattern, 2025 rules revision, no confirmed 19th date/fee); verified 2026-12-18, circular CHECK OFFICIAL."
+},
+{
+ "id": "transport-hsia-dhaka-airport",
+ "topic": "transport",
+ "keywords": [
+  "ঢাকা বিমানবন্দর হটলাইন",
+  "হযরত শাহজালাল বিমানবন্দর তথ্য",
+  "dhaka airport hotline 13600",
+  "hazrat shahjalal airport code dac",
+  "dhaka bimanbondor hotline number",
+  "airport flight schedule check dhaka"
+ ],
+ "text": "- Hazrat Shahjalal International Airport (HSIA), Kurmitola, Dhaka-1229, about 18 km north of Dhaka zero point; IATA code DAC, ICAO VGHS; operated by Civil Aviation Authority of Bangladesh (CAAB). Renamed Hazrat Shahjalal in 2010. - Official passenger portal hsia.gov.bd and 24/7 call centre 13600 / 09614-013600 (Bangla+English) for flight schedule, check-in and service information; email info@hsia.gov.bd. Always confirm flight time/terminal with your airline and hsia.gov.bd before travel — terminal arrangements change (Terminal-3 status CHECK OFFICIAL, do not rely on old news). - Facilities reported by CAAB: free luggage trolleys, wheelchair help, first aid, banking/foreign-exchange booths, duty-free, free Wi-Fi, flight information displays, luggage wrapping, paid parking (fees change — CHECK OFFICIAL). - Safety: arrive early as airline advises, carry passport/ticket (international) or photo ID (domestic), never carry another person's bag, never pay strangers for 'airport help'; use official taxi/ride counters and keep valuables with you.",
+ "source": "CAAB new.caab.gov.bd airport page (Kurmitola 18km, DAC/VGHS, facilities) + hsia.gov.bd (portal, 13600/09614-013600, info@hsia.gov.bd); verified 2026-12-18, terminal/fees CHECK OFFICIAL."
+},
+{
+ "id": "edu-bangladesh-open-university-bou",
+ "topic": "education",
+ "keywords": [
+  "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয় ভর্তি",
+  "বাউবি এসএসসি এইচএসসি ভর্তি",
+   "বাউবি",
+   "বাউবি ভর্তি",
+   "বাউবি এসএসসি",
+   "বাউবি এইচএসসি",
+   "উন্মুক্ত বিশ্ববিদ্যালয়",
+  "bangladesh open university admission",
+  "bou ssc hsc ba bss admission",
+  "unmukto bishwabidyaloy vorti",
+  "bou osaps apply online"
+ ],
+ "text": "- Bangladesh Open University (BOU, বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়, bou.ac.bd) is the public distance-learning university for learners who cannot attend regular classes (job holders, homemakers, dropouts restarting study). - Programmes include SSC and HSC programmes, 3-year BA/BSS, BA/BSS Honours, BBA, BEd and postgraduate/professional programmes; each programme has its own circular, eligibility (e.g. SSC programme after JSC/equivalent level, HSC after SSC, BA/BSS after HSC — exact requirement in the circular), fee and deadline. Admission is online through OSAPS (osapsnew.bou.ac.bd): choose school/programme, Apply Now, pay through the official gateway (Sonali Payment Gateway reported), keep User ID/password and payment proof. Study happens through regional/sub-regional/study centres with tutorial classes and printed/online materials. - Deadlines/fees change every session and extensions are common — CHECK OFFICIAL bou.ac.bd admission notices + OSAPS before paying; if a listing date and signed notice differ, confirm with the study centre. Guard: BOU is a real public university, but a BOU degree takes the full programme time — anyone promising a quick certificate for money is fraud.",
+ "source": "bou.ac.bd admission notices (SSC/HSC/BA-BSS circulars 2026) + OSAPS portal instructions via checked guides; verified 2026-12-18, dates/fees CHECK OFFICIAL."
+},
+{
+ "id": "health-pregnancy-antenatal-danger-signs",
+ "topic": "health",
+ "keywords": [
+  "গর্ভাবস্থায় চেকআপ কয়বার",
+  "গর্ভবতী মায়ের বিপদ চিহ্ন",
+  "antenatal care how many visits pregnancy",
+  "pregnancy danger signs hospital",
+  "gorbhoboti mayer checkup koybar",
+  "pregnancy te rokto porle ki korbo"
+ ],
+ "text": "- WHO antenatal care model: at least 8 contacts with a health worker during pregnancy — first within 12 weeks, then around 20, 26, 30, 34, 36, 38 and 40 weeks (more if risk/complications). In Bangladesh get check-ups at community clinic/union health & family welfare centre, upazila health complex, maternal & child welfare centre or district hospital; keep the ANC card. Visits check blood pressure, weight, baby's growth/heartbeat, blood/urine tests, anaemia; take iron-folic acid and tetanus (Td) vaccine as the health worker advises, eat varied food, plan delivery place/transport/money in advance. - Danger signs — go to hospital the same day, do not wait for next visit: vaginal bleeding (even small), fits/fainting, severe headache/blurred vision, sudden swelling of face/hands, high fever, severe belly pain, difficulty breathing, water leaking before labour, baby moving much less or not at all. Emergency: 999; health advice helpline 16263. - This is general information, not a diagnosis; every pregnancy with high blood pressure, diabetes, previous caesarean or bleeding needs doctor-led care.",
+ "source": "WHO antenatal care guideline 2016 (8 contacts schedule) + danger-sign lists via checked Dec 2026 guides, Shastho Batayon 16263; verified 2026-12-18."
+},
+{
+ "id": "health-child-nutrition-first-1000-days",
+ "topic": "health",
+ "keywords": [
+  "শিশুর প্রথম ১০০০ দিন পুষ্টি",
+  "ছয় মাস শুধু বুকের দুধ",
+  "first 1000 days child nutrition",
+  "exclusive breastfeeding six months",
+  "shishur prothom khabar choy mash",
+  "buke dudh koy mash khawabo"
+ ],
+ "text": "- First 1000 days = conception to child's 2nd birthday, the critical window for brain/body growth; poor nutrition then causes stunting that is hard to reverse later. - Breastfeeding: start within 1 hour of birth (colostrum/shal dudh is valuable, do not throw away); exclusive breastfeeding for first 6 months means only breast milk — no water, honey, formula or other food unless a doctor says so. Continue breastfeeding to 2 years or beyond. - From 6 months add complementary food along with breast milk: soft mashed family foods, gradually thicker/more; include egg, fish/meat/liver, milk products, lentils, vegetables/fruit and a little oil; feed responsively, wash hands with soap before preparing/feeding, use clean water. Amount/frequency rises with age (about half a 250ml bowl twice + snacks at 6-8 months, more by 12-23 months — follow health worker's chart). - Mother's nutrition in pregnancy and adolescent girls' nutrition are part of the same 1000 days. If child is not gaining weight, very thin, swollen feet, or not eating — go to community clinic/upazila health complex; advice 16263. Guard: expensive formula/tinned food is not better than breast milk + home food.",
+ "source": "UNICEF/WHO infant & young child feeding + NIPORT/Alive & Thrive Bangladesh 1000-days booklet (1hr initiation, 6mo exclusive, complementary from 6mo, bowl amounts); verified 2026-12-18."
+},
+{
+ "id": "money-bank-dps-fdr-basics",
+ "topic": "money",
+ "keywords": [
+  "ডিপিএস আর এফডিআর পার্থক্য",
+  "ব্যাংকে ডিপিএস খুলব",
+  "dps fdr difference bangladesh bank",
+  "fixed deposit vs dps",
+  "dps khulbo naki fdr korbo",
+  "bank dps munafa koto"
+ ],
+ "text": "- DPS (Deposit Pension Scheme): save a fixed instalment every month for a chosen term (often 3/5/10 years); at maturity you get instalments + interest/profit together. Each instalment earns only from when it is paid, so DPS return is not the same as FDR at the same rate. - FDR (Fixed Deposit Receipt): one lump sum kept for a fixed term (e.g. 3/6/12 months or longer) at the rate agreed on opening day; whole amount earns from day one. Islamic banks offer profit-sharing versions instead of interest. - Rates differ by bank/term and change often — never quote a rate as current; ask 2-3 licensed banks for written rate, early-withdrawal/encashment rules, missed-instalment penalty (DPS), renewal terms and charges before opening. Interest/profit is taxed at source (reported 10% for individuals with proof of tax return, higher without — CHECK current tax rules/bank), excise duty may apply by balance. Large deposits may need e-TIN/proof of return submission (PSR) — ask the bank. Deposit protection covers only a limited amount per depositor per bank (reported Tk 2 lakh under Deposit Protection Act 2026 — CHECK OFFICIAL Bangladesh Bank bb.org.bd). - Guard: open/pay only at bank branch or bank's own app; a DPS/FDR is a bank deposit, not Sanchayapatra (government savings) and not a share/mutual fund; guaranteed-double schemes outside licensed banks are fraud risk. General information, not personal financial advice.",
+ "source": "Bangladesh Bank bb.org.bd deposit/agent-banking publications (DPS/FDR account types) + checked Dec 2026 guides on tax/protection (marked CHECK); verified 2026-12-18, rates CHECK bank."
+},
+{
+ "id": "tech-google-account-recovery",
+ "topic": "tech",
+ "keywords": [
+  "জিমেইল পাসওয়ার্ড ভুলে গেছি",
+   "জিমেইল পাসওয়ার্ড",
+   "গুগল অ্যাকাউন্ট হ্যাক",
+  "গুগল অ্যাকাউন্ট ফিরে পাবো",
+  "gmail password forgot recovery",
+  "google account recover hacked",
+  "gmail password vule gechi ki korbo",
+  "google account hack hole ki korbo"
+ ],
+ "text": "- Forgotten password / locked out: use only Google's official recovery page accounts.google.com/signin/recovery (g.co/recover). Enter email/phone, answer questions as accurately as possible (last remembered password, code to recovery phone/email or signed-in device); choose 'Try another way' if one option is unavailable. Best chance: familiar device/browser/location previously used with the account. - Lost 2-Step phone: use backup code (8-digit, single use), another signed-in phone, authenticator/passkey/security key via 'Try another way'; with no backup, recovery can take 3-5 business days for Google to verify. Recently changed recovery phone/email can take up to 7 days to take effect. - Google does NOT offer phone support for free-account sign-in and does not work with any outside recovery service — anyone asking money/password/code to 'recover' your Gmail is a scam. Never enter password/codes anywhere except accounts.google.com. - After getting back in: change password, turn on 2-Step Verification, save backup codes offline, update recovery phone/email, check/remove unknown devices. Prevention now: recovery phone+email updated, 2-Step on, backup codes saved.",
+ "source": "Google Account Help recovery/2-Step pages via checked Nov-Dec 2026 guides (official recovery URL, Try another way, 3-5 days, 7-day recovery-info change, no phone support); verified 2026-12-18."
+},
+{
+ "id": "science-water-cycle",
+ "topic": "science",
+ "keywords": [
+  "পানি চক্র কাকে বলে",
+  "বৃষ্টি কীভাবে হয় পানি চক্র",
+  "water cycle evaporation condensation",
+  "how rain forms water cycle",
+  "pani chokro kake bole",
+  "brishti kivabe hoy biggan"
+ ],
+ "text": "- Water cycle (পানি চক্র / hydrologic cycle): water continuously moves between Earth surface and atmosphere, powered by the Sun. Steps: (1) Evaporation — sun heats oceans/lakes/rivers/soil, liquid water becomes water vapour; plants also release vapour (transpiration). (2) Condensation — vapour rises, cools, turns back into tiny liquid droplets/ice crystals forming clouds. (3) Precipitation — droplets grow heavy and fall as rain (or snow/sleet/hail in cold places). (4) Collection/runoff/infiltration — rain flows to rivers/lakes/ocean, some soaks into soil/groundwater, then cycle repeats. - Same water is recycled; ocean holds about 97% of Earth's water, most evaporation is from oceans. Guard: clouds are not smoke/steam from factories; rain needs condensation + droplets growing large enough to fall — vapour alone is invisible.",
+ "source": "NASA GPM/Climate Kids water cycle pages gpm.nasa.gov + climatekids.nasa.gov (evaporation/transpiration/condensation/precipitation, 97% ocean); verified 2026-12-18."
+},
+{
+ "id": "agriculture-poultry-ranikhet-vaccination",
+ "topic": "agriculture",
+ "keywords": [
+  "দেশি মুরগির রানীক্ষেত টিকা",
+  "মুরগির বাচ্চার টিকা সূচি",
+  "ranikhet vaccine deshi chicken",
+  "newcastle disease poultry vaccine bangladesh",
+  "deshi murgi ranikhet tika kokhon",
+  "murgi hothat more gele ki korbo"
+ ],
+ "text": "- Ranikhet (Newcastle disease) is a major killer of backyard deshi chickens; vaccination through Department of Livestock Services (DLS, dls.gov.bd) / upazila livestock office is the main protection. Two DLS vaccines commonly used: BCRDV for baby chicks (eye/nose drop, first days of life with booster a few weeks later) and RDV injection for older/growing/adult birds (trained vaccinator, periodic boosters). Exact age/dose/interval and current stock/price: ask upazila livestock office or registered veterinarian — do not copy a random Facebook schedule, and keep vaccine cold-chain as instructed (warm/broken cold chain = vaccine may not work). - Biosecurity: keep new/sick birds separate, clean water/feed, limit visitors from other poultry, bury/burn dead birds safely away from flock/water, wash hands after handling sick birds. - Sudden many deaths, twisted neck, green diarrhoea, drop in eggs: isolate sick birds and contact upazila livestock office/vet urgently (livestock helpline 16358 reported — CHECK); do not sell/eat sick or dead birds. Fees/stock change — CHECK OFFICIAL/local office.",
+ "source": "DLS/LRI Ranikhet BCRDV+RDV schedule via Bangladesh journal + checked Dec 2026 poultry guide (eye drop chicks, RDV injection older birds, upazila office); verified 2026-12-18, dose/fee CHECK local office."
+},
+{
+ "id": "life-titas-gas-leak-complaint",
+ "topic": "life",
+ "keywords": [
+  "তিতাস গ্যাস লিক অভিযোগ",
+  "গ্যাসের গন্ধ পেলে কী করব",
+  "titas gas helpline 16496",
+  "gas leak smell what to do bangladesh",
+  "titas gas ovijog number",
+  "bashay gas leak hole ki korbo"
+ ],
+ "text": "- Smell gas / suspected leak: do not light matches, stove, or switch electrical items on/off in that room; if safe, close the riser/meter valve, open doors/windows for ventilation, move people out, then call from outside: Titas Gas call centre 16496 (also 09612316496 reported) or emergency 999. Titas safety notices (Mar 2026) also gave emergency leak numbers 01955-500497 to 01955-500500 — CHECK current numbers on titasgas.gov.bd. Repair only by skilled/authorised technician, never self-repair pipeline/meter. - Titas Gas (state-owned, Petrobangla) serves Dhaka metro and surrounding districts; other areas have different gas distribution companies — check which company supplies your area before calling. Bill/complaint: customer portal via titasgas.gov.bd with customer code, zone office, or 16496; keep complaint reference number. - Fraud guard: Titas warned (Jul 2026) about fake 'officers' threatening disconnection and demanding money to personal bKash — never pay personal numbers; verify dues on official portal/16496 and pay only official channels. Rates/bill rules change — CHECK OFFICIAL.",
+ "source": "Titas call centre 16496 launch reports + Daily Sun 24 Mar 2026 Titas safety alert (riser valve, leak numbers) + Dec 2026 bill/fraud guides; verified 2026-12-18, numbers/rates CHECK titasgas.gov.bd."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
