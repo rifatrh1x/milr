@@ -4519,6 +4519,193 @@ const CHUNKS = [
  ],
  "text": "- Human heart: muscular pump, about fist-size, between lungs slightly left of centre behind breastbone. Four chambers: upper two atria (alinda, receive blood), lower two ventricles (niloy, pump blood out; left ventricle wall thickest). Valves keep blood flowing one way. - Double circulation: (1) Pulmonary: right atrium receives deoxygenated blood from body (vena cava) > right ventricle > pulmonary artery > lungs (picks oxygen, drops CO2) > pulmonary veins > left atrium. Note pulmonary artery carries deoxygenated blood — exception. (2) Systemic: left atrium > left ventricle > aorta > whole body > back to right atrium. Arteries carry blood away from heart, veins towards heart, capillaries exchange oxygen/nutrients/waste. - Heartbeat: natural pacemaker SA node in right atrium starts impulse; contraction = systole, relaxation = diastole. Adult resting pulse commonly about 60-100/min (varies fitness/age/fever/anxiety) — chest pain/breathlessness is emergency, call 999, this chunk is study info not diagnosis.",
  "source": "Britannica heart/cardiovascular system (four chambers, pulmonary/systemic circuits, SA node) checked 2026-12-19."
+},
+{
+ "id": "tech-neir-phone-imei-registration",
+ "topic": "tech",
+ "keywords": [
+  "নেইর ফোন নিবন্ধন আইএমইআই",
+  "নেইর ফোন নিবন্ধন",
+  "ফোন নিবন্ধন আইএমইআই",
+  "নেইর ফোন",
+  "আইএমইআই নিবন্ধন",
+  "neir phone registration imei bangladesh",
+  "bidesh theke ana phone neir registration",
+  "ফোন বৈধ কিনা যাচাই kyd 16002",
+  "neir btrc handset check"
+ ],
+ "text": "- NEIR (National Equipment Identity Register), BTRC system from 16 Dec 2025: only legally imported/assembled/registered handsets stay on Bangladeshi mobile networks; illegal/cloned-IMEI phones can be disconnected. Phones already in use before 16 Dec 2025 were auto-registered. IMEI is 15-digit, dial *#06# to see it (dual SIM = two IMEIs, check both). - Before buying new/used phone: SMS KYD<space>15-digit IMEI to 16002, wait for valid reply; keep purchase receipt. Check status/deregister: dial *16161# or neir.btrc.gov.bd portal / operator customer care. - Phone bought/gifted from abroad: connects at first, register within 30 days at neir.btrc.gov.bd Special Registration — account, IMEI, passport info page + immigration stamp, purchase receipt (customs duty certificate if more than one handset / as asked). Invalid documents = SMS + disconnection. - Selling/giving away phone: de-register first via portal/operator/*16161# (last 4 digits of NID may be asked). Rules/fees/duty change — CHECK OFFICIAL neir.btrc.gov.bd / btrc.gov.bd. Never pay a stranger to 'register' your phone or share OTP/NID photo.",
+ "source": "BTRC NEIR guidance via Prothom Alo/Daily Star/Dhaka Tribune Oct-Nov 2025 (16 Dec 2025, KYD to 16002, *16161#, neir.btrc.gov.bd, 30-day abroad rule), checked 2026-12-19."
+},
+{
+ "id": "law-constitution-fundamental-rights",
+ "topic": "law",
+ "keywords": [
+  "সংবিধান মৌলিক অধিকার অনুচ্ছেদ",
+  "bangladesh constitution fundamental rights articles",
+  "songbidhan moulik odhikar 27 32",
+  "songbidhan moulik odhikar",
+  "moulik odhikar 27",
+  "constitution fundamental rights 27",
+  "মৌলিক অধিকার ২৬ ৪৭ অনুচ্ছেদ",
+  "constitution part iii fundamental rights bcs"
+ ],
+ "text": "- Constitution of Bangladesh adopted 4 Nov 1972. Part II = Fundamental Principles of State Policy (guiding principles, not court-enforceable like rights); Part III = Fundamental Rights, Articles 26-47A (enforceable, mainly against State). Do not mix Part II and Part III in BCS/exam answers. - Key articles: 26 law inconsistent with fundamental rights void; 27 equality before law; 28 no discrimination on religion/race/caste/sex/birthplace, women-men equal rights in state/public life; 29 equal opportunity in public employment; 31 protection of law; 32 life/personal liberty only by law; 33 arrest safeguards (grounds, lawyer, magistrate within 24 hours); 34 forced labour prohibited; 35 trial protection (no double jeopardy, no torture/cruel punishment); 36 movement/residence; 37 assembly; 38 association; 39 thought/conscience/speech/press; 40 profession; 41 religion; 42 property; 43 home/correspondence privacy; 44 enforcement of fundamental rights (High Court Division writ, Art 102). Many freedoms have reasonable restrictions by law. - Full official text: bdlaws.minlaw.gov.bd (Constitution). Amendments change text — CHECK OFFICIAL current version. General study information, not legal advice.",
+ "source": "bdlaws.minlaw.gov.bd Constitution Part III official text Arts 26-47A + adoption 4 Nov 1972, checked 2026-12-19."
+},
+{
+ "id": "edu-primary-scholarship-britti-exam",
+ "topic": "education",
+ "keywords": [
+  "প্রাথমিক বৃত্তি পরীক্ষা পঞ্চম শ্রেণি",
+  "প্রাথমিক বৃত্তি পরীক্ষা",
+  "বৃত্তি পরীক্ষা পঞ্চম শ্রেণি",
+  "প্রাথমিক বৃত্তি রুটিন",
+  "primary scholarship exam class five dpe",
+  "prathomik britti porikkha routine",
+  "prathomik britti porikkha",
+  "britti porikkha routine",
+  "prathomik britti routine",
+  "প্রাথমিক বৃত্তি ৪০০ নম্বর",
+  "dpe britti result roll"
+ ],
+ "text": "- Primary Scholarship Examination (prathomik britti): for class 5 students, conducted by Directorate of Primary Education (DPE, dpe.gov.bd); names sent through government/registered non-government primary schools. Not same as Junior Scholarship (class 8) or madrasa scholarship — do not mix routines. - 2026 pattern (example, CHECK each year): revised routine 28-31 Dec 2026, 10:00am-12:30pm daily, total 400 marks — Bangla 100, English 100, Primary Mathematics 100, Bangladesh & Global Studies 50 + Primary Science 50 in one sitting. Earlier 20-23 Dec routine was replaced — always use latest DPE notice, old PDFs circulate. - Admit card from own school head; reach centre at least 30 minutes early; no mobile/electronic device in exam hall; check name/roll/centre on card before exam day. Result date/method, scholarship amount/quota/selection rules change — CHECK OFFICIAL dpe.gov.bd notice and school. Never pay anyone for scholarship seat/result change.",
+ "source": "DPE revised routine 29 Nov 2026 via teachers.gov.bd (28-31 Dec 2026, 400 marks, subjects) + dpe.gov.bd notice role, checked 2026-12-19; future dates CHECK OFFICIAL."
+},
+{
+ "id": "jobs-ansar-vdp-recruitment",
+ "topic": "jobs",
+ "keywords": [
+  "আনসার ভিডিপি চাকরি বিজ্ঞপ্তি",
+  "আনসার ভিডিপি চাকরি",
+  "আনসার চাকরি বিজ্ঞপ্তি",
+  "ভিডিপি চাকরি আবেদন",
+  "ansar vdp job circular apply",
+  "battalion ansar sepoy chakri",
+  "আনসার ব্যাটালিয়ন সিপাহী নিয়োগ",
+  "ansarvdp gov bd abedon"
+ ],
+ "text": "- Bangladesh Ansar and Village Defence Party (Ansar-VDP): three parts — Battalion Ansar (full-time armed), General Ansar, VDP. Circulars only on official ansarvdp.gov.bd / avjobs.ansarvdp.gov.bd job portal named in circular; helpline 16500 reported on portal (10am-10pm, CHECK). - Two different recruitment types, do not mix: (1) Battalion Ansar sepoy — physical standards matter (2026 28th batch example: men, age 18-22, SSC, height 5ft 6in, 5ft 4in small ethnic groups — pattern only, CHECK new circular); (2) civilian staff posts grades 13-20 (office assistant, trainer, driver, steno etc., qualification class 8 to degree by post, Oct 2026 example 228 posts). Age/height/education/fee/quota change every circular — CHECK OFFICIAL circular PDF memo/date/deadline before applying/paying. - Apply online as circular says, pay fee only official method, keep admit card/payment proof. Fraud guard: Ansar-VDP never sells job; anyone asking taka/mobile banking for selection, question leak or 'confirm seat' is fraud. Old circular screenshots circulate as new.",
+ "source": "ansarvdp.gov.bd/avjobs portal role + 2026 Battalion sepoy and Oct 2026 staff circular summaries (teachers.gov.bd/job notices) cross-checked 2026-12-19; eligibility CHECK circular."
+},
+{
+ "id": "money-insurance-idra-complaint",
+ "topic": "money",
+ "keywords": [
+  "বীমা অভিযোগ আইডিআরএ",
+  "বীমা অভিযোগ",
+  "আইডিআরএ অভিযোগ",
+  "বীমা দাবি অভিযোগ",
+  "insurance complaint idra bangladesh",
+  "jibon bima claim na dile ovijog",
+  "jibon bima claim",
+  "bima claim ovijog",
+  "bima ovijog idra",
+  "বীমা দাবি টাকা না পেলে",
+  "idra policyholder grievance"
+ ],
+ "text": "- IDRA (Insurance Development and Regulatory Authority, idra.org.bd) regulates life and non-life insurers in Bangladesh under Insurance Act 2010 / IDRA Act 2010. Before buying policy: verify insurer is IDRA-licensed, read sum assured, premium term, surrender/maturity/death benefit, exclusions, grace period/lapse and revival rules in writing — agent's verbal promise is not policy. Never pay premium to agent's personal mobile banking without official receipt; keep policy bond, premium receipts, nominee update proof. - Claim/complaint steps: (1) written claim/complaint to insurer head office/claims desk with policy number, keep copy/receipt; (2) if denied/delayed without clear reason, complain to IDRA via idra.org.bd grievance route / policyholder portal e-service.idra.org.bd with policy, denial letter, receipts, NID/nominee papers; (3) court/DNCRP options with lawyer if unresolved. Helpline/address/portal links change — CHECK OFFICIAL idra.org.bd before sending documents; a 16130 insurance helpdesk is reported in insurer guidance, recheck on IDRA site. - Insurance is protection, not guaranteed profit/DPS — surrendering early usually returns far less than premiums paid; calculate before signing. General information, not financial advice.",
+ "source": "IDRA role/portal/grievance route via idra.org.bd summaries Aug 2026 + Insurance Act 2010 framework, checked 2026-12-19; contacts CHECK OFFICIAL idra.org.bd."
+},
+{
+ "id": "health-hepatitis-b-vaccination",
+ "topic": "health",
+ "keywords": [
+  "হেপাটাইটিস বি টিকা কয় ডোজ",
+  "hepatitis b vaccine doses schedule",
+  "hepatitis b tika kokhon dibo",
+  "hepatitis b tika",
+  "hepatitis b vaccine tika",
+  "hbsag tika kokhon",
+  "জন্ডিস হেপাটাইটিস বি প্রতিরোধ টিকা",
+  "hbsag vaccine 0 1 6 months"
+ ],
+ "text": "- Hepatitis B is a virus infecting liver, spreads through blood/body fluids and mother-to-baby at birth — not by sharing food/hugging. Vaccine prevents it; vaccine cannot give hepatitis B. - Baby: WHO recommends monovalent birth dose ideally within 24 hours of birth, then series with routine infant vaccines (pentavalent includes hepatitis B in Bangladesh EPI at 6/10/14 weeks pattern — follow child's EPI card/health worker, CHECK current EPI schedule). If birth dose missed, give at first health contact, do not restart series. - Older child/adult standard schedule 0-1-6: dose 1 today, dose 2 after 1 month, dose 3 six months after dose 1. Health workers, household/sexual contacts of HBsAg-positive person, dialysis patients etc. should ask doctor about testing (HBsAg/anti-HBs) + vaccination. If mother HBsAg-positive, newborn needs vaccine within 24h and doctor may add HBIG — hospital delivery plan important. - Already infected (HBsAg positive): vaccine does not cure, need liver doctor follow-up, do not take herbal 'jaundice cure' instead. Price/availability CHECK hospital/pharmacy with DGDA-registered vaccine; keep vaccination card. General information, not diagnosis.",
+ "source": "WHO hepatitis B vaccine position paper summary 2017 (birth dose 24h, 3/4-dose, no booster evidence) + adult 0-1-6 schedule MSF/MedEx BD, checked 2026-12-19."
+},
+{
+ "id": "agriculture-soil-test-srdi",
+ "topic": "agriculture",
+ "keywords": [
+  "মাটি পরীক্ষা এসআরডিআই",
+  "soil test srdi bangladesh fertilizer card",
+  "mati porikkha kothay korbo",
+  "মাটি পরীক্ষা সার সুপারিশ কার্ড",
+  "mobile soil testing laboratory srdi"
+ ],
+ "text": "- Soil testing tells nutrient/acidity/salinity status so fertiliser dose matches land — guessing dose wastes money and harms soil. SRDI (Soil Resource Development Institute, Ministry of Agriculture, srdi.gov.bd, Mrittika Bhaban Farmgate Dhaka) analyses soil/water/plant/fertiliser and gives balanced fertiliser recommendation; 10 Mobile Soil Testing Laboratories (MSTL) tour upazilas in Rabi/Kharif seasons, test on spot and give recommendation card. - How farmer uses it: ask upazila agriculture office (DAE) / SAAO when mobile lab comes or where nearest SRDI regional lab is; sample usually taken from several spots of same plot at plough depth, mixed, labelled with farmer/plot/crop info as officer instructs — wrong sampling = wrong result. Subsidised mobile-lab fee was Tk 25 in Nov 2024 round (actual cost Tk 440 reported) — fee/schedule change, CHECK OFFICIAL SRDI/DAE notice. - Use card dose for that crop/plot only, do not copy neighbour's dose; keep card for next season comparison. Krishi call centre 16123, upazila agriculture officer for interpretation. No private seller's 'soil test' should force buying his fertiliser brand.",
+ "source": "SRDI functions/MSTL programme (10 mobile labs since 1996) + Nov 2024 Tk 25 subsidised round reports, checked 2026-12-19; fee/schedule CHECK OFFICIAL srdi.gov.bd."
+},
+{
+ "id": "science-ohms-law-series-parallel",
+ "topic": "science",
+ "keywords": [
+  "ওহমের সূত্র ভি সমান আইআর",
+  "ohms law v ir series parallel ssc",
+  "ohmer sutro onko",
+  "শ্রেণি সমান্তরাল রোধ সূত্র",
+  "resistance series parallel formula physics"
+ ],
+ "text": "- Ohm's law: at constant temperature, current through conductor is proportional to potential difference across it: V = IR. V volt, I ampere, R ohm. Rearranged I = V/R, R = V/I. Example: 12V across 4 ohm, I = 12/4 = 3A. Power P = VI = I2R = V2/R (write I-squared R). Ammeter in series, voltmeter in parallel — common SSC trap. - Series (shreni): same current everywhere, voltages add, equivalent resistance Req = R1+R2+... (bigger than each). Example 2+4 ohm on 6V: Req 6 ohm, I 1A, drops 2V+4V=6V check. - Parallel (somantorol): same voltage across each branch, branch currents add, 1/Req = 1/R1+1/R2+... (smaller than smallest). Two resistors shortcut Req = R1R2/(R1+R2). Example 3 and 6 ohm parallel on 6V: Req 2 ohm, branch currents 2A+1A=3A total. House wiring is parallel so each appliance gets full voltage and one switch off does not stop others. Always write unit and check: series Req larger, parallel Req smaller.",
+ "source": "Standard physics Ohm's law/series-parallel formulae cross-checked physics references 2026-12-19; NCTB SSC-consistent."
+},
+{
+ "id": "study-hsc-ict-number-system",
+ "topic": "study",
+ "keywords": [
+  "এইচএসসি আইসিটি সংখ্যা পদ্ধতি বাইনারি",
+  "আইসিটি সংখ্যা পদ্ধতি",
+  "সংখ্যা পদ্ধতি বাইনারি",
+  "এইচএসসি আইসিটি বাইনারি",
+  "hsc ict number system binary octal hex",
+  "binary theke decimal conversion ict",
+  "অক্টাল হেক্সাডেসিমাল রূপান্তর",
+  "number system base 2 8 10 16"
+ ],
+ "text": "- HSC ICT Chapter 3 number systems: Binary base 2 (digits 0,1), Octal base 8 (0-7, no 8/9), Decimal base 10 (0-9), Hexadecimal base 16 (0-9, A=10 B=11 C=12 D=13 E=14 F=15). Small subscript shows base, e.g. (1011)2. - Any base to decimal: multiply each digit by base power of its place (rightmost place 0) and add. (1011)2 = 8+0+2+1 = 11. (2F)16 = 2x16+15 = 47. - Decimal to any base: divide repeatedly by base, read remainders bottom-to-top. 13 to binary: 13/2=6 r1, 6/2=3 r0, 3/2=1 r1, 1/2=0 r1, read up = 1101. - Binary to octal: group 3 bits from right; binary to hex: group 4 bits from right; reverse: each octal digit = 3 bits, each hex digit = 4 bits. Octal to hex go through binary. Example (10110111)2 = groups 010 110 111 = (267)8; groups 1011 0111 = (B7)16. Check by converting back to decimal.",
+ "source": "NCTB HSC ICT Chapter 3 number-system rules + worked conversions cross-checked 2026-12-19."
+},
+{
+ "id": "life-house-rent-tenant-law",
+ "topic": "life",
+ "keywords": [
+  "বাড়িভাড়া আইন ভাড়াটিয়া অধিকার",
+  "house rent law tenant rights bangladesh",
+  "bari bhara advance koto mas",
+  "ভাড়া রসিদ বাড়িওয়ালা আইন",
+  "premises rent control act 1991"
+ ],
+ "text": "- Premises Rent Control Act 1991 (Bari Bhara Niyantran Ain, Act 3 of 1991) applies in notified areas (main cities; govt/RAJUK/CDA/KDA/RDA houses excluded). General information, not legal advice; practice often differs from law, take lawyer/legal aid 16699 for dispute. - Key rules: advance rent more than one month needs Rent Controller prior approval (sec 10); premium/salami/security deposit on top of rent for letting/renewing is barred (sec 10-11, long development lease exception); landlord must give signed rent receipt immediately and keep counterfoil (sec 13) — always take receipt/bank-mobile proof with month written. - Standard rent: landlord or tenant can apply to Rent Controller to fix it, yearly standard rent = 15% of market value by rules method (sec 15), re-fixable every two years on application (sec 16); rent above standard rent not recoverable (sec 7). No fixed '10% yearly increase' rule in Act text — increase depends agreement/standard rent, do not quote 10% as law. - Eviction: tenant paying lawful rent and keeping terms cannot be evicted except statutory grounds through court (sec 18) — landlord cannot lock out/cut utilities by force; tenant also must pay on time and not sublet/misuse. Written agreement with rent, advance, notice, utility, repair duties protects both sides; keep NID copies and police tenant info form where local thana asks.",
+ "source": "Premises Rent Control Act 1991 official text secs 7,10,13,15,16,18 via bdlaws summaries cross-checked 2026-12-19; popular 10% claim not in Act, rejected."
+},
+{
+ "id": "gov-disability-suborno-nagorik-card",
+ "topic": "gov",
+ "keywords": [
+  "সুবর্ণ নাগরিক কার্ড আবেদন",
+  "সুবর্ণ নাগরিক কার্ড",
+  "সুবর্ণ কার্ড আবেদন",
+  "নাগরিক কার্ড আবেদন প্রতিবন্ধী",
+  "suborno nagorik card disability apply",
+  "protibondhi card kivabe korbo",
+  "প্রতিবন্ধী পরিচয়পত্র ডিস",
+  "dis gov bd disability card"
+ ],
+ "text": "- Suborno Nagorik Card = disability identity card from Department of Social Services (DSS). Rights and Protection of Persons with Disabilities Act 2013 sec 31: without this card, disability benefits (allowance, education stipend etc.) cannot be claimed. Card first, then allowance application with card/DIS number — two separate steps. - Apply online at dis.gov.bd (Disability Information System) or upazila/city social services office. Applicant: person with disability, guardian, or organisation on their behalf; Bangladeshi citizen; NID or birth registration (child: birth registration enough); scanned signature, active mobile + email; form in Bangla+English. No govt fee mentioned in instructions — CHECK OFFICIAL dis.gov.bd, never pay broker. - After submit: form goes to upazila/city social services office, attend government doctor medical assessment on given date with printed form, upazila/city committee decides with doctor certificate, collect card from office after SMS. Present vs permanent address office can differ — ask local social services office first if addresses differ. Allowance amount/eligibility change by budget (Tk 1,000/month reported 2026-27) — CHECK OFFICIAL dss.bhata.gov.bd. False claim/card has legal penalty.",
+ "source": "dis.gov.bd application instructions + 2013 Act sec 31 + DSS notices via Dec 2026 guides, checked 2026-12-19; allowance CHECK OFFICIAL."
+},
+{
+ "id": "health-oral-dental-care",
+ "topic": "health",
+ "keywords": [
+  "দাঁতের যত্ন ফ্লোরাইড টুথপেস্ট",
+  "oral health brush fluoride toothpaste who",
+  "dat brush dine koybar",
+  "দাঁত ব্যথা মাড়ি ফোলা কী করব",
+  "tooth decay prevention fluoride ppm"
+ ],
+ "text": "- Daily teeth care (WHO/FDI): brush twice a day about 2 minutes with fluoride toothpaste, including last thing before bed; adult toothpaste 1,350-1,500 ppm fluoride (WHO range 1,000-1,500 ppm, check tube label). Soft brush, gentle angle to gum line, spit out, do not rinse with lots of water after brushing so fluoride stays. Replace brush every 3-4 months or when bristles splay. Children: pea-sized amount, supervise, do not swallow paste. - Reduce free sugar frequency (sweet tea, soft drinks, biscuits between meals), avoid tobacco and paan/areca nut (gum disease, oral cancer risk), clean between teeth if dentist advises. Meswak/miswak can help cleaning but does not replace fluoride toothpaste evidence. - See dentist promptly: tooth pain, swelling face/gum, bleeding gum not stopping, broken tooth, mouth sore not healing in 2 weeks, bad breath with pain. Face swelling + fever/difficulty opening mouth/swallowing = urgent hospital, call 999 if emergency. Do not put aspirin/clove oil burn, antibiotic or painkiller course without doctor/dentist advice; painkiller only masks cause. Govt dental hospital/medical college dental unit usually cheaper — CHECK local facility.",
+ "source": "WHO oral health guidance + FDI Adult Oral Health fact sheet (2 min twice daily, fluoride 1350-1500 ppm adults) checked 2026-12-19."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
