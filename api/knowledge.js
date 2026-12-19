@@ -4348,6 +4348,177 @@ const CHUNKS = [
  ],
  "text": "- Percentage means per hundred: part = whole x rate / 100; rate% = (part/whole) x 100. Example: 15% of Tk 800 = 800x15/100 = Tk 120. Percentage increase/decrease = (change/original) x 100 — base is ORIGINAL value, not new value. - Profit = Selling Price - Cost Price (SP>CP); Loss = CP - SP (SP<CP). Profit% = (Profit/CP) x 100; Loss% = (Loss/CP) x 100 — always on COST price (discount is on marked price, different). SP at profit r%: CP x (1+r/100); at loss r%: CP x (1-r/100). Example: CP Tk 500, SP Tk 600, profit 100, profit% = 100/500x100 = 20%. CP 500 SP 450 loss% = 10%. - Simple interest/profit: I = P x R x T / 100 (P principal, R % per year, T years); Amount A = P+I. Convert months to years (months/12) first. Example: P Tk 10,000, R 8%, T 3 years, I = 10000x8x3/100 = Tk 2,400, amount Tk 12,400. - Common mistakes: profit% on selling price, months used directly as T, percentage change on new value. Standard math consistent with NCTB Class 9-10 Mathematics; chapter/marks weight CHECK current NCTB book.",
  "source": "NCTB Classes 9-10 Mathematics content (percentage/profit/simple profit) + standard formula summaries, examples computed/checked 2026-12-18."
+},
+{
+ "id": "life-prepaid-meter-recharge",
+ "topic": "life",
+ "keywords": [
+  "প্রিপেইড মিটার রিচার্জ",
+  "prepaid meter recharge token",
+  "prepaid meter e taka dhukabo",
+  "ডেসকো প্রিপেইড মিটার ব্যালেন্স",
+  "desco dpdc prepaid meter balance",
+  "prepaid meter token ashe nai"
+ ],
+ "text": "- Prepaid electricity: pay first, balance drains as you use. Recharge via bKash/Nagad/Rocket/bank app Pay Bill > Electricity > your company prepaid biller (DESCO/DPDC/BPDB/BREB Palli Bidyut/NESCO/WZPDCL), enter meter number (DESCO: account number), contact mobile, amount, PIN. Check number/name before confirming. - Keypad meter: 20-digit token by SMS/app, type on keypad + Enter. Smart/AMI/online meter: recharge updates automatically, nothing to type. Token not arrived: check SMS/app history/transaction ID, wait a bit, then call company — do not pay again blindly. - Balance/emergency codes depend on meter BRAND/model, not only company (e.g. some Hexing 801 balance) — use code sheet with meter or ask company; do not try random codes. Charges/minimum recharge change — CHECK OFFICIAL biller page. - Hotlines: DESCO 16120, DPDC 16116, BREB 16899, NESCO 16603, BPDB 16200, WZPDCL 16117, Power Division 16999. DESCO prepaid portal prepaid.desco.org.bd. Never share PIN/OTP with anyone claiming to recharge for you.",
+ "source": "DESCO/DPDC/BPDB prepaid guidance + bdnews24 DESCO notice (16120/16999, bKash/Nagad/Rocket) + bKash biller guides cross-checked 2026-12-19; charges/minimum CHECK OFFICIAL, none stored as fixed."
+},
+{
+ "id": "health-rabies-dog-bite",
+ "topic": "health",
+ "keywords": [
+  "kukur kamrale tika kothay dibo",
+  "kukur kamor tika kothay",
+  "কুকুর কামড়ালে কী করব",
+  "dog bite rabies vaccine",
+  "kukur kamrale tika",
+  "জলাতঙ্ক টিকা কুকুর কামড়",
+  "rabies vaccine after dog bite bangladesh",
+  "বিড়াল কামড় জলাতঙ্ক"
+ ],
+ "text": "- Dog/cat/other mammal bite or scratch breaking skin: wash wound immediately with soap + running water for 15 minutes, then antiseptic (povidone-iodine/alcohol) if available. Do NOT apply chilli, lime, herbs, or tight bandage; do not delay for home remedies. - Go same day to nearest govt hospital/upazila health complex for rabies post-exposure vaccine assessment. WHO categories: I touching/lick on intact skin = no vaccine; II minor scratch/abrasion without bleeding = vaccine; III bite/scratch breaking skin, lick on broken skin/mucosa = vaccine + rabies immunoglobulin if doctor decides. Doctor decides schedule — complete all doses on dates given, keep card. - Even if bite was days/weeks ago, still go — PEP can still help before symptoms. Once rabies symptoms start it is almost always fatal, so never wait to see if animal dies. Observe animal from safe distance if possible, do not kill/handle it yourself; inform local livestock/veterinary office. - Child bitten, face/hand/genital/deep wound, heavy bleeding, or immunocompromised: urgent hospital, call 999 if emergency. Tetanus/antibiotic only if doctor advises. Vaccine availability/price CHECK hospital — govt facilities usually provide PEP, do not buy from unknown seller.",
+ "source": "WHO rabies PEP guidance (15-min washing, categories I-III, vaccine+RIG) via WHO/MSF clinical summaries checked 2026-12-19; Bangladesh facility availability CHECK local hospital."
+},
+{
+ "id": "law-dowry-prohibition-2018",
+ "topic": "law",
+ "keywords": [
+  "যৌতুক আইন শাস্তি",
+  "dowry prohibition act bangladesh punishment",
+  "joutuk chaile mamla",
+  "যৌতুক দাবি করলে কী হবে",
+  "dowry case bangladesh 2018"
+ ],
+ "text": "- Dowry Prohibition Act 2018 (Act XXXIX of 2018): dowry = money/goods/property demanded directly/indirectly as condition for marriage or continuing marriage, before/at/during marriage. Demanding dowry (sec 3) and giving/taking/abetting/agreeing (sec 4) are offences: imprisonment 1-5 years, or fine up to Tk 50,000, or both. Agreement to give/take dowry is void (sec 5). Knowingly false case to harm (sec 6): up to 5 years / Tk 50,000 / both. Offences cognizable, non-bailable, compoundable (sec 7). - Dowry-related violence is far more serious under Women and Children Repression Prevention Act 2000 sec 11 (hurt/grievous hurt/attempt/death — up to life/death for death). Mahr/dower owed to wife is NOT dowry — do not mix up. - If dowry demanded/abuse: safety first, call 999 in danger, women/children helpline 109, legal aid 16699; keep messages/recordings/witness names safely, talk to lawyer/district legal aid office. Procedure/mediation rules can change — CHECK current law with lawyer. General information, not legal advice.",
+ "source": "Dowry Prohibition Act 2018 gazette text secs 2-7 + BSS 6 Sep 2026 summary incl. 2000 Act sec 11, checked 2026-12-19."
+},
+{
+ "id": "gov-rjsc-company-registration",
+ "topic": "gov",
+ "keywords": [
+  "কোম্পানি রেজিস্ট্রেশন আরজেএসসি",
+  "rjsc company registration bangladesh",
+  "company khulte ki lage rjsc",
+  "নেম ক্লিয়ারেন্স কোম্পানি",
+  "private limited company registration bd"
+ ],
+ "text": "- Private limited company in Bangladesh registers with RJSC (Registrar of Joint Stock Companies and Firms) under Companies Act 1994. Since 12 Nov 2026 applications go through eBRS portal ebrs.rjsc.gov.bd — name clearance is compulsory first step for every company. - Broad steps: create eBRS account (NID/passport, email, mobile, OTP) > name search + name clearance application (Tk 500 + 15% VAT = Tk 575 per name reported, valid 30 days — CHECK OFFICIAL fee calculator) > Memorandum/Articles + forms (I, VI, IX, X, XII for private company) with director/shareholder NID, e-TIN, registered office address > online consent/OTP of shareholders/witnesses > pay fees online (depends on authorised capital, stamp duty is large part; about Tk 16,000 govt cost at Tk 10 lakh authorised capital reported Dec 2026 — CHECK calculator, never quote as fixed) > approval, digitally signed certificate of incorporation. - Trade licence (city corporation/union) is separate from RJSC company registration — a shop may need trade licence without being a company; company also needs trade licence, e-TIN, bank account, annual returns/tax filings. Do not pay broker to personal account; pay only portal challan. Lawyer/company secretary help is common for MoA/AoA. Fees/timelines CHECK OFFICIAL ebrs.rjsc.gov.bd.",
+ "source": "RJSC eBRS launch reports + law-firm guides reading eBRS fee schedule/manual (name clearance Tk 575, forms, 12 Nov 2026) cross-checked 2026-12-19; fees CHECK OFFICIAL calculator."
+},
+{
+ "id": "edu-national-university-honours",
+ "topic": "education",
+ "keywords": [
+  "জাতীয় বিশ্ববিদ্যালয় অনার্স ভর্তি",
+  "জাতীয় বিশ্ববিদ্যালয় অনার্স ভর্তি আবেদন",
+  "জাতীয় বিশ্ববিদ্যালয়ে অনার্স",
+  "national university honours admission nu",
+  "nu honours vorti abedon",
+  "জাতীয় বিশ্ববিদ্যালয় ভর্তি পরীক্ষা",
+  "nu admission test 100 marks"
+ ],
+ "text": "- National University (NU) honours = 4-year degree at affiliated govt/private colleges across Bangladesh; apply only at nu.ac.bd/admissions (Honours tab), read that session's guideline/circular PDF first — eligibility, dates, fee change every session, CHECK OFFICIAL. - 2025-26 pattern (example, not promise for next session): online preliminary application, fee Tk 1,000 paid to chosen college by mobile banking/direct by deadline, college confirms online; admission test returned — 100-mark MCQ in 1 hour by HSC stream (Humanities/Science/Business), merit total 200 (test 100 + SSC GPA 40% + HSC GPA 60% reported). Separate subject/college merit lists, release slips for unfilled seats, dual admission not allowed (cancel old admission by deadline or both may cancel). - Steps: nu.ac.bd/admissions > Honours > Apply, enter SSC/HSC roll/board/year/registration exactly, choose college/subject carefully, upload photo as circular says, print/save form + Application ID/PIN, pay fee to college, check merit list on site/SMS format in notice. Never pay anyone outside college/portal for a seat; fake NU sites exist — check nu.ac.bd domain. Degree Pass/Masters are separate tabs/circulars, do not mix up.",
+ "source": "nu.ac.bd official 2025-26 honours notices (fee Tk 1,000, nu.ac.bd/admissions) + Prothom Alo 1 Feb 2026 test pattern (100 MCQ, 200 merit), checked 2026-12-19; next session CHECK OFFICIAL."
+},
+{
+ "id": "agriculture-jute-cultivation",
+ "topic": "agriculture",
+ "keywords": [
+  "পাট চাষ",
+  "পাট বপন",
+  "পাট কাটা",
+  "পাট চাষ কখন বুনতে হয়",
+  "পাট চাষ বপন কাটা",
+  "পাট বুনতে হয় কখন",
+  "jute cultivation bangladesh sowing harvest",
+  "pat chash kokhon bunbo",
+  "পাট পচানো জাগ দেওয়া",
+  "tossa white jute difference"
+ ],
+ "text": "- Jute (pat), golden fibre: two types — white/deshi jute (Corchorus capsularis) and tossa jute (Corchorus olitorius). Warm humid climate, fertile loam; jute land often goes to Aman rice after harvest. - Sowing: white about Mar-Apr, tossa about Apr-May (varies north-south/variety 15-30 days). Harvest: white Jul-Aug, tossa Aug-Sep, roughly 110-120 days / around flowering for fibre quality — too early less fibre, too late coarse/dark fibre. Seed rate/spacing/fertiliser dose depend on variety/method/soil — take from upazila DAE office / BJRI variety sheet, do not copy random dose. Line sowing makes weeding/thinning easier than broadcasting. - Retting (jag deoa): bundles soaked in clean water, leaves shed first (darkens fibre if left), fibre stripped when bark loosens, washed and sun-dried. Water shortage is main problem in some areas — ribbon retting is promoted alternative, ask DAE. Do not ret in fish pond/drinking water without advice. - BJRI (Bangladesh Jute Research Institute) develops varieties; DAE upazila office + Krishi call centre 16123 for local advice. Price/bale figures change — CHECK market/DAE, never promise profit.",
+ "source": "BBS crop calendar + BJRI/DAE jute reports (sowing Mar-May, harvest Jul-Sep, white vs tossa) cross-checked 2026-12-19; seed/fertiliser doses omitted CHECK DAE/BJRI."
+},
+{
+ "id": "transport-launch-ferry-safety-biwta",
+ "topic": "transport",
+ "keywords": [
+  "লঞ্চে ভ্রমণ নিরাপত্তা",
+  "launch ferry safety bangladesh biwta",
+  "lonch e uthbo safety",
+  "সদরঘাট লঞ্চ টিকিট",
+  "biwta hotline 16113",
+  "biwta hotline 16113 launch",
+  "16113 launch hotline"
+ ],
+ "text": "- Launch/ferry safety (BIWTA/Ministry of Shipping directives): buy ticket before boarding, carry NID copy where asked, board/disembark only through terminal pontoon in order — never from small boat/trawler in mid-river or while vessel moving, never travel on rooftop or as extra passenger beyond capacity (imbalance = accident risk). Check weather before journey, avoid travel in storm/foul weather; weather info 1090. - On board: locate life jacket/lifebuoy, keep children close, keep luggage under own watch, do not eat/drink food offered by strangers (oggyan/dope gang risk), beware pickpockets. Speedboat: life jacket must, no night operation per directives. Ferry with vehicle: passengers except driver get down from bus/vehicle before boarding ferry. - Fare: approved fare chart must be displayed at terminal/vessel — overcharging complaint to BIWTA. Emergency: 999, Fire Service 102, BIWTA passenger service 16113, Coast Guard 16111, govt info 333. Schedules/fares/routes change — CHECK terminal/BIWTA biwta.gov.bd before travel, especially Eid/festival rush.",
+ "source": "BIWTA 16-point Eid safety guidelines May 2026 + Ministry of Shipping 16 directives Oct 2026 (New Age/Observer), hotlines 16113/16111/999, checked 2026-12-19."
+},
+{
+ "id": "money-cheque-dishonour-case",
+ "topic": "money",
+ "keywords": [
+  "চেক ডিজঅনার মামলা",
+  "cheque dishonour case bangladesh section 138",
+  "check bounce hole mamla",
+  "চেক ফেরত আসলে আইনি নোটিশ",
+  "cheque dishonour notice 30 days"
+ ],
+ "text": "- Cheque dishonour, Negotiable Instruments Act 1881 sec 138: cheque returned unpaid for insufficient funds/exceeds arrangement. Four deadlines in order: (1) present cheque within 6 months of cheque date or validity, whichever earlier; (2) written demand notice to drawer within 30 days of receiving bank's dishonour information; (3) drawer gets 30 days from receiving notice to pay; (4) if unpaid, complaint within one month after that period (sec 141). Miss a deadline and sec 138 case can fail — see lawyer immediately, do not wait on verbal promise. - Notice served by hand with receipt, registered post with AD to usual/last known address, or publication in widely circulated Bangla national daily (sec 138(1A)). Keep cheque, bank return memo, notice copy, postal receipt/AD. - Punishment: up to 1 year imprisonment, or fine up to 3 times cheque amount, or both; realised fine up to cheque amount paid to holder. Court/mediation rules changed 2026 (amount-based court, some districts mediation first) — CHECK current position with lawyer. Appeal needs deposit at least 50% of cheque amount (sec 138A). General information, not legal advice; never take blank signed cheque as security without understanding risk.",
+ "source": "bdlaws.minlaw.gov.bd NI Act 1881 secs 138/138A/141 official text + 2026 amendment summaries, checked 2026-12-19."
+},
+{
+ "id": "jobs-bangladesh-railway",
+ "topic": "jobs",
+ "keywords": [
+  "রেলওয়ে চাকরি বিজ্ঞপ্তি",
+  "রেলওয়ে চাকরি বিজ্ঞপ্তি আবেদন",
+  "বাংলাদেশ রেলওয়ে চাকরি আবেদন",
+  "bangladesh railway job circular apply",
+  "railway chakri abedon teletalk",
+  "বাংলাদেশ রেলওয়ে নিয়োগ",
+  "br teletalk railway job"
+ ],
+ "text": "- Bangladesh Railway jobs: circulars on official railway.gov.bd; most staff recruitment applications through Teletalk portal named in circular (often br.teletalk.com.bd) — apply only through link/portal in that circular, check domain ends teletalk.com.bd / gov.bd. Some special posts (e.g. panel lawyer) are by post/direct submission only — circular method is final. - Posts vary: station master, booking assistant, pointsman, steno/office assistant, engineers, police (RNB) etc.; qualification SSC/HSC/diploma/degree and age limit depend on post/circular (general govt age rules change) — CHECK circular for age, quota, fee, exam pattern, district eligibility. Written + viva (+ practical/physical for some posts) common. - Fraud guard: Railway never takes money for job; anyone asking taka/mobile banking for appointment, question leak, or 'confirm seat' is fraud. Keep admit card, payment SMS, application copy. Old circular screenshots circulate as new — check memo number/date/deadline on railway.gov.bd before applying/paying fee.",
+ "source": "railway.gov.bd official site role + Teletalk application pattern in Railway circulars (br.teletalk.com.bd) + panel-lawyer postal circular example, checked 2026-12-19; post/age/fee CHECK circular."
+},
+{
+ "id": "tech-mobile-number-portability-mnp",
+ "topic": "tech",
+ "keywords": [
+  "নম্বর না বদলে অপারেটর বদল",
+  "mobile number portability mnp bangladesh",
+  "number rekhe sim operator change",
+  "mnp korte koto taka",
+  "একই নম্বর অন্য অপারেটর"
+ ],
+ "text": "- MNP (Mobile Number Portability): keep same 11-digit number, change operator (Grameenphone/Robi/Banglalink/Teletalk). BTRC launched Oct 2018. Number stays same, but balance/data/minutes of old operator do NOT transfer — buy new operator packages. Prefix (017/018 etc.) then shows original operator, not always current network. - How: go to customer care of operator you want to switch to, apply with fingerprint identity verification, carry NID copy; pending postpaid dues/emergency balance can block porting. New SIM activation can take up to about 72 hours. After switching, cannot switch again within 90 days (some operator guidance says 60 for GP — CHECK operator). - Cost changes with SIM tax/VAT (launch Tk 50+VAT, later total reported about Tk 450 with Tk 300 SIM tax in Mar 2026) — CHECK OFFICIAL current cost at customer care/BTRC btrc.gov.bd before deciding. bKash/Nagad/bank OTP usually keeps working on same number, but inform bank/MFS if SMS delayed after port; test OTP after activation.",
+ "source": "BTRC MNP launch Oct 2018 (Daily Star/Financial Express) + Prothom Alo Mar 2026 rules/cost, checked 2026-12-19; cost CHECK OFFICIAL."
+},
+{
+ "id": "health-vitamin-a-campaign",
+ "topic": "health",
+ "keywords": [
+  "ভিটামিন এ ক্যাপসুল শিশু",
+  "vitamin a campaign bangladesh children",
+  "vitamin a plus capsule kobe",
+  "শিশুকে ভিটামিন এ কখন",
+  "lal nil vitamin capsule boyosh"
+ ],
+ "text": "- National Vitamin A Plus Campaign: children 6-59 months get vitamin A capsule free, usually twice a year, organised by Institute of Public Health Nutrition (IPHN) under Health Ministry. Age dose colour: 6-11 months blue capsule, 12-59 months red capsule. Helps prevent night blindness/eye damage and supports immunity — it is not a vaccine and does not replace EPI vaccines or food. - 2026 example: second round 30 Dec 2026 nationwide (announced 12 Dec 2026); first round 28 Jun 2026. Dates change every round — CHECK OFFICIAL IPHN/DGHS notice and local community clinic/union health centre for date/centre before going. - Take child to campaign centre on announced day, tell worker child's exact age and if capsule already taken this round (do not double dose), if child is seriously ill ask health worker/doctor first. Never pay anyone for campaign capsule; do not buy high-dose vitamin A from shop and give without doctor advice (excess vitamin A harmful).",
+ "source": "IPHN notice via BSS/TBS/bdnews24 Dec 2026 (30 Dec 2026, 6-59 months, blue 6-11/red 12-59), checked 2026-12-19; future dates CHECK OFFICIAL."
+},
+{
+ "id": "science-human-heart-circulation",
+ "topic": "science",
+ "keywords": [
+  "মানব হৃৎপিণ্ড চার প্রকোষ্ঠ",
+  "human heart four chambers circulation",
+  "hridpindo kivabe kaj kore",
+  "রক্ত সংবহন হৃৎপিণ্ড অলিন্দ নিলয়",
+  "heart atrium ventricle ssc"
+ ],
+ "text": "- Human heart: muscular pump, about fist-size, between lungs slightly left of centre behind breastbone. Four chambers: upper two atria (alinda, receive blood), lower two ventricles (niloy, pump blood out; left ventricle wall thickest). Valves keep blood flowing one way. - Double circulation: (1) Pulmonary: right atrium receives deoxygenated blood from body (vena cava) > right ventricle > pulmonary artery > lungs (picks oxygen, drops CO2) > pulmonary veins > left atrium. Note pulmonary artery carries deoxygenated blood — exception. (2) Systemic: left atrium > left ventricle > aorta > whole body > back to right atrium. Arteries carry blood away from heart, veins towards heart, capillaries exchange oxygen/nutrients/waste. - Heartbeat: natural pacemaker SA node in right atrium starts impulse; contraction = systole, relaxation = diastole. Adult resting pulse commonly about 60-100/min (varies fitness/age/fever/anxiety) — chest pain/breathlessness is emergency, call 999, this chunk is study info not diagnosis.",
+ "source": "Britannica heart/cardiovascular system (four chambers, pulmonary/systemic circuits, SA node) checked 2026-12-19."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
