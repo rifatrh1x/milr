@@ -2683,6 +2683,13 @@ function needsAutoSearch(text) {
   if (/(akon|ekhon|এখন).*(ki koro|ki korcho|কি করো|কী করছো)/.test(q)) return false; // casual chat
   if (isExplicitSearchRequest(raw)) return true;
   if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/.test(q)) return true; // asked for Wikipedia by name
+  // Detailed/about ask on a built-in detailed-card topic (Earth, Sun,
+  // Moon, ...): the verified card answers directly. Auto-searching first
+  // only produced a truncated Wikipedia excerpt that then bypassed the
+  // card/LLM in every fallback path (live Earth/Sun detailed bug).
+  // Explicit Wikipedia/search requests above still search.
+  const cardAsk = extractTopicAsk(raw);
+  if (cardAsk && detailCardAnswer(raw)) return false;
   // Detailed/topic asks ("পৃথিবীর সম্পর্কে কি জানো সব কিছু বিস্তারিত বল",
   // "tell me everything about X") MUST search: this phrasing previously
   // triggered nothing, providers were down, honest-fail twice.
@@ -2784,7 +2791,7 @@ function setSearch(on) {
   const pb = $('plusBtn'); if (pb) pb.classList.toggle('search-on', searchOn);
 }
 $('searchToggle').onclick = () => { setSearch(!searchOn); }; // button state shows it; no toast nag
-async function runWebSearch(query, signal) {
+async function runWebSearch(query, signal, detailed) {
   // Slow-data budget (final26): ONE patient attempt (12s — the server
   // search itself can take ~7s, plus slow mobile transfer). A second
   // attempt only if the first failed FAST (<2.5s: empty/5xx, network
@@ -2801,7 +2808,7 @@ async function runWebSearch(query, signal) {
       else signal.addEventListener('abort', onAbort, { once: true });
     }
     try {
-      const res = await fetch('/api/search?q=' + encodeURIComponent(query.slice(0, 300)),
+      const res = await fetch('/api/search?q=' + encodeURIComponent(query.slice(0, 300)) + (detailed ? '&detailed=1' : ''),
         { signal: controller.signal });
       if (!res.ok) throw new Error('search-' + res.status);
       const data = await res.json();
@@ -3152,7 +3159,9 @@ async function generateReply(opts) {
     if ((searchOn || (lastUser && needsAutoSearch(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
       noteEl.textContent = t('searching');
       try {
-        const found = await runWebSearch(buildSearchQuery(c, lastUser.text), signal);
+        const detailedAsk = !!((extractTopicAsk(lastUser.text) || {}).detailed) ||
+          /(বিস্তারিত|সব কিছু|সবকিছু|in detail|everything about)/i.test(lastUser.text || '');
+        const found = await runWebSearch(buildSearchQuery(c, lastUser.text), signal, detailedAsk);
         sources = found.results; searchContext = found.context;
       } catch (e) {
         if (e && e.name === 'AbortError') throw e;
@@ -3244,6 +3253,14 @@ async function generateReply(opts) {
       const fromSources = sourcesAnswer(sources, lastUser && lastUser.text);
       if (fromSources) { reply = fromSources; trustMeta = null; }
     }
+    // A truncated Wikipedia excerpt must never bypass the detailed card
+    // (live Earth/Sun detailed bug: excerpt accepted as a real reply).
+    if (reply && lastUser && isTruncatedExcerptReply(reply, lastUser.text)) {
+      reply = detailCardAnswer(lastUser.text);
+      trustMeta = { confidence: 'verified', label: '✅ Verified',
+        source: 'Milr verified knowledge bank', verified: '2026-12-20' };
+      sources = null;
+    }
     typingRow.remove();
     if (!trustMeta && reply && lastUser && /[?]|কোথায়|কী|কি|কেমন|কবে|কত|কেন|where|what|when|who|why|how|koi|kothay/i.test(lastUser.text || ''))
       trustMeta = { confidence: 'estimate', label: '⚠️ Estimate / not fully sure',
@@ -3284,7 +3301,31 @@ function perMinuteOk() {
 function isWeakFallbackReply(text) {
   return /(যাচাই করা সঠিক উত্তরটা দিতে পারছি না|সঠিক উত্তরটা পাচ্ছি না|যাচাই করা তথ্য পাচ্ছি না|ভুল তথ্য দিতে চাই না|আরেকটু বিস্তারিত বলুন|ঠিক কোন বিষয়টা জানতে চান|could not verify|do not want to give you wrong information|Tell me a little more|exactly what would you like to know|আমি নিশ্চিত নই|I'm not sure|I am not sure)/i.test(String(text || ''));
 }
+function trimToSentence(text, maxChars) {
+  const s = String(text || '');
+  if (s.length <= maxChars) return s;
+  const cut = s.slice(0, maxChars);
+  const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '), cut.lastIndexOf('\n'));
+  return (end > maxChars * 0.55 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '')).trim();
+}
+function isTruncatedExcerptReply(reply, userText) {
+  // Extractive excerpt head + no structured body, on a detailed-card
+  // topic the user did not explicitly ask Wikipedia for. A real LLM
+  // detailed answer is structured (bullets/headings) and is kept.
+  if (!reply || !userText) return false;
+  if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(String(userText))) return false;
+  if (!detailCardAnswer(userText)) return false;
+  const head = /^(উইকিপিডিয়া অনুযায়ী|ওয়েব অনুসন্ধান অনুযায়ী|According to Wikipedia|From web search)/.test(String(reply).trim());
+  const structured = /(^|\n)\s*(-|•|#{1,3})\s/.test(String(reply));
+  return head && !structured;
+}
 function sourcesAnswer(sources, userText) {
+  // Detailed card wins over a search excerpt (server finalLocalAnswer
+  // ordering, mirrored): explicit Wikipedia asks keep the excerpt.
+  if (userText && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(String(userText))) {
+    const card = detailCardAnswer(userText);
+    if (card) return card;
+  }
   if (!sources || !sources.length) return null;
   let usable = sources.filter(r => r && String(r.snippet || '').trim().length >= 25);
   if (!usable.length) return null;
@@ -3313,7 +3354,7 @@ function sourcesAnswer(sources, userText) {
   return (bn ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী')
              : (wiki ? 'According to Wikipedia' : 'From web search')) +
     (best.title ? ' — **' + best.title + '**' : '') + ':\n\n' +
-    picks.map(r => String(r.snippet).trim()).join('\n\n').slice(0, detailed ? 2600 : 900) +
+    trimToSentence(picks.map(r => String(r.snippet).trim()).join('\n\n'), detailed ? 2600 : 900) +
     (srcs.length ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + srcs.join(' , ') : '');
 }
 // Casual / personal chat (2026-12-20 screenshot: "মা কেমন?" got the
