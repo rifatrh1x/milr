@@ -1,3 +1,13 @@
+## 2026-12-20 — Phase 1: Trust and stability
+
+- Source + verified date under factual answers; confidence labels ✅ Verified (knowledge bank) / 🌐 From web search / ⚠️ Estimate. Weak knowledge matches never carry Verified.
+- "I'm not sure / আমি নিশ্চিত নই" rule strengthened in server + free-brain prompts; never invent links/phones/prices/laws.
+- Existing Gemini -> Groq -> OpenRouter race + tiny-prompt fallback kept; frequent-question cache broadened (fresh price/news/routine never cached).
+- Rate limit returns friendly "I'm busy right now. Please try again in a minute." + Retry-After; client shows it instead of burning fallback quota.
+- "Report wrong answer" button on every reply -> POST /api/report (bounded, secret-masked, rate-limited; durable admin dashboard is a later phase).
+- Safety: prompt-injection rules (user/file/web = untrusted data), Bangla harmful-request + self-harm refusal, health/legal/finance consult-professional warning appended server-side.
+- No existing feature removed; API keys stay server-side. Phase 2 not started.
+
 ## 2026-12-20 — Instant greeting answers fix
 
 - Guest "কি খবর" got a cannot-answer error at 19:52 (provider/quota blip; live API answered normally minutes later, 8/8 ordinary Bengali questions OK). Added server-side instant answers for everyday greetings (কি খবর/কেমন আছো/সালাম/নাম/ধন্যবাদ/বিদায়/শুভ সকাল-রাত্রি + Banglish) before quota/provider, so these never fail. Local handler test 6/6, syntax OK.

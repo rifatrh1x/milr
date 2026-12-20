@@ -1,7 +1,7 @@
 'use strict';
 /* Milr service worker: fresh page when the network is fine, instant cached
    page when mobile data is slow. Chat API calls always go to the network. */
-const CACHE = 'milr-v14';
+const CACHE = 'milr-v15-phase1';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const NETWORK_WAIT_MS = 2500; // wait this long for a fresh page, then use cache
 
