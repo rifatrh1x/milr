@@ -143,7 +143,7 @@ const BENGALI_RE = /[\u0980-\u09FF]/;
 // name, not the question words (2026-12-17 relevance fix).
 const BENGALI_STOPWORDS = new Set((
   'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই কীভাবে কিভাবে কেমনে ' +
-  'তথ্য দাও দিন খোঁজ কর খুঁজে খুঁজুন সার্চ গুগল ও এবং এর এতে আছে হয় হয় ' +
+  'তথ্য দাও দিন খোঁজ কর খুঁজে খুঁজুন সার্চ গুগল ও এবং এর এতে আছে হয় হয় থেকে উইকিপিডিয়া উইকিপিডিয়া ' +
   'প্রতিষ্ঠা প্রতিষ্ঠিত ভর্তি কোর্স ঠিকানা যোগাযোগ অবস্থিত ওয়েবসাইট ' +
   'আমি তুমি আপনি আমার তোমার আপনার একটা একটি এই সেই'
 ).split(' '));
@@ -849,7 +849,7 @@ function wikiSources(query, keywords, timeoutMs) {
   const sources = [searchWikipedia(wikiQueryText(keywords), 'en', timeoutMs)];
   const detected = wikiLangForQuery(query);
   if (detected && detected !== 'en')
-    sources.push(searchWikipedia(keywords, detected, timeoutMs));
+    sources.push(searchWikipedia(wikiQueryText(keywords), detected, timeoutMs));
   if (BENGALI_RE.test(query)) {
     const enQuery = bengaliToEnglishQuery(keywords);
     if (enQuery && enQuery.toLowerCase() !== wikiQueryText(keywords).toLowerCase())

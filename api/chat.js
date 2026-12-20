@@ -927,6 +927,40 @@ function localFallbackAnswer(rawText) {
     : 'Got it 😊 Tell me a little more — exactly what would you like to know? Then I will answer directly.';
 }
 
+// Extractive answer from search results (2026-12-20: /api/search returned
+// the Tangail Wikipedia article, but every provider was quota-limited and
+// localFallbackAnswer ignored searchContext, so chat showed the honest-fail
+// fallback despite having the answer in hand). When providers fail, answer
+// directly from the best snippet — Wikipedia first — with its source link.
+// Snippets are untrusted data: quoted as-is, never treated as instructions,
+// and only for factual/explicit-Wikipedia asks (never creative writing).
+function searchContextAnswer(rawText, searchContext) {
+  if (!searchContext) return null;
+  const text = String(rawText || '');
+  if (!isFactualAsk(text) && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text)) return null;
+  const blocks = String(searchContext).split(/\n\s*\n/).map(b => b.trim()).filter(Boolean);
+  const parsed = [];
+  for (const b of blocks) {
+    const lines = b.split('\n').map(x => x.trim()).filter(Boolean);
+    const url = lines.find(x => /^https?:\/\//.test(x)) || '';
+    const title = (lines[0] || '').replace(/^\[\d+\]\s*/, '').replace(/\s*\(Wikipedia.*$/, '').replace(/\s*\([^)]*\)\s*$/, '');
+    const snippet = lines.filter(x => x !== lines[0] && x !== url).join(' ').trim();
+    if (snippet.length >= 40) parsed.push({ title, url, snippet });
+  }
+  if (!parsed.length) return null;
+  parsed.sort((a, b) =>
+    (/wikipedia\.org/.test(b.url) ? 1 : 0) - (/wikipedia\.org/.test(a.url) ? 1 : 0));
+  const best = parsed[0];
+  const bn = /[\u0980-\u09FF]/.test(text) ||
+    /\b(ki|keno|kothay|kobe|koto|somporke|bolo|bolun|jante|chai|theke)\b/i.test(text);
+  const wiki = /wikipedia\.org/.test(best.url);
+  const head = bn
+    ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n'
+    : (wiki ? 'According to Wikipedia' : 'From web search') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n';
+  return head + best.snippet.slice(0, 900) +
+    (best.url ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + best.url : '');
+}
+
 // --- Phase 1 trust meta ---------------------------------------------------
 // Confidence + source/date shown under factual answers by the client.
 // verified = answered from the verified knowledge bank; web = web search
@@ -1069,7 +1103,7 @@ module.exports = async function handler(req, res) {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
-    const localText = localFallbackAnswer(lastUser.content);
+    const localText = searchContextAnswer(lastUser.content, searchContext) || localFallbackAnswer(lastUser.content);
     res.write(sseMeta(trustMeta(lastUser.content, searchContext)));
     res.write('data: ' + JSON.stringify({ delta: localText + safetyWarning(lastUser.content, localText) }) + '\n\n');
     res.write('data: [DONE]\n\n');
@@ -1211,7 +1245,7 @@ module.exports = async function handler(req, res) {
     stopHeartbeat();
     if (!image && lastUser) {
       // Never friendly-fail an ordinary request: write it locally.
-      const localText = localFallbackAnswer(lastUser.content);
+      const localText = searchContextAnswer(lastUser.content, searchContext) || localFallbackAnswer(lastUser.content);
       write('data: ' + JSON.stringify({ delta: localText + safetyWarning(lastUser.content, localText) }) + '\n\n');
     } else {
       write('data: ' + JSON.stringify({ error: 'all_providers_failed', status: raceState.lastStatus }) + '\n\n');
