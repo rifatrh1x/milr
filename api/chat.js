@@ -743,6 +743,28 @@ function cachePut(key, text) {
 }
 const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// --- Instant answers for everyday greetings (never depend on a provider,
+// so a quota/timeout blip can never make Milr say "cannot answer" to
+// "কি খবর" — observed live 2026-12-20 19:52). Exact short matches only.
+const INSTANT = [
+  [/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|তুমি কেমন আছো|আপনি কেমন আছেন|ki khobor|kemon acho|kemon achen)$/i, 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।'],
+  [/^(আসসালামু আলাইকুম|assalamu alaikum|salam|সালাম)$/i, 'ওয়ালাইকুম আসসালাম! 😊 কেমন আছেন? কীভাবে সাহায্য করতে পারি?'],
+  [/^(হাই|হ্যালো|hi|hello|hey)$/i, 'হ্যালো! 😊 আমি Milr। কী জানতে চান, বলুন।'],
+  [/^(তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|তুমি কে|আপনি কে|who are you|what is your name)$/i, 'আমার নাম Milr, আমি আপনার সহায়ক AI। 😊'],
+  [/^(ধন্যবাদ|thank you|thanks)$/i, 'আপনাকেও ধন্যবাদ! 😊 আর কিছু জানতে চাইলে বলুন।'],
+  [/^(বিদায়|bye|goodbye|আল্লাহ হাফেজ)$/i, 'বিদায়! ভালো থাকবেন। 😊'],
+  [/^(শুভ সকাল|good morning)$/i, 'শুভ সকাল! 😊 আজ কীভাবে সাহায্য করতে পারি?'],
+  [/^(শুভ রাত্রি|good night)$/i, 'শুভ রাত্রি! ভালো ঘুম হোক। 😊'],
+];
+function instantAnswer(messages, image, searchContext) {
+  if (image || searchContext) return null;
+  const users = messages.filter((m) => m.role === 'user');
+  if (users.length !== 1) return null;
+  const q = String(users[0].content || '').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim().replace(/\s+/g,' ');
+  for (const [re, text] of INSTANT) if (re.test(q)) return text;
+  return null;
+}
+
 module.exports = async function handler(req, res) {
   applyCors(req, res);
   if (req.method === 'OPTIONS') {
@@ -777,6 +799,15 @@ module.exports = async function handler(req, res) {
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
 
+  const instant = instantAnswer(messages, image, searchContext);
+  if (instant) {
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-cache, no-transform');
+    res.write('data: ' + JSON.stringify({ delta: instant }) + '\n\n');
+    res.write('data: [DONE]\n\n');
+    return res.end();
+  }
   const cKey = cacheKey(messages, image, searchContext);
   const cached = cacheGet(cKey);
   if (cached) {
