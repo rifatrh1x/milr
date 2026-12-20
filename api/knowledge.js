@@ -4715,6 +4715,197 @@ const CHUNKS = [
  ],
  "text": "- Daily teeth care (WHO/FDI): brush twice a day about 2 minutes with fluoride toothpaste, including last thing before bed; adult toothpaste 1,350-1,500 ppm fluoride (WHO range 1,000-1,500 ppm, check tube label). Soft brush, gentle angle to gum line, spit out, do not rinse with lots of water after brushing so fluoride stays. Replace brush every 3-4 months or when bristles splay. Children: pea-sized amount, supervise, do not swallow paste. - Reduce free sugar frequency (sweet tea, soft drinks, biscuits between meals), avoid tobacco and paan/areca nut (gum disease, oral cancer risk), clean between teeth if dentist advises. Meswak/miswak can help cleaning but does not replace fluoride toothpaste evidence. - See dentist promptly: tooth pain, swelling face/gum, bleeding gum not stopping, broken tooth, mouth sore not healing in 2 weeks, bad breath with pain. Face swelling + fever/difficulty opening mouth/swallowing = urgent hospital, call 999 if emergency. Do not put aspirin/clove oil burn, antibiotic or painkiller course without doctor/dentist advice; painkiller only masks cause. Govt dental hospital/medical college dental unit usually cheaper — CHECK local facility.",
  "source": "WHO oral health guidance + FDI Adult Oral Health fact sheet (2 min twice daily, fluoride 1350-1500 ppm adults) checked 2026-12-19."
+},
+{
+ "id": "money-income-tax-ereturn-nbr",
+ "topic": "money",
+ "keywords": [
+  "আয়কর রিটার্ন",
+  "ই-রিটার্ন",
+  "ereturn",
+  "e-return nbr",
+  "tax return file",
+  "আয়কর জমা",
+  "etaxnbr",
+  "nbr call centre",
+  "kor return",
+  "aykor return",
+  "income tax return deadline",
+  "ট্যাক্স রিটার্ন শেষ তারিখ"
+ ],
+ "text": "- Authority: National Board of Revenue (NBR). Official e-Return portal etaxnbr.gov.bd; e-TIN registration secure.incometax.gov.bd; NBR call centre 09643 717171 (office hours, CHECK OFFICIAL). - Tax year 2026-27 covers income 1 Jul 2025-30 Jun 2026. Finance Act 2026 replaced the single 30 November deadline with year-round filing priced by quarter: 1 Jul-30 Sep 2026 rebate 5% of tax payable up to Tk 25,000 (closed); 1 Oct-31 Dec 2026 no rebate, no additional tax; 1 Jan-31 Mar 2027 additional tax 2% or Tk 3,000 whichever higher; 1 Apr-30 Jun 2027 additional 5% or Tk 5,000 whichever higher. So filing by 31 Dec 2026 avoids extra tax for most individuals. First-time filers and people abroad have separate clauses — ask NBR before relying on them. - Tax-free limit 2026-27: general individual Tk 4,00,000; women and age 65+ Tk 4,50,000; higher for disability/third gender and war-wounded freedom fighters — CHECK OFFICIAL each year, limits change. - Online filing mandatory for ordinary individual taxpayers in 2026-27; paper allowed only for exempt groups (65+, disability certificate holders, Bangladeshis abroad, legal representative of deceased, foreign nationals working in BD) or with prior circle permission. - Register once on etaxnbr.gov.bd with 12-digit TIN + mobile biometrically registered against own NID (dial *16001# + last 4 NID digits to check), OTP, set password. Never share OTP/password. Pay tax via portal (bank/card/bKash/Nagad/Rocket as shown), download acknowledgement + tax certificate / proof of submission (PSR). - Mix-up guard: e-TIN (getting a TIN number) is NOT filing a return; having a TIN alone does not mean return filed. Zero tax payable can still require filing if TIN holder / PSR needed for services — CHECK OFFICIAL. End fee/date answers: official site-এ যাচাই করে নিন: etaxnbr.gov.bd.",
+ "source": "NBR e-Return FAQ 2026 + 22 Jul 2026 press release via multiple Dec 2026 guides cross-checked (windows, limits, mandatory online, call centre 09643 717171); Finance Act 2026. Checked 2026-12-20; rates/dates CHECK OFFICIAL."
+},
+{
+ "id": "gov-tcb-family-card-vs-family-card",
+ "topic": "gov",
+ "keywords": [
+  "টিসিবি কার্ড",
+  "tcb card",
+  "tcb family card",
+  "ফ্যামিলি কার্ড ২৫০০",
+  "family card 2500",
+  "স্মার্ট ফ্যামিলি কার্ড",
+  "tcb ponno",
+  "টিসিবি পণ্য দাম",
+  "familycard.gov.bd"
+ ],
+ "text": "- TWO different cards, do not mix up. (1) TCB smart family card: Trading Corporation of Bangladesh (Commerce Ministry, tcb.gov.bd) sells subsidised goods to low-income families; paper cards not accepted since Jan 2025. Reported package/prices (Sep-Dec 2026, CHECK OFFICIAL each round): soybean oil 2 litre Tk 100/litre, masoor dal 2 kg Tk 60/kg, sugar 1 kg Tk 70/kg, rice 5 kg only when allocated. Buy from designated dealer on announced day, show smart card, pay cash. (2) New government Family Card: Ministry of Social Welfare, launched 10 Mar 2026 pilot, wider distribution from Dec 2026; selected poor families get Tk 2,500/month to mobile wallet/bank of mother/woman head of household; familycard.gov.bd. Families joining new Family Card lose TCB card (reported). - Selection: NO open online self-application for either card — lists prepared locally (union/ward/municipality/city corporation, district/upazila committees, proxy-means scoring for Family Card). Priority: extremely poor, landless, day labourers, widowed/divorced/abandoned/elderly women-headed, households with children/disability. One card per family; need own NID, spouse NID where applicable, mobile registered to own NID. - Safety: any website/Facebook page charging money to 'register' for TCB/Family Card is a scam — never pay, never share OTP/NID photo. Ask union parishad/ward office when lists are revised. Prices, amounts, rounds CHECK OFFICIAL: tcb.gov.bd / familycard.gov.bd / local office.",
+ "source": "TCB/Commerce Ministry 2026 guidelines via Prothom Alo 30 Sep 2026 + UNB/Ittefaq; Family Card Ministry of Social Welfare via UNB/Observer Dec 2026, familycard.gov.bd; cross-checked 2026-12-20. Amounts/prices CHECK OFFICIAL."
+},
+{
+ "id": "health-asthma-inhaler-reliever-preventer",
+ "topic": "health",
+ "keywords": [
+  "হাঁপানি",
+  "অ্যাজমা",
+  "asthma inhaler",
+  "ইনহেলার",
+  "reliever preventer",
+  "salbutamol inhaler",
+  "hapani inhaler",
+  "শ্বাসকষ্ট ইনহেলার",
+  "steroid inhaler"
+ ],
+ "text": "- Asthma = chronic inflamed, over-sensitive small airways; symptoms cough, wheeze (whistling), chest tightness, shortness of breath, often worse night/early morning or exercise. Triggers: smoke, dust, pollen, cold air, viral infection, strong fumes/fragrance, animal fur. Diagnosis by doctor (symptoms + spirometry/peak flow where available) — not every breathlessness is asthma; heart/other causes must be ruled out. - Two inhaler jobs, do not mix up: RELIEVER (usually blue, salbutamol) opens airways within minutes during symptoms, treats symptom not inflammation. PREVENTER (inhaled steroid, e.g. beclometasone/budesonide/fluticasone, sometimes combined with long-acting bronchodilator) taken regularly as doctor directs even when well; calms inflammation over days-weeks, reduces severe attacks/death. Preventer does NOT rescue an attack fast; reliever alone leaves inflammation untreated. Modern guidance often uses steroid-containing reliever/combination — follow own doctor's plan, do not change/stop preventer suddenly. - Use spacer with aerosol inhaler if advised (easier, more medicine to lungs); rinse mouth/spit after steroid inhaler (thrush/hoarse voice). Needing reliever often, night waking, or reliever not helping = poor control, see doctor soon. - Emergency: too breathless to speak full sentence/eat/sleep, reliever not helping, fast breathing, blue/grey lips, drowsy/confused, child ribs pulling in = hospital immediately, call 999. Do not delay for home remedies; oral steroid/antibiotic only on doctor advice.",
+ "source": "WHO asthma fact sheet + WHO '5 ways to keep asthma under control' (reliever salbutamol+spacer, steroid preventer, triggers) checked 2026-12-20."
+},
+{
+ "id": "law-cyber-protection-act-2026",
+ "topic": "law",
+ "keywords": [
+  "সাইবার সুরক্ষা আইন",
+  "cyber protection act",
+  "ডিজিটাল নিরাপত্তা আইন",
+  "digital security act repealed",
+  "সাইবার নিরাপত্তা আইন বাতিল",
+  "cyber surokkha ain",
+  "online mamla ain"
+ ],
+ "text": "- Law chain, do not cite repealed laws as current: Digital Security Act 2018 -> Cyber Security Act 2023 -> Cyber Surokkha (Protection) Ordinance 2025 (Ordinance 25 of 2025, gazetted 21 May 2025) -> Cyber Protection Act 2026 (Act 81 of 2026, enacted 10 Apr 2026, deemed in force 21 May 2025). The 2025 reform repealed nine speech-based sections inherited from DSA/CSA (defamation, offensive/false information, Liberation War/Bangabandhu/anthem/flag provisions); most pending speech cases were to be cancelled. Internet access recognised as a civic right; online gambling banned; AI-facilitated crime, cyber fraud, sexual harassment/blackmail of women/children remain punishable — many offences bailable. Section 20 was later deleted by Amendment Act 99 of 2026 (reported) — CHECK consolidated text on bdlaws.minlaw.gov.bd before relying on any section/punishment. - Practical meaning: posting criticism/opinion is not the same as fraud, hacking, blackmail, impersonation or harassment, which can still be crimes. Defamation can still be a civil/penal matter outside this Act — lawyer advice for a real case. Never threaten anyone with 'Digital Security Act' — it is repealed. For victim help see online-fraud/CID reporting chunk; emergency 999.",
+ "source": "New Age 22 May 2025 gazette report; bdlaws repeal chain via CyberInsight checked 13 Dec 2026 (Act 81 of 2026 in force, Ordinance 25 of 2025 + CSA 2023 repealed); SCL analysis Apr 2026. Checked 2026-12-20; section text CHECK OFFICIAL bdlaws."
+},
+{
+ "id": "life-bsti-product-complaint-16119",
+ "topic": "life",
+ "keywords": [
+  "বিএসটিআই অভিযোগ",
+  "bsti complaint",
+  "ভেজাল পণ্য অভিযোগ",
+  "bsti hotline 16119",
+  "মানহীন পণ্য",
+  "bsti mark check",
+  "vej al ponno ovijog"
+ ],
+ "text": "- BSTI = Bangladesh Standards and Testing Institution (bsti.gov.bd), national product-standards body: sets Bangladesh Standards (BDS), licenses certification mark, lab-tests products, orders withdrawal of substandard goods. - Before buying packaged food/cosmetics/household goods check: BSTI certification mark + licence (CM) number, manufacturer name/address, manufacturing + expiry date, ingredients/net weight. No mark where mandatory, expired, or label mismatch = do not buy. - Complaint (quality, adulteration, fraud, misuse of BSTI mark): hotline 16119 or email dg@bsti.gov.bd (BSTI press releases Aug 2026). Keep packet/photo, shop name/address, date, cash memo if any; do not throw away the product until advised. - Mix-up guard: BSTI = product standard/quality; DNCRP (16121) = consumer rights/price/weight/service complaint; BFSA = food safety. A product can need more than one route — start with BSTI for standard/mark, DNCRP for seller cheating/refund. Numbers CHECK OFFICIAL bsti.gov.bd.",
+ "source": "BSTI press release via Prothom Alo/Samakal/TBS Aug 2026 (hotline 16119, dg@bsti.gov.bd, check mark/licence/dates); checked 2026-12-20."
+},
+{
+ "id": "agriculture-mango-bagging-harvest",
+ "topic": "agriculture",
+ "keywords": [
+  "আম ব্যাগিং",
+  "mango bagging",
+  "আম চাষ",
+  "আম পাড়ার সময়",
+  "mango harvest date",
+  "aam bagging",
+  "আমে পোকা ফ্রুট ফ্লাই",
+  "bari aam"
+ ],
+ "text": "- Mango varieties BD: early Gopalbhog, Khirsapat/Himsagar, Langra (skin stays greenish ripe), Amrapali (BARI Mango-3, dwarf, high-density), Fazli (late, large), Ashwina/Gaurmati (very late). Plant grafted saplings monsoon (Jun-Aug), well-drained upland, graft union above soil; spacing traditional ~10x10 m, dwarf Amrapali ~5x5-6x6 m — doses/pruning CHECK DAE/BARI guide for tree age. - Fruit bagging: thin to 1-2 healthy fruit per panicle; about 35-45 days after fruit set (fruit marble-egg size, roughly mid-Apr-May by variety/area) slip double-layer brown paper bag over fruit, tie collar firmly round stalk without snapping it; bags stay till harvest. Protects from fruit fly sting, fungal spots, sun scorch, reduces late sprays. Bagging too late (after ~50-55 days) may already have fly eggs inside. Any spray: approved product, label dose, pre-harvest interval — ask DAE/Krishi 16123, never guess dose. - Harvest: district administration/DAE announce variety-wise harvest dates each year (Rajshahi example: Guti mid-May, Gopalbhog late May, Khirsapat end May, Langra mid-Jun, Amrapali/Fazli mid-Jun — dates change yearly, CHECK OFFICIAL local notice). Immature mango never sweetens properly. Clip with short stalk, de-sap upside down, shade; calcium carbide ripening illegal/dangerous. Hot-water treatment 55C for 5 min is a BARI post-harvest protocol for trained/commercial handling, not a home guess.",
+ "source": "BARI/DAE mango practice via Plant Guard + Rajshahi orchard guides citing BARI bagging/HWT and DAE harvest calendar, cross-checked 2026-12-20; dates/doses CHECK OFFICIAL DAE."
+},
+{
+ "id": "jobs-govt-job-age-limit-32",
+ "topic": "jobs",
+ "keywords": [
+  "সরকারি চাকরি বয়সসীমা",
+  "govt job age limit 32",
+  "চাকরির বয়স ৩২",
+  "bcs age limit",
+  "sorkari chakri boyos",
+  "বয়সসীমা ৩২ বছর",
+  "সরকারি চাকরি বয়সসীমা কত",
+  "বয়সসীমা কত",
+  "govt job age limit 32 bcs",
+  "age limit 32 bcs",
+  "chakrir boyos sima koto",
+  "সরকারি চাকরির বয়সসীমা কত বছর"
+ ],
+ "text": "- Maximum entry age for direct recruitment: 32 years for all BCS cadres and non-cadre government jobs, and autonomous/statutory/public non-financial corporation posts whose previous limit was 30-32. First set by Ordinance 11 of 2024 (18 Nov 2024), BCS rules amended SRO 412-Law/2024 (BCS 21-32), made permanent law Apr 2026 (Act 2 of 2026, reported). - Important exception: posts whose own recruitment rules already fixed a HIGHER limit (e.g. 35/40/45 for some specialist/experienced posts) keep that higher limit — the 32 law does not reduce existing higher limits. - Minimum age and the cut-off date (age counted on which date) come from each circular — read the circular, not Facebook posts. No separate higher age for quota groups in the general law; circular is final. Age is counted from SSC certificate date of birth normally — mismatch between NID and certificate must be fixed before applying. CHECK OFFICIAL circular on bpsc.gov.bd / organisation site / Teletalk application page before paying fee.",
+ "source": "Prothom Alo + Daily Star + Financial Express 5-6 Apr 2026 parliament reports; Ordinance 11 of 2024 + 2025 amendment preserving >32 limits; checked 2026-12-20. Circular CHECK OFFICIAL."
+},
+{
+ "id": "transport-dhaka-elevated-expressway-toll",
+ "topic": "transport",
+ "keywords": [
+  "এলিভেটেড এক্সপ্রেসওয়ে টোল",
+  "elevated expressway toll",
+  "ঢাকা উড়ালসড়ক টোল",
+  "expressway car toll 80",
+  "kawla banani expressway"
+ ],
+ "text": "- Dhaka Elevated Expressway: Kawla (near Hazrat Shahjalal International Airport) towards Kutubkhali/Jatrabari via Banani-Tejgaon-Moghbazar-Kamalapur corridor, ~19.73 km designed; partially opened Sep 2023, full route still under construction (reported ~81% Sep 2026, completion target end-2028 — CHECK OFFICIAL Bangladesh Bridge Authority bba.gov.bd). Do not promise full airport-to-Jatrabari drive until official opening notice. - Toll per transit (govt Aug 2023 rates, still reported Nov 2026, CHECK OFFICIAL): car/taxi/jeep/SUV/microbus under 16 seats/light truck under 3 tonnes Tk 80; bus/minibus 16+ seats Tk 160; medium truck up to 6 wheels Tk 320; truck over 6 wheels Tk 400. Some websites wrongly show car Tk 160 — that is the bus rate. - Motorcycles, auto-rickshaws, rickshaws, pedestrians NOT allowed. Follow speed limit/signs, no stopping except emergency. Toll can be revised by gazette — confirm bba.gov.bd before travel budgeting.",
+ "source": "Dhaka Tribune 3 Nov 2026 BBA toll list (80/160/320/400, banned vehicles, 19.73 km); Prothom Alo construction status Sep 2026; checked 2026-12-20. Toll/status CHECK OFFICIAL bba.gov.bd."
+},
+{
+ "id": "science-newton-laws-motion",
+ "topic": "science",
+ "keywords": [
+  "নিউটনের সূত্র",
+  "newton laws motion",
+  "জড়তা সূত্র",
+  "F=ma",
+  "ক্রিয়া প্রতিক্রিয়া",
+  "newtoner sutro",
+  "inertia law"
+ ],
+ "text": "- Newton's three laws of motion (Principia, 1687), basis of classical mechanics. 1st law (inertia): body at rest stays at rest, body moving at constant speed in straight line keeps moving, unless net external force acts. Example: passenger lurches forward when bus brakes — body tries to keep moving. 2nd law: net force F = mass m x acceleration a (F=ma); units newton = kg x m/s^2. Same force accelerates light object more; example a=F/m: F=20 N, m=5 kg => a=4 m/s^2. 3rd law (action-reaction): if A exerts force on B, B exerts equal opposite force on A; pair acts on DIFFERENT bodies so they do not cancel. Example: walking pushes ground backward, ground pushes you forward; rocket pushes gas down, gas pushes rocket up. - Exam guard: weight W=mg is a force (newton), mass is kg — do not write mass in newton. Friction/air resistance are real forces; 'no force' in school problems usually means net force zero.",
+ "source": "Britannica Newton's laws of motion summary + mechanics (1687, inertia, F=ma, action-reaction) checked 2026-12-20."
+},
+{
+ "id": "edu-buet-admission-2026-27",
+ "topic": "education",
+ "keywords": [
+  "বুয়েট ভর্তি",
+  "buet admission",
+  "buet vorti",
+  "বুয়েট ভর্তি পরীক্ষা",
+  "buet eligibility gpa",
+  "engineering admission buet"
+ ],
+ "text": "- BUET undergraduate admission 2026-27 (session-specific, CHECK OFFICIAL buet.ac.bd every year): online application 1 Dec 2026-7 Jan 2027, fee payment to 8 Jan, admission test 1 Feb 2027; 1,309 seats in 14 departments (incl. 4 reserved ethnic-minority). - Eligibility BD boards: SSC/Dakhil/equivalent science (Maths, Physics, Chemistry) GPA at least 4.00/5.00; HSC/Alim/equivalent GPA 5.00 overall AND GP 5.00 separately in Higher Mathematics, Physics, Chemistry. Pass years: SSC 2023/2024 + HSC 2026 (SSC 2023 + HSC 2025 only if revised result after 2 Dec 2025). Already sat/eligible for BUET test before = cannot apply again. English medium: O Level B in 5 subjects incl. Maths/Physics/Chemistry/English; A Level two A + one B in Maths/Physics/Chemistry. - Shortlist: max 10,000 eligible applicants sit test, ranked by HSC Higher Maths+Physics+Chemistry marks. Module A (engineering/URP): Higher Maths, Physics, Chemistry, 600 marks, minimum 200 to qualify; Biomedical also HSC Biology GP 4.00+. Architecture Module B (drawing/spatial) 400 marks, minimum 160. - Mix-up guard: GPA 5.00 in HSC alone is NOT enough — subject GP 5.00 in all three is mandatory, and shortlist is by marks. Dates/fees/seats change yearly: official site-এ যাচাই করে নিন: buet.ac.bd.",
+ "source": "BUET admission guidelines 2026-27 via Prothom Alo 23 Nov 2026 + Daily Campus/Financial Express/Jago News cross-checked 2026-12-20; session figures CHECK OFFICIAL buet.ac.bd."
+},
+{
+ "id": "tech-online-fraud-report-cid",
+ "topic": "tech",
+ "keywords": [
+  "অনলাইন প্রতারণা অভিযোগ",
+  "online fraud report",
+  "সাইবার পুলিশ অভিযোগ",
+  "cid cyber police",
+  "bkash fraud report",
+  "প্রতারণা টাকা ফেরত",
+  "cyber@police.gov.bd"
+ ],
+ "text": "- Money just sent to fraudster: act in minutes. Call provider first and ask freeze/flag with TrxID: bKash 16247, Nagad 16167, Rocket 16216, or bank hotline; keep complaint/ticket number. Emergency/threat/blackmail happening now: 999. - Report: nearest police station GD/case, and CID Cyber Police Centre (Malibagh, Dhaka) hotline 01320-010148, email cyber@police.gov.bd; women facing harassment/blackmail/image abuse: Police Cyber Support for Women 01320-000888, cybersupport.women@police.gov.bd. Online GD: gd.police.gov.bd where applicable. Bank/MFS refuses: Bangladesh Bank complaint cell 16236 after provider's written final response. - Evidence: screenshots with full URL/profile link, phone/wallet numbers, TrxID, date-time, chat/call log, receipts — do not delete chat, do not edit screenshots. - Scam guard: cybercrime.gov.bd is NOT a verified government portal (reported empty/private certificate) — do not send NID/OTP/money there or to anyone promising 'money recovery for fee'. Police/provider never ask OTP/PIN. Recovery is not guaranteed; speed + evidence improve chance. Numbers CHECK OFFICIAL police.gov.bd.",
+ "source": "CID Cyber Police Centre / PCSW / Bangladesh Bank contacts cross-checked across Dec 2026 reporting guides; cybercrime.gov.bd warning; checked 2026-12-20. Numbers CHECK OFFICIAL."
+},
+{
+ "id": "study-plant-animal-cell",
+ "topic": "study",
+ "keywords": [
+  "উদ্ভিদ কোষ প্রাণী কোষ",
+  "plant cell animal cell",
+  "কোষের পার্থক্য",
+  "mitochondria chloroplast",
+  "kosh parthokko",
+  "cell wall vacuole"
+ ],
+ "text": "- Both plant and animal cells are eukaryotic: nucleus (DNA, controls cell), cell membrane, cytoplasm, mitochondria (aerobic respiration, releases energy — 'powerhouse'), ribosomes (protein making). - Plant cell extra: cellulose cell wall outside membrane (strength, fixed shape), chloroplasts with chlorophyll in green parts (photosynthesis; root cells have none), one large central vacuole with cell sap (turgor, keeps plant firm). Stores food as starch. - Animal cell: no cell wall (flexible/round shape), no chloroplasts (must eat food), small vacuoles or none, lysosomes (break down waste), stores glycogen. - Exam guards: mitochondria present in BOTH (plant cells also respire, day and night — photosynthesis is extra, not instead of respiration); cell wall is NOT the same as cell membrane (plant cell has both); bacteria are prokaryotic (no true nucleus), different from both. Diagram labels: nucleus, cytoplasm, membrane, mitochondria in both; add wall, chloroplast, large vacuole only for plant.",
+ "source": "Britannica plant vs animal cells (eukaryotic, mitochondria both, wall/chloroplast/large vacuole plant, lysosomes animal) checked 2026-12-20."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
