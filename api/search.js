@@ -69,7 +69,7 @@ const WIKI_TIMEOUT_MS = 5000;  // one full-text search request
 const TAVILY_TIMEOUT_MS = 3500;
 // Once one source returns results, wait this long for the parallel sources
 // so their results can be merged in, instead of hanging on a slow loser.
-const MERGE_GRACE_MS = 2800; // Bing (~1-2s) must not be cut off by fast Wikipedia
+const MERGE_GRACE_MS = 1500; // merge window; 2.8s pushed total past the client's old 7s abort
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
   '(KHTML, like Gecko) Chrome/126.0 Safari/537.36';
@@ -956,6 +956,21 @@ module.exports = async function handler(req, res) {
     let results = [];
 
     const keywords = extractKeywords(query);
+    // Explicit Wikipedia ask: Wikipedia only, return as soon as it
+    // answers. Waiting on Bing/DDG merge grace made the client abort
+    // the whole search and chat fell back despite Wikipedia working.
+    if (/wikipedia|উইকিপিডিয়া|উইকিপিডিয়া/i.test(query)) {
+      const wikiOnly = await collectMerged(
+        wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining())),
+        Date.now() + Math.min(5500, remaining()));
+      const ranked = rankResults(wikiOnly, keywords, query);
+      if (ranked.length) {
+        cacheSet(cacheKey, ranked);
+        res.setHeader('Cache-Control', 'public, max-age=300');
+        return sendJson(res, 200, { results: ranked });
+      }
+      // Wikipedia returned nothing: fall through to full search below.
+    }
     const webQuery = expandWebQuery(query, keywords);
     const rankTokens = keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery;
     const official = officialSources(query);

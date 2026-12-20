@@ -945,20 +945,71 @@ function searchContextAnswer(rawText, searchContext) {
     const url = lines.find(x => /^https?:\/\//.test(x)) || '';
     const title = (lines[0] || '').replace(/^\[\d+\]\s*/, '').replace(/\s*\(Wikipedia.*$/, '').replace(/\s*\([^)]*\)\s*$/, '');
     const snippet = lines.filter(x => x !== lines[0] && x !== url).join(' ').trim();
-    if (snippet.length >= 40) parsed.push({ title, url, snippet });
+    if (snippet.length >= 25) parsed.push({ title, url, snippet });
   }
   if (!parsed.length) return null;
-  parsed.sort((a, b) =>
-    (/wikipedia\.org/.test(b.url) ? 1 : 0) - (/wikipedia\.org/.test(a.url) ? 1 : 0));
-  const best = parsed[0];
   const bn = /[\u0980-\u09FF]/.test(text) ||
     /\b(ki|keno|kothay|kobe|koto|somporke|bolo|bolun|jante|chai|theke)\b/i.test(text);
+  const score = (r) => (/wikipedia\.org/.test(r.url) ? 2 : 0) +
+    (bn && /\/\/bn\.wikipedia\.org/.test(r.url) ? 2 : 0) +
+    (!bn && /\/\/en\.wikipedia\.org/.test(r.url) ? 1 : 0);
+  parsed.sort((a, b) => score(b) - score(a));
+  const best = parsed[0];
   const wiki = /wikipedia\.org/.test(best.url);
   const head = bn
     ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n'
     : (wiki ? 'According to Wikipedia' : 'From web search') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n';
   return head + best.snippet.slice(0, 900) +
     (best.url ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + best.url : '');
+}
+
+// Server-side Wikipedia rescue: if the client search timed out / was
+// dropped (live Tangail fallback: client aborted /api/search at 7s
+// while the server budget was 8.5s, so chat never saw the article),
+// an explicit-Wikipedia or encyclopaedic ask fetches Wikipedia here
+// directly (bn + en in parallel, ~4s cap) and the extractive answer
+// above can use it even when every provider is quota-limited.
+async function fetchWikipediaContext(rawText) {
+  const text = String(rawText || '').trim();
+  const explicit = /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text);
+  const encyclopaedic = /(সম্পর্কে|ইতিহাস|জীবনী|রাজধানী|জনসংখ্যা|tell me about|information about|who is|what is|where is|history of|biography)/i.test(text);
+  if (!explicit && !encyclopaedic) return ''; // never slow ordinary chat
+  if (/(গল্প|কবিতা|ক্যাপশন|জোকস|story|poem|joke|caption)/i.test(text)) return '';
+  const stop = new Set('কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই তথ্য দাও দিন থেকে উইকিপিডিয়া উইকিপিডিয়া wikipedia the a an of in on about tell me please what who where when why how is are was were'.split(' '));
+  const tokens = (text.match(/[\p{L}\p{M}\p{N}]+/gu) || []).filter(t => !stop.has(t.toLowerCase()));
+  const query = tokens.join(' ').trim();
+  if (!query) return '';
+  const bnToEn = { 'টাঙ্গাইল':'Tangail','টাঙ্গাইলের':'Tangail','ঢাকা':'Dhaka','বাংলাদেশ':'Bangladesh','চট্টগ্রাম':'Chattogram','খুলনা':'Khulna','রাজশাহী':'Rajshahi','সিলেট':'Sylhet','বরিশাল':'Barishal','রংপুর':'Rangpur','ময়মনসিংহ':'Mymensingh','কুমিল্লা':'Cumilla','গাজীপুর':'Gazipur' };
+  const enQuery = tokens.map(t => bnToEn[t] || (/[\u0980-\u09FF]/.test(t) ? '' : t)).filter(Boolean).join(' ').trim();
+  const langs = /[\u0980-\u09FF]/.test(text) ? ['bn', 'en'] : ['en'];
+  const one = async (lang) => {
+    const q = lang === 'en' && enQuery ? enQuery : query;
+    const params = new URLSearchParams({ action:'query', generator:'search', gsrsearch:q,
+      gsrnamespace:'0', gsrlimit:'2', prop:'extracts|info|pageprops', exintro:'1',
+      explaintext:'1', exchars:'700', inprop:'url', ppprop:'disambiguation',
+      format:'json', formatversion:'2' });
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 4000);
+    try {
+      const res = await fetch('https://' + lang + '.wikipedia.org/w/api.php?' + params.toString(),
+        { headers: { 'User-Agent': 'MilrSearch/1.0 (https://milr-gamma.vercel.app)', Accept: 'application/json' }, signal: ctrl.signal });
+      if (!res.ok) return [];
+      const data = await res.json();
+      const pages = data && data.query && Array.isArray(data.query.pages) ? data.query.pages : [];
+      return pages.filter(pg => pg && pg.title && pg.extract && !(pg.pageprops && 'disambiguation' in pg.pageprops))
+        .sort((a,b)=>(a.index||99)-(b.index||99)).slice(0,2)
+        .map(pg => ({ title: pg.title, lang,
+          url: pg.fullurl || ('https://' + lang + '.wikipedia.org/wiki/' + encodeURIComponent(String(pg.title).replace(/ /g,'_'))),
+          snippet: String(pg.extract).replace(/\s+/g,' ').trim().slice(0,650) +
+            (pg.touched ? ' [Wikipedia, updated ' + String(pg.touched).slice(0,10) + ']' : '') }));
+    } catch (e) { return []; } finally { clearTimeout(timer); }
+  };
+  try {
+    const groups = await Promise.all(langs.map(one));
+    const flat = groups.flat().filter(r => r.snippet.length >= 25);
+    if (!flat.length) return '';
+    return flat.map((r,i) => '[' + (i+1) + '] ' + r.title + ' (Wikipedia (' + r.lang + '))\n' + r.url + '\n' + r.snippet).join('\n\n').slice(0, 3000);
+  } catch (e) { return ''; }
 }
 
 // --- Phase 1 trust meta ---------------------------------------------------
@@ -1038,7 +1089,7 @@ module.exports = async function handler(req, res) {
 
   const image = validateImage(payload && payload.image);
   if (image === false) return sendJson(res, 400, { error: 'bad_image' });
-  const searchContext = validateSearchContext(payload && payload.searchContext);
+  let searchContext = validateSearchContext(payload && payload.searchContext);
   const requestId = validateRequestId(payload && payload.requestId);
   // Compact payload: assemble the system prompt server-side. Only when
   // the client sent no system message of its own — old cached clients
@@ -1085,6 +1136,11 @@ module.exports = async function handler(req, res) {
   const gate = user ? userDailyGate(req, res, requestId) : guestGate(req, res, requestId);
   if (gate.blocked) return;
   if (!user) commitGuest(res, gate);
+  // Wikipedia rescue (see fetchWikipediaContext): client search may
+  // have timed out; never answer an explicit Wikipedia ask blind.
+  if (!searchContext && !image && lastUser) {
+    try { searchContext = await fetchWikipediaContext(lastUser.content); } catch (e) { searchContext = ''; }
+  }
 
   // Build the racer list: enabled providers whose key env var is set,
   // silently skipping absent keys. Vision races Gemini only, so an image
@@ -1199,8 +1255,9 @@ module.exports = async function handler(req, res) {
       { id: 'pollinations-openai-tiny', kind: 'openai', model: 'openai', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true }
     );
     let delay = 400;
+    const fallbackDeadline = Date.now() + 26000; // return extractive/local answer before platform kills the function
     for (const fb of textFallbacks) {
-      if (winner || clientGone) break;
+      if (winner || clientGone || Date.now() > fallbackDeadline) break;
       const k = (process.env[fb.apiKeyEnv] || '').trim();
       if (!k && !fb.noKeyOk) continue;
       await sleepMs(delay); delay = Math.min(delay * 2, 1600); // silent retry backoff
