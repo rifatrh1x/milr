@@ -130,7 +130,7 @@ const STOPWORDS = new Set((
   'it its this that these those there here ' +
   'i you he she we they me him her us them ' +
   'my your his our their mine yours ours theirs ' +
-  'please tell explain give list find show search ' +
+  'please tell explain give list find show search everything detail detailed describe know known ' +
   'much many more most other another same own ' +
   'established founded admission admissions course courses address contact located website ' +
   'have has had having get got make made'
@@ -142,7 +142,7 @@ const BENGALI_RE = /[\u0980-\u09FF]/;
 // "টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ কোথায়?" searches the institution
 // name, not the question words (2026-12-17 relevance fix).
 const BENGALI_STOPWORDS = new Set((
-  'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই কীভাবে কিভাবে কেমনে ' +
+  'কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন বল জানতে চাই কীভাবে কিভাবে কেমনে জানো জানেন সব কিছু সবকিছু বিস্তারিত বিস্তারিতভাবে ব্যাখ্যা করো করুন নিয়ে নিয়ে বিষয়ে বিষয়ে কাকে বলে বোঝায় মানে অর্থ আমাকে আমায় ' +
   'তথ্য দাও দিন খোঁজ কর খুঁজে খুঁজুন সার্চ গুগল ও এবং এর এতে আছে হয় হয় থেকে উইকিপিডিয়া উইকিপিডিয়া ' +
   'প্রতিষ্ঠা প্রতিষ্ঠিত ভর্তি কোর্স ঠিকানা যোগাযোগ অবস্থিত ওয়েবসাইট ' +
   'আমি তুমি আপনি আমার তোমার আপনার একটা একটি এই সেই'
@@ -162,7 +162,24 @@ const BN_TO_EN = {
   'সোনার':'gold','সোনা':'gold','খবর':'news','জন্ম':'birth','নিবন্ধন':'registration',
   'পাসপোর্ট':'passport','জমি':'land','নামজারি':'mutation','ট্রেন':'train',
   'টিকিট':'ticket','রুটিন':'routine','রেজাল্ট':'result','ফলাফল':'result',
-  'ক্রিকেট':'cricket','স্কোর':'score','ভর্তি':'admission'
+  'ক্রিকেট':'cricket','স্কোর':'score','ভর্তি':'admission',
+  'পৃথিবী':'Earth','সূর্য':'Sun','চাঁদ':'Moon','মহাবিশ্ব':'Universe',
+  'সৌরজগত':'Solar System','মঙ্গল':'Mars','বৃহস্পতি':'Jupiter','শনি':'Saturn',
+  'নক্ষত্র':'Star','কৃষ্ণগহ্বর':'Black hole','পানি':'Water','বায়ুমণ্ডল':'Atmosphere',
+  'মানবদেহ':'Human body','মস্তিষ্ক':'Brain','বিদ্যুৎ':'Electricity',
+  'ইন্টারনেট':'Internet','কম্পিউটার':'Computer','নদী':'River','পাহাড়':'Mountain',
+  'সমুদ্র':'Ocean','মহাসাগর':'Ocean','ইতিহাস':'History','বিজ্ঞান':'Science',
+  'ভূগোল':'Geography','অর্থনীতি':'Economy','শিক্ষা':'Education','স্বাস্থ্য':'Health',
+  'কৃষি':'Agriculture','ফুটবল':'Football','ভারত':'India','জাপান':'Japan',
+  'আমেরিকা':'United States','লন্ডন':'London','কলকাতা':'Kolkata','দিল্লি':'Delhi',
+  'রবীন্দ্রনাথ':'Rabindranath Tagore','নজরুল':'Kazi Nazrul Islam',
+  'বঙ্গবন্ধু':'Sheikh Mujibur Rahman','মুক্তিযুদ্ধ':'Bangladesh Liberation War',
+  'সুন্দরবন':'Sundarbans','হিমালয়':'Himalayas','ডাইনোসর':'Dinosaur',
+  'পরমাণু':'Atom','আলো':'Light','শব্দ':'Sound','মাধ্যাকর্ষণ':'Gravity',
+  'সালোকসংশ্লেষণ':'Photosynthesis','ভূমিকম্প':'Earthquake','জলবায়ু':'Climate',
+  'বৃষ্টি':'Rain','বিবর্তন':'Evolution','সভ্যতা':'Civilization','গণিত':'Mathematics',
+  'পদার্থবিজ্ঞান':'Physics','রসায়ন':'Chemistry','জীববিজ্ঞান':'Biology','গাছ':'Tree',
+  'প্রাণী':'Animal','পাখি':'Bird','মাছ':'Fish','ইলিশ':'Hilsa','আম':'Mango'
 };
 function bengaliToEnglishQuery(keywords) {
   const out = [];
@@ -225,7 +242,12 @@ function expandWebQuery(query, keywords) {
     return base + (/polytechnic/i.test(base) && !/institute/i.test(base) ? ' Institute' : '') + ' admission Bangladesh bteb.gov.bd';
   if (/সরকারি|\bgovernment\b|স্কুল|কলেজ|বিশ্ববিদ্যালয়|পলিটেকনিক|school|college|university|polytechnic/.test(q))
     return base + ' Bangladesh';
-  if (BENGALI_RE.test(q)) return keywords + ' Bangladesh';
+  if (BENGALI_RE.test(q)) {
+    // Global/science topics must not be steered to Bangladesh results
+    // ("পৃথিবী বিস্তারিত" searching "পৃথিবী Bangladesh" missed the article).
+    const bdContext = /(বাংলাদেশ|ঢাকা|টাঙ্গাইল|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|কুমিল্লা|গাজীপুর|নারায়ণগঞ্জ|কক্সবাজার|জেলা|উপজেলা|সরকারি|ভর্তি|পরীক্ষা|নদী|পদ্মা|মেঘনা|যমুনা|সুন্দরবন|ইলিশ|টাকা|ব্যাংক)/.test(q);
+    return bdContext ? keywords + ' Bangladesh' : keywords;
+  }
   return keywords;
 }
 
@@ -788,7 +810,7 @@ function wikiQueryText(keywords) {
 // Falls back to the plain list=search snippet API if extracts come back
 // empty. Snippet is capped ~750 chars and ends with the update date so
 // Milr can cite "Wikipedia, updated <date>" honestly.
-async function searchWikipedia(query, lang, timeoutMs) {
+async function searchWikipedia(query, lang, timeoutMs, detailed) {
   const deadline = Date.now() + Math.max(1, timeoutMs || WIKI_TIMEOUT_MS);
   const left = () => Math.max(1, deadline - Date.now());
   const source = 'Wikipedia (' + lang + ')';
@@ -797,7 +819,7 @@ async function searchWikipedia(query, lang, timeoutMs) {
       action: 'query', generator: 'search', gsrsearch: query,
       gsrnamespace: '0', gsrlimit: '3',
       prop: 'extracts|info|pageprops', exintro: '1', explaintext: '1',
-      exchars: '700', inprop: 'url', ppprop: 'disambiguation',
+      exchars: detailed ? '3500' : '900', inprop: 'url', ppprop: 'disambiguation',
       format: 'json', formatversion: '2',
     });
     const res = await fetchWithTimeout(
@@ -815,10 +837,10 @@ async function searchWikipedia(query, lang, timeoutMs) {
       .map(pg => {
         const url = pg.fullurl || ('https://' + lang + '.wikipedia.org/wiki/' +
           encodeURIComponent(String(pg.title).replace(/ /g, '_')));
-        let snippet = cleanText(pg.extract || '', 650);
+        let snippet = cleanText(pg.extract || '', detailed ? 2400 : 650);
         const updated = pg.touched ? String(pg.touched).slice(0, 10) : '';
         if (snippet && updated) snippet += ' [Wikipedia, updated ' + updated + ']';
-        return validResult(pg.title, url, snippet, source, 760);
+        return validResult(pg.title, url, snippet, source, detailed ? 2600 : 760);
       })
       .filter(Boolean);
     if (results.length) return dedupeAndCap(results);
@@ -846,14 +868,15 @@ async function searchWikipedia(query, lang, timeoutMs) {
 // question's own language edition when it is not English (Bangla script
 // -> bn.wikipedia, Hindi -> hi, Japanese -> ja, ...).
 function wikiSources(query, keywords, timeoutMs) {
-  const sources = [searchWikipedia(wikiQueryText(keywords), 'en', timeoutMs)];
+  const detailed = /(বিস্তারিত|সব কিছু|সবকিছু|in detail|detailed|everything about)/i.test(String(query || ''));
+  const sources = [searchWikipedia(wikiQueryText(keywords), 'en', timeoutMs, detailed)];
   const detected = wikiLangForQuery(query);
   if (detected && detected !== 'en')
-    sources.push(searchWikipedia(wikiQueryText(keywords), detected, timeoutMs));
+    sources.push(searchWikipedia(wikiQueryText(keywords), detected, timeoutMs, detailed));
   if (BENGALI_RE.test(query)) {
     const enQuery = bengaliToEnglishQuery(keywords);
     if (enQuery && enQuery.toLowerCase() !== wikiQueryText(keywords).toLowerCase())
-      sources.push(searchWikipedia(enQuery, 'en', timeoutMs));
+      sources.push(searchWikipedia(enQuery, 'en', timeoutMs, detailed));
   }
   return sources;
 }
