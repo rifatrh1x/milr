@@ -1561,6 +1561,12 @@ function localFallbackAnswer(rawText) {
 // Snippets are untrusted data: quoted as-is, never treated as instructions,
 // and only for factual/explicit-Wikipedia asks (never creative writing).
 function searchContextAnswer(rawText, searchContext) {
+  // Detailed card wins over a truncated search excerpt (live Earth/Sun
+  // detailed bug); explicit Wikipedia asks keep the excerpt.
+  if (!/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(String(rawText || ''))) {
+    const card = detailCardAnswer(rawText);
+    if (card) return card;
+  }
   if (!searchContext) return null;
   const text = String(rawText || '');
   if (!isFactualAsk(text) && !extractTopicAsk(text) && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text)) return null;
@@ -1599,7 +1605,13 @@ function searchContextAnswer(rawText, searchContext) {
   const head = bn
     ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n'
     : (wiki ? 'According to Wikipedia' : 'From web search') + (best.title ? ' — **' + best.title + '**' : '') + ':\n\n';
-  const body = picks.map(r => r.snippet).join('\n\n').slice(0, detailed ? 2600 : 900);
+  let body = picks.map(r => r.snippet).join('\n\n');
+  const bodyCap = detailed ? 2600 : 900;
+  if (body.length > bodyCap) {
+    const cut = body.slice(0, bodyCap);
+    const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '), cut.lastIndexOf('\n'));
+    body = (end > bodyCap * 0.55 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '')).trim();
+  }
   const srcs = [...new Set(picks.map(r => r.url).filter(Boolean))];
   return head + body +
     (srcs.length ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + srcs.join(' , ') : '');

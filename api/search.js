@@ -92,13 +92,18 @@ async function fetchWithTimeout(url, options, timeoutMs) {
 }
 
 function cleanText(value, maxChars) {
-  return String(value || '')
+  const s = String(value || '')
     .replace(/\s+/g, ' ')
     // Tag-stripping leaves "Bangladesh ." — pull punctuation back in.
     .replace(/\s+([.,;:!?%\)\]])/g, '$1')
     .replace(/([\(\[])\s+/g, '$1')
-    .trim()
-    .slice(0, maxChars);
+    .trim();
+  if (s.length <= maxChars) return s;
+  // Never truncate mid-word/mid-sentence (live detailed excerpt bug):
+  // cut at the last sentence end, else the last whole word.
+  const cut = s.slice(0, maxChars);
+  const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '));
+  return (end > maxChars * 0.55 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '')).trim();
 }
 
 function validResult(title, url, snippet, source, maxSnippetChars) {
@@ -867,8 +872,11 @@ async function searchWikipedia(query, lang, timeoutMs, detailed) {
 // Wikipedia source promises for a query: English always, plus the
 // question's own language edition when it is not English (Bangla script
 // -> bn.wikipedia, Hindi -> hi, Japanese -> ja, ...).
-function wikiSources(query, keywords, timeoutMs) {
-  const detailed = /(বিস্তারিত|সব কিছু|সবকিছু|in detail|detailed|everything about)/i.test(String(query || ''));
+function wikiSources(query, keywords, timeoutMs, detailedFlag) {
+  // The client searches the clean topic only, so the বিস্তারিত flag is
+  // lost from the query text — it rides as &detailed=1 instead. Without
+  // it a detailed ask got a 650-char truncated excerpt.
+  const detailed = !!detailedFlag || /(বিস্তারিত|সব কিছু|সবকিছু|in detail|detailed|everything about)/i.test(String(query || ''));
   const sources = [searchWikipedia(wikiQueryText(keywords), 'en', timeoutMs, detailed)];
   const detected = wikiLangForQuery(query);
   if (detected && detected !== 'en')
@@ -928,6 +936,14 @@ function collectMerged(promises, deadline) {
   });
 }
 
+function readDetailed(req) {
+  if (req.query && (req.query.detailed === '1' || req.query.detailed === 'true')) return true;
+  try {
+    const url = new URL(req.url || '', 'http://localhost');
+    const d = url.searchParams.get('detailed');
+    return d === '1' || d === 'true';
+  } catch (e) { return false; }
+}
 function readQuery(req) {
   if (req.query && typeof req.query.q === 'string') return req.query.q;
   try {
@@ -967,7 +983,8 @@ module.exports = async function handler(req, res) {
 
     const query = readQuery(req).trim().slice(0, MAX_QUERY_CHARS);
     if (!query) return sendJson(res, 400, { results: [], error: 'missing_q' });
-    const cacheKey = query.toLowerCase().replace(/\s+/g, ' ');
+    const detailedFlag = readDetailed(req);
+    const cacheKey = query.toLowerCase().replace(/\s+/g, ' ') + (detailedFlag ? '|detailed' : '');
     const cached = cacheGet(cacheKey);
     if (cached) {
       res.setHeader('Cache-Control', 'public, max-age=300');
@@ -984,7 +1001,7 @@ module.exports = async function handler(req, res) {
     // the whole search and chat fell back despite Wikipedia working.
     if (/wikipedia|উইকিপিডিয়া|উইকিপিডিয়া/i.test(query)) {
       const wikiOnly = await collectMerged(
-        wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining())),
+        wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining()), detailedFlag),
         Date.now() + Math.min(5500, remaining()));
       const ranked = rankResults(wikiOnly, keywords, query);
       if (ranked.length) {
@@ -1004,7 +1021,7 @@ module.exports = async function handler(req, res) {
       const tavilyUntil = Date.now() + Math.min(5500, remaining());
       const mergedTavily = await collectMerged([
         searchTavily(query, tavilyKey, Math.min(TAVILY_TIMEOUT_MS, remaining())),
-        ...wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining())),
+        ...wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining()), detailedFlag),
       ], tavilyUntil);
       results = rankResults(mergeResults([official, mergedTavily], 15), rankTokens, query);
       if (results.length < 2) results = []; // fall through to full sources
@@ -1016,7 +1033,7 @@ module.exports = async function handler(req, res) {
         const sources = [
           searchBing(webQuery, Math.min(BING_TIMEOUT_MS, left())),
           searchDuckDuckGo(webQuery, Math.min(DDG_TIMEOUT_MS, left())),
-          ...wikiSources(query, keywords, wikiTimeout),
+          ...wikiSources(query, keywords, wikiTimeout, detailedFlag),
         ];
         if (/আবহাওয়া|আবহাওয়া|\bweather\b/i.test(query))
           sources.unshift(searchWeatherData(query, keywords, Math.min(BING_TIMEOUT_MS, left())));
