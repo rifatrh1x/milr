@@ -2865,7 +2865,14 @@ function perMinuteOk() {
 }
 function friendlyFailText(userText) {
   const gq = String(userText||'').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim();
-  if (/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|কেমন আছ|আসসালামু আলাইকুম|সালাম|হাই|হ্যালো|hi|hello|hey|ki khobor|kemon acho)$/.test(gq))
+  // Language matching: English greeting -> English, Bengali/Banglish -> Bengali.
+  if (/^(hi|hello|hey)$/.test(gq))
+    return "Hello! 😊 I'm Milr. What would you like to know?";
+  if (/^(how are you|how are you doing)$/.test(gq))
+    return "I'm doing well, thank you! 😊 How are you? What would you like to know today?";
+  if (/^(assalamu alaikum|salam)$/.test(gq))
+    return 'Wa alaikum assalam! 😊 How are you? How can I help you?';
+  if (/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|কেমন আছ|আসসালামু আলাইকুম|সালাম|হাই|হ্যালো|ki khobor|kemon acho|kemon achen)$/.test(gq))
     return 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।';
   const bn = /[\u0980-\u09FF]/.test(userText || '') || uiLang() === 'bn' ||
     /\b(ami|amar|tumi|kemon|bangla|bolo|koro|chai|hobe|ache)\b/i.test(userText || '');
