@@ -805,10 +805,23 @@ const INSTANT_FACTS = [
   [/রাজধানী|capital of bangladesh|bangladesh.*capital/i, null], // handled below for language
 ];
 function factAnswer(q){
-  const bn=/[\u0980-\u09FF]/.test(q);
+  const bn=/[\u0980-\u09FF]/.test(q) || /\b(bikhyato|bikkhato|khabar|misti|mishti|gravity ki)\b/.test(q); // Banglish -> Bangla script
   if(/(বাংলাদেশ.*রাজধানী|রাজধানী.*(কোথায়|কি|কী)|capital of bangladesh)/i.test(q)) return bn?'বাংলাদেশের রাজধানী **ঢাকা**।':'The capital of Bangladesh is **Dhaka**.';
   if(/(কয়টি জেলা|কয়টি জেলা|how many districts)/i.test(q)) return bn?'বাংলাদেশে **৬৪টি জেলা** ও **৮টি বিভাগ** আছে।':'Bangladesh has **64 districts** and **8 divisions**.';
   if(/photosynthesis|সালোকসংশ্লেষণ/i.test(q)) return bn?'**সালোকসংশ্লেষণ** হলো গাছের খাবার বানানোর প্রক্রিয়া: সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড দিয়ে গাছ গ্লুকোজ তৈরি করে ও অক্সিজেন ছাড়ে।':'**Photosynthesis** is how plants make food using sunlight, water and carbon dioxide, producing glucose and releasing oxygen.';
+  // Tangail famous food (2026-12-20 screenshot: clear question got the
+  // generic clarification twice when providers were quota-limited).
+  // Direct verified answer, never depends on a provider: Porabari
+  // chomchom + Madhupur pineapple are GI products (tangail-district chunk).
+  if(/(টাঙ্গাইল.*(বিখ্যাত|প্রসিদ্ধ|নামকরা).*(খাবার|মিষ্টি|খাদ্য)|(খাবার|মিষ্টি).*(টাঙ্গাইল)|পোড়াবাড়ি.*চমচম|চমচম.*(কোথাকার|কোন জেলার|বিখ্যাত)|tangail.*(famous|known for).*(food|sweet|dish)|(famous|known).*(food|sweet).*tangail|porabari (chamcham|chomchom)|tangail.*(bikhyato|bikkhato).*(khabar|misti|mishti))/i.test(q))
+    return bn?'টাঙ্গাইলের সবচেয়ে বিখ্যাত খাবার হলো **পোড়াবাড়ির চমচম** — এটি টাঙ্গাইলের GI-স্বীকৃত মিষ্টি। এছাড়া **মধুপুরের আনারস**ও টাঙ্গাইলের বিখ্যাত GI পণ্য।':'The most famous food of Tangail is **Porabari chomchom**, its GI-recognised sweet. **Madhupur pineapple** is another famous GI product of Tangail.';
+  if(/(জাতীয় ফল|national fruit)/i.test(q)) return bn?'বাংলাদেশের জাতীয় ফল **কাঁঠাল**।':'The national fruit of Bangladesh is the **jackfruit**.';
+  if(/(জাতীয় ফুল|national flower)/i.test(q)) return bn?'বাংলাদেশের জাতীয় ফুল **শাপলা**।':'The national flower of Bangladesh is the **shapla (water lily)**.';
+  if(/(জাতীয় পাখি|national bird)/i.test(q)) return bn?'বাংলাদেশের জাতীয় পাখি **দোয়েল**।':'The national bird of Bangladesh is the **doel (oriental magpie-robin)**.';
+  if(/(জাতীয় পশু|national animal)/i.test(q)) return bn?'বাংলাদেশের জাতীয় পশু **রয়েল বেঙ্গল টাইগার**।':'The national animal of Bangladesh is the **Bengal tiger**.';
+  if(/(জাতীয় মাছ|national fish)/i.test(q)) return bn?'বাংলাদেশের জাতীয় মাছ **ইলিশ**।':'The national fish of Bangladesh is the **hilsa (ilish)**.';
+  if(/(পানির সংকেত|পানির রাসায়নিক সংকেত|chemical formula of water|water formula)/i.test(q)) return bn?'পানির রাসায়নিক সংকেত **H₂O** — দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু দিয়ে তৈরি।':'The chemical formula of water is **H₂O** — two hydrogen atoms and one oxygen atom.';
+  if(/(মাধ্যাকর্ষণ|what is gravity|gravity ki)/i.test(q)) return bn?'**মাধ্যাকর্ষণ** হলো ভরযুক্ত বস্তুদের পরস্পরকে আকর্ষণ করার বল — এই বলেই পৃথিবী আমাদের মাটির দিকে টেনে রাখে।':'**Gravity** is the attraction between objects with mass — it is what pulls us toward the Earth.';
   let m=q.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/^(কত|what is|calculate)\s*/i,'').replace(/\s*(কত|হয়|হবে)\s*[?।]*$/i,'').replace(/[?।=]+$/,'').replace(/×/g,'*').replace(/÷/g,'/').trim();
   if(/^[\d\s+\-*/().]+$/.test(m)&&/\d/.test(m)&&/[+\-*/]/.test(m)&&m.length<=60){
     try{ const v=Function('"use strict";return('+m+')')(); if(isFinite(v)){ const o=Math.round(v*1e10)/1e10; return bn?('উত্তর: **'+String(o).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[+d])+'**'):('Answer: **'+o+'**'); } }catch(e){}
@@ -839,7 +852,7 @@ function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bnScript = /[\u0980-\u09FF]/.test(text);
-  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|keno|kivabe|kibhabe|kokhon|koto|bikhyato|khabar|misti|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
   const bn = bnScript || banglish;
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
@@ -890,11 +903,25 @@ function localFallbackAnswer(rawText) {
     return bn
       ? '**টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট** সরকারি প্রতিষ্ঠান, প্রতিষ্ঠিত **১৯৯১ সালে**, ঠিকানা: দেওলা, টাঙ্গাইল–ময়মনসিংহ সড়ক, টাঙ্গাইল ১৯০০। এখানে ৭টি টেকনোলজিতে ডিপ্লোমা ইন ইঞ্জিনিয়ারিং পড়ানো হয়। ওয়েবসাইট: **tangail.polytech.gov.bd**'
       : '**Tangail Polytechnic Institute** is a government institute established in **1991** at Deula, Tangail–Mymensingh Road, Tangail 1900, offering Diploma in Engineering in 7 technologies. Website: **tangail.polytech.gov.bd**';
-  // Factual question with no verified local fact: honest, no template filler.
-  if (/(koi|kothay|কোথায়|কোথায়|where|kobe|কবে|when|koto|কত|how many|address|ঠিকানা)/i.test(text))
+  // Tangail famous food: direct verified answer even when every
+  // provider is down (2026-12-20 screenshot).
+  if (/(টাঙ্গাইল.*(বিখ্যাত|প্রসিদ্ধ|নামকরা).*(খাবার|মিষ্টি|খাদ্য)|(খাবার|মিষ্টি).*(টাঙ্গাইল)|পোড়াবাড়ি.*চমচম|চমচম.*(কোথাকার|কোন জেলার|বিখ্যাত)|tangail.*(famous|known for).*(food|sweet|dish)|(famous|known).*(food|sweet).*tangail|porabari (chamcham|chomchom)|tangail.*(bikhyato|bikkhato).*(khabar|misti|mishti))/i.test(text))
+    // Language: Bangla script/Banglish -> Bangla, English -> English
+    // (the generic banglish check treats "tangail" alone as Banglish).
+    return (bnScript || /\b(bikhyato|bikkhato|khabar|misti|mishti)\b/i.test(text))
+      ? 'টাঙ্গাইলের সবচেয়ে বিখ্যাত খাবার হলো **পোড়াবাড়ির চমচম** — এটি টাঙ্গাইলের GI-স্বীকৃত মিষ্টি। এছাড়া **মধুপুরের আনারস**ও টাঙ্গাইলের বিখ্যাত GI পণ্য।'
+      : 'The most famous food of Tangail is **Porabari chomchom**, its GI-recognised sweet. **Madhupur pineapple** is another famous GI product of Tangail.';
+  // Clear question, no verified local fact, providers down: honest
+  // failure, NEVER the generic clarification (2026-12-20: the clear
+  // question "টাঙ্গাইলের বিখ্যাত খাবার কি" got "আরেকটু বিস্তারিত বলুন"
+  // twice — the user had already said exactly what they wanted).
+  // The clarification below is only for truly vague chat with no
+  // question in it at all.
+  const clearQuestion = /(\?|কোথায়|কোথায়|কী|কি|কেমন|কবে|কখন|কে|কেন|কত|কোন|কীভাবে|কিভাবে|কার|সম্পর্কে|বলো|বলুন|জানতে চাই|ঠিকানা|\b(where|what|when|who|why|how|which|whose|address|tell me|explain|describe)\b|\b(koi|kothay|kobe|kokhon|keno|kivabe|kibhabe|kon|ke|kar|koto|ki|bikhyato|khabar|misti)\b)/i.test(text);
+  if (clearQuestion)
     return bn
-      ? 'দুঃখিত, এই তথ্যটা এই মুহূর্তে যাচাই করে নিশ্চিত হতে পারছি না — ভুল তথ্য দিতে চাই না। একটু পর আবার জিজ্ঞেস করুন, আমি খুঁজে সঠিক উত্তর দেওয়ার চেষ্টা করব।'
-      : 'Sorry, I could not verify that fact just now, and I do not want to give you wrong information. Please ask again in a moment and I will search for the correct answer.';
+      ? 'আপনার প্রশ্নটা বুঝেছি, কিন্তু দুঃখিত — এই মুহূর্তে যাচাই করা সঠিক উত্তরটা দিতে পারছি না, আর ভুল তথ্য দিতে চাই না। একটু পর আবার জিজ্ঞেস করুন, আমি খুঁজে সরাসরি উত্তর দেওয়ার চেষ্টা করব।'
+      : 'I understood your question, but sorry — I could not verify the correct answer just now, and I do not want to give you wrong information. Please ask again in a moment and I will search and answer directly.';
   return bn
     ? 'বুঝেছি 😊 আরেকটু বিস্তারিত বলুন তো — ঠিক কোন বিষয়টা জানতে চান? তাহলে সরাসরি উত্তর দিচ্ছি।'
     : 'Got it 😊 Tell me a little more — exactly what would you like to know? Then I will answer directly.';
@@ -928,7 +955,7 @@ function trustMeta(lastUserText, searchContext) {
       verified: new Date().toISOString().slice(0, 10),
       kb: kb.slice(0, 2) };
   }
-  if (/(রাজধানী|capital of bangladesh|কয়টি জেলা|how many districts|photosynthesis|সালোকসংশ্লেষণ)/i.test(String(lastUserText || ''))) {
+  if (/(রাজধানী|capital of bangladesh|কয়টি জেলা|how many districts|photosynthesis|সালোকসংশ্লেষণ|টাঙ্গাইল.*(খাবার|মিষ্টি)|পোড়াবাড়ি|চমচম|porabari|tangail.*(famous|bikhyato).*(food|sweet|khabar|misti)|জাতীয় (ফল|ফুল|পাখি|পশু|মাছ)|national (fruit|flower|bird|animal|fish)|পানির সংকেত|water formula|মাধ্যাকর্ষণ|what is gravity)/i.test(String(lastUserText || ''))) {
     return { confidence: 'verified', label: '✅ Verified',
       source: 'Milr verified knowledge bank', verified: '2026-12-20', kb: kb.slice(0, 2) };
   }
