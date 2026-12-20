@@ -1,3 +1,10 @@
+## 2026-12-20 — Tangail famous food + no generic clarification for clear questions
+
+- Screenshot 22:00: "টাঙ্গাইলের বিখ্যাত খাবার কি" got the generic "আরেকটু বিস্তারিত বলুন" clarification twice (providers quota-limited, local fallback). Fix: direct verified instant answer — পোড়াবাড়ির চমচম (GI sweet) + মধুপুরের আনারস (GI) — in server factAnswer and in both local fallbacks (server + client), BN/EN/Banglish; Tangail food keywords added to the tangail-district chunk (still 281 chunks) so retrieval/Verified label hit.
+- Generic clarification fallback removed for clear questions: any question with a question word (কি/কী/কেন/কোথায়/কত/কোন/কীভাবে, what/why/how/where/who/when, Banglish ki/keno/kothay/koto...) now gets an honest "প্রশ্নটা বুঝেছি, কিন্তু এই মুহূর্তে যাচাই করা উত্তর দিতে পারছি না" instead of pretending the question was unclear. Clarification remains only for vague chat with no question.
+- A few more verified instant facts so common clear questions never depend on providers: জাতীয় ফল/ফুল/পাখি/পশু/মাছ, পানির সংকেত H₂O, মাধ্যাকর্ষণ/gravity.
+- Backup before edit: ~/workspace/milr-backup-before-tangail-food-dec20/. Service worker cache milr-v20-tangail-food-clear-q.
+
 ## 2026-12-20 — Phase 1: Trust and stability
 
 - Source + verified date under factual answers; confidence labels ✅ Verified (knowledge bank) / 🌐 From web search / ⚠️ Estimate. Weak knowledge matches never carry Verified.
