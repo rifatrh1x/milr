@@ -2334,8 +2334,9 @@ function needsAutoSearch(text) {
   // jokes, translation, maths, casual chat, personal advice, Rifav
   // how-to and style instructions must NOT trigger (irrelevant sources).
   const raw = String(text || '').trim();
-  const q = ' ' + raw.toLowerCase().replace(/\s+/g, ' ') + ' ';
+  const q = ' ' + raw.toLowerCase().replace(/\s+/g, ' ').replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college') + ' ';
   if (q.trim().length < 4) return false;
+  if (/(akon|ekhon|এখন).*(ki koro|ki korcho|কি করো|কী করছো)/.test(q)) return false; // casual chat
   if (isExplicitSearchRequest(raw)) return true;
   // Non-factual requests never search.
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|কৌতুক|ধাঁধা|গান লিখ|গান বানাও|ছড়া|অনুবাদ|translate|write (a|me|an)|poem|story|joke|riddle|caption|শর্টকাটে উত্তর|ছোট করে (বল|উত্তর)|বড় করে (বল|উত্তর)|কেমন আছ|কি করছ|কী করছ|তুমি কে|তোমার নাম|মন খারাপ|ভালো লাগছে না|আমার (জীবন|সমস্যা)|কি করব|কী করব|পরামর্শ দাও|advice)/.test(q)) return false;
@@ -2361,7 +2362,7 @@ function needsAutoSearch(text) {
   // Research questions: EIIN/institution verification, GD, local govt
   // services, ticket refund, emergency numbers — always search.
   if (/(eiin|ইআইআইএন|banbeis|ব্যানবেইস|জিডি|online gd|general diary|ইউনিয়ন পরিষদ|union parishad|নাগরিক সনদ|ওয়ারিশ|টিকিট ফেরত|ticket refund|ticket cancel|ফায়ার সার্ভিস|fire service|জরুরি নম্বর|emergency number|কারিগরি শিক্ষা|technical education|vocational|ভোকেশনাল)/.test(q)) return true;
-  const question = /(কোথায়|কোথায়|কবে|কখন|কী|কি|কে|কেন|কত|কোন|কেমন|সম্পর্কে|জানতে চাই|তথ্য|where|what|when|who|why|which|how many|how much|tell me about|information about|details about|\?)/;
+  const question = /(কোথায়|কোথায়|কবে|কখন|কী|কি|কে|কেন|কত|কোন|কেমন|সম্পর্কে|জানতে চাই|তথ্য|where|what|when|who|why|which|how many|how much|tell me about|information about|details about|\bkoi\b|\bkothay\b|\bkobe\b|\?)/;
   if (!question.test(q)) return false;
   // Named institutions / organisations / places.
   const institution = /(স্কুল|কলেজ|বিশ্ববিদ্যালয়|পলিটেকনিক|ইনস্টিটিউট|প্রতিষ্ঠান|মাদ্রাসা|হাসপাতাল|school|college|university|polytechnic|institute|madrasa|hospital)/;
@@ -2472,6 +2473,10 @@ const VERIFIED_BANK = [
     bn: 'বাংলাদেশে **৬৪টি জেলা** ও **৮টি বিভাগ** আছে।', en: 'Bangladesh has **64 districts** and **8 divisions**.' },
   { keys: ['টাঙ্গাইল কোন বিভাগ','tangail division','tangail kon bivag'],
     bn: '**টাঙ্গাইল ঢাকা বিভাগের** একটি জেলা।', en: '**Tangail is a district of Dhaka division.**' },
+  { id: 'tangail-technical-school',
+    keys: ['টাঙ্গাইল টেকনিক্যাল স্কুল','টাঙ্গাইল সরকারি টেকনিক্যাল','tangail technical school','tangail govt technical','tsc.tangail','tangail tsc'],
+    bn: '**টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ** টাঙ্গাইল সদরের **বাজিতপুর রোড, আদি টাঙ্গাইল, টাঙ্গাইল ১৯০০**-এ অবস্থিত। সরকারি কারিগরি প্রতিষ্ঠান — JSC/SSC/HSC (ভোকেশনাল) পড়ানো হয়, EIIN **133685**, BTEB কোড **54029**। অফিসিয়াল ওয়েবসাইট: **tsc.tangail.gov.bd**। এটি টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট থেকে আলাদা প্রতিষ্ঠান। ভর্তির তারিখ/আসনের জন্য অফিসিয়াল বিজ্ঞপ্তি দেখুন।',
+    en: '**Tangail Government Technical School and College** is at **Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900**. A government technical institution offering JSC/SSC/HSC (Vocational), EIIN **133685**, BTEB code **54029**. Official website: **tsc.tangail.gov.bd**. It is a different institution from Tangail Polytechnic Institute. Check the official notice for admission dates/seats.' },
   { id: 'tangail-polytechnic',
     keys: ['টাঙ্গাইল পলিটেকনিক','tangail polytechnic','tangail polytech'],
     bn: '**টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট** একটি সরকারি পলিটেকনিক ইনস্টিটিউট, প্রতিষ্ঠিত **১৯৯১ সালে**। ঠিকানা: দেওলা, টাঙ্গাইল–ময়মনসিংহ সড়ক, টাঙ্গাইল ১৯০০। এখানে **৭টি টেকনোলজিতে** ডিপ্লোমা ইন ইঞ্জিনিয়ারিং পড়ানো হয়: ইলেকট্রিক্যাল, ইলেকট্রনিক্স, কম্পিউটার, কনস্ট্রাকশন, টেলিকমিউনিকেশন, মেকানিক্যাল ও সিভিল। কোর্সটি বাংলাদেশ কারিগরি শিক্ষা বোর্ডের (**BTEB**) অধীনে। ভর্তি SSC-এর পর কেন্দ্রীয় অনলাইন পদ্ধতিতে হয় — তারিখ ও নিয়মের জন্য অফিসিয়াল ভর্তি বিজ্ঞপ্তি দেখে নিন। ওয়েবসাইট: **tangail.polytech.gov.bd**',
@@ -2607,9 +2612,11 @@ const RIFAV_BANK = [
 ];
 function normalizeBankText(text) {
   return String(text || '').toLowerCase()
-    .replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
+    .replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim()
+    .replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical')
+    .replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college');
 }
-function isBengaliText(text) { return /[\u0980-\u09FF]/.test(String(text || '')); }
+function isBengaliText(text) { return /[\u0980-\u09FF]/.test(String(text || '')) || /\b(akon|ekhon|koi|kothay|koro|korcho|tangai|tecnical|scholl|collage|kemon|banglay|bolo)\b/i.test(String(text||'')); }
 /* Returns a verified answer string, an honest "I don't know" string for
    detail questions outside the bank, or null to let the brain answer. */
 function verifiedAnswer(text, recentText) {
@@ -2619,7 +2626,7 @@ function verifiedAnswer(text, recentText) {
   const bn = isBengaliText(raw);
   // Creative / task requests are the brain's job, never the bank's.
   if (/(গল্প|কবিতা|ক্যাপশন|পোস্ট লিখ|লিখে দাও|কুইজ|অনুবাদ করে দাও|গান লিখ|গান বানাও|গান তৈরি|story|poem|caption|write a|write me|quiz|translate this|joke|জোকস)/.test(q)) return null;
-  const asksQuestion = /(কোথায়|কোথায়|কী|কি|কেমন|কবে|কখন|কে|কেন|সম্পর্কে|বলো|বলুন|জানতে চাই|কীভাবে|কিভাবে|where|what|when|who|why|how|tell me|about|\?)/.test(q);
+  const asksQuestion = /(কোথায়|কোথায়|কী|কি|কেমন|কবে|কখন|কে|কেন|সম্পর্কে|বলো|বলুন|জানতে চাই|কীভাবে|কিভাবে|where|what|when|who|why|how|tell me|about|\bkoi\b|\bkothay\b|\?)/.test(q);
   if (!asksQuestion) return null;
   const detailAsk = /(উচ্চতা|কত উঁচু|কত উচু|উদ্বোধন|কবে তৈরি|কবে নির্মিত|নির্মাণ সাল|আয়তন|আয়তন|দৈর্ঘ্য|কত লম্বা|কত কিলোমিটার|কত মিটার|কত ফুট|height|how tall|inaugurat|when was .* (built|opened|constructed)|year .* (built|opened)|area|length|how long)/.test(q);
   // Detail the bank does not contain: return null so the question goes
@@ -2867,7 +2874,7 @@ function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bnScript = /[\u0980-\u09FF]/.test(text);
-  const banglish = /\b(ami|amar|tumi|kemon|bangla|banglay|bolo|koro|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
   const bn = bnScript || banglish;
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
@@ -2906,10 +2913,26 @@ function localFallbackAnswer(rawText) {
   if (/(translate|অনুবাদ|english.*bangla|bangla.*english)/i.test(text))
     return bn ? 'অবশ্যই 😊 যে লেখাটা অনুবাদ করতে চান, সেটা পাঠান — আমি সঙ্গে সঙ্গে অনুবাদ করে দিচ্ছি।'
               : 'Of course 😊 Send me the text you want translated, and I will translate it right away.';
-  // Generic ordinary question: useful structure, no invented facts.
+  if (/(akon|ekhon|এখন).*(ki koro|ki korcho|কি করো|কী করছো)|^(ki koro|ki korcho|কি করো)$/i.test(q))
+    return 'এই তো, আপনার সঙ্গেই কথা বলছি 😊 বলুন, আজ কী জানতে চান বা কী নিয়ে সাহায্য করব?';
+  // Exact-entity verified facts (never mix Tangail institutions).
+  const nq = q.replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college');
+  if (/tangail.*technical school|টাঙ্গাইল.*টেকনিক্যাল স্কুল|tsc\.tangail/.test(nq))
+    return bn
+      ? '**টাঙ্গাইল সরকারি টেকনিক্যাল স্কুল ও কলেজ** টাঙ্গাইল সদরের **বাজিতপুর রোড, আদি টাঙ্গাইল, টাঙ্গাইল ১৯০০**-এ অবস্থিত। এটি সরকারি কারিগরি প্রতিষ্ঠান (JSC/SSC/HSC ভোকেশনাল), EIIN **133685**, অফিসিয়াল ওয়েবসাইট: **tsc.tangail.gov.bd**। এটি টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট থেকে আলাদা প্রতিষ্ঠান।'
+      : '**Tangail Government Technical School and College** is at **Bajitpur Road, Adi Tangail, Tangail Sadar, Tangail 1900**. It is a government technical institution (JSC/SSC/HSC Vocational), EIIN **133685**, official website: **tsc.tangail.gov.bd**. It is a different institution from Tangail Polytechnic Institute.';
+  if (/tangail.*polytechnic|টাঙ্গাইল পলিটেকনিক/.test(nq))
+    return bn
+      ? '**টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট** সরকারি প্রতিষ্ঠান, প্রতিষ্ঠিত **১৯৯১ সালে**, ঠিকানা: দেওলা, টাঙ্গাইল–ময়মনসিংহ সড়ক, টাঙ্গাইল ১৯০০। এখানে ৭টি টেকনোলজিতে ডিপ্লোমা ইন ইঞ্জিনিয়ারিং পড়ানো হয়। ওয়েবসাইট: **tangail.polytech.gov.bd**'
+      : '**Tangail Polytechnic Institute** is a government institute established in **1991** at Deula, Tangail–Mymensingh Road, Tangail 1900, offering Diploma in Engineering in 7 technologies. Website: **tangail.polytech.gov.bd**';
+  // Factual question with no verified local fact: honest, no template filler.
+  if (/(koi|kothay|কোথায়|কোথায়|where|kobe|কবে|when|koto|কত|how many|address|ঠিকানা)/i.test(text))
+    return bn
+      ? 'দুঃখিত, এই তথ্যটা এই মুহূর্তে যাচাই করে নিশ্চিত হতে পারছি না — ভুল তথ্য দিতে চাই না। একটু পর আবার জিজ্ঞেস করুন, আমি খুঁজে সঠিক উত্তর দেওয়ার চেষ্টা করব।'
+      : 'Sorry, I could not verify that fact just now, and I do not want to give you wrong information. Please ask again in a moment and I will search for the correct answer.';
   return bn
-    ? 'ভালো প্রশ্ন 😊 "' + text.slice(0, 120) + '" — এটা নিয়ে সহজভাবে বললে: প্রথমে মূল বিষয়টা বুঝুন, তারপর ছোট ছোট ধাপে এগোন। আপনি চাইলে আমি এটাকে গল্প, পোস্ট, কবিতা বা সহজ ব্যাখ্যা — যেভাবে চান সেভাবে সাজিয়ে দিতে পারি। কোনভাবে চান, বলুন?'
-    : 'Good question 😊 About "' + text.slice(0, 120) + '" — simply put: first understand the main idea, then move step by step. I can shape this as a post, a story, a poem, or a simple explanation — tell me which way you like, and I will write it for you.';
+    ? 'বুঝেছি 😊 আরেকটু বিস্তারিত বলুন তো — ঠিক কোন বিষয়টা জানতে চান? তাহলে সরাসরি উত্তর দিচ্ছি।'
+    : 'Got it 😊 Tell me a little more — exactly what would you like to know? Then I will answer directly.';
 }
 function friendlyFailText(userText) {
   const gq = String(userText||'').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim();
@@ -2920,6 +2943,8 @@ function friendlyFailText(userText) {
     return "I'm doing well, thank you! 😊 How are you? What would you like to know today?";
   if (/^(assalamu alaikum|salam)$/.test(gq))
     return 'Wa alaikum assalam! 😊 How are you? How can I help you?';
+  if (/^(akon ki koro|ekhon ki koro|ekhon ki korcho|tumi ki koro|ki koro|ki korcho|এখন কি করো|কি করো)$/.test(gq))
+    return 'এই তো, আপনার সঙ্গেই কথা বলছি 😊 বলুন, আজ কী জানতে চান বা কী নিয়ে সাহায্য করব?';
   if (/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|কেমন আছ|আসসালামু আলাইকুম|সালাম|হাই|হ্যালো|ki khobor|kemon acho|kemon achen)$/.test(gq))
     return 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।';
   // Never friendly-fail (2026-12-20 "Write a post"/"bangla" guest):
