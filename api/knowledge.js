@@ -5082,7 +5082,10 @@ const CHUNKS = [
  "source": "NFPA 10 type/class + PASS guidance; monthly gauge-green inspection guidance; Bangladesh Fire Service 102 / 999 reporting UNB. Checked 2026-12-20."
 }
 ];
-function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
+function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
+ .replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\btechnikal\b/g,'technical')
+ .replace(/\bscholl\b/g,'school').replace(/\bscool\b/g,'school').replace(/\bcollage\b/g,'college')
+ .replace(/\bpoliteknik\b/g,'polytechnic').replace(/\bpolitecnic\b/g,'polytechnic');}
 function retrieveKnowledge(query, maxChunks){
   const q=norm(query); if(!q.trim()) return [];
   const scored=[];
@@ -5103,7 +5106,7 @@ function retrieveKnowledge(query, maxChunks){
   // ("টাঙ্গাইল") pulled the Polytechnic chunk into Technical School
   // questions and the model conflated the two institutions (2026-12-17).
   // Unless the user named both, never inject the other institution.
-  const asksTechSchool=/(টেকনিক্যাল স্কুল|technical school|tsc\.tangail|tangailtsc|133685)/.test(q);
+  const asksTechSchool=/(টেকনিক্যাল স্কুল|technical school|tsc\.tangail|tangailtsc|133685|tangail tsc)/.test(q);
   const asksPolytechnic=/(পলিটেকনিক|polytechnic|polytech)/.test(q);
   const asksTextile=/(টেক্সটাইল|textile|titangail|136245)/.test(q);
   const asksTtc=/(টিটিসি|\bttc\b|technical training cent|টেকনিক্যাল ট্রেনিং|133683)/.test(q);
