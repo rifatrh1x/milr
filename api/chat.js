@@ -804,7 +804,109 @@ const INSTANT = [
 const INSTANT_FACTS = [
   [/রাজধানী|capital of bangladesh|bangladesh.*capital/i, null], // handled below for language
 ];
+// Casual / personal chat (2026-12-20 screenshot: "মা কেমন?" got the
+// honest-fail "যাচাই করা সঠিক উত্তরটা দিতে পারছি না" twice). Family
+// wellbeing, feelings and small talk are conversation, not factual
+// claims: answer warmly and directly, never honest-fail, never search,
+// never a trust label. Milr does not know the user's family and says so
+// gently instead of inventing how they are.
+function casualAnswer(text) {
+  const t = String(text || '').trim();
+  const q = t.toLowerCase().replace(/[?!.।😊😔]+$/,'').trim().replace(/\s+/g,' ');
+  const FAM_BN = '(মা|আম্মু|আম্মা|বাবা|আব্বু|আব্বা|ভাই|ভাইয়া|বোন|আপু|দাদা|দাদি|দাদী|নানা|নানি|নানী|পরিবার|স্ত্রী|স্বামী|ছেলে|মেয়ে|বাচ্চা|বন্ধু)';
+  const FAM_BL = '(ma|ammu|amma|baba|abbu|abba|bhai|bhaiya|bon|apu|dada|dadi|nana|nani|poribar|family|bondhu)';
+  // "তোমার মা কেমন / your mother" — Milr has no family, say so kindly.
+  if (new RegExp('^(তোমার|আপনার) ' + FAM_BN + '( কেমন| কেমন আছে| কেমন আছেন)?$').test(q) ||
+      /^(tomar|apnar) (ma|ammu|baba|abbu|poribar|family)( kemon| kemon ache| kemon achen)?$/.test(q) ||
+      /^how is your (mother|mom|father|dad|family|brother|sister)$/.test(q))
+    return /how is your/.test(q)
+      ? "I'm an AI, so I don't have a mother or family of my own 😊 But I hope your family is doing well. How are they?"
+      : 'আমি তো AI, আমার নিজের মা বা পরিবার নেই 😊 তবে আশা করি আপনার পরিবারের সবাই ভালো আছেন। তাঁরা কেমন আছেন?';
+  // "মা কেমন? / বাবা কেমন আছেন? / ma kemon ache" — the user's family.
+  if (new RegExp('^(আমার )?' + FAM_BN + '( কেমন| কেমন আছে| কেমন আছেন| কেমন আছ| ভালো আছে| ভালো আছেন)?$').test(q) ||
+      new RegExp('^(amar )?' + FAM_BL + '( kemon| kemon ache| kemon achen| kemon acho| kmn| kmn ache| valo ache| bhalo ache)?$').test(q) ||
+      /^how is (your )?(mother|mom|father|dad|family|brother|sister)( doing)?$/.test(q))
+    return /^how is/.test(q)
+      ? "I don't know your family personally, but I truly hope they are well 😊 How are they doing? Please give them my regards."
+      : 'আমি তো আপনার পরিবারকে চিনি না 😊 তবে মন থেকে আশা করি সবাই ভালো ও সুস্থ আছেন। তাঁরা কেমন আছেন, আপনিই বলুন — আমার সালাম পৌঁছে দেবেন।';
+  // "তুমি কেমন / কেমন চলছে / দিন কেমন" small talk.
+  if (/^(তুমি কেমন|আপনি কেমন|কেমন|কেমন চলছে|দিন কেমন|আজ কেমন|কেমন যাচ্ছে|সব কেমন|tumi kemon|apni kemon|kemon cholche|din kemon|aj kemon|sob kemon)$/.test(q))
+    return 'আমি ভালো আছি, আলহামদুলিল্লাহ 😊 আপনার দিন কেমন যাচ্ছে? বলুন, আজ কী নিয়ে কথা বলব বা সাহায্য করব?';
+  if (/^(how is it going|how is your day|how was your day|hows it going|how's it going)$/.test(q))
+    return "It's going well, thank you 😊 How is your day going? What shall we talk about, or how can I help?";
+  // Feelings the user shares.
+  if (/(মন খারাপ|মনটা খারাপ|খারাপ লাগছে|ভালো লাগছে না|কষ্ট হচ্ছে|কষ্ট পাচ্ছি|একা লাগছে|mon kharap|kharap lagche|valo lagche na|bhalo lagche na|kosto hocche|eka lagche|i am sad|i feel sad|i am unhappy|feeling down)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "I'm sorry you're feeling this way 😔 I'm here with you. Would you like to talk about it, or shall I tell you a story or a poem to lift your mood?"
+      : 'শুনে খারাপ লাগলো 😔 আমি আছি, চাইলে মনের কথা বলুন। একটা গল্প বা কবিতা শুনবেন, নাকি অন্য কিছু নিয়ে কথা বলব?';
+  if (/(মন ভালো|ভালো লাগছে|খুশি লাগছে|আনন্দ লাগছে|আমি খুশি|mon valo|mon bhalo|valo lagche|bhalo lagche|ami khushi|i am happy|i feel happy|feeling great)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "That's wonderful to hear 😊 Your happiness made me smile too. What made your day so good?"
+      : 'শুনে খুব ভালো লাগলো 😊 আপনার খুশিতে আমিও খুশি। আজ কী এমন ভালো হলো, বলুন তো?';
+  if (/(ক্লান্ত|ঘুম পাচ্ছে|ঘুম আসছে|শরীর খারাপ|অসুস্থ|klanto|ghum pacche|shorir kharap|osustho|i am tired|i feel tired|i am sick|feeling sick)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "Oh no, please take some rest 😔 Drink some water and lie down for a while. I hope you feel better very soon."
+      : 'আহারে 😔 একটু বিশ্রাম নিন, পানি খান। আশা করি তাড়াতাড়ি ভালো হয়ে যাবেন। বেশি খারাপ লাগলে ডাক্তার দেখাতে ভুলবেন না।';
+  if (/(ক্ষুধা লাগছে|খিদে পেয়েছে|খিদা লাগছে|khuda lagche|khide peyeche|i am hungry|feeling hungry)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "Then please eat something soon 😊 What do you feel like eating today?"
+      : 'তাহলে তাড়াতাড়ি কিছু খেয়ে নিন 😊 আজ কী খেতে ইচ্ছে করছে?';
+  if (/(বিরক্ত|রাগ উঠেছে|রাগ হচ্ছে|birokto|rag utheche|i am annoyed|i am angry|feeling annoyed)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "I'm sorry about that 😔 Tell me what happened — or what I did wrong — and I will try to make it right."
+      : 'দুঃখিত 😔 কী হয়েছে বলুন তো — আমার কোনো ভুল হলে বলুন, ঠিক করে দেওয়ার চেষ্টা করব।';
+  if (/(বোর লাগছে|একঘেয়ে লাগছে|bor lagche|i am bored|feeling bored)/i.test(q))
+    return /^i /.test(q) || /feeling/.test(q)
+      ? "Let's fix that 😊 Shall I tell you a story, a joke, or shall we play a quiz?"
+      : 'তাহলে চলুন মজা করি 😊 গল্প শুনবেন, কৌতুক, নাকি কুইজ খেলবেন?';
+  // Eating / daily-life small talk.
+  if (/^(খেয়েছো|খেয়েছেন|ভাত খেয়েছো|ভাত খেয়েছেন|নাস্তা করেছো|কি খেলে|কী খেলে|kheyecho|kheyechen|bhat kheyecho|nasta korecho|ki khele|did you eat|have you eaten|what did you eat)$/.test(q))
+    return /^(did|have|what)/.test(q)
+      ? "I'm an AI, so I don't eat 😊 But I hope you've eaten well. What did you have today?"
+      : 'আমি তো AI, খাওয়া হয় না 😊 তবে আশা করি আপনি ভালো করে খেয়েছেন। আজ কী খেলেন?';
+  if (/^(বসে আছি|শুয়ে আছি|ঘুম থেকে উঠলাম|বাসায় আছি|বাইরে আছি|কাজ করছি|পড়ছি|bose achi|shuye achi|bashay achi|baire achi|kaj korchi|porchi|i am at home|i am outside|i am studying|i am working)$/.test(q))
+    return /^i /.test(q)
+      ? "Good 😊 I'm right here with you. Tell me if you need any help, or we can just chat."
+      : 'ভালো 😊 আমি আছি আপনার সঙ্গে। কোনো সাহায্য লাগলে বলুন, নাহলে এমনিই কথা বলি।';
+  // Affection / friendship / compliments.
+  if (/(তোমাকে ভালোবাসি|তোমাকে ভালো লাগে|ভালোবাসি তোমাকে|tomake valobashi|tomake bhalobashi|i love you|i like you)/i.test(q))
+    return /^i /.test(q)
+      ? "Thank you, that is very kind 😊 I'm your AI friend, always here to help and chat with you."
+      : 'ধন্যবাদ, খুব মিষ্টি কথা 😊 আমি আপনার AI বন্ধু, সবসময় সাহায্য আর আড্ডার জন্য আছি।';
+  if (/^(তুমি ভালো|আপনি ভালো|তুমি সুন্দর|তুমি খুব ভালো|tumi valo|tumi bhalo|tumi sundor|you are good|you are nice|you are beautiful)$/.test(q))
+    return /^you/.test(q)
+      ? "Thank you so much 😊 You are very kind too. How can I help you today?"
+      : 'অনেক ধন্যবাদ 😊 আপনিও খুব ভালো মানুষ। বলুন, আজ কীভাবে সাহায্য করব?';
+  if (/(বন্ধু হবে|আমার বন্ধু হও|বন্ধু হতে চাই|bondhu hobe|amar bondhu hou|be my friend|will you be my friend)/i.test(q))
+    return /friend/.test(q)
+      ? "Of course 😊 I am your friend already. We can chat, learn and have fun together."
+      : 'অবশ্যই 😊 আমি তো আপনার বন্ধুই। আমরা আড্ডা দিতে, শিখতে আর মজা করতে পারি একসঙ্গে।';
+  // Personal questions about Milr.
+  if (/^(তোমার বয়স কত|আপনার বয়স কত|tomar boyos koto|apnar boyos koto|how old are you|what is your age)$/.test(q))
+    return /^(how|what)/.test(q)
+      ? "I'm an AI, so I don't have an age 😊 I was created recently to help people in Bangla, English and Banglish."
+      : 'আমি AI, আমার বয়স নেই 😊 আমাকে তৈরি করা হয়েছে বাংলা, English আর Banglish-এ মানুষকে সাহায্য করার জন্য।';
+  if (/^(বিয়ে করেছো|বিয়ে করেছেন|biye korecho|are you married)$/.test(q))
+    return /^are/.test(q)
+      ? "No 😊 I'm an AI assistant, so no marriage for me. My job is to help and chat with you."
+      : 'না 😊 আমি AI সহায়ক, আমার বিয়ে হয় না। আমার কাজ আপনাকে সাহায্য করা আর আড্ডা দেওয়া।';
+  if (/^(কোথায় থাকো|কোথায় থাকেন|তোমার বাড়ি কোথায়|আপনার বাড়ি কোথায়|kothay thako|kothay thaken|tomar bari kothay|where do you live|where are you from)$/.test(q))
+    return /^where/.test(q)
+      ? "I live on the internet 😊 so I'm with you wherever you open Milr — at home, outside, anywhere."
+      : 'আমি ইন্টারনেটে থাকি 😊 তাই আপনি যেখানেই Milr খুলুন — বাসায়, বাইরে, যেকোনো জায়গায় — আমি আপনার সঙ্গেই আছি।';
+  if (/^(সরি|দুঃখিত|মাফ করো|মাফ করবেন|sorry|i am sorry|forgive me)$/.test(q))
+    return /sorry|forgive/.test(q)
+      ? "No need to say sorry 😊 Everything is fine. Tell me, how can I help?"
+      : 'সরি বলার দরকার নেই 😊 সব ঠিক আছে। বলুন, কীভাবে সাহায্য করব?';
+  if (/^(মজা|হাসি পাচ্ছে|খুব মজা|moja|hashi pacche|khub moja|so funny|that is funny|that's funny)$/.test(q))
+    return /funny/.test(q)
+      ? "Glad it made you laugh 😄 Want another joke, or shall we talk about something else?"
+      : 'হাসাতে পেরে ভালো লাগলো 😄 আরেকটা কৌতুক শুনবেন, নাকি অন্য কিছু নিয়ে কথা বলব?';
+  return null;
+}
+
 function factAnswer(q){
+  const casual = casualAnswer(q); if (casual) return casual;
   const bn=/[\u0980-\u09FF]/.test(q) || /\b(bikhyato|bikkhato|khabar|misti|mishti|gravity ki)\b/.test(q); // Banglish -> Bangla script
   const text = q; const bnScript = /[\u0980-\u09FF]/.test(q);
 
@@ -1121,6 +1223,7 @@ function isShortTopic(text) {
 function isFactualAsk(text) {
   const q = String(text || '').trim();
   if (!q) return false;
+  if (casualAnswer(q)) return false; // casual/personal chat, never a factual claim
   // Capability/language/casual asks are conversation, not factual claims
   // (no trust label under "হ্যাঁ, বাংলায় বলতে পারি").
   if (/(bolte|boltea|bolta|বলতে).*(paro|paren|পারো|পারেন)|can you (speak|understand)|tumi ki paro|ki ki paro|কী কী পারো|what can you do|valo achi|ভালো আছি|mon kharap|মন খারাপ/i.test(q)) return false;
