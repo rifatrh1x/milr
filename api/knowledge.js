@@ -5118,12 +5118,41 @@ function retrieveKnowledge(query, maxChunks){
     if(!asksTechSchool) hits=hits.filter(x=>x.c.id!=='tangail-technical-school');
     if(!asksPolytechnic) hits=hits.filter(x=>x.c.id!=='tangail-polytechnic');
   }
-  return hits.slice(0,maxChunks||3).map(x=>x.c);
+  return hits.slice(0,maxChunks||3).map(x=>Object.assign({},x.c,{_score:x.score}));
+}
+// Phase 1 trust metadata: every chunk carries its source text; extract a
+// verified/checked date from it when present so answers can show
+// "Source: ... | Verified: ..." under factual replies. Never invent a date.
+function verifiedDateOf(chunk){
+  const src=String((chunk&&chunk.source)||'');
+  let m=src.match(/(?:verified|checked|verified against|checked against)[^0-9]{0,30}(20\d\d-\d\d-\d\d)/i)
+    || src.match(/(20\d\d-\d\d-\d\d)\s*$/)
+    || src.match(/(?:verified|checked)\s+(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20\d\d)/i)
+    || src.match(/(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20\d\d)/i);
+  return m?m[1]:'';
+}
+function sourceLabelOf(chunk){
+  const src=String((chunk&&chunk.source)||'').trim();
+  if(!src) return '';
+  // First source named (before ';' or ' verified/checked ...'), trimmed.
+  let label=src.split(';')[0].replace(/\s+(verified|checked)\b.*$/i,'').trim();
+  if(label.length>110) label=label.slice(0,107).trim()+'…';
+  return label;
+}
+function knowledgeMeta(query){
+  // Only strong keyword matches may carry the Verified label: weak partial
+  // word overlap (score < 4) pulled unrelated chunks (capital -> rice).
+  return retrieveKnowledge(query,3).filter(c=>(c._score||0)>=4).map(c=>({
+    id:c.id, topic:c.topic||'', source:sourceLabelOf(c), verified:verifiedDateOf(c)
+  })).filter(x=>x.source);
 }
 function knowledgeContext(query){
   const hits=retrieveKnowledge(query,3);
   if(!hits.length) return '';
-  return '\nVERIFIED KNOWLEDGE (use these facts first; if marked CHECK, tell user to confirm on official site; cite official site/helpline where given; do not invent beyond this):\n'+
-    hits.map(c=>'- ['+c.id+'] '+c.text).join('\n');
+  return '\nVERIFIED KNOWLEDGE (use these facts first; if marked CHECK, tell user to confirm on official site; cite official site/helpline where given; do not invent beyond this). The UI shows source + verified date under the answer, so do not repeat a source line unless it helps:\n'+
+    hits.map(c=>{
+      const meta=sourceLabelOf(c)+(verifiedDateOf(c)?' | Verified: '+verifiedDateOf(c):'');
+      return '- ['+c.id+'] '+c.text+(meta?'\n  Source: '+meta:'');
+    }).join('\n');
 }
-module.exports={CHUNKS,retrieveKnowledge,knowledgeContext};
+module.exports={CHUNKS,retrieveKnowledge,knowledgeContext,knowledgeMeta,verifiedDateOf,sourceLabelOf};
