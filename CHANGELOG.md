@@ -1,3 +1,12 @@
+## 2026-12-20 — Simple topic answers ("ঢাকা কেমন?"), generic-fallback audit
+
+- Screenshot: "ঢাকা কেমন?" got the long generic honest-fail. Root cause: কেমন made it a "clear question", no direct topic answer existed for the "X কেমন" form, and search/provider failure left only the generic fallback.
+- Simple topic questions now answered directly (server factAnswer instant + client localFallback mirror): "X কেমন / X কোথায় / X সম্পর্কে বলো / dhaka kemon / how is Dhaka / tell me about X" for known topics; TOPICS expanded (Cumilla, Gazipur, Narayanganj, Cox's Bazar, Bandarban, Rangamati, Jashore, Bogura, Pabna, Dinajpur, Kishoreganj, Jamalpur, Noakhali, Faridpur, Kushtia, India, Japan, America, London, Kolkata, Delhi, cricket, football, hilsa, mango). Banglish answers in Bangla script.
+- Everyday direct answers: আজ কত তারিখ / এখন কয়টা বাজে (Asia/Dhaka), জাতীয় খেলা/কবি, বঙ্গবন্ধু, মুক্তিযুদ্ধ, ভাষা আন্দোলন, পদ্মা সেতু, বিভাগ কয়টি, ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠা. More casual chat: তুমি কেমন আছো variants, অনেক ধন্যবাদ, ভালো থেকো, ঘুমাতে যাচ্ছি, স্কুলে যাচ্ছি, আমার নাম X.
+- Live-info asks (আবহাওয়া/আজকের খবর/ডলারের দাম) get a short specific pointer (BD Hub / ask again), never invented live numbers. Unknown clear questions get a short topic-aware honest reply naming the subject instead of the long generic text.
+- Wikipedia rescue + client auto-search now treat "X কেমন / how is X" as encyclopaedic (family/weather/news/price excluded). Service worker cache milr-v27-dhaka-kemon.
+- Backup before edit: ~/workspace/milr-backup-before-dhaka-kemon-dec20/.
+
 ## 2026-12-20 — Casual/personal chat answers, no honest-fail
 
 - Screenshot: "মা কেমন?" got the honest-fail "যাচাই করা সঠিক উত্তরটা দিতে পারছি না" twice — কেমন made it a "clear question" and auto-search triggered. Family wellbeing, feelings and small talk are conversation, not factual claims.
