@@ -555,6 +555,13 @@ function toGeminiBody(messages, image, searchContext) {
 
 function toOpenAiBody(messages, searchContext, provider, image) {
   let system = buildSystemText(messages, searchContext);
+  // Groq/OpenRouter free tiers reject the full ~30k-char system prompt
+  // with 413 (observed live 2026-12-20: all_providers_failed status 413
+  // when Gemini was quota-limited). Keep the head (identity/accuracy
+  // rules) and the tail (retrieved knowledge + search context).
+  if (!image && system.length > 10000) {
+    system = system.slice(0, 5500) + '\n[...]\n' + system.slice(-4200);
+  }
   if (image && system.length > 4500) {
     system = system.slice(0, 4500) +
       '\nPhoto task: look at the attached photo carefully and answer the user about it in the user\'s language (Bengali if they wrote Bengali). Describe only what is visible; do not identify real people by face.';
@@ -757,10 +764,14 @@ const INSTANT = [
   [/^(শুভ রাত্রি|good night)$/i, 'শুভ রাত্রি! ভালো ঘুম হোক। 😊'],
 ];
 function instantAnswer(messages, image, searchContext) {
-  if (image || searchContext) return null;
+  if (image) return null;
+  // Match the LAST user message, not the only one: real chats carry
+  // history, so users.length===1 almost never held and greetings fell
+  // through to providers (live fail 2026-12-20 evening). A greeting
+  // also needs no web search, so searchContext must not block it.
   const users = messages.filter((m) => m.role === 'user');
-  if (users.length !== 1) return null;
-  const q = String(users[0].content || '').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim().replace(/\s+/g,' ');
+  if (!users.length) return null;
+  const q = String(users[users.length - 1].content || '').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim().replace(/\s+/g,' ');
   for (const [re, text] of INSTANT) if (re.test(q)) return text;
   return null;
 }
