@@ -806,6 +806,80 @@ const INSTANT_FACTS = [
 ];
 function factAnswer(q){
   const bn=/[\u0980-\u09FF]/.test(q) || /\b(bikhyato|bikkhato|khabar|misti|mishti|gravity ki)\b/.test(q); // Banglish -> Bangla script
+  const text = q; const bnScript = /[\u0980-\u09FF]/.test(q);
+
+  // Direct answers, never generic clarification (2026-12-20 screenshot:
+  // "bangla boltea paro", "dhaka", "bangladesh" each got "Tell me a
+  // little more" when providers were down). Capability, language and
+  // single-topic asks are answered straight away, provider or not.
+  if (/(bangla|বাংলা).*(bolte|boltea|bolta|bolthe|বলতে).*(paro|paren|parbe|parba|পারো|পারেন|পারবে)|(bangla|বাংলা).*(bujho|bujhen|bujh|বোঝো|বোঝেন|বুঝো)/i.test(text))
+    return 'হ্যাঁ, অবশ্যই পারি 😊 আমি বাংলায় বলতে ও বুঝতে পারি। English আর Banglish-ও বুঝি, আর আপনি যে ভাষায় বলবেন সেই ভাষাতেই উত্তর দেব। বলুন, কী জানতে চান?';
+  if (/can you (speak|talk in|understand) (bangla|bengali)/i.test(text))
+    return 'Yes, I can speak Bangla (Bengali) 😊 I also understand English and Banglish, and I reply in the language you use. What would you like to know?';
+  if (/(english|ইংরেজি).*(bolte|boltea|bolta|বলতে).*(paro|paren|parbe|পারো|পারেন|পারবে)/i.test(text))
+    return 'হ্যাঁ, English-এও বলতে পারি 😊 আপনি English-এ লিখলে English-এই উত্তর দেব, বাংলায় লিখলে বাংলায়। বলুন, কী জানতে চান?';
+  if (/can you (speak|talk in|understand) english/i.test(text))
+    return 'Yes, I can speak English 😊 I also speak Bangla and understand Banglish. What would you like to know?';
+  if (/^(tumi|apni|তুমি|আপনি)?\s*(ki|কি|কী)\s*(ki\s*)?(paro|paren|parbe|পারো|পারেন)|^(tumi|apni|তুমি|আপনি)\s*(ki|কি|কী)\s*(ki\s*)?(korte|করতে)\s*(paro|paren|পারো|পারেন)|ki ki (paro|korte paro)|কী কী পারো|কি কি পারো/i.test(q))
+    return 'আমি অনেক কিছু পারি 😊\n- বাংলায়, English-এ আর Banglish-এ প্রশ্নের উত্তর দিতে\n- বাংলাদেশের সরকারি সেবা, শিক্ষা ও ৬৪ জেলার যাচাই করা তথ্য দিতে\n- Wikipedia ও ওয়েব থেকে তথ্য খুঁজে সূত্রসহ উত্তর দিতে\n- ছবি বুঝতে, গল্প/কবিতা/পোস্ট লিখতে\n- অঙ্ক ও পড়াশোনায় (SSC/HSC/BCS) সাহায্য করতে, calculator হিসাব করতে\n\nবলুন, কী দিয়ে শুরু করব?';
+  if (/what can you do|what do you do|your (features|abilities|capabilities)/i.test(text))
+    return 'I can do a lot 😊\n- Answer questions in Bangla, English and Banglish\n- Give verified Bangladesh information: government services, education and all 64 districts\n- Search Wikipedia and the web and answer with sources\n- Understand photos, and write stories, poems and posts\n- Help with maths and study (SSC/HSC/BCS), and do calculator sums\n\nWhat shall we start with?';
+  if (/^(valo achi|bhalo achi|ami valo|ami bhalo|ভালো আছি|আমি ভালো আছি|আমি ভালো)$/i.test(q))
+    return 'শুনে খুব ভালো লাগলো 😊 আমিও ভালো আছি। বলুন, আজ কী জানতে চান বা কী নিয়ে সাহায্য করব?';
+  if (/^(mon kharap|মন খারাপ|valo lagche na|ভালো লাগছে না)$/i.test(q))
+    return 'শুনে খারাপ লাগলো 😔 আমি আছি, চাইলে কথা বলুন। একটা গল্প বা কবিতা শুনবেন, নাকি অন্য কিছু নিয়ে কথা বলব?';
+  if (/^(thik ache|ঠিক আছে|accha|আচ্ছা|ok|okay|hmm|হুম)$/i.test(q))
+    return 'ঠিক আছে 😊 বলুন, এরপর কী জানতে চান?';
+  if (/^(ha|hya|হ্যাঁ|yes|ji|জি)$/i.test(q))
+    return 'হ্যাঁ, বলুন 😊 আমি শুনছি — কী জানতে চান?';
+  if (/^(na|না|no|nah)$/i.test(q))
+    return 'আচ্ছা, ঠিক আছে 😊 অন্য কিছু জানতে চাইলে বলুন।';
+  if (/^(bujhlam|বুঝলাম|bujhchi|বুঝছি)$/i.test(q))
+    return 'ভালো 😊 আর কিছু জানতে চাইলে সরাসরি প্রশ্ন করুন, উত্তর দিচ্ছি।';
+  if (/^(english|ইংরেজি)$/i.test(q))
+    return 'Sure 😊 I will speak English now. What would you like to know?';
+  // Single-topic asks ("dhaka", "bangladesh", "ঢাকা"): answer with the
+  // topic itself, never ask what they meant. Latin script -> English,
+  // Bangla script -> Bangla. Basic verified facts only, no live numbers.
+  const topicKey = q.replace(/[?!.।]+$/,'').trim();
+  const TOPICS = {
+    'dhaka': '**Dhaka** is the capital and largest city of Bangladesh, standing on the bank of the Buriganga River. It is the country\'s centre of government, business and education, and one of the most densely populated cities in the world. Famous places include Lalbagh Fort, Ahsan Manzil and the National Parliament House.',
+    'ঢাকা': '**ঢাকা** বাংলাদেশের রাজধানী ও সবচেয়ে বড় শহর, বুড়িগঙ্গা নদীর তীরে অবস্থিত। এটি দেশের সরকার, ব্যবসা ও শিক্ষার কেন্দ্র। বিখ্যাত জায়গার মধ্যে আছে লালবাগ কেল্লা, আহসান মঞ্জিল ও জাতীয় সংসদ ভবন।',
+    'bangladesh': '**Bangladesh** is a country in South Asia. Its capital is **Dhaka**, it has **64 districts** in **8 divisions**, and its official language is **Bangla**. Bangladesh became independent in **1971** — Independence Day is 26 March and Victory Day is 16 December. It is a land of rivers, famous for the Sundarbans mangrove forest, hilsa fish and Tangail\'s Porabari chomchom.',
+    'বাংলাদেশ': '**বাংলাদেশ** দক্ষিণ এশিয়ার একটি দেশ। রাজধানী **ঢাকা**, জেলা **৬৪টি**, বিভাগ **৮টি**, আর রাষ্ট্রভাষা **বাংলা**। দেশটি স্বাধীন হয় **১৯৭১ সালে** — স্বাধীনতা দিবস ২৬ মার্চ, বিজয় দিবস ১৬ ডিসেম্বর। নদীমাতৃক এই দেশ সুন্দরবন, ইলিশ আর টাঙ্গাইলের পোড়াবাড়ির চমচমের জন্য বিখ্যাত।',
+    'tangail': '**Tangail** is a district in Dhaka Division, Bangladesh. It is famous for **Porabari chomchom** (a GI-recognised sweet), Madhupur pineapple and Tangail saree. Tangail Polytechnic Institute (established 1991) is one of its well-known institutions.',
+    'টাঙ্গাইল': '**টাঙ্গাইল** ঢাকা বিভাগের একটি জেলা। এটি **পোড়াবাড়ির চমচম** (GI-স্বীকৃত মিষ্টি), মধুপুরের আনারস ও টাঙ্গাইলের শাড়ির জন্য বিখ্যাত। টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট (প্রতিষ্ঠিত ১৯৯১) এখানকার পরিচিত প্রতিষ্ঠান।',
+    'chattogram': '**Chattogram** is a major port city in south-eastern Bangladesh, on the bank of the Karnaphuli River. It is the country\'s main seaport and a centre of trade and industry.',
+    'চট্টগ্রাম': '**চট্টগ্রাম** বাংলাদেশের দক্ষিণ-পূর্বের বড় বন্দরনগরী, কর্ণফুলী নদীর তীরে অবস্থিত। এটি দেশের প্রধান সমুদ্রবন্দর এবং ব্যবসা-বাণিজ্যের কেন্দ্র।',
+    'khulna': '**Khulna** is a divisional city in south-western Bangladesh, near the Sundarbans, the world\'s largest mangrove forest.',
+    'খুলনা': '**খুলনা** বাংলাদেশের দক্ষিণ-পশ্চিমের বিভাগীয় শহর, বিশ্বের সবচেয়ে বড় ম্যানগ্রোভ বন সুন্দরবনের কাছাকাছি।',
+    'rajshahi': '**Rajshahi** is a divisional city in northern Bangladesh on the bank of the Padma River, famous for its mangoes and silk.',
+    'রাজশাহী': '**রাজশাহী** পদ্মা নদীর তীরে বাংলাদেশের উত্তরের বিভাগীয় শহর, আম ও রেশমের জন্য বিখ্যাত।',
+    'sylhet': '**Sylhet** is a divisional city in north-eastern Bangladesh, famous for its tea gardens, hills and haor wetlands.',
+    'সিলেট': '**সিলেট** বাংলাদেশের উত্তর-পূর্বের বিভাগীয় শহর, চা-বাগান, পাহাড় ও হাওরের জন্য বিখ্যাত।',
+    'barishal': '**Barishal** is a divisional city in southern Bangladesh, a land of rivers, famous for its floating guava markets.',
+    'বরিশাল': '**বরিশাল** বাংলাদেশের দক্ষিণের বিভাগীয় শহর, নদীমাতৃক এলাকা, ভাসমান পেয়ারা বাজারের জন্য বিখ্যাত।',
+    'rangpur': '**Rangpur** is a divisional city in northern Bangladesh, an agricultural region famous for its crops.',
+    'রংপুর': '**রংপুর** বাংলাদেশের উত্তরের বিভাগীয় শহর, কৃষিপ্রধান এলাকা হিসেবে পরিচিত।',
+    'mymensingh': '**Mymensingh** is a divisional city in northern Bangladesh on the bank of the old Brahmaputra River.',
+    'ময়মনসিংহ': '**ময়মনসিংহ** পুরাতন ব্রহ্মপুত্র নদীর তীরে বাংলাদেশের উত্তরের বিভাগীয় শহর।',
+    'sundarbans': 'The **Sundarbans** is the world\'s largest mangrove forest, in southern Bangladesh. It is home to the Bengal tiger and many other animals, and is a UNESCO World Heritage Site.',
+    'সুন্দরবন': '**সুন্দরবন** বিশ্বের সবচেয়ে বড় ম্যানগ্রোভ বন, বাংলাদেশের দক্ষিণে অবস্থিত। এখানে রয়েল বেঙ্গল টাইগারসহ নানা প্রাণী থাকে, আর এটি UNESCO বিশ্ব ঐতিহ্য।',
+    'milr': 'I am **Milr**, your free AI assistant 😊 I answer in Bangla, English and Banglish, with verified Bangladesh knowledge and Wikipedia/web search. Ask me anything!',
+    'rifav': '**Rifav** is a free Bangladeshi social app — posts, chat, voice/video calling, music and Milr AI inside it: https://rifav-app.vercel.app',
+    'রিফাভ': '**Rifav** বাংলাদেশের ফ্রি সোশ্যাল অ্যাপ — পোস্ট, চ্যাট, ভয়েস/ভিডিও কল, গান আর ভিতরে Milr AI: https://rifav-app.vercel.app',
+    'ssc': 'I can help with **SSC** preparation 😊 Tell me the subject and chapter — I will explain it, give practice MCQs and make a study plan.',
+    'hsc': 'I can help with **HSC** preparation 😊 Tell me the subject and chapter — I will explain it, give practice MCQs and make a study plan.',
+    'bcs': 'I can help with **BCS** preparation 😊 Ask me for practice MCQs, Bangladesh/general knowledge, or a study plan.',
+  };
+  if (TOPICS[topicKey]) return TOPICS[topicKey];
+  if (/(জাতীয় সংগীত|national anthem)/i.test(text)) return bn?'বাংলাদেশের জাতীয় সংগীত **"আমার সোনার বাংলা"**, লিখেছেন **রবীন্দ্রনাথ ঠাকুর**।':'The national anthem of Bangladesh is **"Amar Sonar Bangla"**, written by **Rabindranath Tagore**.';
+  if (/(স্বাধীনতা দিবস|independence day)/i.test(text)) return bn?'বাংলাদেশের স্বাধীনতা দিবস **২৬ মার্চ** (১৯৭১)।':'Bangladesh Independence Day is **26 March** (1971).';
+  if (/(বিজয় দিবস|victory day)/i.test(text)) return bn?'বাংলাদেশের বিজয় দিবস **১৬ ডিসেম্বর** (১৯৭১)।':'Bangladesh Victory Day is **16 December** (1971).';
+  if (/(ভাষা দিবস|শহীদ দিবস|language day|mother language day)/i.test(text)) return bn?'আন্তর্জাতিক মাতৃভাষা দিবস ও শহীদ দিবস **২১ ফেব্রুয়ারি**।':'International Mother Language Day (Shaheed Dibosh) is **21 February**.';
+  if (/(বাংলাদেশের মুদ্রা|currency of bangladesh|bangladesh.*currency)/i.test(text)) return bn?'বাংলাদেশের মুদ্রা **টাকা (BDT, ৳)**।':'The currency of Bangladesh is the **taka (BDT, ৳)**.';
+  if (/(রাষ্ট্রভাষা|official language of bangladesh)/i.test(text)) return bn?'বাংলাদেশের রাষ্ট্রভাষা **বাংলা**।':'The official language of Bangladesh is **Bangla (Bengali)**.';
+  if (/(সূর্য কোন দিকে ওঠে|sun rise.*which direction|which direction.*sun rise)/i.test(text)) return bn?'সূর্য **পূর্ব দিকে** ওঠে।':'The sun rises in the **east**.';
   if(/(বাংলাদেশ.*রাজধানী|রাজধানী.*(কোথায়|কি|কী)|capital of bangladesh)/i.test(q)) return bn?'বাংলাদেশের রাজধানী **ঢাকা**।':'The capital of Bangladesh is **Dhaka**.';
   if(/(কয়টি জেলা|কয়টি জেলা|how many districts)/i.test(q)) return bn?'বাংলাদেশে **৬৪টি জেলা** ও **৮টি বিভাগ** আছে।':'Bangladesh has **64 districts** and **8 divisions**.';
   if(/photosynthesis|সালোকসংশ্লেষণ/i.test(q)) return bn?'**সালোকসংশ্লেষণ** হলো গাছের খাবার বানানোর প্রক্রিয়া: সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড দিয়ে গাছ গ্লুকোজ তৈরি করে ও অক্সিজেন ছাড়ে।':'**Photosynthesis** is how plants make food using sunlight, water and carbon dioxide, producing glucose and releasing oxygen.';
@@ -852,12 +926,13 @@ function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bnScript = /[\u0980-\u09FF]/.test(text);
-  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|keno|kivabe|kibhabe|kokhon|koto|bikhyato|khabar|misti|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|bolte|boltea|paro|paren|bujho|valo|bhalo|achi|thik|accha|bujhlam|koro|korcho|akon|ekhon|koi|kothay|keno|kivabe|kibhabe|kokhon|koto|bikhyato|khabar|misti|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
   const bn = bnScript || banglish;
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
   if (/^(bangla|বাংলা|banglay bolo|বাংলায় বলো|বাংলায় বলো)$/i.test(q))
     return 'ঠিক আছে 😊 এখন থেকে বাংলায় বলছি। বলুন, কী জানতে চান? গল্প, কবিতা, পোস্ট, পড়াশোনা — যেকোনো কিছু বলুন, আমি সাহায্য করছি।';
+  const direct = factAnswer(q); if (direct) return direct;
   const isPost = /(write (a|me|an).*post|post lekho|পোস্ট লেখ|পোস্ট লিখ|facebook post|social media post)/i.test(text) || /^(write a post|একটা পোস্ট লেখো|পোস্ট লেখো)$/i.test(q);
   if (isPost) {
     const t = topic || (bn ? 'আমাদের প্রতিদিনের ছোট ছোট আনন্দ' : 'the small joys of everyday life');
@@ -922,9 +997,17 @@ function localFallbackAnswer(rawText) {
     return bn
       ? 'আপনার প্রশ্নটা বুঝেছি, কিন্তু দুঃখিত — এই মুহূর্তে যাচাই করা সঠিক উত্তরটা দিতে পারছি না, আর ভুল তথ্য দিতে চাই না। একটু পর আবার জিজ্ঞেস করুন, আমি খুঁজে সরাসরি উত্তর দেওয়ার চেষ্টা করব।'
       : 'I understood your question, but sorry — I could not verify the correct answer just now, and I do not want to give you wrong information. Please ask again in a moment and I will search and answer directly.';
+  // No generic "tell me more" ending (2026-12-20): a short topic gets a
+  // specific honest reply naming the topic; other vague chat gets a
+  // concrete menu of what Milr can do right now.
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length <= 3 && text.length >= 3)
+    return bn
+      ? '**' + text + '** সম্পর্কে এই মুহূর্তে যাচাই করা তথ্য পাচ্ছি না, আর ভুল তথ্য দিতে চাই না। একটু পর আবার লিখুন — আমি Wikipedia থেকে খুঁজে সরাসরি উত্তর দেব।'
+      : 'I could not verify information about **' + text + '** just now, and I do not want to give you wrong information. Please write it again in a moment — I will search Wikipedia and answer directly.';
   return bn
-    ? 'বুঝেছি 😊 আরেকটু বিস্তারিত বলুন তো — ঠিক কোন বিষয়টা জানতে চান? তাহলে সরাসরি উত্তর দিচ্ছি।'
-    : 'Got it 😊 Tell me a little more — exactly what would you like to know? Then I will answer directly.';
+    ? 'বুঝেছি 😊 আমি এগুলোতে সরাসরি সাহায্য করতে পারি:\n- যেকোনো প্রশ্নের উত্তর (বাংলা/English/Banglish)\n- বাংলাদেশের তথ্য, সরকারি সেবা, ৬৪ জেলা\n- গল্প, কবিতা, পোস্ট লেখা\n- অঙ্ক ও পড়াশোনা (SSC/HSC/BCS)\n\nযেকোনো একটা বেছে বলুন, বা সরাসরি প্রশ্ন করুন।'
+    : 'Got it 😊 Here is what I can do right now:\n- Answer any question (Bangla/English/Banglish)\n- Bangladesh information, government services, 64 districts\n- Write stories, poems and posts\n- Maths and study help (SSC/HSC/BCS)\n\nPick one, or just ask your question directly.';
 }
 
 // Extractive answer from search results (2026-12-20: /api/search returned
@@ -973,7 +1056,10 @@ async function fetchWikipediaContext(rawText) {
   const text = String(rawText || '').trim();
   const explicit = /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text);
   const encyclopaedic = /(সম্পর্কে|ইতিহাস|জীবনী|রাজধানী|জনসংখ্যা|tell me about|information about|who is|what is|where is|history of|biography)/i.test(text);
-  if (!explicit && !encyclopaedic) return ''; // never slow ordinary chat
+  // Short topic alone ("dhaka", "bangladesh", "kazi nazrul islam") means
+  // "tell me about this" (2026-12-20 screenshot got generic clarification).
+  const shortTopic = isShortTopic(text);
+  if (!explicit && !encyclopaedic && !shortTopic) return ''; // never slow ordinary chat
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|story|poem|joke|caption)/i.test(text)) return '';
   const stop = new Set('কোথায় কোথায় কবে কখন কী কি কেমন কেন কত কোন কে সম্পর্কে বলো বলুন জানতে চাই তথ্য দাও দিন থেকে উইকিপিডিয়া উইকিপিডিয়া wikipedia the a an of in on about tell me please what who where when why how is are was were'.split(' '));
   const tokens = (text.match(/[\p{L}\p{M}\p{N}]+/gu) || []).filter(t => !stop.has(t.toLowerCase()));
@@ -1017,9 +1103,28 @@ async function fetchWikipediaContext(rawText) {
 // verified = answered from the verified knowledge bank; web = web search
 // results were provided; estimate = model knowledge only / not fully sure.
 // Creative/chat/greeting replies get no label (not factual claims).
+// A 1-3 word topic with no question in it ("dhaka", "bangladesh",
+// "cox bazar", "কাজী নজরুল ইসলাম") is a tell-me-about-this ask, not
+// vague chat. Casual/capability/personal phrases are excluded.
+function isShortTopic(text) {
+  const q = String(text || '').trim().replace(/[?!.।]+$/,'').trim();
+  if (!q || q.length < 4) return false;
+  const words = q.split(/\s+/).filter(Boolean);
+  if (words.length > 3) return false;
+  if (!/^[\p{L}\p{M}\p{N}'’\- ]+$/u.test(q)) return false;
+  if (/^(hi|hello|hey|hmm|ok|okay|yes|no|ha|hya|na|accha|valo|bhalo|thik|bujhlam|thanks|thank you|bye|good morning|good night|bangla|english|valo achi|bhalo achi|thik ache|mon kharap|ki khobor|kemon acho|kmn aco|ki koro|tumi ki paro|what can you do|আচ্ছা|ঠিক আছে|ভালো আছি|মন খারাপ|কি খবর|কেমন আছো|ধন্যবাদ|বিদায়|হাই|হ্যালো|বাংলা|ইংরেজি)$/i.test(q)) return false;
+  if (/^(ami|amar|tumi|apni|i|my|you|your)\b/i.test(q)) return false; // personal statement
+  if (/\b(ki|keno|kothay|kobe|kokhon|koto|ke|kon|kivabe|kibhabe|what|why|how|who|where|when|which)\b|কি|কী|কেন|কোথায়|কবে|কখন|কত|কে|কোন|কীভাবে|কিভাবে/.test(q)) return false; // a question, not a topic
+  if (/(bolte|boltea|paro|paren|পারো|পারেন|বলতে|গল্প|কবিতা|story|poem|joke|post)/i.test(q)) return false;
+  return true;
+}
 function isFactualAsk(text) {
   const q = String(text || '').trim();
   if (!q) return false;
+  // Capability/language/casual asks are conversation, not factual claims
+  // (no trust label under "হ্যাঁ, বাংলায় বলতে পারি").
+  if (/(bolte|boltea|bolta|বলতে).*(paro|paren|পারো|পারেন)|can you (speak|understand)|tumi ki paro|ki ki paro|কী কী পারো|what can you do|valo achi|ভালো আছি|mon kharap|মন খারাপ/i.test(q)) return false;
+  if (isShortTopic(q)) return true;
   if (/^(hi|hello|hey|হাই|হ্যালো|আসসালামু আলাইকুম|assalamu alaikum|কি খবর|কী খবর|কেমন আছো|কেমন আছেন|how are you|thank you|thanks|ধন্যবাদ|bye|বিদায়|good morning|good night|শুভ সকাল|শুভ রাত্রি|akon ki koro|ekhon ki koro|কি করো)[?!.।\s]*$/i.test(q)) return false;
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|কৌতুক|ধাঁধা|ছড়া|গান লিখ|write (a|me|an) (post|poem|story|joke|caption|essay|letter)|poem|story|joke|caption|riddle)/i.test(q)) return false;
   return /(\?|কোথায়|কোথায়|কী|কি|কেমন|কবে|কখন|কে|কেন|কত|কোন|কীভাবে|কিভাবে|সম্পর্কে|বলো|বলুন|where|what|when|who|why|how|which|tell me|explain|koi|kothay|kobe|koto)/i.test(q);
@@ -1040,7 +1145,7 @@ function trustMeta(lastUserText, searchContext) {
       verified: new Date().toISOString().slice(0, 10),
       kb: kb.slice(0, 2) };
   }
-  if (/(রাজধানী|capital of bangladesh|কয়টি জেলা|how many districts|photosynthesis|সালোকসংশ্লেষণ|টাঙ্গাইল.*(খাবার|মিষ্টি)|পোড়াবাড়ি|চমচম|porabari|tangail.*(famous|bikhyato).*(food|sweet|khabar|misti)|জাতীয় (ফল|ফুল|পাখি|পশু|মাছ)|national (fruit|flower|bird|animal|fish)|পানির সংকেত|water formula|মাধ্যাকর্ষণ|what is gravity)/i.test(String(lastUserText || ''))) {
+  if (/(রাজধানী|capital of bangladesh|কয়টি জেলা|how many districts|photosynthesis|সালোকসংশ্লেষণ|টাঙ্গাইল.*(খাবার|মিষ্টি)|পোড়াবাড়ি|চমচম|porabari|tangail.*(famous|bikhyato).*(food|sweet|khabar|misti)|জাতীয় (ফল|ফুল|পাখি|পশু|মাছ|সংগীত)|national (fruit|flower|bird|animal|fish|anthem)|পানির সংকেত|water formula|মাধ্যাকর্ষণ|what is gravity|স্বাধীনতা দিবস|বিজয় দিবস|ভাষা দিবস|independence day|victory day|^(dhaka|ঢাকা|bangladesh|বাংলাদেশ|tangail|টাঙ্গাইল|chattogram|চট্টগ্রাম|khulna|খুলনা|rajshahi|রাজশাহী|sylhet|সিলেট|barishal|বরিশাল|rangpur|রংপুর|mymensingh|ময়মনসিংহ|sundarbans|সুন্দরবন)[?!.।\s]*$)/i.test(String(lastUserText || ''))) {
     return { confidence: 'verified', label: '✅ Verified',
       source: 'Milr verified knowledge bank', verified: '2026-12-20', kb: kb.slice(0, 2) };
   }
