@@ -588,8 +588,8 @@
   #home{padding:9vh 20px 10px}
   .greet-orb{width:48px;height:48px;border-radius:15px;font-size:27px;margin-bottom:18px}
   #greetingTitle{font-size:clamp(25px,6vw,32px);font-weight:600;line-height:1.25;margin-bottom:8px}
-  #greetingSub{font-size:14.5px;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  @media(max-width:420px){#greetingSub{white-space:normal}}
+  /* Subtitle wraps fully (never ellipsis-truncated) on desktop + phone */
+  #greetingSub{font-size:14.5px;margin-bottom:8px;max-width:680px;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word;text-wrap:balance}
   /* Fun modes OFF the first page entirely — they live in the + sheet */
   #home h2[data-i18n="funTitle"],#home .fun-grid{display:none!important}
   /* Daily Challenge = tiny single-line banner until tapped */
@@ -2663,7 +2663,7 @@ function normalizeBankText(text) {
     .replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical')
     .replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college');
 }
-function isBengaliText(text) { return /[\u0980-\u09FF]/.test(String(text || '')) || /\b(akon|ekhon|koi|kothay|koro|korcho|tangai|tecnical|scholl|collage|kemon|banglay|bolo)\b/i.test(String(text||'')); }
+function isBengaliText(text) { return /[\u0980-\u09FF]/.test(String(text || '')) || /\b(akon|ekhon|koi|kothay|koro|korcho|tangai|tecnical|scholl|collage|kemon|kemn|kmn|aco|aso|khbr|banglay|bolo)\b/i.test(String(text||'')); }
 /* Returns a verified answer string, an honest "I don't know" string for
    detail questions outside the bank, or null to let the brain answer. */
 function verifiedAnswer(text, recentText) {
@@ -2915,11 +2915,12 @@ async function generateReply(opts) {
     if (streamRow) streamRow.remove();
     let msg = friendlyFailText(lastUser && lastUser.text);
     if (!navigator.onLine) {
-      msg = uiLang()==='bn' ? 'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার পাঠান।' : 'You seem to be offline. Check your internet connection and tap send again.';
+      msg = uiLang()==='bn' ? 'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার পাঠান।' : 'You seem to be offline. Check your internet connection and try again.';
     }
     keepMessageForResend(lastUser && lastUser.text);
     return finish(msg);
   } finally {
+    if (lastUser && inputEl.value.trim() === String(lastUser.text || '').trim()) { inputEl.value = ''; autoGrow(); }
     clearWait();
     sending = false; setSendingUI(false); currentAbort = null;
     renderChat(false); scrollDown();
@@ -2936,7 +2937,7 @@ function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bnScript = /[\u0980-\u09FF]/.test(text);
-  const banglish = /\b(ami|amar|tumi|kemon|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
   const bn = bnScript || banglish;
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
@@ -3007,7 +3008,7 @@ function friendlyFailText(userText) {
     return 'Wa alaikum assalam! 😊 How are you? How can I help you?';
   if (/^(akon ki koro|ekhon ki koro|ekhon ki korcho|tumi ki koro|ki koro|ki korcho|এখন কি করো|কি করো)$/.test(gq))
     return 'এই তো, আপনার সঙ্গেই কথা বলছি 😊 বলুন, আজ কী জানতে চান বা কী নিয়ে সাহায্য করব?';
-  if (/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|কেমন আছ|আসসালামু আলাইকুম|সালাম|হাই|হ্যালো|ki khobor|kemon acho|kemon achen)$/.test(gq))
+  if (/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|কেমন আছ|আসসালামু আলাইকুম|সালাম|হাই|হ্যালো|ki khobor|ki khbr|kemon acho|kemon achen|(?:hi |hello )?(?:tumi |apni )?(?:kemon|kemn|kmn) (?:acho|aco|aso|accho|achen|asen))$/.test(gq))
     return 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।';
   // Never friendly-fail (2026-12-20 "Write a post"/"bangla" guest):
   // even if server + free brain both fail, write a real answer locally.
@@ -3017,7 +3018,9 @@ function friendlyFailText(userText) {
     : 'Tell me 😊 what would you like to know? I am here to help.';
 }
 function keepMessageForResend(userText) {
-  if (userText && !inputEl.value.trim()) { inputEl.value = userText; autoGrow(); }
+  // Deliberately a no-op: a sent message must never reappear in the
+  // composer (Rifat, 2026-12-20: text stayed in the box after sending).
+  // The message is already visible in the chat; Regenerate can retry it.
 }
 async function sendText(text, opts) {
   opts = opts || {};
@@ -3028,6 +3031,7 @@ async function sendText(text, opts) {
   if (!perMinuteOk()) { toast(uiLang()==='bn' ? 'একটু ধীরে 😊 প্রতি মিনিটে ১৫টি মেসেজ পাঠানো যাবে।' : 'A little slower 😊 Up to 15 messages per minute.'); keepMessageForResend(text); return null; }
   if (!guestGateCheck()) return null;
   sendStamps.push(Date.now());
+  if (inputEl.value.trim() === text) { inputEl.value = ''; autoGrow(); }
   const c = currentChat();
   const msg = { role: 'user', text: text || (pendingImage ? 'What is in this photo?' : 'Please read the attached file.') };
   let image = null;
@@ -4828,7 +4832,7 @@ const INFO = {
     '<li>Voice features depend on your browser (best in Chrome).</li></ul>' },
   help: { title: '❓ Help / FAQ', html:
     '<h3>Is Milr really free?</h3><p>Yes — no payment. Guests get 3 free messages, then sign in free (Google or email) to keep chatting, up to ' + DAILY_CAP + ' messages a day.</p>' +
-    '<h3>Why does Milr sometimes wait?</h3><p>Milr tries several free models automatically. If all are busy for a moment, your message stays in the box — tap send again.</p>' +
+    '<h3>Why does Milr sometimes wait?</h3><p>Milr tries several free models automatically. If all are busy for a moment, just ask again in a moment.</p>' +
     '<h3>How do I search the web?</h3><p>Just ask — Milr searches the web itself automatically whenever a question needs fresh or specific facts, and shows source cards under the answer. You never need to turn anything on. If search finds nothing, Milr answers from its own knowledge and says so.</p>' +
     '<h3>Can Milr see photos?</h3><p>Attach a photo with 📎. Photo answers need the fast server brain or your own Gemini key; otherwise Milr will tell you honestly.</p>' +
     '<h3>Where are my chats?</h3><p>Only in this browser. Use ☰ to see history, pin, rename, search, export or delete chats.</p>' +
