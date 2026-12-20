@@ -753,15 +753,27 @@ const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
 // --- Instant answers for everyday greetings (never depend on a provider,
 // so a quota/timeout blip can never make Milr say "cannot answer" to
 // "কি খবর" — observed live 2026-12-20 19:52). Exact short matches only.
+// Language matching: reply in the language/script the user greeted in.
+// English greeting -> English reply; Bengali script -> Bengali reply;
+// Banglish (ki khobor, kemon acho) -> Bengali script, per Milr's rule.
 const INSTANT = [
   [/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|তুমি কেমন আছো|আপনি কেমন আছেন|ki khobor|kemon acho|kemon achen)$/i, 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।'],
-  [/^(আসসালামু আলাইকুম|assalamu alaikum|salam|সালাম)$/i, 'ওয়ালাইকুম আসসালাম! 😊 কেমন আছেন? কীভাবে সাহায্য করতে পারি?'],
-  [/^(হাই|হ্যালো|hi|hello|hey)$/i, 'হ্যালো! 😊 আমি Milr। কী জানতে চান, বলুন।'],
-  [/^(তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|তুমি কে|আপনি কে|who are you|what is your name)$/i, 'আমার নাম Milr, আমি আপনার সহায়ক AI। 😊'],
-  [/^(ধন্যবাদ|thank you|thanks)$/i, 'আপনাকেও ধন্যবাদ! 😊 আর কিছু জানতে চাইলে বলুন।'],
-  [/^(বিদায়|bye|goodbye|আল্লাহ হাফেজ)$/i, 'বিদায়! ভালো থাকবেন। 😊'],
-  [/^(শুভ সকাল|good morning)$/i, 'শুভ সকাল! 😊 আজ কীভাবে সাহায্য করতে পারি?'],
-  [/^(শুভ রাত্রি|good night)$/i, 'শুভ রাত্রি! ভালো ঘুম হোক। 😊'],
+  [/^(how are you|how are you doing)$/i, "I'm doing well, thank you! 😊 How are you? What would you like to know today?"],
+  [/^(আসসালামু আলাইকুম|সালাম)$/i, 'ওয়ালাইকুম আসসালাম! 😊 কেমন আছেন? কীভাবে সাহায্য করতে পারি?'],
+  [/^(assalamu alaikum|salam)$/i, 'Wa alaikum assalam! 😊 How are you? How can I help you?'],
+  [/^(হাই|হ্যালো)$/i, 'হ্যালো! 😊 আমি Milr। কী জানতে চান, বলুন।'],
+  [/^(hi|hello|hey)$/i, "Hello! 😊 I'm Milr. What would you like to know?"],
+  [/^(তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|তুমি কে|আপনি কে)$/i, 'আমার নাম Milr, আমি আপনার সহায়ক AI। 😊'],
+  [/^(who are you|what is your name)$/i, "My name is Milr, your helpful AI assistant. 😊"],
+  [/^(ধন্যবাদ)$/i, 'আপনাকেও ধন্যবাদ! 😊 আর কিছু জানতে চাইলে বলুন।'],
+  [/^(thank you|thanks)$/i, "You're welcome! 😊 Let me know if you'd like to know anything else."],
+  [/^(বিদায়|আল্লাহ হাফেজ)$/i, 'বিদায়! ভালো থাকবেন। 😊'],
+  [/^(bye|goodbye)$/i, 'Goodbye! Take care. 😊'],
+  [/^(শুভ সকাল)$/i, 'শুভ সকাল! 😊 আজ কীভাবে সাহায্য করতে পারি?'],
+  [/^(good morning)$/i, 'Good morning! 😊 How can I help you today?'],
+  [/^(শুভ রাত্রি)$/i, 'শুভ রাত্রি! ভালো ঘুম হোক। 😊'],
+  [/^(good night)$/i, 'Good night! Sleep well. 😊'],
+  [/^(good afternoon|good evening)$/i, 'Hello! 😊 How can I help you today?'],
 ];
 
 const INSTANT_FACTS = [
