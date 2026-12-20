@@ -1,3 +1,11 @@
+## 2026-12-20 — Direct answers, no generic clarification
+
+- Screenshot: "bangla boltea paro", "dhaka", "bangladesh" each got "Tell me a little more" when providers were down. Capability/language asks, casual phrases and single-topic asks now answer directly (instant, provider-independent, server factAnswer + client localFallback mirror): Dhaka/Bangladesh/Tangail/divisional cities/Sundarbans/Milr/Rifav/SSC/HSC/BCS topic table, national anthem/days/currency facts.
+- Short topic alone (1-3 words, no question word) is treated as tell-me-about-this: client auto-search + server Wikipedia rescue + extractive answer, so unknown topics (cricket, cox bazar) answer from Wikipedia even with providers down. buildSearchQuery no longer replaces a short topic with the previous topic.
+- Generic "tell me more" ending removed: short unknown topic gets a specific honest reply naming it; vague chat gets a concrete menu. Capability/casual replies carry no trust label; instant topics show Verified.
+- Tests: 63/63 new (screenshot cases, history, client mirror, live Wikipedia topics); wiki-livefix regression 12/12; tangail regression remaining 5 differences are the intentional direct answers. Service worker cache milr-v25-direct-answers.
+- Backup before edit: ~/workspace/milr-backup-before-direct-answers-dec20/.
+
 ## 2026-12-20 — Wikipedia live fallback fix (Tangail)
 
 - Root causes: client aborted /api/search at 7s while server budget was 8.5s (merge grace 2.8s), so Wikipedia results were thrown away; server honest-fail text was accepted by the client as a real reply even with sources in hand; previous-topic contamination in buildSearchQuery; bank intercept could swallow explicit Wikipedia asks; provider fallback chain had no time budget.
