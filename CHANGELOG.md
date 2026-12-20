@@ -615,3 +615,9 @@ no login, no API key needed for users.
   https://milr-gamma.vercel.app and https://rifatrh1x.github.io/milr/,
   plus Milr inside Rifav at https://rifav-app.vercel.app/milr.
 - Free Pollinations brain (no key needed) with honest rate-limit handling.
+
+## Phase 2-5 — 2026-12-20
+- Bangladesh Hub: emergency, prayer, weather, exchange, guides, calculators, exam links
+- Learning: MCQ/model test/flashcards/study plans/weak topics/photo solving
+- Saved/share-image, Lite/high-contrast, download-my-data, About/Privacy/Changelog
+- Owner admin API (MILR_ADMIN_TOKEN required), channel plan only
