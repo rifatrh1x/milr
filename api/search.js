@@ -4,10 +4,17 @@
 //   1. If TAVILY_API_KEY is set in the Vercel project env, Tavily is tried
 //      first (the key is read only from the environment, never logged and
 //      never returned to the client).
-//   2. Otherwise (or if Tavily fails/returns nothing): Bing HTML,
-//      DuckDuckGo's HTML results page AND Wikipedia full-text search run
-//      in parallel and their results are merged/deduped/ranked (official
-//      .gov.bd/.edu.bd boosted). Bengali/service queries get Bangladesh
+//   2. Wikipedia is a first-class source in EVERY path (also merged with
+//      Tavily): full-text search + intro extract + last-updated date from
+//      the Wikipedia API, in Bangla, English and the detected language of
+//      the question (Hindi/Arabic/Japanese/... by script). Results carry
+//      source:"Wikipedia (<lang>)" so the UI/chat can cite it honestly.
+//      Official .gov.bd/.edu.bd still outrank Wikipedia for government /
+//      fresh facts (fees, dates, prices, results); Wikipedia is boosted
+//      for encyclopaedic questions and when the user asks for it by name.
+//   3. Otherwise (or if Tavily fails/returns nothing): Bing HTML and
+//      DuckDuckGo's HTML results page run in parallel with Wikipedia and
+//      their results are merged/deduped/ranked. Bengali/service queries get Bangladesh
 //      context expansion for Bing/DDG (NID -> nidw.gov.bd, SSC/HSC ->
 //      education board, dollar -> USD/BDT Bangladesh Bank, weather ->
 //      forecast), because bare Bengali queries returned irrelevant
@@ -94,13 +101,16 @@ function cleanText(value, maxChars) {
     .slice(0, maxChars);
 }
 
-function validResult(title, url, snippet) {
+function validResult(title, url, snippet, source, maxSnippetChars) {
   const cleanTitle = cleanText(title, MAX_TITLE_CHARS);
   const cleanUrl = typeof url === 'string' ? url.trim() : '';
   if (!cleanTitle || !/^https?:\/\//i.test(cleanUrl)) return null;
   // Adult/spam domains have leaked into DDG results for Bengali queries.
   if (/(xvideos|xnxx|pornhub|xhamster|redtube|youporn)/i.test(cleanUrl)) return null;
-  return { title: cleanTitle, url: cleanUrl, snippet: cleanText(snippet, MAX_SNIPPET_CHARS) };
+  const out = { title: cleanTitle, url: cleanUrl,
+    snippet: cleanText(snippet, maxSnippetChars || MAX_SNIPPET_CHARS) };
+  if (source) out.source = cleanText(source, 60);
+  return out;
 }
 
 // --- Keyword extraction ----------------------------------------------------
@@ -271,7 +281,7 @@ function mergeResults(groups, cap) {
       if (!existing) {
         byKey.set(key, { result, order: order++ });
       } else if ((result.snippet || '').length > (existing.result.snippet || '').length) {
-        existing.result = { ...existing.result, snippet: result.snippet };
+        existing.result = { ...existing.result, snippet: result.snippet, source: result.source || existing.result.source };
       }
     }
   }
@@ -398,7 +408,16 @@ function rankResults(results, keywords, query) {
     if (host.endsWith('.gov.bd')) score += 6;
     else if (host.endsWith('.edu.bd') || host.endsWith('.ac.bd')) score += 5;
     if (OFFICIAL_DOMAINS.some(d => host === d || host.endsWith('.' + d))) score += 4;
-    if (host.includes('wikipedia.org')) score -= 2;
+    if (host.includes('wikipedia.org')) {
+      // Wikipedia: first choice for encyclopaedic facts / explicit ask,
+      // behind official sources for government + fresh facts.
+      const explicitWiki = /wikipedia|উইকিপিডিয়া|উইকিপিডিয়া/.test(q);
+      const freshOrOfficial = /(আজকের|সর্বশেষ|latest|today|price|দাম|weather|আবহাওয়া|আবহাওয়া|score|স্কোর|news|খবর|routine|রুটিন|result|ফলাফল|admission|ভর্তি|\bnid\b|passport|পাসপোর্ট|correction|সংশোধন|apply|আবেদন|\bfee\b|ফি)/.test(q);
+      const encyclopaedic = /(who is|what is|where is|history|biography|capital|population|ইতিহাস|রাজধানী|জনসংখ্যা|সম্পর্কে|জীবনী|\bke\b|\bki\b)/.test(q);
+      score += explicitWiki ? 15 : freshOrOfficial ? -4 : encyclopaedic ? 4 : -1;
+      const detectedLang = wikiLangForQuery(q);
+      if (detectedLang && host === detectedLang + '.wikipedia.org') score += 4; // own-language edition first
+    }
     if (bdContext) {
       // Foreign look-alikes must not crowd BD answers: India NID design
       // school (admissions.nid.edu), US universities (usd.edu, sscok.edu),
@@ -429,10 +448,13 @@ function rankResults(results, keywords, query) {
   const kept = scored.filter(x => x.score >= floor)
     .sort((a, b) => b.score - a.score || a.i - b.i);
   // One result per host (NID duplicate services.nidw.gov.bd twice).
-  const seenHosts = new Set(); const out = [];
+  const seenHosts = new Set(); const out = []; let wikiCount = 0;
   for (const x of kept) {
-    let h = x.host.replace(/^www\./, '');
-    if (h.endsWith('wikipedia.org')) h = 'wikipedia.org';
+    const h = x.host.replace(/^www\./, '');
+    if (h.endsWith('wikipedia.org')) {
+      if (wikiCount >= 2) continue; // Bangla + English article may both help
+      wikiCount++;
+    }
     if (seenHosts.has(h)) continue;
     seenHosts.add(h); out.push(x.r);
     if (out.length >= MAX_RESULTS) break;
@@ -692,29 +714,148 @@ async function searchCricketData(timeoutMs) {
     timeoutMs, 4);
 }
 
-// --- Wikipedia full-text search --------------------------------------------
-// action=query&list=search searches page *content* (unlike opensearch,
-// which only matches titles) and returns an HTML snippet per hit, so a
-// full question or its keywords both find the right article. The article
-// URL is constructed from the title.
+// --- Wikipedia (first-class source) ----------------------------------------
+// Language of the question -> Wikipedia edition. Script detection covers
+// Bangla/Hindi/Arabic/Urdu/Japanese/Chinese/Korean/Russian/Greek/Hebrew/
+// Thai/Tamil/Telugu/...; a few distinctive Latin-script words cover
+// Spanish/French/German/Portuguese/Italian/Dutch/Turkish/Indonesian.
+// Returns null for English/unknown (English Wikipedia is always queried).
+function wikiLangForQuery(query) {
+  const q = String(query || '');
+  if (/[\u3040-\u30FF]/.test(q)) return 'ja';            // kana
+  if (/[\uAC00-\uD7AF]/.test(q)) return 'ko';            // Hangul
+  if (/[\u4E00-\u9FFF]/.test(q)) return 'zh';            // Han
+  if (/[\u0980-\u09FF]/.test(q)) return 'bn';            // Bengali
+  if (/[\u0900-\u097F]/.test(q)) return 'hi';            // Devanagari
+  if (/[\u0B80-\u0BFF]/.test(q)) return 'ta';
+  if (/[\u0C00-\u0C7F]/.test(q)) return 'te';
+  if (/[\u0C80-\u0CFF]/.test(q)) return 'kn';
+  if (/[\u0D00-\u0D7F]/.test(q)) return 'ml';
+  if (/[\u0A80-\u0AFF]/.test(q)) return 'gu';
+  if (/[\u0A00-\u0A7F]/.test(q)) return 'pa';
+  if (/[\u0B00-\u0B7F]/.test(q)) return 'or';
+  if (/[\u0D80-\u0DFF]/.test(q)) return 'si';
+  if (/[\u0600-\u06FF]/.test(q))                         // Arabic script
+    return /[\u0679\u0688\u0691\u06BE\u06D2]/.test(q) ? 'ur' : 'ar';
+  if (/[\u0590-\u05FF]/.test(q)) return 'he';
+  if (/[\u0370-\u03FF]/.test(q)) return 'el';
+  if (/[\u0400-\u04FF]/.test(q)) return /[їєґ]/i.test(q) ? 'uk' : 'ru';
+  if (/[\u0E00-\u0E7F]/.test(q)) return 'th';
+  if (/[\u1000-\u109F]/.test(q)) return 'my';
+  if (/[\u1780-\u17FF]/.test(q)) return 'km';
+  const words = ' ' + q.toLowerCase().replace(/[^\p{L}]+/gu, ' ') + ' ';
+  const has = (...ws) => ws.some(w => words.includes(' ' + w + ' '));
+  if (has('qué','cómo','cuál','cuándo','dónde')) return 'es';
+  if (has('quoi','quand','pourquoi','comment','où')) return 'fr';
+  if (has('was','wer','wo','wann','warum','wie','der','die','das','und')) return 'de';
+  if (has('qual','quando','onde','porque','como')) return 'pt';
+  if (has('cosa','quando','dove','perché','come','chi')) return 'it';
+  if (has('wat','waar','wanneer','waarom','hoe','het','een')) return 'nl';
+  if (has('ne','nerede','zaman','neden','nasıl','kim')) return 'tr';
+  if (has('apa','siapa','kapan','mengapa','bagaimana','yang','dan')) return 'id';
+  return null;
+}
+
+// Banglish -> English keywords for the English Wikipedia query, so
+// "tangail er bikhyato khabar ki" searches "tangail famous food".
+const BANGLISH_TO_EN = {
+  bikhyato:'famous', bikkhato:'famous', khabar:'food', rajdhani:'capital',
+  jonosongkha:'population', jonoshonkha:'population', itihas:'history',
+  itihash:'history', biggan:'science', desh:'country', sohor:'city',
+  shohor:'city', jela:'district', nodi:'river', pahar:'mountain',
+  sagor:'sea', dweep:'island', bhasha:'language', dhormo:'religion',
+  orthoniti:'economy', shikkha:'education', kobi:'poet', lekhok:'writer',
+  gayok:'singer', juddho:'war', andolon:'movement', shadhinota:'independence',
+  jatiyo:'national', sorkari:'government', bishwabidyaloy:'university',
+  gram:'village', manush:'people', jonmo:'born', mrityu:'death'
+};
+const BANGLISH_STOP = new Set(('er r ki keno kothay kobe kivabe kemne somporke bolo ' +
+  'bolun jante chai theke wikipedia theke bolo amake dao din').split(' '));
+function wikiQueryText(keywords) {
+  const out = [];
+  for (const token of String(keywords || '').split(/\s+/)) {
+    const lower = token.toLowerCase();
+    if (!token || BANGLISH_STOP.has(lower)) continue;
+    if (lower === 'wikipedia' || token === 'উইকিপিডিয়া' || token === 'উইকিপিডিয়া') continue;
+    out.push(BANGLISH_TO_EN[lower] || token);
+  }
+  return out.join(' ').trim() || String(keywords || '').trim();
+}
+
+// One Wikipedia API call: full-text search (generator=search searches page
+// *content*, unlike opensearch which only matches titles) + intro extract
+// + canonical URL + last-updated date. Disambiguation pages are dropped.
+// Falls back to the plain list=search snippet API if extracts come back
+// empty. Snippet is capped ~750 chars and ends with the update date so
+// Milr can cite "Wikipedia, updated <date>" honestly.
 async function searchWikipedia(query, lang, timeoutMs) {
+  const deadline = Date.now() + Math.max(1, timeoutMs || WIKI_TIMEOUT_MS);
+  const left = () => Math.max(1, deadline - Date.now());
+  const source = 'Wikipedia (' + lang + ')';
+  try {
+    const params = new URLSearchParams({
+      action: 'query', generator: 'search', gsrsearch: query,
+      gsrnamespace: '0', gsrlimit: '3',
+      prop: 'extracts|info|pageprops', exintro: '1', explaintext: '1',
+      exchars: '700', inprop: 'url', ppprop: 'disambiguation',
+      format: 'json', formatversion: '2',
+    });
+    const res = await fetchWithTimeout(
+      'https://' + lang + '.wikipedia.org/w/api.php?' + params.toString(),
+      { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
+      Math.min(left(), Math.max(800, Math.floor((timeoutMs || WIKI_TIMEOUT_MS) * 0.65)))
+    );
+    if (!res.ok) throw new Error('wiki-' + res.status);
+    const data = await res.json();
+    const pages = data && data.query && Array.isArray(data.query.pages) ? data.query.pages : [];
+    const results = pages
+      .filter(pg => pg && pg.title && !(pg.pageprops && 'disambiguation' in pg.pageprops) &&
+        !/\(disambiguation\)$/i.test(pg.title))
+      .sort((a, b) => (a.index || 99) - (b.index || 99))
+      .map(pg => {
+        const url = pg.fullurl || ('https://' + lang + '.wikipedia.org/wiki/' +
+          encodeURIComponent(String(pg.title).replace(/ /g, '_')));
+        let snippet = cleanText(pg.extract || '', 650);
+        const updated = pg.touched ? String(pg.touched).slice(0, 10) : '';
+        if (snippet && updated) snippet += ' [Wikipedia, updated ' + updated + ']';
+        return validResult(pg.title, url, snippet, source, 760);
+      })
+      .filter(Boolean);
+    if (results.length) return dedupeAndCap(results);
+  } catch (e) { /* fall through to snippet search */ }
   const res = await fetchWithTimeout(
     'https://' + lang + '.wikipedia.org/w/api.php?action=query&list=search' +
       '&srnamespace=0&srlimit=' + MAX_RESULTS + '&srprop=snippet' +
       '&format=json&formatversion=2&srsearch=' + encodeURIComponent(query),
     { headers: { 'User-Agent': WIKI_UA, Accept: 'application/json' } },
-    timeoutMs
+    left()
   );
   if (!res.ok) throw new Error('wiki-' + res.status);
   const data = await res.json();
   const hits = data && data.query && Array.isArray(data.query.search) ? data.query.search : [];
   return dedupeAndCap(hits.map((hit) => {
     const title = hit && typeof hit.title === 'string' ? hit.title : '';
-    if (!title) return null;
+    if (!title || /\(disambiguation\)$/i.test(title)) return null;
     const url = 'https://' + lang + '.wikipedia.org/wiki/' +
       encodeURIComponent(title.replace(/ /g, '_'));
-    return validResult(title, url, stripTags(hit.snippet || ''));
+    return validResult(title, url, stripTags(hit.snippet || ''), source);
   }));
+}
+
+// Wikipedia source promises for a query: English always, plus the
+// question's own language edition when it is not English (Bangla script
+// -> bn.wikipedia, Hindi -> hi, Japanese -> ja, ...).
+function wikiSources(query, keywords, timeoutMs) {
+  const sources = [searchWikipedia(wikiQueryText(keywords), 'en', timeoutMs)];
+  const detected = wikiLangForQuery(query);
+  if (detected && detected !== 'en')
+    sources.push(searchWikipedia(keywords, detected, timeoutMs));
+  if (BENGALI_RE.test(query)) {
+    const enQuery = bengaliToEnglishQuery(keywords);
+    if (enQuery && enQuery.toLowerCase() !== wikiQueryText(keywords).toLowerCase())
+      sources.push(searchWikipedia(enQuery, 'en', timeoutMs));
+  }
+  return sources;
 }
 
 // Run all source promises in parallel and merge whatever they return.
@@ -814,24 +955,30 @@ module.exports = async function handler(req, res) {
     const remaining = () => Math.max(0, deadline - Date.now());
     let results = [];
 
+    const keywords = extractKeywords(query);
+    const webQuery = expandWebQuery(query, keywords);
+    const rankTokens = keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery;
+    const official = officialSources(query);
     const tavilyKey = process.env.TAVILY_API_KEY;
     if (tavilyKey && remaining() > 0) {
-      try {
-        results = await searchTavily(query, tavilyKey, Math.min(TAVILY_TIMEOUT_MS, remaining()));
-      } catch (e) { results = []; }
+      // Wikipedia is merged even when Tavily is configured — Tavily alone
+      // must not crowd out the encyclopaedia source.
+      const tavilyUntil = Date.now() + Math.min(5500, remaining());
+      const mergedTavily = await collectMerged([
+        searchTavily(query, tavilyKey, Math.min(TAVILY_TIMEOUT_MS, remaining())),
+        ...wikiSources(query, keywords, Math.min(WIKI_TIMEOUT_MS, remaining())),
+      ], tavilyUntil);
+      results = rankResults(mergeResults([official, mergedTavily], 15), rankTokens, query);
+      if (results.length < 2) results = []; // fall through to full sources
     }
     if (!results.length && remaining() > 0) {
-      const keywords = extractKeywords(query);
-      const webQuery = expandWebQuery(query, keywords);
-      const rankTokens = keywords + ' ' + bengaliToEnglishQuery(keywords) + ' ' + webQuery;
-      const official = officialSources(query);
       const buildSources = (until) => {
         const left = () => Math.max(0, until - Date.now());
         const wikiTimeout = Math.min(WIKI_TIMEOUT_MS, left());
         const sources = [
           searchBing(webQuery, Math.min(BING_TIMEOUT_MS, left())),
           searchDuckDuckGo(webQuery, Math.min(DDG_TIMEOUT_MS, left())),
-          searchWikipedia(keywords, 'en', wikiTimeout),
+          ...wikiSources(query, keywords, wikiTimeout),
         ];
         if (/আবহাওয়া|আবহাওয়া|\bweather\b/i.test(query))
           sources.unshift(searchWeatherData(query, keywords, Math.min(BING_TIMEOUT_MS, left())));
@@ -843,15 +990,10 @@ module.exports = async function handler(req, res) {
           sources.unshift(searchCricketData(Math.min(BING_TIMEOUT_MS, left())));
         if (/nid|ssc|hsc|admission|ভর্তি|সরকারি|government|polytechnic|পলিটেকনিক|জন্ম|পাসপোর্ট|নামজারি|ট্রেন/i.test(query + ' ' + webQuery))
           sources.push(searchBing(webQuery + ' site:gov.bd', Math.min(BING_TIMEOUT_MS, left())));
-        if (keywords.toLowerCase() !== query.toLowerCase())
-          sources.push(searchWikipedia(query, 'en', wikiTimeout));
         if (BENGALI_RE.test(query)) {
-          sources.push(searchWikipedia(keywords, 'bn', wikiTimeout));
           const enQuery = bengaliToEnglishQuery(keywords);
-          if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase()) {
-            sources.push(searchWikipedia(enQuery, 'en', wikiTimeout));
+          if (enQuery && enQuery.toLowerCase() !== keywords.toLowerCase())
             sources.push(searchBing(expandWebQuery(query, enQuery), Math.min(BING_TIMEOUT_MS, left())));
-          }
         }
         return sources;
       };
@@ -870,7 +1012,7 @@ module.exports = async function handler(req, res) {
           retrySources.push(searchBing(rq, Math.min(BING_TIMEOUT_MS, remaining())));
           retrySources.push(searchDuckDuckGo(rq, Math.min(DDG_TIMEOUT_MS, remaining())));
         }
-        retrySources.push(searchWikipedia(keywords, BENGALI_RE.test(query) ? 'bn' : 'en',
+        retrySources.push(...wikiSources(query, keywords,
           Math.min(WIKI_TIMEOUT_MS, remaining())));
         const retryMerged = await collectMerged(retrySources, deadline);
         merged = mergeResults([merged, retryMerged], 15);
