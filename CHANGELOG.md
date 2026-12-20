@@ -1,3 +1,19 @@
+## 2026-12-20 — Wikipedia as a first-class search source
+
+- `api/search.js`: Wikipedia now runs in every search path (merged with Tavily too, previously Tavily bypassed it). One API call per edition: full-text search + intro extract (~700 chars) + canonical URL + last-updated date in the snippet; disambiguation pages dropped; plain snippet-search fallback if extracts are empty. Results carry `source: "Wikipedia (<lang>)"`.
+- Language editions: English always, plus the question's own language detected by script (Bangla->bn, Hindi->hi, Arabic/Urdu, Japanese, Chinese, Korean, Russian/Ukrainian, Greek, Hebrew, Thai, Tamil/Telugu/Kannada/Malayalam/Gujarati/Punjabi/Odia/Sinhala, Myanmar, Khmer) and distinctive Latin words (es/fr/de/pt/it/nl/tr/id). Banglish keywords mapped for English Wikipedia ("tangail er bikhyato khabar ki" -> "tangail famous food").
+- Ranking: Wikipedia boosted for encyclopaedic questions and when asked by name ("Wikipedia থেকে বলো" / "উইকিপিডিয়া"), demoted behind official .gov.bd sources for government/fresh facts (fees, dates, prices, results, admission). Bangla + English articles may both appear (max 2 Wikipedia results, one per edition).
+- Client: asking for Wikipedia triggers auto-search; source cards and chat context show the Wikipedia label; Wiki tool tries Bangla/English editions + full-text search fallback with source link. Prompt abilities note updated. Service worker cache `milr-v22-global-wikipedia`.
+- Backup before edit: `~/workspace/milr-backup-before-wikipedia-dec20/`.
+
+## 2026-12-20 — Global upgrade (best feasible from tonight's specs)
+
+- New additive Global Tools module (`global.js`/`global.css`, 🌍 button in + sheet and sidebar; no existing feature removed): world clock (15 cities), live currency converter (open.er-api.com, source + update time, no stale rate on failure), unit converter (length/weight/area/volume/speed/data/temperature), age + compound-savings calculators, country-guide Ask-Milr, 39-language learn/translate/pronunciation (speechSynthesis, honest voice-availability note), writing/code/business/presentation templates + word counter, on-device CSV/JSON analysis (rows/columns/missing/sum/average/median/min/max; file never uploaded, 2MB cap), tasks + country/language/currency preferences (localStorage only), offline banner.
+- Server prompt: global multilingual rule (reply in user's world language, RTL, never assume Bangladesh, Bangladesh stays verified speciality, honest weak-language admission); abilities note mentions Hub/Global Tools.
+- SEO: title/description/canonical/Twitter cards, `robots.txt`, `sitemap.xml`. Docs: `.env.example` (names only), `SETUP.md`.
+- Service worker cache `milr-v21-global`, global files in shell. Backup before edit: `~/workspace/milr-backup-before-global-dec20/`.
+- Honest limits: no video generation/editing, no external account integrations, no paid providers, no cross-device sync of tasks/preferences, admin still token-only without database metrics — those need credentials/infrastructure Rifat has not approved/provided.
+
 ## 2026-12-20 — Tangail famous food + no generic clarification for clear questions
 
 - Screenshot 22:00: "টাঙ্গাইলের বিখ্যাত খাবার কি" got the generic "আরেকটু বিস্তারিত বলুন" clarification twice (providers quota-limited, local fallback). Fix: direct verified instant answer — পোড়াবাড়ির চমচম (GI sweet) + মধুপুরের আনারস (GI) — in server factAnswer and in both local fallbacks (server + client), BN/EN/Banglish; Tangail food keywords added to the tangail-district chunk (still 281 chunks) so retrieval/Verified label hit.

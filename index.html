@@ -3,8 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Milr — Your AI Friend</title>
-<meta name="description" content="Milr — your free AI friend. Chat, learn, play, create images and use handy tools. 3 free messages, then sign in free.">
+<title>Milr AI — Intelligence Without Borders | Free AI Assistant</title>
+<meta name="description" content="Milr AI — free multilingual AI assistant. Bangla, English and world languages, verified Bangladesh knowledge, study help, calculators, world clock, currency and tools. 3 free messages, then sign in free.">
+<link rel="canonical" href="https://milr-gamma.vercel.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Milr AI — Intelligence Without Borders">
+<meta name="twitter:description" content="Free multilingual AI: chat, learn, translate, calculate and explore — in your language.">
+<meta name="twitter:image" content="https://milr-gamma.vercel.app/icon-512.png">
 <meta name="theme-color" content="#ff6402">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -623,6 +628,7 @@
   .header-logo,.side-head img{box-shadow:0 3px 12px rgba(255,100,2,.35)}
 </style>
 <link rel="stylesheet" href="phase25.css">
+<link rel="stylesheet" href="global.css">
 </head>
 <body>
 
@@ -1362,7 +1368,7 @@ function bubbleFor(msg, idx, isLast) {
       if (!s || !/^https?:\/\//.test(String(s.url || ''))) return;
       const a = document.createElement('a');
       a.className = 'source-card'; a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-      a.innerHTML = '<b>' + esc(s.title || s.url) + '</b>' +
+      a.innerHTML = '<b>' + esc(s.title || s.url) + (s.source ? ' — ' + esc(s.source) : '') + '</b>' +
         (s.snippet ? '<span>' + esc(String(s.snippet).slice(0, 220)) + '</span>' : '');
       box.appendChild(a);
     });
@@ -2385,6 +2391,7 @@ function needsAutoSearch(text) {
   if (q.trim().length < 4) return false;
   if (/(akon|ekhon|এখন).*(ki koro|ki korcho|কি করো|কী করছো)/.test(q)) return false; // casual chat
   if (isExplicitSearchRequest(raw)) return true;
+  if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/.test(q)) return true; // asked for Wikipedia by name
   // Non-factual requests never search.
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|কৌতুক|ধাঁধা|গান লিখ|গান বানাও|ছড়া|অনুবাদ|translate|write (a|me|an)|poem|story|joke|riddle|caption|শর্টকাটে উত্তর|ছোট করে (বল|উত্তর)|বড় করে (বল|উত্তর)|কেমন আছ|কি করছ|কী করছ|তুমি কে|তোমার নাম|মন খারাপ|ভালো লাগছে না|আমার (জীবন|সমস্যা)|কি করব|কী করব|পরামর্শ দাও|advice)/.test(q)) return false;
   if (/^[\d\s+\-*/().=x×÷]+$/.test(raw)) return false; // pure maths
@@ -2477,7 +2484,8 @@ async function runWebSearch(query, signal) {
       const results = Array.isArray(data.results) ? data.results.slice(0, 5) : [];
       if (!results.length) throw new Error('search-empty');
       const context = results.map((r, i) =>
-        '[' + (i + 1) + '] ' + (r.title || '') + '\n' + (r.url || '') + '\n' + (r.snippet || '')).join('\n\n');
+        '[' + (i + 1) + '] ' + (r.title || '') + (r.source ? ' (' + r.source + ')' : '') +
+        '\n' + (r.url || '') + '\n' + (r.snippet || '')).join('\n\n');
       return { results: results, context: context.slice(0, 3000) };
     } catch (e) {
       if (signal && signal.aborted) throw e; // user pressed stop
@@ -3949,13 +3957,45 @@ function openTool(id) {
       if (!topic) { toolResult('Type a topic first.', false); return; }
       toolResult('Checking Wikipedia…', false);
       try {
-        const res = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' +
-          encodeURIComponent(topic.replace(/\s+/g, '_')));
-        if (!res.ok) throw new Error('wiki');
-        const data = await res.json();
-        if (!data.extract) throw new Error('wiki');
-        const link = data.content_urls && data.content_urls.desktop ? data.content_urls.desktop.page : '';
-        toolResult('🌍 ' + (data.title || topic) + '\n\n' + data.extract + (link ? '\n\nRead more: ' + link : ''), true);
+        // Bangla topic -> bn.wikipedia first, else English; fall back to
+        // the other edition, then to Wikipedia full-text search so a
+        // slightly wrong spelling still finds the article.
+        const langs = /[\u0980-\u09FF]/.test(topic) ? ['bn', 'en'] : ['en', 'bn'];
+        let found = null;
+        for (const lang of langs) {
+          try {
+            const res = await fetch('https://' + lang + '.wikipedia.org/api/rest_v1/page/summary/' +
+              encodeURIComponent(topic.replace(/\s+/g, '_')));
+            if (!res.ok) continue;
+            const data = await res.json();
+            if (data && data.extract && data.type !== 'disambiguation') {
+              found = { title: data.title || topic, extract: data.extract,
+                link: data.content_urls && data.content_urls.desktop ? data.content_urls.desktop.page : '' };
+              break;
+            }
+          } catch (e) { /* try next edition */ }
+        }
+        if (!found) {
+          for (const lang of langs) {
+            try {
+              const params = new URLSearchParams({ action: 'query', generator: 'search',
+                gsrsearch: topic, gsrnamespace: '0', gsrlimit: '1',
+                prop: 'extracts|info', exintro: '1', explaintext: '1', exchars: '900',
+                inprop: 'url', format: 'json', formatversion: '2', origin: '*' });
+              const res = await fetch('https://' + lang + '.wikipedia.org/w/api.php?' + params.toString());
+              if (!res.ok) continue;
+              const data = await res.json();
+              const page = data && data.query && data.query.pages && data.query.pages[0];
+              if (page && page.extract) {
+                found = { title: page.title, extract: page.extract, link: page.fullurl || '' };
+                break;
+              }
+            } catch (e) { /* try next edition */ }
+          }
+        }
+        if (!found) throw new Error('wiki');
+        toolResult('🌍 ' + found.title + ' (Wikipedia)\n\n' + found.extract +
+          (found.link ? '\n\nRead more: ' + found.link : ''), true);
         addXp(2, 'toolUsed');
       } catch (e) { toolResult('Not found on Wikipedia (or no internet). Try a different spelling.', false); }
     };
@@ -4972,5 +5012,6 @@ if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
 }
 </script>
 <script src="phase25.js" defer></script>
+<script src="global.js" defer></script>
 </body>
 </html>
