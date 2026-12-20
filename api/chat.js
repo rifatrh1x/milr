@@ -763,6 +763,22 @@ const INSTANT = [
   [/^(শুভ সকাল|good morning)$/i, 'শুভ সকাল! 😊 আজ কীভাবে সাহায্য করতে পারি?'],
   [/^(শুভ রাত্রি|good night)$/i, 'শুভ রাত্রি! ভালো ঘুম হোক। 😊'],
 ];
+
+const INSTANT_FACTS = [
+  [/রাজধানী|capital of bangladesh|bangladesh.*capital/i, null], // handled below for language
+];
+function factAnswer(q){
+  const bn=/[\u0980-\u09FF]/.test(q);
+  if(/(বাংলাদেশ.*রাজধানী|রাজধানী.*(কোথায়|কি|কী)|capital of bangladesh)/i.test(q)) return bn?'বাংলাদেশের রাজধানী **ঢাকা**।':'The capital of Bangladesh is **Dhaka**.';
+  if(/(কয়টি জেলা|কয়টি জেলা|how many districts)/i.test(q)) return bn?'বাংলাদেশে **৬৪টি জেলা** ও **৮টি বিভাগ** আছে।':'Bangladesh has **64 districts** and **8 divisions**.';
+  if(/photosynthesis|সালোকসংশ্লেষণ/i.test(q)) return bn?'**সালোকসংশ্লেষণ** হলো গাছের খাবার বানানোর প্রক্রিয়া: সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড দিয়ে গাছ গ্লুকোজ তৈরি করে ও অক্সিজেন ছাড়ে।':'**Photosynthesis** is how plants make food using sunlight, water and carbon dioxide, producing glucose and releasing oxygen.';
+  let m=q.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/^(কত|what is|calculate)\s*/i,'').replace(/\s*(কত|হয়|হবে)\s*[?।]*$/i,'').replace(/[?।=]+$/,'').replace(/×/g,'*').replace(/÷/g,'/').trim();
+  if(/^[\d\s+\-*/().]+$/.test(m)&&/\d/.test(m)&&/[+\-*/]/.test(m)&&m.length<=60){
+    try{ const v=Function('"use strict";return('+m+')')(); if(isFinite(v)){ const o=Math.round(v*1e10)/1e10; return bn?('উত্তর: **'+String(o).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[+d])+'**'):('Answer: **'+o+'**'); } }catch(e){}
+  }
+  return null;
+}
+
 function instantAnswer(messages, image, searchContext) {
   if (image) return null;
   // Match the LAST user message, not the only one: real chats carry
@@ -773,7 +789,7 @@ function instantAnswer(messages, image, searchContext) {
   if (!users.length) return null;
   const q = String(users[users.length - 1].content || '').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim().replace(/\s+/g,' ');
   for (const [re, text] of INSTANT) if (re.test(q)) return text;
-  return null;
+  return factAnswer(q);
 }
 
 module.exports = async function handler(req, res) {
