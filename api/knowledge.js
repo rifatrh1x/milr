@@ -4906,6 +4906,180 @@ const CHUNKS = [
  ],
  "text": "- Both plant and animal cells are eukaryotic: nucleus (DNA, controls cell), cell membrane, cytoplasm, mitochondria (aerobic respiration, releases energy — 'powerhouse'), ribosomes (protein making). - Plant cell extra: cellulose cell wall outside membrane (strength, fixed shape), chloroplasts with chlorophyll in green parts (photosynthesis; root cells have none), one large central vacuole with cell sap (turgor, keeps plant firm). Stores food as starch. - Animal cell: no cell wall (flexible/round shape), no chloroplasts (must eat food), small vacuoles or none, lysosomes (break down waste), stores glycogen. - Exam guards: mitochondria present in BOTH (plant cells also respire, day and night — photosynthesis is extra, not instead of respiration); cell wall is NOT the same as cell membrane (plant cell has both); bacteria are prokaryotic (no true nucleus), different from both. Diagram labels: nucleus, cytoplasm, membrane, mitochondria in both; add wall, chloroplast, large vacuole only for plant.",
  "source": "Britannica plant vs animal cells (eukaryotic, mitochondria both, wall/chloroplast/large vacuole plant, lysosomes animal) checked 2026-12-20."
+},
+{
+ "id": "edu-dhaka-university-admission",
+ "topic": "education",
+ "keywords": [
+  "ঢাবি ভর্তি ইউনিট",
+  "ঢাকা বিশ্ববিদ্যালয় ভর্তি ইউনিট",
+  "dhaka university admission unit",
+  "du admission science unit gpa",
+  "ঢাবি কলা আইন সামাজিক বিজ্ঞান",
+  "admission.eis.du.ac.bd",
+  "dhaka university vorti unit",
+  "du admission gst alada"
+ ],
+ "text": "- University of Dhaka (ঢাকা বিশ্ববিদ্যালয়, ঢাবি) runs its OWN undergraduate admission, separate from the GST (General, Science and Technology) cluster — a GST application/test does NOT cover DU, apply separately only at admission.eis.du.ac.bd. - Recent pattern (2026-27): five units — Arts, Law and Social Sciences; Science; Business Studies; Fine Arts; and IBA (plus separate Player Unit for national-level athletes). - GPA pattern, SSC+HSC combined including 4th subject: Science-stream to Science Unit 8.0 combined, minimum 3.5 each; Arts/Law/Social Sciences and Business Studies generally 7.5 combined, minimum 3.0 each, but Science-stream cross-applicants to those units need 8.0/3.5; Humanities/Business cross-applicants to Science 7.5/3.0; Fine Arts 6.5 combined, minimum 3.0 each. Department/subject conditions also apply. - SSC/HSC pass years, application/test dates and fees change every session — CHECK OFFICIAL notice on admission.eis.du.ac.bd before applying/paying; never rely on old circulars or coaching-page dates.",
+ "source": "admission.eis.du.ac.bd official DU portal (2026-27 units incl. IBA/Player, application window) + BSS/Dhaka Tribune/Prothom Alo/TBS DU admission committee reports (GPA pattern); DU independent of GST Daily Star. Checked 2026-12-20; dates/fees CHECK OFFICIAL."
+},
+{
+ "id": "jobs-bangladesh-police-recruitment",
+ "topic": "jobs",
+ "keywords": [
+  "পুলিশ কনস্টেবল নিয়োগ",
+  "বাংলাদেশ পুলিশ সাব ইন্সপেক্টর নিয়োগ",
+  "police constable recruitment trc",
+  "cadet sub inspector police",
+  "police.teletalk.com.bd",
+  "pulish constable chakri",
+  "পুলিশ নিয়োগ শারীরিক পরীক্ষা"
+ ],
+ "text": "- Bangladesh Police (বাংলাদেশ পুলিশ) recruits via circulars on police.gov.bd, online application police.teletalk.com.bd — never through broker/dalal. Recent pattern, CHECK OFFICIAL circular each time: Trainee Recruit Constable (TRC, কনস্টেবল): SSC/equivalent incl. vocational minimum GPA 2.5, age 18-20 on circular date, unmarried; height general male 5'6\", female 5'4\" (lower for freedom-fighter/small-ethnic quotas), male chest 31\"-33\", vision 6/6. Cadet Sub-Inspector (SI, সাব-ইন্সপেক্টর, unarmed): bachelor's/equivalent + computer training certificate (recently minimum 3 weeks), age 19-27, unmarried, male 5'6\"/chest 32\"-34\", female 5'4\", vision 6/6. - Selection staged: online screening, physical measurement + Physical Endurance Test (running, push-ups, jumps, rope climbing, dragging), written exam (TRC recently 45 marks Bangla/English/maths/general science), psychological/viva, medical, police verification, basic training (TRC ~6 months, SI ~1 year). - Pay only official Teletalk fee in circular; anyone promising job for money is fraud — do not pay, report. Fee amounts conflict in secondary summaries, so CHECK OFFICIAL circular.",
+ "source": "police.gov.bd / police.teletalk.com.bd in Oct 2026 TRC + 3 Dec 2026 SI circulars cross-checked across reports (age/education/height consistent); Daily Star PHQ reform + Police Regulations gazette (PET/written structure). Checked 2026-12-20; circular CHECK OFFICIAL."
+},
+{
+ "id": "law-child-marriage-restraint-act",
+ "topic": "law",
+ "keywords": [
+  "বাল্যবিবাহ নিরোধ আইন","বাল্যবিবাহ নিরোধ আইন শাস্তি","বাল্যবিবাহ শাস্তি কত","বাল্যবিবাহ আইনে শাস্তি",
+  "child marriage restraint act 2017",
+  "balyo bibaho shasti",
+  "বাল্যবিবাহ বন্ধ হেল্পলাইন ১০৯",
+  "মেয়ে বিয়ের বয়স ১৮ ছেলে ২১",
+  "child marriage age 18 21 bangladesh"
+ ],
+ "text": "- Child Marriage Restraint Act 2017 (বাল্যবিবাহ নিরোধ আইন ২০১৭, Act VI of 2017): marriage age 21 completed years male, 18 completed years female; below that either party = child marriage (বাল্যবিবাহ). - Penalties: adult marrying a minor — up to 2 years imprisonment or fine up to Tk 1 lakh or both (s.7). Parents/guardians who promote/permit/negligently fail to prevent, person who solemnizes/conducts, and marriage registrar/kazi who registers — 6 months to 2 years or fine up to Tk 50,000 or both (ss.8, 9, 11); kazi licence also cancelled. - Section 19 controversial: marriage in prescribed 'special circumstances', in minor's best interests, at court direction with parent/guardian consent is not an offence — NOT general permission, does not lower legal ages. A reported draft amendment closing s.19 was not verified as law — do not state it as current. - Stop planned child marriage: 109 women/children helpline, 1098 child helpline, 999 emergency, inform UNO/police; free legal aid 16699.",
+ "source": "Child Marriage Restraint Act 2017 authentic Gazette text 14 Dec 2017 S.R.O. 344-Law/2017 (ss.2,4,5,7-9,11,12,19); bdlaws repeal of 1929 Act; Daily Star/UNICEF 109/1098; BSS legal aid 16699. Checked 2026-12-20."
+},
+{
+ "id": "money-bank-transfer-beftn-npsb-rtgs",
+ "topic": "money",
+ "keywords": [
+  "BEFTN NPSB RTGS পার্থক্য",
+  "rtgs minimum 1 lakh",
+  "npsb instant transfer limit",
+  "beftn taka kokhon pouchabe",
+  "ব্যাংক ভুল অ্যাকাউন্টে টাকা পাঠালে",
+  "bank to bank transfer beftn"
+ ],
+ "text": "- BEFTN, NPSB, RTGS are Bangladesh Bank interbank systems between BANK accounts — different from MFS wallets bKash/Nagad (মোবাইল ব্যাংকিং), which have own limits/fees. - BEFTN (Bangladesh Electronic Funds Transfer Network): batch, three sessions working days, salary/bulk/bill payments; usually same working day if before bank cut-off, otherwise next working day — NOT instant, Friday/holiday requests wait. - NPSB (National Payment Switch Bangladesh): ATM/POS + Internet Banking Fund Transfer (IBFT), near-instant account/card transfers; Bangladesh Bank individual ceiling Tk 3 lakh per transfer, Tk 10 lakh per day (own bank/app may set lower). - BD-RTGS: real-time large/time-critical taka payments, minimum Tk 1,00,000 customer transfers (no minimum govt/foreign-currency), maximum charge Tk 100, working-day hours only. Fees/hours/limits change — CHECK OFFICIAL bb.org.bd + own bank. - Wrong transfer: contact sending bank immediately with proof/reference, then its complaint cell; unresolved Bangladesh Bank CIPC 16236. Recovery not guaranteed — verify account number, name, routing number before sending.",
+ "source": "bb.org.bd Payment Systems page (BEFTN, NPSB IBFT limits 3/10 lakh, RTGS min 1 lakh max charge 100, MFS separate) + BB CIPC procedure 16236; BEFTN session/RTGS hours pattern secondary citing BB circulars, marked CHECK OFFICIAL. Checked 2026-12-20."
+},
+{
+ "id": "health-thalassemia-bd",
+ "topic": "health",
+ "keywords": [
+  "থ্যালাসেমিয়া বাহক পরীক্ষা",
+  "thalassemia carrier test",
+  "thalassemia trait major",
+  "hb electrophoresis test",
+  "দুজন বাহক সন্তানের ঝুঁকি",
+  "thalassemia biye age porikkha"
+ ],
+ "text": "- Thalassemia is inherited blood disorder: body makes too little normal haemoglobin (oxygen-carrying protein in red cells); passed from parents, NOT caught from another person. - Carrier (trait/minor): one faulty gene, usually healthy, no/mild symptoms — carrier is NOT a patient and does not later develop major thalassemia. Major/transfusion-dependent: faulty genes from both parents, severe anaemia needing regular blood transfusions usually about monthly + iron-chelation medicine for iron built up from transfusions. - Bangladesh National Thalassemia Survey 2024 (BBS, ages 14-35) found 11.4% carriers (older estimates differ by method — use attributed figure only), so screening matters. Before marriage/pregnancy both partners test: CBC first, then Hb electrophoresis/HPLC confirm carrier. Both carriers: each pregnancy 25% major, 50% carrier, 25% unaffected. - Test/treat: government medical college hospital haematology/pathology or thalassemia centres (e.g. Bangladesh Thalassemia Foundation, Shantinagar, Dhaka); fees/availability CHECK OFFICIAL. No routine cure; stem-cell/bone-marrow transplant only possible cure, risky/uncommon — never promise.",
+ "source": "Better Health Channel Victoria + NHS 111 Wales thalassaemia; National Thalassemia Survey 2024 BBS 11.4% (Orphanet J Rare Dis 2025); DGHS National Guidelines thalassaemia premarital screening/Hb electrophoresis. Checked 2026-12-20."
+},
+{
+ "id": "agriculture-potato-cultivation-bd",
+ "topic": "agriculture",
+ "keywords": [
+  "আলু চাষের সময়",
+  "potato cultivation bangladesh november",
+  "alu late blight rog",
+  "আলুর লেট ব্লাইট",
+  "badc বীজ আলু",
+  "potato cold storage curing",
+  "alu chash poramorsho 16123"
+ ],
+ "text": "- Potato is Rabi (winter/dry-season) crop in Bangladesh, roughly Oct-Mar. Planting generally late Oct-early Dec (commonly Nov-early Dec by area/variety/weather); harvest typically Jan-Mar. - Use healthy disease-free seed tubers from BADC/BARI or trusted certified source — farm-saved seed risks late blight, bacterial wilt, virus. Common spacing about 60 cm rows x 20-25 cm plants, earthing-up/ridge about 25-35 days after planting with weeding; exact spacing varies variety/seed size. Fertiliser/pesticide dose: CHECK DAE/BARI current recommendation + soil test, never guess dose. - Late blight (Phytophthora infestans) biggest threat: cool humid foggy weather, wet leaves spread fast, water-soaked/dark leaf lesions first. Inspect often, drainage, resistant varieties, only registered fungicides per DAE advice + label. - After harvest cure tubers in shade, discard cut/rotten, store cool/cold storage. Advice upazila DAE office / Krishi Call Centre 16123 (hours/charges CHECK OFFICIAL).",
+ "source": "BARI-linked potato practice (planting window, spacing, earthing-up, late blight IPM) + Asian Age/BARI seed systems + BAU storage curing study + DAE/AIS 16123. Checked 2026-12-20; doses CHECK DAE, none guessed."
+},
+{
+ "id": "science-acids-bases-ph",
+ "topic": "science",
+ "keywords": [
+  "অ্যাসিড ক্ষার ph স্কেল",
+  "acids bases ph scale",
+  "litmus methyl orange phenolphthalein",
+  "neutralisation acid base salt water",
+  "ph 7 neutral mane",
+  "indicator acid khar chena"
+ ],
+ "text": "- Acid produces hydrogen ions (H+) in water; base reacts with acid forming salt + water; base dissolving in water = alkali, producing hydroxide ions (OH-). - pH scale 0-14: below 7 acidic (lower = more acidic), exactly 7 neutral (pure water 25C), above 7 alkaline; each pH step = tenfold H+ change. - Indicators: litmus red in acid, blue in alkali; methyl orange red in acid, yellow in alkali; phenolphthalein colourless in acid, pink in alkali. - Neutralisation: acid + base/alkali -> salt + water, e.g. HCl + NaOH -> NaCl + H2O (H+ + OH- -> H2O). Examples: stomach acid hydrochloric acid (HCl), vinegar acetic/ethanoic acid, sodium hydroxide (NaOH) strong alkali, antacids magnesium hydroxide/calcium carbonate neutralise excess stomach acid. - Safety: never taste/touch unknown chemicals to test — use indicator; never mix household cleaners, especially bleach with acid/ammonia cleaners, toxic gases can form.",
+ "source": "Britannica acid-base/pH; WJEC acids/bases/salts (indicators, neutralisation); Pearson Edexcel indicator colours; London Fire Brigade cleaner-mixing safety. Checked 2026-12-20."
+},
+{
+ "id": "tech-password-2fa-safety",
+ "topic": "tech",
+ "keywords": [
+  "শক্তিশালী পাসওয়ার্ড বানাবো","শক্তিশালী পাসওয়ার্ড বানাবো কিভাবে","পাসওয়ার্ড বানাবো কিভাবে","শক্তিশালী পাসওয়ার্ড কিভাবে",
+  "strong unique password passphrase",
+  "two factor authentication authenticator sms",
+  "otp code share korbo na",
+  "backup codes google 2 step",
+  "phishing link chena",
+  "password leak hole ki korbo"
+ ],
+ "text": "- Different password every account: CISA advises long (at least 16 characters), random — mixed characters or passphrase 5-7 unrelated words — unique to one account. Password manager generates/stores/fills; remember one strong master passphrase. - Turn on two-factor/multi-factor authentication (2FA/MFA) wherever offered, email/banking/social first: authenticator app (new code ~30 seconds) or security key/passkey stronger than SMS (phishable/SIM-swap), but SMS 2FA still beats password alone. Save backup/recovery codes on paper safe at home, not only on phone. - Never share OTP/authenticator/backup codes with anyone; Google asks backup code only at sign-in, never calls to verify. - Phishing: distrust urgent code/payment messages, do not use links/numbers in message — open official app/site yourself. - Password leaked/reused: change immediately that account + everywhere reused (email first), sign out other devices, turn on 2FA.",
+ "source": "CISA Four Cybersecurity Essentials cisa.gov (16+ chars, 5-7 word passphrase, password manager, MFA, phishing); Google Account Help 2-Step + NCSC breach guidance via summaries. Checked 2026-12-20."
+},
+{
+ "id": "edu-primary-school-admission-bd",
+ "topic": "education",
+ "keywords": [
+  "সরকারি প্রাথমিক বিদ্যালয়ে ভর্তি বয়স",
+  "প্রাক-প্রাথমিক ভর্তি বয়স পাঁচ",
+  "government primary school class 1 admission age",
+  "sorkari primary school vorti boyos",
+  "class one vorti jonmo nibondhon",
+  "প্রাথমিক ভর্তি ক্যাচমেন্ট লটারি"
+ ],
+ "text": "- National Education Policy 2010: Class 1 entry age 6+, pre-primary normally age 5+ before Class 1. For 2027 academic year government-secondary/non-government school policies required Class 1 child at least 6 but under 7 on 1 Jan 2027 (born 2020), attested online birth registration certificate as age proof, up to 5 years extra concession special-needs children — exact age window/dates CHECK OFFICIAL notice each year. - Do not mix systems: government primary schools under DPE/MoPME usually admit locally from catchment area at school level; central online application + digital lottery gsa.teletalk.com.bd is government secondary schools (with primary sections) and non-government schools. No current DPE central online primary admission verified — do not claim one. - Primary education to Grade 5 free (tuition/textbooks) in government primary schools; private kindergarten fees separate, do not apply there. Anyone demanding unofficial admission payment: ask official notice/receipt, verify school/upazila education office or dpe.gov.bd.",
+ "source": "Prothom Alo govt age table (pre-primary 5+, Class 1 6+); UNB/TBS/Prothom Alo 2027 policy (6 to under 7, birth registration, concession, lottery); UNESCO free to Grade 5. Checked 2026-12-20; yearly notice CHECK OFFICIAL."
+},
+{
+ "id": "gov-smart-nid-card",
+ "topic": "gov",
+ "keywords": [
+  "স্মার্ট এনআইডি কার্ড কবে পাবো","স্মার্ট এনআইডি কার্ড","স্মার্ট কার্ড কবে পাবো","স্মার্ট এনআইডি",
+  "পুরাতন লেমিনেটেড কার্ড চলবে",
+  "smart nid card status sms 105",
+  "sc nid sms 105",
+  "smart card harale reissue",
+  "nid smart card collect election office"
+ ],
+ "text": "- Smart NID: plastic microchip card replacing old paper laminated card (distribution began Oct 2016), stronger anti-forgery, chip/biometric record incl. fingerprints. Distribution phased by area, not finished everywhere — not receiving one yet does NOT cancel NID: old laminated card + official online copy remain valid, NID number unchanged. - First smart-card collection FREE — never pay broker/dalal. Check status: SMS 'SC NID <17-digit NID number>' to 105 (13-digit number prefix 4-digit birth year), or ask upazila/thana election office; collect in person designated election office/distribution centre with old card or voter-registration slip, fingerprints verified. - Lost card: reissue application services.nidw.gov.bd, government fee by regular/urgent + reissue count — exact fee CHECK OFFICIAL portal (secondary fee tables conflict). Helpline 105. Never share OTP/NID photo with anyone promising faster smart card for money.",
+ "source": "Daily Star Oct 2016 smart NID distribution (chip, free first card, biometrics); EC/NIDW status guides (SC NID SMS 105, collection documents, old card valid, phased); services.nidw.gov.bd reissue, helpline 105. Checked 2026-12-20; fee CHECK OFFICIAL."
+},
+{
+ "id": "study-ssc-trigonometry-ratios",
+ "topic": "study",
+ "keywords": [
+  "ত্রিকোণমিতি sin cos tan সূত্র",
+  "sin 30 cos 45 tan 60 মান",
+  "trigonometry standard angles table",
+  "sin cos tan opposite adjacent hypotenuse",
+  "purak kon sin 90 theta",
+  "uchchota durotto tan 45 onko",
+  "tan 90 undefined keno"
+ ],
+ "text": "- Right-angled triangle, acute angle theta: sin(theta)=opposite/hypotenuse, cos(theta)=adjacent/hypotenuse, tan(theta)=opposite/adjacent (=sin/cos). Opposite/adjacent depend on chosen angle; hypotenuse always opposite right angle. - Standard values theta=0,30,45,60,90 degrees: sin = 0, 1/2, 1/sqrt2, sqrt3/2, 1; cos = 1, sqrt3/2, 1/sqrt2, 1/2, 0; tan = 0, 1/sqrt3, 1, sqrt3, undefined. - Complementary angles (sum 90) swap: sin(90-theta)=cos(theta), cos(90-theta)=sin(theta), tan(90-theta)=cot(theta); e.g. sin35=cos55. - Height-distance: 20 m from building, elevation to top 45 degrees, height above eye level = 20 x tan45 = 20 m (add eye height if total asked). - Mistakes: sin^-1 x means angle whose sine is x, NOT 1/sin x (that is cosec x); tan90 undefined, not usable number; calculator degree mode; sin/cos acute angle between 0 and 1.",
+ "source": "NCTB-consistent trigonometry definitions/standard table cross-checked ShikkhaWeb + LibreTexts trigonometry review + Vedantu values. Checked 2026-12-20."
+},
+{
+ "id": "life-fire-extinguisher-types-use",
+ "topic": "life",
+ "keywords": [
+  "অগ্নিনির্বাপক যন্ত্রের ধরন",
+  "তেলের আগুনে পানি দেওয়া যাবে না",
+  "fire extinguisher types abc co2 foam",
+  "pass method pull aim squeeze sweep",
+  "agun nibhapok jontro babohar",
+  "fire extinguisher gauge green check"
+ ],
+ "text": "- Match extinguisher to fire, read label first. Water: only ordinary solids wood/paper/cloth (Class A); NEVER burning oil/petrol or live electrical — water spreads oil, conducts electricity. Foam: Class A + flammable liquids (Class B); not live electrical unless label says tested. CO2: electrical + flammable liquids, no residue; poor cooling, re-ignition possible. ABC dry powder: solids, flammable liquids/gases, electrical — common general-purpose; not ideal cooking-oil fires (wet-chemical kitchen type), powder reduces visibility/breathing indoors. - PASS: Pull pin, Aim base of flames (not top), Squeeze handle, Sweep side to side, exit behind you. - Check monthly: gauge needle green, pin/seal intact, service/expiry valid, access unblocked. - Fight only very small contained fire; grows/smoke thickens/unsure: evacuate, close doors if safe, call 999 or Fire Service 102 Bangladesh.",
+ "source": "NFPA 10 type/class + PASS guidance; monthly gauge-green inspection guidance; Bangladesh Fire Service 102 / 999 reporting UNB. Checked 2026-12-20."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'');}
