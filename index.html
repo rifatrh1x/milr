@@ -2892,7 +2892,7 @@ async function generateReply(opts) {
         // only made slow-data users wait longer for the same failure.
         await sleep(1200, brainOpts.signal);
         noteEl.textContent = t('thinking');
-        const retryOpts = searchContext ? Object.assign({}, brainOpts, {searchContext:null, searchFailed:false}) : brainOpts; // drop search payload on retry (413 guard)
+        const retryOpts = searchContext ? Object.assign({}, brainOpts, {searchContext:searchContext.slice(0,1500)}) : brainOpts; // keep trimmed search/Wikipedia context on retry+free brain (dropping it caused Tangail fallback despite /api/search working)
         const again = await askServerBrain(onToken, retryOpts);
         if (again && again.meta) trustMeta = again.meta;
         if (again && again.reply) reply = again.reply;
@@ -2901,7 +2901,16 @@ async function generateReply(opts) {
           openLogin();
           return finish(uiLang()==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
         }
-        if (!reply) reply = await askFreeBrain(noteEl, onToken, retryOpts);
+        if (!reply) {
+          try { reply = await askFreeBrain(noteEl, onToken, retryOpts); }
+          catch (freeErr) {
+            if (freeErr && freeErr.name === 'AbortError') throw freeErr;
+            // Search worked but every brain failed: answer from the
+            // Wikipedia/search snippet itself instead of friendly-fail.
+            reply = sourcesAnswer(sources, lastUser && lastUser.text);
+            if (!reply) throw freeErr;
+          }
+        }
       }
     }
     typingRow.remove();
@@ -2940,6 +2949,20 @@ function perMinuteOk() {
   const now = Date.now();
   while (sendStamps.length && now - sendStamps[0] > 60000) sendStamps.shift();
   return sendStamps.length < 15;
+}
+function sourcesAnswer(sources, userText) {
+  if (!sources || !sources.length) return null;
+  const usable = sources.filter(r => r && String(r.snippet || '').trim().length >= 40);
+  if (!usable.length) return null;
+  usable.sort((a, b) => (/wikipedia\.org/.test(b.url || '') ? 1 : 0) - (/wikipedia\.org/.test(a.url || '') ? 1 : 0));
+  const best = usable[0];
+  const bn = /[\u0980-\u09FF]/.test(String(userText || '')) || uiLang() === 'bn';
+  const wiki = /wikipedia\.org/.test(best.url || '');
+  return (bn ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী')
+             : (wiki ? 'According to Wikipedia' : 'From web search')) +
+    (best.title ? ' — **' + best.title + '**' : '') + ':\n\n' +
+    String(best.snippet).trim().slice(0, 900) +
+    (best.url ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + best.url : '');
 }
 function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
