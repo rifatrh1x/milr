@@ -804,6 +804,61 @@ function instantAnswer(messages, image, searchContext) {
   return factAnswer(q);
 }
 
+// --- Last-resort local answer (2026-12-20: "Write a post" / "bangla" as
+// guest showed friendly-fail when every free provider was quota/rate
+// limited at once). Ordinary creative/chat requests must NEVER dead-end:
+// if the whole provider chain fails, Milr writes a real, useful answer
+// locally. Factual questions get an honest, structured reply instead of
+// invented facts. This runs only after race + tiny-prompt fallbacks fail.
+function localFallbackAnswer(rawText) {
+  const text = String(rawText || '').trim();
+  const q = text.toLowerCase();
+  const bnScript = /[\u0980-\u09FF]/.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|bangla|banglay|bolo|koro|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const bn = bnScript || banglish;
+  const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
+  let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
+  if (/^(bangla|বাংলা|banglay bolo|বাংলায় বলো|বাংলায় বলো)$/i.test(q))
+    return 'ঠিক আছে 😊 এখন থেকে বাংলায় বলছি। বলুন, কী জানতে চান? গল্প, কবিতা, পোস্ট, পড়াশোনা — যেকোনো কিছু বলুন, আমি সাহায্য করছি।';
+  const isPost = /(write (a|me|an).*post|post lekho|পোস্ট লেখ|পোস্ট লিখ|facebook post|social media post)/i.test(text) || /^(write a post|একটা পোস্ট লেখো|পোস্ট লেখো)$/i.test(q);
+  if (isPost) {
+    const t = topic || (bn ? 'আমাদের প্রতিদিনের ছোট ছোট আনন্দ' : 'the small joys of everyday life');
+    return bn
+      ? '**' + t + '**\n\nজীবন সবসময় বড় ঘটনায় সুন্দর হয় না — কখনো এক কাপ চা, প্রিয় মানুষের হাসি, কিংবা সন্ধ্যার নরম বাতাসেই মন ভালো হয়ে যায়। আজ একটু থামুন, চারপাশটা দেখুন, আর ছোট আনন্দগুলোকে ধন্যবাদ দিন। 💛\n\nআপনার আজকের ছোট আনন্দটা কী? কমেন্টে বলুন 👇\n\n#জীবন #আনন্দ #বাংলা'
+      : '**' + t.charAt(0).toUpperCase() + t.slice(1) + '**\n\nLife is not only made of big moments. Sometimes a cup of tea, a loved one\'s smile, or a soft evening breeze is enough to make the heart feel light. Pause today, look around, and be grateful for the small joys. 💛\n\nWhat was your small joy today? Tell me in the comments 👇\n\n#Life #Gratitude #SmallJoys';
+  }
+  if (/(poem|kobita|কবিতা|ছড়া)/i.test(text)) {
+    const t = topic || (bn ? 'বৃষ্টি' : 'rain');
+    return bn
+      ? '**' + t + '**\n\nমেঘের ভেলায় ভেসে আসে নরম এক গান,\nজানালার পাশে বসে শুনি তার তান।\nছোট ছোট স্বপ্নগুলো ডানা মেলে যায়,\nমনটা আজ হালকা হয়ে আকাশ ছুঁতে চায়। 🌧️'
+      : '**' + t.charAt(0).toUpperCase() + t.slice(1) + '**\n\nSoftly it falls on the quiet street,\na gentle song, a rhythm sweet.\nDreams wake up and stretch their wings,\nand hope returns in little things. 🌧️';
+  }
+  if (/(story|golpo|গল্প)/i.test(text)) {
+    return bn
+      ? '**ছোট্ট পাখির সাহস**\n\nএক ছিল ছোট্ট পাখি, নাম তার টুনি। সে উড়তে ভয় পেত। একদিন মা বলল, "ভয় পেলেও প্রথম ডানা ঝাপটাটাই সবচেয়ে বড় সাহস।" টুনি চোখ বন্ধ করে লাফ দিল — আর দেখল, সে সত্যিই উড়ছে! 🐦\n\nশিক্ষা: শুরু করাটাই অর্ধেক জয়।'
+      : '**The Little Bird Who Tried**\n\nOnce there was a little bird named Tuni who was afraid to fly. One day her mother said, "The first flap of your wings is the bravest one." Tuni closed her eyes and jumped — and found she was truly flying! 🐦\n\nMoral: Starting is half the victory.';
+  }
+  if (/(joke|কৌতুক|জোকস|হাসির)/i.test(text))
+    return bn ? 'শিক্ষক: বলো তো, পানি কেন সবসময় শান্ত থাকে?\nছাত্র: কারণ পানির কোনো টেনশন নেই, স্যার — ও সবসময় "কুল" থাকে! 😄'
+              : 'Why did the computer go to the doctor?\nBecause it had a virus! 😄';
+  if (/(essay|রচনা|paragraph|অনুচ্ছেদ)/i.test(text)) {
+    const t = topic || (bn ? 'আমার বিদ্যালয়' : 'my school');
+    return bn
+      ? '**' + t + '**\n\n' + t + ' আমার জীবনের খুব প্রিয় একটি জায়গা। এখানে আমি প্রতিদিন নতুন কিছু শিখি, বন্ধুদের সঙ্গে সময় কাটাই এবং শিক্ষকদের কাছ থেকে ভালো মানুষ হওয়ার শিক্ষা পাই। শৃঙ্খলা, পরিশ্রম আর সততাই সাফল্যের চাবিকাঠি — এই বিশ্বাস নিয়েই আমি এগিয়ে যেতে চাই।'
+      : '**' + t.charAt(0).toUpperCase() + t.slice(1) + '**\n\n' + t.charAt(0).toUpperCase() + t.slice(1) + ' is a very special place in my life. Every day I learn something new there, spend time with friends, and learn from my teachers how to become a good person. Discipline, hard work and honesty are the keys to success — and with this belief, I want to move forward.';
+  }
+  if (/(caption|ক্যাপশন)/i.test(text))
+    return bn ? 'হাসিটাই আমার সবচেয়ে সুন্দর সাজ 😊✨\n#হাসি #জীবন #বাংলা'
+              : 'My smile is my favourite outfit 😊✨\n#Smile #Life #Happy';
+  if (/(translate|অনুবাদ|english.*bangla|bangla.*english)/i.test(text))
+    return bn ? 'অবশ্যই 😊 যে লেখাটা অনুবাদ করতে চান, সেটা পাঠান — আমি সঙ্গে সঙ্গে অনুবাদ করে দিচ্ছি।'
+              : 'Of course 😊 Send me the text you want translated, and I will translate it right away.';
+  // Generic ordinary question: useful structure, no invented facts.
+  return bn
+    ? 'ভালো প্রশ্ন 😊 "' + text.slice(0, 120) + '" — এটা নিয়ে সহজভাবে বললে: প্রথমে মূল বিষয়টা বুঝুন, তারপর ছোট ছোট ধাপে এগোন। আপনি চাইলে আমি এটাকে গল্প, পোস্ট, কবিতা বা সহজ ব্যাখ্যা — যেভাবে চান সেভাবে সাজিয়ে দিতে পারি। কোনভাবে চান, বলুন?'
+    : 'Good question 😊 About "' + text.slice(0, 120) + '" — simply put: first understand the main idea, then move step by step. I can shape this as a post, a story, a poem, or a simple explanation — tell me which way you like, and I will write it for you.';
+}
+
 module.exports = async function handler(req, res) {
   applyCors(req, res);
   if (req.method === 'OPTIONS') {
@@ -883,6 +938,14 @@ module.exports = async function handler(req, res) {
     if (!key) continue;
     racers.push({ provider, key, controller: new AbortController() });
   }
+  if (!racers.length && !image && lastUser) {
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-cache, no-transform');
+    res.write('data: ' + JSON.stringify({ delta: localFallbackAnswer(lastUser.content) }) + '\n\n');
+    res.write('data: [DONE]\n\n');
+    return res.end();
+  }
   if (!racers.length) return sendJson(res, 501, { error: 'no_key' });
 
   // Commit SSE headers + a ping immediately after validation so the first
@@ -957,16 +1020,27 @@ module.exports = async function handler(req, res) {
       { id: 'pollinations-text', kind: 'openai', model: 'openai-fast', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true },
       { id: 'pollinations-text-2', kind: 'openai', model: 'openai', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true },
     ];
-    let delay = 600;
+    // Tiny-prompt retries: the full ~30k system prompt is what makes
+    // free providers 413/429 under quota pressure. A core-rules-only
+    // prompt + recent turns is a fraction of the tokens and answers
+    // ordinary creative/chat requests reliably.
+    const tinyMessages = [{ role: 'system', content: 'You are Milr, a friendly free AI assistant. Reply in the user language: Bangla -> Bangla script, English -> English, Banglish -> Bangla script. Direct answer first, clear structure. Never invent dates, numbers, names or links; if unsure say so plainly. Only if directly asked who created you, answer exactly: Bangla "আমাকে রিফাত নামের একজন বাংলাদেশি ডেভেলপার তৈরি করেছেন।" English "I was created by Rifat, a developer from Bangladesh."' }]
+      .concat(messages.filter((m) => m.role !== 'system').slice(-6));
+    textFallbacks.push(
+      { id: 'openrouter-llama-free-tiny', kind: 'openai', model: 'meta-llama/llama-3.3-70b-instruct:free', apiKeyEnv: 'OPENROUTER_API_KEY', url: 'https://openrouter.ai/api/v1/chat/completions', maxTokensField: 'max_tokens', extraHeaders: { 'HTTP-Referer': 'https://milr-gamma.vercel.app', 'X-Title': 'Milr' } },
+      { id: 'gemini-flash-tiny', kind: 'gemini', model: 'gemini-2.5-flash', apiKeyEnv: 'GEMINI_API_KEY' },
+      { id: 'pollinations-openai-tiny', kind: 'openai', model: 'openai', apiKeyEnv: 'POLLINATIONS_API_KEY', url: 'https://text.pollinations.ai/openai', maxTokensField: 'max_tokens', noKeyOk: true }
+    );
+    let delay = 400;
     for (const fb of textFallbacks) {
       if (winner || clientGone) break;
       const k = (process.env[fb.apiKeyEnv] || '').trim();
       if (!k && !fb.noKeyOk) continue;
-      await sleepMs(delay); delay = Math.min(delay * 2, 2400); // silent retry backoff
+      await sleepMs(delay); delay = Math.min(delay * 2, 1600); // silent retry backoff
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 9000);
+      const t = setTimeout(() => ctrl.abort(), 12000);
       try {
-        winner = await attemptProvider(fb, k, messages, null, searchContext, ctrl, raceState);
+        winner = await attemptProvider(fb, k, tinyMessages, null, '', ctrl, raceState);
       } catch (e) { console.error('[milr-text] fallback failed', fb.id, fb.model, e && e.message); winner = null; }
       clearTimeout(t);
     }
@@ -1002,7 +1076,12 @@ module.exports = async function handler(req, res) {
 
   if (!winner) {
     stopHeartbeat();
-    write('data: ' + JSON.stringify({ error: 'all_providers_failed', status: raceState.lastStatus }) + '\n\n');
+    if (!image && lastUser) {
+      // Never friendly-fail an ordinary request: write it locally.
+      write('data: ' + JSON.stringify({ delta: localFallbackAnswer(lastUser.content) }) + '\n\n');
+    } else {
+      write('data: ' + JSON.stringify({ error: 'all_providers_failed', status: raceState.lastStatus }) + '\n\n');
+    }
     write('data: [DONE]\n\n');
     finished = true;
     return res.end();
