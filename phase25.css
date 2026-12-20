@@ -1,20 +1,30 @@
-/* Milr Phase 2-5 */
+/* Milr Phase 2-5 — contrast-safe: use the app theme variables
+   (--panel/--panel2/--text/--muted/--border defined in index.html for
+   both dark and html[data-theme="light"]). Never use undefined
+   variables with dark fallbacks: that made Hub buttons black-on-black
+   in light theme. */
 .hub-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-.hub-tabs button{padding:9px 12px;border-radius:999px;border:1px solid var(--border,#333);background:var(--surface,#1c1c22);color:inherit;cursor:pointer;min-height:44px}
-.hub-tabs button.on{background:#ff6402;color:#fff;border-color:#ff6402}
-.hub-card{border:1px solid var(--border,#333);border-radius:14px;padding:12px;margin:10px 0}
-.hub-card a{color:#ff8a3d}
+.hub-tabs button{padding:9px 12px;border-radius:999px;border:1px solid var(--border);background:var(--panel2);color:var(--text);cursor:pointer;min-height:44px;font:inherit}
+.hub-tabs button.on{background:#c24e00;color:#fff;border-color:#c24e00}
+.hub-card{border:1px solid var(--border);border-radius:14px;padding:12px;margin:10px 0;background:var(--panel2);color:var(--text)}
+.hub-card h3{color:var(--orange2,#ff8a3d)}
+html[data-theme="light"] .hub-card h3{color:#c24e00}
+.hub-card a{color:var(--orange2,#ff8a3d)}
+html[data-theme="light"] .hub-card a{color:#c24e00}
+.hub-card label,.hub-card p,.hub-card li{color:var(--text)}
+.hub-card input,.hub-card select,.hub-card textarea{background:var(--panel);color:var(--text);border:1px solid var(--border)}
 .hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-.hub-grid a,.hub-grid button{display:block;padding:12px;border:1px solid var(--border,#333);border-radius:12px;color:inherit;text-decoration:none;background:var(--surface,#1c1c22);text-align:left;cursor:pointer;min-height:44px}
-.src-line{font-size:12px;opacity:.75;margin-top:8px}
-.mcq-opt{display:block;width:100%;text-align:left;padding:12px;margin:6px 0;border-radius:12px;border:1px solid var(--border,#333);background:var(--surface,#1c1c22);color:inherit;cursor:pointer;min-height:44px}
-.mcq-opt.right{border-color:#2e9e5b;background:rgba(46,158,91,.18)}
-.mcq-opt.wrong{border-color:#d9534f;background:rgba(217,83,79,.18)}
+.hub-grid a,.hub-grid button{display:block;padding:12px;border:1px solid var(--border);border-radius:12px;color:var(--text);text-decoration:none;background:var(--panel);text-align:left;cursor:pointer;min-height:44px;font:inherit}
+.src-line{font-size:12px;color:var(--muted);margin-top:8px}
+.mcq-opt{display:block;width:100%;text-align:left;padding:12px;margin:6px 0;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer;min-height:44px;font:inherit}
+.mcq-opt.right{border-color:#2e9e5b;background:rgba(46,158,91,.18);color:var(--text)}
+.mcq-opt.wrong{border-color:#d9534f;background:rgba(217,83,79,.18);color:var(--text)}
 body.lite *{animation:none!important;transition:none!important}
 body.lite img{filter:none}
 body.hicontrast{--muted:#e8e8e8}
+html[data-theme="light"] body.hicontrast{--muted:#3d332c}
 body.hicontrast button,body.hicontrast a{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid #ff8a3d;outline-offset:2px}
-.saved-item{white-space:pre-wrap;word-break:break-word}
-.flash{font-size:20px;text-align:center;padding:28px 12px;cursor:pointer}
+.saved-item{white-space:pre-wrap;word-break:break-word;color:var(--text)}
+.flash{font-size:20px;text-align:center;padding:28px 12px;cursor:pointer;color:var(--text)}
 @media(max-width:560px){.hub-grid{grid-template-columns:1fr 1fr}}
