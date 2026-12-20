@@ -1,3 +1,9 @@
+## 2026-12-20 — Wikipedia live fallback fix (Tangail)
+
+- Root causes: client aborted /api/search at 7s while server budget was 8.5s (merge grace 2.8s), so Wikipedia results were thrown away; server honest-fail text was accepted by the client as a real reply even with sources in hand; previous-topic contamination in buildSearchQuery; bank intercept could swallow explicit Wikipedia asks; provider fallback chain had no time budget.
+- Fix: client search timeout 12s; explicit Wikipedia search is Wikipedia-only fast path in api/search.js; server-side Wikipedia rescue in api/chat.js (bn+en, ~4s) when client search context is missing; weak-fallback reply replaced by sourcesAnswer (bn Wikipedia first); fallback chain capped ~26s so extractive answer returns before platform kill. Service worker cache milr-v24-wiki-livefix.
+- Backup before edit: ~/workspace/milr-backup-before-wiki-livefix-dec20/.
+
 ## 2026-12-20 — Wikipedia as a first-class search source
 
 - `api/search.js`: Wikipedia now runs in every search path (merged with Tavily too, previously Tavily bypassed it). One API call per edition: full-text search + intro extract (~700 chars) + canonical URL + last-updated date in the snippet; disambiguation pages dropped; plain snippet-search fallback if extracts are empty. Results carry `source: "Wikipedia (<lang>)"`.

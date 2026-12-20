@@ -2448,8 +2448,8 @@ function buildSearchQuery(chat, lastUserText) {
   }
   if (!prev) return current || String(lastUserText || '');
   if (current.length < 10) return prev;                    // pure follow-up
-  if (current.length < 45 && needsAutoSearch(lastUserText) && !/(স্কুল|কলেজ|বিশ্ববিদ্যালয়|school|college|university)/i.test(current))
-    return prev + ' ' + current;                            // detail follow-up
+  if (current.length < 25 && needsAutoSearch(lastUserText) && !/(স্কুল|কলেজ|বিশ্ববিদ্যালয়|school|college|university|wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|সম্পর্কে|tell me about)/i.test(current))
+    return prev + ' ' + current;                            // short detail follow-up only; a self-contained ask must not inherit the previous topic
   return current;
 }
 function setSearch(on) {
@@ -2470,7 +2470,7 @@ async function runWebSearch(query, signal) {
   for (let attempt = 0; attempt < 2; attempt++) {
     const startedAt = Date.now();
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 7000); // search must never block chat long
+    const timer = setTimeout(() => controller.abort(), 12000); // server search budget is 8.5s; aborting at 7s threw away Wikipedia results before they arrived (live Tangail fallback)
     const onAbort = () => controller.abort();
     if (signal) {
       if (signal.aborted) controller.abort();
@@ -2811,7 +2811,7 @@ async function generateReply(opts) {
     // Deterministic correctness first: clear questions on verified topics
     // never reach a model that might hallucinate them. Skipped when the
     // user attached a photo/file or explicitly turned web search on.
-    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context && !isExplicitSearchRequest(lastUser.text)) { // bank BEFORE auto-search: capital/districts/etc must not depend on search+provider (2026-12-20)
+    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context && !isExplicitSearchRequest(lastUser.text) && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(lastUser.text || '')) { // bank BEFORE auto-search, but never swallow an explicit Wikipedia ask
       const recent = c.messages.slice(-4, -1).map(m => m.text || '').join(' ');
       const banked = mathAnswer(lastUser.text) || verifiedAnswer(lastUser.text, recent);
       if (banked) {
@@ -2913,6 +2913,13 @@ async function generateReply(opts) {
         }
       }
     }
+    // A brain that only managed the honest-fail/generic fallback must not
+    // bury search/Wikipedia results already in hand (live Tangail bug:
+    // server local-fallback text was accepted as a real reply).
+    if (reply && sources && isWeakFallbackReply(reply)) {
+      const fromSources = sourcesAnswer(sources, lastUser && lastUser.text);
+      if (fromSources) { reply = fromSources; trustMeta = null; }
+    }
     typingRow.remove();
     if (!trustMeta && reply && lastUser && /[?]|কোথায়|কী|কি|কেমন|কবে|কত|কেন|where|what|when|who|why|how|koi|kothay/i.test(lastUser.text || ''))
       trustMeta = { confidence: 'estimate', label: '⚠️ Estimate / not fully sure',
@@ -2930,7 +2937,7 @@ async function generateReply(opts) {
       return null;
     }
     if (streamRow) streamRow.remove();
-    let msg = friendlyFailText(lastUser && lastUser.text);
+    let msg = sourcesAnswer(sources, lastUser && lastUser.text) || friendlyFailText(lastUser && lastUser.text);
     if (!navigator.onLine) {
       msg = uiLang()==='bn' ? 'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার পাঠান।' : 'You seem to be offline. Check your internet connection and try again.';
     }
@@ -2950,13 +2957,19 @@ function perMinuteOk() {
   while (sendStamps.length && now - sendStamps[0] > 60000) sendStamps.shift();
   return sendStamps.length < 15;
 }
+function isWeakFallbackReply(text) {
+  return /(যাচাই করা সঠিক উত্তরটা দিতে পারছি না|আরেকটু বিস্তারিত বলুন|ঠিক কোন বিষয়টা জানতে চান|could not verify the correct answer|Tell me a little more|exactly what would you like to know|আমি নিশ্চিত নই|I'm not sure|I am not sure)/i.test(String(text || ''));
+}
 function sourcesAnswer(sources, userText) {
   if (!sources || !sources.length) return null;
-  const usable = sources.filter(r => r && String(r.snippet || '').trim().length >= 40);
+  const usable = sources.filter(r => r && String(r.snippet || '').trim().length >= 25);
   if (!usable.length) return null;
-  usable.sort((a, b) => (/wikipedia\.org/.test(b.url || '') ? 1 : 0) - (/wikipedia\.org/.test(a.url || '') ? 1 : 0));
-  const best = usable[0];
   const bn = /[\u0980-\u09FF]/.test(String(userText || '')) || uiLang() === 'bn';
+  const score = (r) => (/wikipedia\.org/.test(r.url || '') ? 2 : 0) +
+    (bn && /\/\/bn\.wikipedia\.org/.test(r.url || '') ? 2 : 0) +
+    (!bn && /\/\/en\.wikipedia\.org/.test(r.url || '') ? 1 : 0);
+  usable.sort((a, b) => score(b) - score(a));
+  const best = usable[0];
   const wiki = /wikipedia\.org/.test(best.url || '');
   return (bn ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী')
              : (wiki ? 'According to Wikipedia' : 'From web search')) +
