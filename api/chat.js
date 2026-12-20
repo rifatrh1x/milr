@@ -780,7 +780,7 @@ const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
 // English greeting -> English reply; Bengali script -> Bengali reply;
 // Banglish (ki khobor, kemon acho) -> Bengali script, per Milr's rule.
 const INSTANT = [
-  [/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|তুমি কেমন আছো|আপনি কেমন আছেন|ki khobor|kemon acho|kemon achen)$/i, 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।'],
+  [/^(কি খবর|কী খবর|কেমন আছো|কেমন আছেন|তুমি কেমন আছো|আপনি কেমন আছেন|ki khobor|ki khbr|kemon acho|kemon achen|(?:hi |hello )?(?:tumi |apni )?(?:kemon|kemn|kmn) (?:acho|aco|aso|accho|achen|asen))$/i, 'সব ঠিক আছে, আলহামদুলিল্লাহ! 😊 আপনি কেমন আছেন? আজ কী জানতে চান, বলুন।'],
   [/^(how are you|how are you doing)$/i, "I'm doing well, thank you! 😊 How are you? What would you like to know today?"],
   [/^(আসসালামু আলাইকুম|সালাম)$/i, 'ওয়ালাইকুম আসসালাম! 😊 কেমন আছেন? কীভাবে সাহায্য করতে পারি?'],
   [/^(assalamu alaikum|salam)$/i, 'Wa alaikum assalam! 😊 How are you? How can I help you?'],
@@ -839,7 +839,7 @@ function localFallbackAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bnScript = /[\u0980-\u09FF]/.test(text);
-  const banglish = /\b(ami|amar|tumi|kemon|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
+  const banglish = /\b(ami|amar|tumi|kemon|kemn|kmn|aco|aso|khbr|bangla|banglay|bolo|koro|korcho|akon|ekhon|koi|kothay|tangai|tangail|tecnical|scholl|collage|lekho|likho|chai|hobe|ache|golpo|kobita|post lekho)\b/i.test(text);
   const bn = bnScript || banglish;
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
