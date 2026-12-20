@@ -1,3 +1,11 @@
+## 2026-12-20 — Casual/personal chat answers, no honest-fail
+
+- Screenshot: "মা কেমন?" got the honest-fail "যাচাই করা সঠিক উত্তরটা দিতে পারছি না" twice — কেমন made it a "clear question" and auto-search triggered. Family wellbeing, feelings and small talk are conversation, not factual claims.
+- New casualAnswer() (server factAnswer instant + client localFallback mirror): মা/বাবা/পরিবার কেমন (warm reply, Milr honestly does not know the user's family), তোমার মা কেমন (AI has no family), তুমি কেমন/কেমন চলছে, মন খারাপ/ভালো, ক্লান্ত/ঘুম/ক্ষুধা/বিরক্ত/বোর, খেয়েছো, বসে আছি, ভালোবাসি/বন্ধু হবে, বয়স/বিয়ে/কোথায় থাকো, সরি/মজা — Bangla, Banglish and English.
+- needsAutoSearch and isFactualAsk return false for casual chat: no Wikipedia search, no trust label.
+- Tests: server handler provider-key-less 46/47 (remaining: 25+17 answers "42" in English digits, pre-existing), client mirror 12/12, inline script syntax OK. Service worker cache milr-v26-casual-chat.
+- Backup before edit: ~/workspace/milr-backup-before-casual-dec20/.
+
 ## 2026-12-20 — Direct answers, no generic clarification
 
 - Screenshot: "bangla boltea paro", "dhaka", "bangladesh" each got "Tell me a little more" when providers were down. Capability/language asks, casual phrases and single-topic asks now answer directly (instant, provider-independent, server factAnswer + client localFallback mirror): Dhaka/Bangladesh/Tangail/divisional cities/Sundarbans/Milr/Rifav/SSC/HSC/BCS topic table, national anthem/days/currency facts.
