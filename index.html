@@ -2166,7 +2166,7 @@ async function askServerBrain(onToken, opts) {
     try {
       // Refresh first (its own 20s cap inside), THEN arm the chat timer —
       // a slow refresh must not eat the chat request's time budget.
-      const sess = await refreshMilrSession(attempt === 1);
+      const sess = await Promise.race([refreshMilrSession(attempt === 1), new Promise(r=>setTimeout(()=>r(milrSession()),3000))]); // refresh must never block /api/chat POST
       armIdle();
       res = await fetch(location.origin + '/api/chat', { cache: 'no-store',
         method: 'POST',
@@ -2415,7 +2415,7 @@ async function runWebSearch(query, signal) {
   for (let attempt = 0; attempt < 2; attempt++) {
     const startedAt = Date.now();
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
+    const timer = setTimeout(() => controller.abort(), 7000); // search must never block chat long
     const onAbort = () => controller.abort();
     if (signal) {
       if (signal.aborted) controller.abort();
@@ -2649,6 +2649,23 @@ function verifiedAnswer(text, recentText) {
   return null;
 }
 
+
+function mathAnswer(text){
+  // Deterministic simple arithmetic: never depend on a provider for 2+2.
+  let q=String(text||'').trim().replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+  q=q.replace(/^(কত|what is|calculate|হিসাব করো?|অঙ্কটা?)\s*/i,'').replace(/\s*(কত|হয়|হবে|equals?)\s*[?।]*$/i,'').replace(/[?।=]+$/,'').trim();
+  q=q.replace(/×/g,'*').replace(/÷/g,'/').replace(/\bx\b/gi,'*');
+  if(!/^[\d\s+\-*/().]+$/.test(q)||!/\d/.test(q)||!/[+\-*/]/.test(q)||q.length>60) return null;
+  try{
+    const v=Function('"use strict";return('+q+')')();
+    if(typeof v!=='number'||!isFinite(v)) return null;
+    const out=Math.round(v*1e10)/1e10;
+    const bn=/[\u0980-\u09FF]/.test(String(text||''));
+    const shown=String(out).replace(/\d/g,d=>bn?'০১২৩৪৫৬৭৮৯'[+d]:d);
+    return bn?('উত্তর: **'+shown+'**'):('Answer: **'+shown+'**');
+  }catch(e){return null;}
+}
+
 function makeChatTitle(text) {
   // Max 4 words, same language/script as the first message, never cut
   // a word in the middle.
@@ -2728,9 +2745,9 @@ async function generateReply(opts) {
     // Deterministic correctness first: clear questions on verified topics
     // never reach a model that might hallucinate them. Skipped when the
     // user attached a photo/file or explicitly turned web search on.
-    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context && !needsAutoSearch(lastUser.text)) {
+    if (!opts.image && !searchOn && lastUser && lastUser.role === 'user' && !lastUser.context && !isExplicitSearchRequest(lastUser.text)) { // bank BEFORE auto-search: capital/districts/etc must not depend on search+provider (2026-12-20)
       const recent = c.messages.slice(-4, -1).map(m => m.text || '').join(' ');
-      const banked = verifiedAnswer(lastUser.text, recent);
+      const banked = mathAnswer(lastUser.text) || verifiedAnswer(lastUser.text, recent);
       if (banked) {
         typingRow.remove();
         const finalText = finish(banked, true);
@@ -2802,14 +2819,15 @@ async function generateReply(opts) {
         // only made slow-data users wait longer for the same failure.
         await sleep(1200, brainOpts.signal);
         noteEl.textContent = t('thinking');
-        const again = await askServerBrain(onToken, brainOpts);
+        const retryOpts = searchContext ? Object.assign({}, brainOpts, {searchContext:null, searchFailed:false}) : brainOpts; // drop search payload on retry (413 guard)
+        const again = await askServerBrain(onToken, retryOpts);
         if (again && again.reply) reply = again.reply;
         else if (again && again.guestLimit && !milrSession()) {
           typingRow.remove(); if (streamRow) streamRow.remove();
           openLogin();
           return finish(uiLang()==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
         }
-        if (!reply) reply = await askFreeBrain(noteEl, onToken, brainOpts);
+        if (!reply) reply = await askFreeBrain(noteEl, onToken, retryOpts);
       }
     }
     typingRow.remove();
@@ -3348,7 +3366,7 @@ async function fetchCommonsPhoto(landmark) {
     format: 'json', formatversion: '2', origin: '*'
   });
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 12000);
+  const timer = setTimeout(() => controller.abort(), 7000); // search must never block chat long
   try {
     const res = await fetch('https://commons.wikimedia.org/w/api.php?' + params,
       { signal: controller.signal });
