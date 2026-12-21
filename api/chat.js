@@ -786,8 +786,8 @@ const INSTANT = [
   [/^(assalamu alaikum|salam)$/i, 'Wa alaikum assalam! 😊 How are you? How can I help you?'],
   [/^(হাই|হ্যালো)$/i, 'হ্যালো! 😊 আমি Milr। কী জানতে চান, বলুন।'],
   [/^(hi|hello|hey)$/i, "Hello! 😊 I'm Milr. What would you like to know?"],
-  [/^(তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|তুমি কে|আপনি কে)$/i, 'আমার নাম Milr, আমি আপনার সহায়ক AI। 😊'],
-  [/^(who are you|what is your name)$/i, "My name is Milr, your helpful AI assistant. 😊"],
+  [/^(তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|আপনার নাম কী|তুমি কে|আপনি কে|tumi ke|apni ke|tomar nam ki)$/i, 'আমি **Milr** 😊 আপনার ফ্রি AI সহায়ক। বাংলা, English আর Banglish-এ প্রশ্নের উত্তর, পড়াশোনায় সাহায্য, গল্প-কবিতা লেখা — এসবেই আমি আছি। বলুন, কী জানতে চান?'],
+  [/^(who are you|what is your name|whats your name|what's your name|who r u)$/i, "I'm **Milr** 😊 your free AI assistant. I help with questions in Bangla, English and Banglish, study help, and writing stories and poems. What would you like to know?"],
   [/^(ধন্যবাদ)$/i, 'আপনাকেও ধন্যবাদ! 😊 আর কিছু জানতে চাইলে বলুন।'],
   [/^(thank you|thanks)$/i, "You're welcome! 😊 Let me know if you'd like to know anything else."],
   [/^(বিদায়|আল্লাহ হাফেজ)$/i, 'বিদায়! ভালো থাকবেন। 😊'],
@@ -813,6 +813,26 @@ const INSTANT_FACTS = [
 function casualAnswer(text) {
   const t = String(text || '').trim();
   const q = t.toLowerCase().replace(/[?!.।😊😔]+$/,'').trim().replace(/\s+/g,' ');
+  // Identity (2026-12-21 live fail: "Who are you?" / "তুমি কে?" got the
+  // generic sorry — client regexes required no "?" and auto-search
+  // treated it as factual). q already strips trailing ?!.। here.
+  // Creator is mentioned ONLY when directly asked, exact sentence.
+  if (/(কে তৈরি করেছে|কে বানিয়েছে|তোমাকে কে|তোমার নির্মাতা|tomake ke|ke tomake|who created you|who made you|who is your creator|your creator)/i.test(q))
+    return /(who|your creator)/i.test(q)
+      ? 'I was created by Rifat, a developer from Bangladesh.'
+      : 'আমাকে রিফাত নামের একজন বাংলাদেশি ডেভেলপার তৈরি করেছেন।';
+  if (/^(তুমি কে|আপনি কে|তুমি কে গো|তোমার নাম কি|তোমার নাম কী|আপনার নাম কি|আপনার নাম কী|tumi ke|apni ke|tomar nam ki|apnar nam ki|who are you|what is your name|whats your name|what's your name|who r u|your name)$/i.test(q))
+    return /^(who|what|your)/i.test(q)
+      ? "I'm **Milr** 😊 your free AI assistant. I help with questions in Bangla, English and Banglish, study help, and writing stories and poems. What would you like to know?"
+      : 'আমি **Milr** 😊 আপনার ফ্রি AI সহায়ক। বাংলা, English আর Banglish-এ প্রশ্নের উত্তর, পড়াশোনায় সাহায্য, গল্প-কবিতা লেখা — এসবেই আমি আছি। বলুন, কী জানতে চান?';
+  // "I won't go to school today, what should I do" (2026-12-21 live
+  // fail, Banglish): personal advice is conversation, never honest-fail
+  // or search. Class: school/college/class + not-going, BN/EN/Banglish.
+  if (((/(স্কুল|কলেজ|মাদ্রাসা|ক্লাস)/.test(q) && /(যাব না|যাবো না|যেতে চাই না|যেতে ইচ্ছা|যেতে ইচ্ছে|কামাই|ছুটি নেব|ছুটি নিব|ছুটি চাই)/.test(q)) ||
+       (/\b(school|college|class|madrasa)\b/i.test(q) && /\b(jabo na|jabo nah|jete chai na|jete iccha|jete icche|kamai|chuti|chhuti)\b/i.test(q))))
+    return 'আচ্ছা, আগে বলুন তো — কেন যেতে চাইছেন না? 😊 কারণ অনুযায়ী করণীয় আলাদা:\n- **অসুস্থ বা খুব ক্লান্ত হলে:** জোর করে যাবেন না। বাসায় বিশ্রাম নিন, পানি খান, আর অভিভাবককে জানান। বেশি খারাপ লাগলে ডাক্তার দেখান।\n- **অভিভাবক/শিক্ষককে আগেই জানান:** হঠাৎ না গেলে তাঁরা চিন্তা করবেন। দরকার হলে ছুটির আবেদন পাঠান।\n- **পড়া পিছিয়ে যাবে না:** বন্ধুর কাছ থেকে আজকের নোট আর হোমওয়ার্ক জেনে বাসায় বসে পূরণ করে ফেলুন।\n- **অকারণে কামাই অভ্যাস করবেন না:** মাঝে মাঝে ঠিক আছে, কিন্তু নিয়মিত হলে পড়া ও উপস্থিতি দুটোই ক্ষতি হয়।\n- **ভয়, বুলিং বা মন খারাপের কারণ হলে:** একা চেপে রাখবেন না — বাবা-মা বা বিশ্বস্ত শিক্ষককে বলুন।\n\nকোন কারণটা আপনার, বলুন — সেই অনুযায়ী আরও নির্দিষ্ট করে বলছি।';
+  if (/\b(school|college|class)\b/i.test(q) && /(won't go|will not go|don't want to go|do not want to go|skip school|skip class|stay absent|take leave)/i.test(q))
+    return "First, tell me — why don't you want to go? 😊 The right step depends on the reason:\n- **If you are sick or very tired:** don't force it. Rest at home, drink water, and tell your guardian. See a doctor if it gets worse.\n- **Inform your guardian/teacher first:** suddenly not showing up worries them. Send a leave application if needed.\n- **Don't fall behind:** ask a friend for today's notes and homework, and finish them at home.\n- **Don't make skipping a habit:** once in a while is fine, but regular absence hurts both study and attendance.\n- **If it is fear, bullying or feeling low:** don't keep it inside — tell your parents or a trusted teacher.\n\nWhich reason is yours? Tell me and I will help more specifically.";
   const FAM_BN = '(মা|আম্মু|আম্মা|বাবা|আব্বু|আব্বা|ভাই|ভাইয়া|বোন|আপু|দাদা|দাদি|দাদী|নানা|নানি|নানী|পরিবার|স্ত্রী|স্বামী|ছেলে|মেয়ে|বাচ্চা|বন্ধু)';
   const FAM_BL = '(ma|ammu|amma|baba|abbu|abba|bhai|bhaiya|bon|apu|dada|dadi|nana|nani|poribar|family|bondhu)';
   // "তোমার মা কেমন / your mother" — Milr has no family, say so kindly.
@@ -928,6 +948,13 @@ function casualAnswer(text) {
     return /really|see/.test(q)
       ? 'Yes 😊 Tell me, what else would you like to know?'
       : 'হ্যাঁ 😊 বলুন, আর কী জানতে চান?';
+  // General personal-advice class ("কি করব বলো / ki korbo bolo / what
+  // should I do"): give a helpful framework, never the honest-fail.
+  if (/(কি করব|কী করব|কি করি|কী করি|কি করা উচিত|কী করা উচিত|পরামর্শ দাও|পরামর্শ চাই|ki korbo|ki kori|ki kora uchit|poramorsho dao|what should i do|give me advice|need advice)/i.test(q) &&
+      !/(অঙ্ক|গণিত|পরীক্ষায় উত্তর|math|exam answer|nid|এনআইডি|পাসপোর্ট|passport|জন্ম নিবন্ধন|birth registration|নামজারি|mutation|হারালে|হারিয়ে|সংশোধন|আবেদন|ভর্তি|admission|কার্ড)/i.test(q))
+    return /what should|advice/i.test(q)
+      ? "Let's think it through together 😊\n- **Name the problem in one line:** what exactly is troubling you?\n- **Find the main reason:** is it health, study, money, family, or fear?\n- **Take one small step today:** the smallest useful action beats waiting for a perfect plan.\n- **Ask a trusted person:** a parent, teacher or good friend often sees what we miss.\n\nTell me a little more about your situation — I will help you make a clear plan."
+      : 'চলুন একসঙ্গে ভেবে দেখি 😊\n- **সমস্যাটা এক লাইনে বলুন:** ঠিক কী নিয়ে চিন্তা হচ্ছে?\n- **মূল কারণটা খুঁজুন:** শরীর, পড়াশোনা, টাকা, পরিবার, নাকি ভয়?\n- **আজই ছোট্ট একটা ধাপ নিন:** নিখুঁত পরিকল্পনার অপেক্ষার চেয়ে ছোট কাজ শুরু করা ভালো।\n- **বিশ্বস্ত কারো পরামর্শ নিন:** বাবা-মা, শিক্ষক বা ভালো বন্ধু অনেক সময় আমরা যা দেখি না, তা দেখেন।\n\nআপনার অবস্থাটা একটু বিস্তারিত বলুন — আমি পরিষ্কার একটা পরিকল্পনা সাজিয়ে দিচ্ছি।';
   const nameM = t.match(/^(আমার নাম|amar nam|my name is)\s+(.+?)[.!?।]*$/i);
   if (nameM && nameM[2].length <= 40)
     return /^my/.test(q)
@@ -957,6 +984,9 @@ function extractTopicAsk(rawText) {
   else if ((m = t.match(/^(?:বিস্তারিতভাবে|বিস্তারিত|সব কিছু|সবকিছু)?\s*(.+?)\s+(?:সম্পর্কে|নিয়ে|নিয়ে|বিষয়ে)\s*(?:বলো|বলুন|বল|ব্যাখ্যা করো|আলোচনা করো)$/)) && m[1]) topic = m[1];
   else if ((m = t.match(/^(.+?)\s+(?:কাকে বলে|বলতে কি বোঝায়|বলতে কী বোঝায়|কি|কী|কেমন|কোথায়|কোথায়)$/)) && m[1]) topic = m[1];
   else if ((m = t.match(/^(?:কি জানো|কী জানো)\s+(.+?)(?:\s+সম্পর্কে)?$/)) && m[1]) topic = m[1];
+  else if ((m = t.match(/^(.+?)\s+(?:কীভাবে|কিভাবে|কেমন করে)\s+(?:হয়|হয়|কাজ করে|ঘটে|তৈরি হয়)?\s*(?:বিস্তারিত.*|সব কিছু.*|বলো|বলুন|বল)?$/)) && m[1]) topic = m[1];
+  else if ((m = t.match(/^(?:explain\s+)?how does\s+(.+?)\s+work(?:\s+in detail|\s+detailed)?$/i)) && m[1]) topic = m[1];
+  else if ((m = t.match(/^(.+?)\s+(?:kivabe|kibhabe|kemne)\s+(?:hoy|hoi|kaj kore)?\s*(?:bistarito.*|bolo|bolun)?$/i)) && m[1]) topic = m[1];
   // English
   else if ((m = t.match(/^(?:please\s+)?(?:tell me|explain|describe|give me|write about|information about|details about|what do you know about|everything about|all about)\s+(?:everything\s+|all\s+|in detail\s+)?(?:about\s+)?(.+?)(?:\s+in detail|\s+detailed)?$/i)) && m[1]) topic = m[1];
   else if ((m = t.match(/^what is\s+(.+?)(?:\s+in detail)?$/i)) && m[1]) topic = m[1];
@@ -1068,8 +1098,8 @@ const DETAIL_CARDS = [
 '**গাছ/উদ্ভিদ** প্রাণের ভিত্তি।\n\n- **সালোকসংশ্লেষণে** সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড দিয়ে খাবার বানায় ও অক্সিজেন ছাড়ে\n- মাটি ধরে রাখে, ভাঙন কমায়, ছায়া ও ঠান্ডা দেয়\n- ফল, কাঠ, ওষুধ ও জীবিকার উৎস\n- বন উজাড় হলে বন্যা, তাপ ও প্রাণী বিলুপ্তির ঝুঁকি বাড়ে\n- একটি গাছ লাগানো ও যত্ন নেওয়া সহজ কিন্তু বড় কাজ',
 '**Trees and plants** are a foundation of life.\n\n- Through **photosynthesis** they make food from sunlight, water and carbon dioxide, releasing oxygen\n- They hold soil, reduce erosion, and give shade and coolness\n- Sources of fruit, timber, medicine and livelihoods\n- Deforestation raises flood, heat and species-loss risks\n- Planting and caring for a tree is a small act with big value'],
 [['সালোকসংশ্লেষণ','photosynthesis','saloksongshleshon'],
-'**সালোকসংশ্লেষণ** গাছের খাবার বানানোর প্রক্রিয়া।\n\n- উপকরণ: সূর্যের আলো, পানি (শিকড় দিয়ে) ও কার্বন ডাই-অক্সাইড (পাতা দিয়ে)\n- পাতার সবুজ **ক্লোরোফিল** আলো ধরে\n- ফল: গ্লুকোজ (খাবার) তৈরি হয় ও **অক্সিজেন** বাতাসে ছাড়ে\n- এই অক্সিজেনেই মানুষ ও প্রাণী শ্বাস নেয়\n- রাতে আলো না থাকায় সালোকসংশ্লেষণ হয় না',
-'**Photosynthesis** is how plants make food.\n\n- Inputs: sunlight, water (through roots) and carbon dioxide (through leaves)\n- Green **chlorophyll** in leaves captures light\n- Output: glucose (food) is made and **oxygen** is released\n- That oxygen is what humans and animals breathe\n- It does not happen at night without light'],
+'**সালোকসংশ্লেষণ** হলো সবুজ গাছের নিজের খাবার বানানোর প্রক্রিয়া — পৃথিবীর প্রায় সব প্রাণের খাদ্য ও অক্সিজেনের মূল উৎস।\n\n**সমীকরণ:** 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(কার্বন ডাই-অক্সাইড + পানি → গ্লুকোজ + অক্সিজেন, সূর্যের আলোর শক্তিতে)\n\n**কী কী লাগে:**\n- **সূর্যের আলো** — শক্তির উৎস\n- **পানি** — শিকড় দিয়ে মাটি থেকে ওঠে\n- **কার্বন ডাই-অক্সাইড** — পাতার ছোট ছিদ্র (পত্ররন্ধ্র) দিয়ে বাতাস থেকে ঢোকে\n- **ক্লোরোফিল** — পাতার সবুজ রঞ্জক, যা আলো ধরে; এই জন্যই পাতা সবুজ\n\n**দুটি ধাপ:**\n1. **আলোক ধাপ (light reactions):** ক্লোরোফিল আলো শোষণ করে পানির অণু ভাঙে; অক্সিজেন বাতাসে ছাড়ে, আর শক্তি জমা হয় ATP ও NADPH আকারে।\n2. **অন্ধকার ধাপ / কেলভিন চক্র (Calvin cycle):** সেই জমানো শক্তি দিয়ে কার্বন ডাই-অক্সাইড থেকে গ্লুকোজ (খাবার) তৈরি হয়। নাম অন্ধকার হলেও এটি দিনেই চলে।\n\n**হার নির্ভর করে:** আলোর পরিমাণ, কার্বন ডাই-অক্সাইডের পরিমাণ, তাপমাত্রা ও পানির ওপর।\n\n**গুরুত্ব:**\n- গাছের খাবার ও বৃদ্ধি\n- বাতাসে অক্সিজেন — মানুষ ও প্রাণীর শ্বাস\n- খাদ্যশৃঙ্খলের ভিত্তি; কার্বন ডাই-অক্সাইড কমিয়ে জলবায়ুতে সাহায্য\n\nরাতে আলো না থাকায় সালোকসংশ্লেষণ বন্ধ থাকে, তখন গাছ শুধু শ্বসন করে।',
+'**Photosynthesis** is how green plants make their own food — the main source of food and oxygen for almost all life on Earth.\n\n**Equation:** 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(carbon dioxide + water → glucose + oxygen, powered by sunlight)\n\n**What it needs:**\n- **Sunlight** — the energy source\n- **Water** — absorbed by roots from the soil\n- **Carbon dioxide** — enters through tiny pores (stomata) in leaves\n- **Chlorophyll** — the green pigment in leaves that captures light; it is why leaves are green\n\n**Two stages:**\n1. **Light reactions:** chlorophyll absorbs light and splits water molecules; oxygen is released, and energy is stored as ATP and NADPH.\n2. **Dark stage / Calvin cycle:** that stored energy builds glucose (food) from carbon dioxide. Despite the name, it runs in daytime too.\n\n**The rate depends on:** light intensity, carbon dioxide level, temperature and water.\n\n**Why it matters:**\n- Food and growth for the plant\n- Oxygen in the air — what humans and animals breathe\n- The base of food chains; it also removes carbon dioxide, helping the climate\n\nAt night, without light, photosynthesis stops and the plant only respires.'],
 [['মাধ্যাকর্ষণ','gravity','madhakorshon'],
 '**মাধ্যাকর্ষণ** ভরযুক্ত বস্তুদের পরস্পরকে টানার বল।\n\n- পৃথিবীর মাধ্যাকর্ষণ আমাদের মাটিতে ধরে রাখে; জিনিস নিচে পড়ে\n- চাঁদ পৃথিবীর চারদিকে ও পৃথিবী সূর্যের চারদিকে এই বলেই ঘোরে\n- জোয়ার-ভাটা মূলত চাঁদের মহাকর্ষে হয়\n- নিউটন মহাকর্ষের সূত্র দেন; পরে আইনস্টাইন আপেক্ষিকতা দিয়ে আরও গভীর ব্যাখ্যা দেন\n- চাঁদে মহাকর্ষ পৃথিবীর প্রায় ছয় ভাগের এক ভাগ, তাই লাফ দেওয়া সহজ',
 '**Gravity** is the attraction between objects with mass.\n\n- Earth\'s gravity holds us on the ground; things fall down\n- The Moon orbits Earth and Earth orbits the Sun because of gravity\n- Tides are mainly caused by the Moon\'s gravity\n- Newton gave the law of gravitation; Einstein later explained it more deeply with relativity\n- Gravity on the Moon is about one-sixth of Earth\'s, so jumping is easy'],
@@ -1212,6 +1242,15 @@ function detailCardAnswer(rawText) {
       (ask && aliases.some(a => topic === a || topic.endsWith(' ' + a) || topic.startsWith(a + ' ')));
     if (hit) return bn ? card[1] : card[2];
   }
+  // Detailed ask naming a card topic anywhere in the sentence
+  // ("সালোকসংশ্লেষণ কীভাবে হয় বিস্তারিত বল" got a 2-sentence short
+  // answer 2026-12-21): বিস্তারিত/detailed must get the detailed card.
+  if (/(বিস্তারিত|সব কিছু|সবকিছু|in detail|detailed|everything about|bistarito)/i.test(text)) {
+    const lowD = ' ' + text.toLowerCase() + ' ';
+    for (const card of DETAIL_CARDS) {
+      if (card[0].some(a => a.length >= 3 && (/^[a-z ]+$/.test(a) ? new RegExp('(^|[^a-z])' + a + '([^a-z]|$)').test(lowD) : lowD.includes(a)))) return bn ? card[1] : card[2];
+    }
+  }
   // Attribute question about a card topic ("সূর্যের তাপমাত্রা কত",
   // "চাঁদে কে প্রথম গিয়েছিল"): the card contains the answer.
   if (!ask && /(কত|কে|কবে|কখন|কেন|কীভাবে|কিভাবে|কোথায়|how|what|who|when|why|where)/i.test(text) &&
@@ -1235,7 +1274,7 @@ function factAnswer(rawQ){
   const casual = casualAnswer(rawQ); if (casual) return casual; // original case (names)
   const card = detailCardAnswer(rawQ); if (card) return card; // detailed topic card, provider-free
   const govt = govtAnswer(rawQ); if (govt) return govt; // verified govt steps, provider-free
-  const q = String(rawQ || '').trim().toLowerCase();
+  const q = String(rawQ || '').trim().toLowerCase().replace(/[?!.।😊]+$/,'').trim(); // "তুমি কে?" must match ^...$ patterns
   const bn=/[\u0980-\u09FF]/.test(q) || /\b(bikhyato|bikkhato|khabar|misti|mishti|gravity ki)\b/.test(q); // Banglish -> Bangla script
   const text = q; const bnScript = /[\u0980-\u09FF]/.test(q);
 
@@ -1397,7 +1436,15 @@ function factAnswer(rawQ){
   if (/(বাংলাদেশের মুদ্রা|currency of bangladesh|bangladesh.*currency)/i.test(text)) return bn?'বাংলাদেশের মুদ্রা **টাকা (BDT, ৳)**।':'The currency of Bangladesh is the **taka (BDT, ৳)**.';
   if (/(রাষ্ট্রভাষা|official language of bangladesh)/i.test(text)) return bn?'বাংলাদেশের রাষ্ট্রভাষা **বাংলা**।':'The official language of Bangladesh is **Bangla (Bengali)**.';
   if (/(সূর্য কোন দিকে ওঠে|sun rise.*which direction|which direction.*sun rise)/i.test(text)) return bn?'সূর্য **পূর্ব দিকে** ওঠে।':'The sun rises in the **east**.';
-  if(/(বাংলাদেশ.*রাজধানী|রাজধানী.*(কোথায়|কি|কী)|capital of bangladesh)/i.test(q)) return bn?'বাংলাদেশের রাজধানী **ঢাকা**।':'The capital of Bangladesh is **Dhaka**.';
+  if (/(বাংলাদেশ.*রাজধানী|রাজধানী.*(কোথায়|কি|কী)|capital of bangladesh|bangladesh.*capital|rajdhani)/i.test(q)) {
+    // Multi-part ask ("রাজধানী কোথায় এবং কেন বিখ্যাত?") must answer
+    // BOTH parts, never truncate to the short fact (2026-12-21 live).
+    if (/(কেন বিখ্যাত|বিখ্যাত কেন|কিসের জন্য বিখ্যাত|কীসের জন্য বিখ্যাত|কেন পরিচিত|বিখ্যাত|why.*famous|famous for|ki jonno bikhyato|kiser jonno bikhyato|bikhyato keno|keno bikhyato|কেমন শহর|সম্পর্কে বলো|বিস্তারিত)/i.test(q))
+      return bn
+        ? 'বাংলাদেশের রাজধানী **ঢাকা**।\n\n**ঢাকা কেন বিখ্যাত:**\n- **বুড়িগঙ্গা নদীর তীরে** গড়ে ওঠা প্রাচীন শহর; পুরান ঢাকার সরু গলি, খাবার আর ঐতিহ্য বিখ্যাত\n- **লালবাগ কেল্লা** ও **আহসান মঞ্জিল** — মুঘল ও নবাব আমলের ইতিহাস\n- একসময় **মসলিন** কাপড়ের জন্য বিশ্ববিখ্যাত ছিল\n- **রিকশার রাজধানী** নামে পরিচিত — রঙিন রিকশা শহরের চেনা ছবি\n- দেশের সরকার, ব্যবসা ও শিক্ষার কেন্দ্র: **জাতীয় সংসদ ভবন**, ঢাকা বিশ্ববিদ্যালয়সহ বড় বড় প্রতিষ্ঠান এখানে\n- বাংলাদেশের সবচেয়ে বড় ও জনবহুল শহর'
+        : 'The capital of Bangladesh is **Dhaka**.\n\n**Why Dhaka is famous:**\n- An old city on the bank of the **Buriganga River**; Old Dhaka is known for its narrow lanes, food and heritage\n- **Lalbagh Fort** and **Ahsan Manzil** — Mughal and Nawab-era history\n- Once world-famous for **muslin** cloth\n- Known as the **rickshaw capital** — colourful rickshaws are its signature\n- The centre of government, business and education: the **National Parliament House** and the University of Dhaka are here\n- The largest and most densely populated city in Bangladesh';
+    return bn?'বাংলাদেশের রাজধানী **ঢাকা**।':'The capital of Bangladesh is **Dhaka**.';
+  }
   if(/(কয়টি জেলা|কয়টি জেলা|how many districts)/i.test(q)) return bn?'বাংলাদেশে **৬৪টি জেলা** ও **৮টি বিভাগ** আছে।':'Bangladesh has **64 districts** and **8 divisions**.';
   if(/photosynthesis|সালোকসংশ্লেষণ/i.test(q)) return bn?'**সালোকসংশ্লেষণ** হলো গাছের খাবার বানানোর প্রক্রিয়া: সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড দিয়ে গাছ গ্লুকোজ তৈরি করে ও অক্সিজেন ছাড়ে।':'**Photosynthesis** is how plants make food using sunlight, water and carbon dioxide, producing glucose and releasing oxygen.';
   // Tangail famous food (2026-12-20 screenshot: clear question got the
@@ -1470,6 +1517,23 @@ function localFallbackAnswer(rawText) {
       : '**' + t.charAt(0).toUpperCase() + t.slice(1) + '**\n\nSoftly it falls on the quiet street,\na gentle song, a rhythm sweet.\nDreams wake up and stretch their wings,\nand hope returns in little things. 🌧️';
   }
   if (/(story|golpo|গল্প)/i.test(text)) {
+    // Honour the requested subject (2026-12-21 live: cat story came
+    // back about a bird). Known animals BN/EN/Banglish, else the
+    // "X নিয়ে / about X" phrase, else the default bird story.
+    const ANIMALS = [['বিড়াল','cat','biral'],['কুকুর','dog','kukur'],['খরগোশ','rabbit','khorgosh'],['হাতি','elephant','hati'],['সিংহ','lion','singho'],['বাঘ','tiger','bagh'],['প্রজাপতি','butterfly','projapoti'],['কচ্ছপ','turtle','kocchop'],['বানর','monkey','banor'],['ঘোড়া','horse','ghora'],['গরু','cow','goru'],['ছাগল','goat','chagol'],['মুরগি','hen','murgi'],['হাঁস','duck','hans'],['শিয়াল','fox','shiyal'],['ভালুক','bear','bhaluk'],['মাছ','fish','mach'],['পাখি','bird','pakhi']];
+    let subjBn = '', subjEn = '';
+    for (const [aBn, aEn, aBl] of ANIMALS) {
+      if (text.includes(aBn) || new RegExp('\\b' + aEn + '\\b', 'i').test(text) || new RegExp('\\b' + aBl + '\\b', 'i').test(text)) { subjBn = aBn; subjEn = aEn; break; }
+    }
+    if (!subjBn) {
+      const sm2 = text.match(/(?:গল্প|golpo|story)[^।.!?]*?(?:নিয়ে|নিয়ে|সম্পর্কে|about|on)\s+(.+?)[.!?।]*$/i) ||
+                  text.match(/^(.+?)\s+(?:নিয়ে|নিয়ে)\s+(?:একটা\s+)?(?:ছোট\s+)?(?:গল্প|golpo)/i);
+      if (sm2) { const rawSubj = sm2[1].replace(/^(একটা|একটি|a|an|the)\s+/i, '').trim().slice(0, 40); if (rawSubj) { subjBn = rawSubj; subjEn = rawSubj; } }
+    }
+    if (subjBn && bn)
+      return '**ছোট্ট ' + subjBn + 'ের গল্প**\n\nএক গ্রামে এক ছোট্ট ' + subjBn + ' ছিল, নাম তার মিনি। মিনি ছিল খুব কৌতূহলী — প্রতিদিন নতুন কিছু দেখতে বের হতো। একদিন পথে এক বৃদ্ধা পড়ে গেলেন, তাঁর ঝুড়ির ফল ছড়িয়ে পড়ল। মিনি দৌড়ে গিয়ে একে একে ফলগুলো তুলে ঝুড়িতে ভরে দিল। বৃদ্ধা হেসে বললেন, "ছোট হলেও তোমার মনটা অনেক বড়।" সেদিন থেকে গ্রামের সবাই মিনিকে ভালোবাসতে শুরু করল। 🐾\n\nশিক্ষা: ছোট্ট সাহায্যও কারো দিন বদলে দিতে পারে।';
+    if (subjEn && !bn)
+      return '**The Little ' + subjEn.charAt(0).toUpperCase() + subjEn.slice(1) + '**\n\nIn a small village lived a little ' + subjEn + ' named Mini. Mini was very curious and explored something new every day. One morning, an old woman fell on the path and her basket of fruit rolled everywhere. Mini ran to help, picking up each fruit and putting it back. The old woman smiled and said, "You may be small, but your heart is big." From that day, everyone in the village loved Mini. 🐾\n\nMoral: Even a small act of kindness can change someone\'s day.';
     return bn
       ? '**ছোট্ট পাখির সাহস**\n\nএক ছিল ছোট্ট পাখি, নাম তার টুনি। সে উড়তে ভয় পেত। একদিন মা বলল, "ভয় পেলেও প্রথম ডানা ঝাপটাটাই সবচেয়ে বড় সাহস।" টুনি চোখ বন্ধ করে লাফ দিল — আর দেখল, সে সত্যিই উড়ছে! 🐦\n\nশিক্ষা: শুরু করাটাই অর্ধেক জয়।'
       : '**The Little Bird Who Tried**\n\nOnce there was a little bird named Tuni who was afraid to fly. One day her mother said, "The first flap of your wings is the bravest one." Tuni closed her eyes and jumped — and found she was truly flying! 🐦\n\nMoral: Starting is half the victory.';
@@ -1572,6 +1636,10 @@ function searchContextAnswer(rawText, searchContext) {
     const card = detailCardAnswer(rawText);
     if (card) return card;
   }
+  if (/(কেমন|kemon|how is)/i.test(String(rawText || ''))) {
+    const local = factAnswer(rawText);
+    if (local && !/(সঠিক উত্তরটা পাচ্ছি না|যাচাই করা তথ্য পাচ্ছি না|could not verify)/i.test(local)) return local;
+  }
   if (!searchContext) return null;
   const text = String(rawText || '');
   if (!isFactualAsk(text) && !extractTopicAsk(text) && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text)) return null;
@@ -1673,7 +1741,8 @@ function finalLocalAnswer(rawText, searchContext) {
 // above can use it even when every provider is quota-limited.
 async function fetchWikipediaContext(rawText) {
   const text = String(rawText || '').trim();
-  if (casualAnswer(text)) return '';
+  if (casualAnswer(text)) return ''; // incl. identity + personal advice
+  if (/^(ঢাকা|টাঙ্গাইল|বাংলাদেশ|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|সুন্দরবন|কুমিল্লা|গাজীপুর|কক্সবাজার|dhaka|tangail|bangladesh|chattogram|khulna|rajshahi|sylhet|barishal|rangpur|mymensingh|sundarbans)\s+(কেমন|কোথায়|কোথায়|kemon|kmn|kothay|koi)[?!.।]*$/i.test(text)) return ''; // conversational known topic, local answer
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|কৌতুক|story|poem|joke|caption|আবহাওয়া|weather|আজকের খবর|latest news|ডলারের দাম|dollar rate|সোনার দাম|gold price)/i.test(text)) return '';
   const explicit = /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text);
   const ask = extractTopicAsk(text);
