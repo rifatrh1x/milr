@@ -2639,6 +2639,11 @@ function govtAnswer(rawText) {
 function detailCardAnswer(rawText) {
   const text = String(rawText || '').trim();
   if (!text) return null;
+  // Specific service/admission/job asks are NOT topic cards: "কৃষি গুচ্ছ
+  // ভর্তি জিপিএ কত" must reach the verified knowledge bank / provider,
+  // not the general agriculture card (live bug 2026-12-21 morning).
+  if (/(ভর্তি|জিপিএ|admission|gpa|আবেদন|নিয়োগ|চাকরি|যোগ্যতা|eligib|সার্কুলার|circular|রেজাল্ট|result|ফি কত|fee)/i.test(text) &&
+      !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
   if (/(দাম কত|price|আজকের|latest|খবর|news|আবহাওয়া|weather|স্কোর|score|বিল|bill)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null; // live asks are not cards
   const ask = extractTopicAsk(text);
