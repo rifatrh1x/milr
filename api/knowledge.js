@@ -5089,6 +5089,180 @@ const CHUNKS = [
  ],
  "text": "- Match extinguisher to fire, read label first. Water: only ordinary solids wood/paper/cloth (Class A); NEVER burning oil/petrol or live electrical — water spreads oil, conducts electricity. Foam: Class A + flammable liquids (Class B); not live electrical unless label says tested. CO2: electrical + flammable liquids, no residue; poor cooling, re-ignition possible. ABC dry powder: solids, flammable liquids/gases, electrical — common general-purpose; not ideal cooking-oil fires (wet-chemical kitchen type), powder reduces visibility/breathing indoors. - PASS: Pull pin, Aim base of flames (not top), Squeeze handle, Sweep side to side, exit behind you. - Check monthly: gauge needle green, pin/seal intact, service/expiry valid, access unblocked. - Fight only very small contained fire; grows/smoke thickens/unsure: evacuate, close doors if safe, call 999 or Fire Service 102 Bangladesh.",
  "source": "NFPA 10 type/class + PASS guidance; monthly gauge-green inspection guidance; Bangladesh Fire Service 102 / 999 reporting UNB. Checked 2026-12-20."
+},
+{
+ "id": "edu-engineering-cuet-kuet-ruet-admission",
+ "topic": "education",
+ "keywords": [
+  "চুয়েট কুয়েট রুয়েট ভর্তি",
+  "cuet kuet ruet admission gpa",
+  "ckruet combined test alada",
+  "প্রকৌশল বিশ্ববিদ্যালয় ভর্তি যোগ্যতা",
+  "engineering university admission bangladesh physics chemistry math",
+  "চুয়েট কুয়েট রুয়েট ভর্তি জিপিএ",
+  "cuet kuet ruet vorti circular"
+ ],
+ "text": "- CUET (Chattogram), KUET (Khulna), RUET (Rajshahi) are public engineering universities. Guard: they once ran a combined CKRUET test, but in 2025-26 each ran its OWN admission test/application — do not assume one application covers all three; CHECK OFFICIAL circular of each university (cuet.ac.bd, kuet.ac.bd, ruet.ac.bd and their admission portals). - Recent pattern 2025-26 (RUET/CUET prospectus): Bangladeshi citizen, SSC/equivalent GPA at least 4.00 in the named years, HSC science with combined grade point at least 14.00 in higher mathematics + physics + chemistry (CUET also at least grade B in English; Biomedical needs biology GPA 4.00). Group A/Ka = engineering + Urban and Regional Planning; Group B/Kha adds Architecture with separate freehand drawing test. Application fees around Tk 1,200-1,500 by group/university that session. - Pass years, dates, fees, seats change every session — CHECK OFFICIAL prospectus before applying/paying; coaching-page combined-test claims may be outdated.",
+ "source": "RUET 2025-26 prospectus admission.ruet.ac.bd + CUET 2025-26 notice app.cuet.ac.bd summaries (separate tests, SSC 4.00, HSC maths/physics/chemistry 14.00, architecture drawing, fees); historical CKRUET combined guard. Checked 2026-12-21; dates/fees CHECK OFFICIAL."
+},
+{
+ "id": "edu-agriculture-cluster-admission-acas",
+ "topic": "education",
+ "keywords": [
+  "কৃষি গুচ্ছ ভর্তি",
+  "agriculture cluster admission acas",
+  "krishi guccho vorti gpa",
+  "acas.edu.bd আবেদন",
+  "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় ভর্তি",
+  "কৃষি গুচ্ছ ভর্তি জিপিএ কত",
+  "কৃষি গুচ্ছ ভর্তি জিপিএ",
+  "krishi guccho vorti",
+  "agricultural university admission 9 university"
+ ],
+ "text": "- Agricultural cluster (কৃষি গুচ্ছ): one combined application + one admission test for nine public agricultural/veterinary universities (incl. Bangladesh Agricultural University Mymensingh, Sher-e-Bangla Agricultural University Dhaka, Gazipur, Sylhet, Chattogram Veterinary, Khulna, Patuakhali, Habiganj, Kurigram). Apply only at acas.edu.bd — separate from GST general cluster and from DU. - 2025-26 pattern: 3,701 seats total; science group SSC+HSC with biology, chemistry, physics, mathematics; GPA at least 4.00 each in SSC and HSC excluding 4th subject, combined at least 8.50; 100-mark MCQ test, merit out of 150 (100 test + up to 25 SSC + 25 HSC without 4th subject); application fee Tk 1,200 non-refundable that session. - Pass years, dates, fee, seats change each session — CHECK OFFICIAL circular at acas.edu.bd before applying/paying.",
+ "source": "ACAS 2025-26 cluster circular 23 Nov 2025 via sau.edu.bd PDF + acas.edu.bd (9 universities, 3,701 seats, GPA 4.00/4.00 combined 8.50, fee Tk 1,200, merit 150). Checked 2026-12-21; dates/fees CHECK OFFICIAL."
+},
+{
+ "id": "health-burn-first-aid-cool-water",
+ "topic": "health",
+ "keywords": [
+  "পুড়ে গেলে প্রথমে কী করবো",
+  "burn first aid cool water 20 minutes",
+  "পোড়ায় টুথপেস্ট ডিম তেল দেওয়া যাবে না",
+  "agune pure gele ki korbo",
+  "hot oil burn scald first aid",
+  "পোড়া ফোসকা ফাটানো যাবে না"
+ ],
+ "text": "- Burn/scald first aid: move away from heat/flame, then cool the burn under cool (not ice-cold) running tap water for 20 minutes as soon as possible — cooling within 3 hours still helps. Remove rings/watch/tight clothing near burn before swelling, unless stuck to skin. After cooling cover loosely with cling film or clean non-fluffy cloth; do not burst blisters. - NEVER apply ice, toothpaste, butter/ghee, oil, egg, turmeric/halud paste or creams — WHO says these deepen/contaminate injury and must be cleaned off in hospital. Keep rest of body warm (cool the burn, not the person), especially children/older people. - Go hospital urgently / call 999: large or deep burn, face/eyes/hands/genitals/joint burn, chemical or electrical burn, breathing difficulty/smoke inhalation, burn in baby/older person, white/charred/painless area. Chemical: brush off dry chemical, rinse long with running water. Electrical: switch off power first, do not touch person while connected.",
+ "source": "WHO Burns fact sheet (Oct 2026 update summaries: cool water, no ice/oil/butter/toothpaste/pastes) + NHS burns first aid (20 minutes within 3 hours, cover, urgent signs). Checked 2026-12-21."
+},
+{
+ "id": "money-remittance-incentive-2p5",
+ "topic": "money",
+ "keywords": [
+  "রেমিট্যান্সে ২.৫ শতাংশ প্রণোদনা",
+  "remittance incentive 2.5 percent bangladesh",
+  "probashi taka pathale bonus",
+  "হুন্ডিতে প্রণোদনা পাওয়া যায় না",
+  "legal channel remittance incentive",
+  "রেমিট্যান্সে ২.৫ শতাংশ প্রণোদনা কিভাবে",
+  "probashi taka pathale bonus",
+  "remittance 1 lakh 2500 taka bonus"
+ ],
+ "text": "- Government cash incentive on wage-earners' remittance sent through LEGAL channels (bank / licensed exchange house / money-transfer operator working with Bangladeshi bank, received in bank account, MFS wallet or cash): 2.5% extra taka added automatically, no separate application. Example: Tk 1,00,000 converted remittance -> extra Tk 2,500, total Tk 1,02,500. Rate rose 2% to 2.5% from 1 Jan 2022 (Bangladesh Bank FE Circular Letter 01); FY2026-27 budget kept 2.5%. Since 23 May 2022 no sender documents needed for incentive at any amount. - Hundi (cash handed abroad, agent pays family in Bangladesh) is illegal channel: NO incentive, no legal proof, fraud risk — never use. Incentive not received: contact receiving bank/MFS with transfer reference; rate/rules can change with budget/Bangladesh Bank — CHECK OFFICIAL bb.org.bd + own bank before large transfer. Probash Bondhu call centre 16135 for expatriate help.",
+ "source": "Bangladesh Bank FE Circular 31 (2019) + FE Circular Letter 01 (2.5% from 1 Jan 2022) + 23 May 2022 no-documents notice summaries; Prothom Alo FY2026-27 budget continues 2.5%. Checked 2026-12-21; rate CHECK OFFICIAL."
+},
+{
+ "id": "jobs-bgb-sipahi-recruitment",
+ "topic": "jobs",
+ "keywords": [
+  "বিজিবি সিপাহী নিয়োগ",
+  "bgb sipahi gd recruitment",
+  "joinborderguard.bgb.gov.bd আবেদন",
+  "বর্ডার গার্ড নিয়োগ উচ্চতা যোগ্যতা",
+  "bgb chakri height ssc hsc gpa",
+  "বিজিবি নিয়োগ বয়স ১৮ ২৩"
+ ],
+ "text": "- Border Guard Bangladesh (BGB, বর্ডার গার্ড বাংলাদেশ) Sipahi (GD) recruitment: apply online only at joinborderguard.bgb.gov.bd when circular published (bgb.gov.bd official site) — never broker/dalal, job-for-money is fraud. - Recent circular pattern (106th batch 2026, CHECK OFFICIAL each batch): male+female, unmarried, age 18-23 on date in circular, SSC/equivalent minimum GPA 3.00 and HSC/equivalent minimum GPA 2.50. Height male 5'6\" (small ethnic community 5'4\"), female 5'2\" (small ethnic 5'0\"); weight male about 49.9 kg, female about 47.2 kg; chest male 32\"-34\", female 28\"-30\"; vision 6/6. Pay scale grade 17 Tk 9,000-21,800 (National Pay Scale 2015) plus allowances per rules. - Selection: online application/verification with SSC-HSC roll/registration, physical measurement + fitness, written, viva, medical, police verification, training. Dates/age-counting date/vacancies change each batch — CHECK OFFICIAL circular; old job-site dates are not proof.",
+ "source": "BGB 106th batch Sipahi GD circular Sep 2026 reproductions (joinborderguard.bgb.gov.bd, SSC 3.00/HSC 2.50, age 18-23, height/weight/chest, grade 17) cross-checked multiple reports. Checked 2026-12-21; circular CHECK OFFICIAL."
+},
+{
+ "id": "transport-dhaka-rapid-pass-mrt-pass",
+ "topic": "transport",
+ "keywords": [
+  "র‍্যাপিড পাস কার্ড দাম",
+  "rapid pass card price recharge",
+  "mrt pass vs rapid pass parthokko",
+  "মেট্রোরেল কার্ড অনলাইন রিচার্জ",
+  "rapidpass.com.bd registration",
+  "metro rail card bkash recharge avm"
+ ],
+ "text": "- Dhaka metro cards: Rapid Pass (DTCA) Tk 400 = Tk 200 refundable deposit + Tk 200 travel balance; MRT Pass (DMTCL, metro only) Tk 500 = Tk 200 deposit + Tk 300 balance. Both give 10% metro fare discount. Rapid Pass also works on selected BRTC buses and Hatirjheel circular bus. Buy Rapid Pass at metro station ticket counters / Dutch-Bangla Bank booths in stations; MRT Pass at station Excess Fare Office with form. Prices/availability CHECK OFFICIAL (supply can run short). - Register Rapid Pass at rapidpass.com.bd or Rapid Pass app with mobile/NID — only registered card can be refunded/replaced if lost; registration can take up to 3 working days. - Online recharge (from 25 Nov 2025): rapidpass.com.bd/app, pay bKash/Nagad/Rocket/bank card (reported Tk 100-5,000 per top-up, service charge may apply CHECK), then MUST tap card on Add Value Machine (AVM) at a station — until tapped, money is pending, not on card. Single-journey ticket still from station machine/counter, not online.",
+ "source": "DTCA/DMTCL via Daily Star + Prothom Alo 25 Nov 2025 online recharge (rapidpass.com.bd, AVM tap, pending) + Rapid Pass price/registration summaries checked against DTCA Oct-Nov 2026. Checked 2026-12-21; price/limits CHECK OFFICIAL."
+},
+{
+ "id": "law-muslim-inheritance-farayez-bd",
+ "topic": "law",
+ "keywords": [
+  "ফারায়েজ সম্পত্তি ভাগ",
+  "muslim inheritance farayez share",
+  "ছেলে মেয়ে সম্পত্তির ভাগ ২ ১",
+  "স্ত্রীর ভাগ এক অষ্টমাংশ স্বামীর ভাগ",
+  "faraiz hisab bangladesh",
+  "মৃত সন্তানের সন্তানদের ভাগ ধারা ৪"
+ ],
+ "text": "- Muslim inheritance (ফারায়েজ/মিরাস) in Bangladesh: Muslim personal law (Shariat Act 1937), usually Hanafi school; shares fixed in Quran Surah An-Nisa 4:11, 4:12, 4:176. Division AFTER funeral costs, debts, and valid bequest/wasiyat up to one-third. - Common fixed shares: wife 1/4 if husband left no child, 1/8 if children (shared equally if several wives); husband 1/2 if wife left no child, 1/4 if children. One daughter alone (no son) 1/2; two or more daughters (no son) 2/3 shared; with son(s), children take residue, son gets twice a daughter's share. Father 1/6 with children (plus residue if only daughters/no child cases differ); mother 1/6 with children or 2+ siblings, otherwise generally 1/3. - Bangladesh special rule: Muslim Family Laws Ordinance 1961 section 4 — children of a son/daughter who died before the parent receive the share that parent would have received. Real division depends on full family tree — confirm with qualified scholar/lawyer/court, calculator alone is not fatwa/legal advice. Free legal aid 16699.",
+ "source": "Quran 4:11-12, 4:176 shares + Shariat Act 1937 / Muslim Family Laws Ordinance 1961 s.4 Bangladesh rule cross-checked Hanafi faraiz guides. Checked 2026-12-21; individual case scholar/lawyer."
+},
+{
+ "id": "gov-vat-bin-registration-mushak",
+ "topic": "gov",
+ "keywords": [
+  "ভ্যাট রেজিস্ট্রেশন BIN নম্বর",
+  "vat registration bin mushak 2.1",
+  "vat.gov.bd bin আবেদন",
+  "টার্নওভার ৫০ লাখ ভ্যাট",
+  "turnover tax enlistment 30 lakh",
+  "bin certificate mushak 2.3"
+ ],
+ "text": "- VAT registration gives Business Identification Number (BIN) from NBR through e-VAT at vat.gov.bd; certificate form Mushak 2.3. BIN is different from e-TIN (income tax) and trade licence. - Thresholds (VAT and SD Act 2012 as amended, CHECK OFFICIAL NBR each budget): taxable turnover above Tk 50 lakh in any 12 months -> VAT registration (standard 15% or applicable reduced rate, input credit); Tk 30-50 lakh -> turnover-tax enlistment (4% of turnover, no input credit, sector fixed amounts may be notified); some businesses must register regardless of turnover (e.g. importer/exporter/tenderer and NBR-listed goods/services/areas). Old Tk 3 crore threshold was cut to Tk 50 lakh in Jan 2025 — old guides are wrong. - Apply online form Mushak 2.1 (non-resident Mushak 2.2) within 15 days of becoming liable (enlistment 30 days), free; valid application BIN/certificate issued by system/email. From 1 Jul 2026 BIN/enlistment proof needed for business bank account/loan, trade licence renewal, merchant MFS and similar services — CHECK OFFICIAL vat.gov.bd / nbr.gov.bd before deciding.",
+ "source": "VAT and SD Act 2012 ss.2(57),4,10 as amended Jan 2025 + Finance Act 2026 s.4(3) summaries cross-checked practitioner guides Nov 2026; NBR e-VAT vat.gov.bd Mushak 2.1/2.3. Checked 2026-12-21; thresholds CHECK OFFICIAL."
+},
+{
+ "id": "agriculture-maize-cultivation-bd",
+ "topic": "agriculture",
+ "keywords": [
+  "ভুট্টা চাষের সময়",
+  "maize cultivation bangladesh rabi",
+  "bhutta chash bij bonon somoy",
+  "বাড়ি হাইব্রিড ভুট্টা জাত",
+  "maize spacing 60 cm seed rate",
+  "ভুট্টা জলাবদ্ধতা সহ্য করে না"
+ ],
+ "text": "- Maize (ভুট্টা) in Bangladesh: mainly Rabi (winter) crop, second cereal after rice, much goes to poultry/livestock feed. Sowing Rabi mid-Ashwin to mid-Agrahayan (about Oct-Nov, coastal/late areas into Dec); Kharif Falgun to mid-Chaitra (mid-Feb-Mar). Rabi duration roughly 140-155 days by hybrid, Kharif about 95-120 days. - Sandy loam/loam, pH about 5.8-7.0, warm sunny 20-30C; field must drain — maize cannot tolerate standing water/waterlogging. Seed about 20-25 kg/ha, rows 60 cm apart, plants 20-25 cm apart in row. Use quality hybrid seed (BARI/BWMRI hybrids e.g. BARI Hybrid Maize series, salt/drought/heat-tolerant types exist by area) from trusted source; saved hybrid seed loses yield. - Fertiliser/pesticide (incl. fall armyworm) dose: CHECK DAE/BARI current recommendation + label, never guess. Harvest when cobs mature/dry, sun-dry grain well before storage/sale — wet grain loses value. Advice upazila DAE / Krishi Call Centre 16123 (hours/charges CHECK OFFICIAL).",
+ "source": "AIS/BARI maize cultivation summaries (sowing Oct-Nov Rabi, Feb-Mar Kharif, spacing 60x20-25 cm, seed 20-25 kg/ha, soil pH, BARI hybrids) + BBS/DAE production reports. Checked 2026-12-21; doses CHECK DAE, none guessed."
+},
+{
+ "id": "health-cataract-eye-surgery",
+ "topic": "health",
+ "keywords": [
+  "চোখে ছানি পড়লে কী করবো",
+  "cataract symptoms surgery only treatment",
+  "ছানি অপারেশন ফ্যাকো লেন্স",
+  "chokhe chani drop e valo hobe",
+  "cataract blurred vision glare halos",
+  "ছানির ওষুধ ড্রপ আছে কি"
+ ],
+ "text": "- Cataract (ছানি): natural lens inside eye gradually turns cloudy, mostly with ageing; usually both eyes over years. Signs: blurred/misty/dim vision glasses no longer fix, glare/halos around lights, trouble night driving/reading/faces, colours faded/yellowish, frequent glasses-power change. WHO: cataract and refractive error (needing glasses) are leading causes of poor vision/blindness; in Bangladesh national eye survey cataract was biggest cause of low vision/blindness age 40+. - No eye drop/tablet/home remedy is proven to clear cataract. Early stage brighter light/correct glasses may help; when daily life affected, surgery is only effective treatment — cloudy lens removed, clear artificial lens (IOL) implanted, commonly phaco (small incision, usually day procedure). Timing/cost/lens choice after eye-specialist examination — CHECK hospital; never buy advertised cataract-cure drops. - Urgent eye care: sudden vision loss, eye pain/redness, flashes/floaters shower, curtain over vision. Govt health helpline Shasthya Batayan 16263 (24h DGHS).",
+ "source": "WHO blindness/vision impairment + Feb 2026 cataract surgery access; Bangladesh national eye survey summary; Bangladesh Eye Hospital cataract page (no proven drops, surgery replaces lens). Checked 2026-12-21."
+},
+{
+ "id": "science-light-reflection-refraction",
+ "topic": "science",
+ "keywords": [
+  "আলোর প্রতিফলন প্রতিসরণ সূত্র",
+  "reflection refraction snell law",
+  "আপতন কোণ প্রতিফলন কোণ সমান",
+  "angle incidence reflection normal",
+  "প্রতিসরাঙ্ক n c v",
+  "total internal reflection critical angle"
+ ],
+ "text": "- Angles in optics measured from normal (line perpendicular to surface), not from surface. Reflection (প্রতিফলন): angle of incidence = angle of reflection; incident ray, reflected ray, normal in same plane. Smooth mirror gives regular reflection/image; rough surface diffuse reflection scatters light. - Refraction (প্রতিসরণ): light bends crossing between transparent media because speed changes. Snell's law n1 sin(theta1) = n2 sin(theta2), theta from normal. Refractive index n = c/v (speed in vacuum / speed in medium); vacuum n=1, air about 1.0003, water 1.33, glass about 1.5. Entering denser medium bends toward normal; leaving to rarer bends away; perpendicular ray does not bend. - Total internal reflection: denser to rarer beyond critical angle, all light reflects (sin critical = n2/n1) — basis of optical fibre. Everyday: stick looks bent in water, pool looks shallower, lenses focus by refraction.",
+ "source": "Britannica Light reflection/refraction + angle of incidence (reflection law, Snell n1 sin = n2 sin, n=c/v, water 1.33 glass 1.5, critical angle). Checked 2026-12-21."
+},
+{
+ "id": "tech-internet-speed-mbps-mbps",
+ "topic": "tech",
+ "keywords": [
+  "Mbps MBps পার্থক্য",
+  "internet speed mbps divide 8 download",
+  "100 mbps download speed 12.5 mbps",
+  "download time calculation file size speed",
+  "mbps mane ki download slow keno",
+  "1 gbps koto mbps download"
+ ],
+ "text": "- Mbps vs MBps: lowercase b = bits, uppercase B = bytes; 1 byte = 8 bits. Internet plans/speed tests quote Mbps (megabits/second); browser/download windows show MB/s (megabytes/second). Convert: MB/s = Mbps / 8; Mbps = MB/s x 8. So 100 Mbps line downloads at most 12.5 MB/s, 1 Gbps (1000 Mbps) at most 125 MB/s — download showing 12 MB/s on 100 Mbps plan is normal, not cheating. Real speed slightly below maximum due to overhead, Wi-Fi signal, server limit, other users. - Download time seconds = (file size MB x 8) / speed Mbps. Example 5,000 MB file at 100 Mbps: 5000x8/100 = 400 seconds = 6 min 40 sec ideal. - Guard: MB (1,000,000 bytes) vs MiB (1,048,576 bytes) small difference; big confusion is bits vs bytes factor 8. Check speed near router with cable/5GHz Wi-Fi before complaining to ISP.",
+ "source": "Bits/bytes conversion standard (1 byte=8 bits, Mbps/8=MB/s, download-time formula) cross-checked networking explainers. Checked 2026-12-21."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
