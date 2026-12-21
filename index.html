@@ -2697,6 +2697,7 @@ function needsAutoSearch(text) {
   const q = ' ' + raw.toLowerCase().replace(/\s+/g, ' ').replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college') + ' ';
   if (q.trim().length < 4) return false;
   if (casualAnswer(raw)) return false; // casual/personal chat never searches (incl. identity + advice)
+  if (placeKemonAnswer(raw)) return false; // "ঢাকা কেমন / dhaka kemon / how is Dhaka" = conversational local answer
   // Known-topic "ঢাকা কেমন?" is conversational: the local topic answer
   // beats an encyclopaedic Wikipedia snippet (2026-12-21 live caveat).
   if (/^(ঢাকা|টাঙ্গাইল|বাংলাদেশ|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|সুন্দরবন|কুমিল্লা|গাজীপুর|কক্সবাজার|dhaka|tangail|bangladesh|chattogram|khulna|rajshahi|sylhet|barishal|rangpur|mymensingh|sundarbans)\s+(কেমন|কোথায়|কোথায়|kemon|kmn|kothay|koi)[?!.।]*$/i.test(raw.trim()) ||
@@ -3035,6 +3036,7 @@ function verifiedAnswer(text, recentText) {
   if (/(গল্প|কবিতা|ক্যাপশন|পোস্ট লিখ|লিখে দাও|কুইজ|অনুবাদ করে দাও|গান লিখ|গান বানাও|গান তৈরি|story|poem|caption|write a|write me|quiz|translate this|joke|জোকস)/.test(q)) return null;
   const asksQuestion = /(কোথায়|কোথায়|কী|কি|কেমন|কবে|কখন|কে|কেন|সম্পর্কে|বলো|বলুন|জানতে চাই|কীভাবে|কিভাবে|where|what|when|who|why|how|tell me|about|\bkoi\b|\bkothay\b|\?)/.test(q);
   if (!asksQuestion) return null;
+  const placeKemon = placeKemonAnswer(raw); if (placeKemon) return placeKemon; // conversational, never the encyclopaedic bank/topic snippet
   const detailAsk = /(উচ্চতা|কত উঁচু|কত উচু|উদ্বোধন|কবে তৈরি|কবে নির্মিত|নির্মাণ সাল|আয়তন|আয়তন|দৈর্ঘ্য|কত লম্বা|কত কিলোমিটার|কত মিটার|কত ফুট|height|how tall|inaugurat|when was .* (built|opened|constructed)|year .* (built|opened)|area|length|how long)/.test(q);
   // Detail the bank does not contain: return null so the question goes
   // to auto-search + brain instead of a dead-end message (2026-12-17).
@@ -3359,6 +3361,7 @@ function sourcesAnswer(sources, userText) {
   }
   // Conversational "ঢাকা কেমন?" on a known topic: local answer beats
   // an encyclopaedic excerpt; unknown topics keep the excerpt.
+  if (userText && placeKemonAnswer(userText)) return placeKemonAnswer(userText);
   if (userText && /(কেমন|kemon|how is)/i.test(String(userText))) {
     const local = localFallbackAnswer(userText);
     if (local && !isWeakFallbackReply(local)) return local;
@@ -3393,6 +3396,109 @@ function sourcesAnswer(sources, userText) {
     (best.title ? ' — **' + best.title + '**' : '') + ':\n\n' +
     trimToSentence(picks.map(r => String(r.snippet).trim()).join('\n\n'), detailed ? 2600 : 900) +
     (srcs.length ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + srcs.join(' , ') : '');
+}
+// Conversational "X কেমন? / X kemon? / how is X?" for KNOWN places
+// (2026-12-21 live fail: "ঢাকা কেমন?" got the short encyclopaedic
+// TOPICS snippet — capital/largest city on the Buriganga, centre of
+// government/business/education. The dec21 fix only stopped auto-search
+// and made sourcesAnswer prefer the local answer, but that local answer
+// WAS the encyclopaedic TOPICS entry, so nothing conversational existed).
+// "কেমন" asks what a place feels like to live in / visit, not its
+// definition: answer like a person — crowd/traffic, food, old vs new,
+// a follow-up question. BN script for BN + Banglish, English for
+// English. Unknown places return null (search/honest as before, never
+// invent). "X কোথায় / X সম্পর্কে বলো / X কেন বিখ্যাত / আবহাওয়া কেমন"
+// are NOT matched here and keep their factual/search paths.
+function placeKemonAnswer(text) {
+  const q = String(text || '').trim().toLowerCase().replace(/[?!.।😊]+$/, '').trim().replace(/\s+/g, ' ');
+  if (!q || /(আবহাওয়া|weather|বিস্তারিত|detailed|কেন বিখ্যাত|famous)/.test(q)) return null;
+  const PLACES = {
+    'ঢাকা': 'dhaka', 'dhaka': 'dhaka',
+    'বাংলাদেশ': 'bangladesh', 'bangladesh': 'bangladesh',
+    'টাঙ্গাইল': 'tangail', 'tangail': 'tangail',
+    'চট্টগ্রাম': 'chattogram', 'chattogram': 'chattogram', 'chittagong': 'chattogram',
+    'খুলনা': 'khulna', 'khulna': 'khulna',
+    'রাজশাহী': 'rajshahi', 'rajshahi': 'rajshahi',
+    'সিলেট': 'sylhet', 'sylhet': 'sylhet',
+    'বরিশাল': 'barishal', 'barishal': 'barishal',
+    'রংপুর': 'rangpur', 'rangpur': 'rangpur',
+    'ময়মনসিংহ': 'mymensingh', 'mymensingh': 'mymensingh',
+    'কুমিল্লা': 'cumilla', 'cumilla': 'cumilla', 'comilla': 'cumilla',
+    'গাজীপুর': 'gazipur', 'gazipur': 'gazipur',
+    'কক্সবাজার': 'coxsbazar', 'cox bazar': 'coxsbazar', "cox's bazar": 'coxsbazar', 'coxs bazar': 'coxsbazar',
+    'সুন্দরবন': 'sundarbans', 'sundarbans': 'sundarbans',
+  };
+  let place = null, lang = null, m;
+  // Bangla script: "ঢাকা কেমন / ঢাকা শহরটা কেমন / বাংলাদেশ কেমন দেশ / টাঙ্গাইল কেমন লাগে"
+  if ((m = q.match(/^(.+?)(?:টা| শহরটা| শহর)?\s+কেমন(?: আছে| আছেন| হবে| লাগে| শহর| জায়গা| দেশ)?(?: বলো| বলুন| বল)?$/)) && PLACES[m[1].trim()]) {
+    place = PLACES[m[1].trim()]; lang = 'bn';
+  // Banglish: "dhaka kemon / dhaka kmn / bangladesh kemon desh" -> Bangla script
+  } else if ((m = q.match(/^(.+?)(?: shohor)?\s+(?:kemon|kmn|kemn)(?: ache| achen| hobe| lage| shohor| jayga| desh)?(?: bolo| bolun)?$/)) && PLACES[m[1].trim()]) {
+    place = PLACES[m[1].trim()]; lang = 'bn';
+  // English: "how is Dhaka? / what is Dhaka like? / how's Dhaka?"
+  } else if ((m = q.match(/^(?:how is|how's|what is|what's)\s+(.+?)(?:\s+like)?$/)) && PLACES[m[1].trim()]) {
+    place = PLACES[m[1].trim()]; lang = 'en';
+  }
+  if (!place) return null;
+  const A = {
+    dhaka: {
+      bn: 'ঢাকা এক কথায় প্রাণবন্ত, কিন্তু খুব ব্যস্ত শহর 😊 রাস্তায় রিকশা, বাস আর মানুষের ভিড় লেগেই থাকে — যানজটে আটকে থাকাটা এখানকার জীবনেরই অংশ। তবু শহরটার নিজের একটা টান আছে: পুরান ঢাকার সরু গলি, বিরিয়ানি-বাকরখানি আর চায়ের আড্ডা একরকম, আবার নতুন ঢাকার বড় রাস্তা, শপিং মল আর অফিসপাড়া আরেকরকম। কাজ, পড়াশোনা আর সুযোগের জন্য সারা দেশ থেকে মানুষ এখানে আসে, তাই শহরটা কখনো ঘুমায় না বললেই চলে।\n\nআপনি কি ঢাকায় থাকেন, নাকি বেড়াতে যাওয়ার কথা ভাবছেন?',
+      en: 'Dhaka is lively but very busy 😊 The streets are always full of rickshaws, buses and people, and getting stuck in traffic is simply part of life here. Still, the city has its own pull: Old Dhaka means narrow lanes, biryani, bakarkhani and tea-stall adda, while new Dhaka has wide roads, shopping malls and office areas. People come here from all over the country for work, study and opportunity, so the city hardly ever sleeps.\n\nDo you live in Dhaka, or are you thinking of visiting?',
+    },
+    bangladesh: {
+      bn: 'বাংলাদেশ খুব সুন্দর আর প্রাণবন্ত একটি দেশ 😊 চারদিকে নদী, সবুজ মাঠ আর গাছপালা; বর্ষায় প্রকৃতি একদম সতেজ হয়ে ওঠে। এখানকার মানুষ খুব অতিথিপরায়ণ — অচেনা মানুষকেও চা খাওয়াতে ডাকে। খাবারের কথা বললে ইলিশ, পিঠা আর ভাত-মাছের স্বাদই আলাদা। ঢাকার মতো বড় শহরে জীবন খুব ব্যস্ত, আবার গ্রামে গেলে সেই শান্ত, ধীর জীবন। অবশ্য বেকারত্ব আর যানজটের মতো সমস্যাও আছে, তবু মানুষের হাসি আর আন্তরিকতাই দেশটাকে বিশেষ করে তোলে।\n\nআপনি বাংলাদেশের কোন জায়গা থেকে বলছেন?',
+      en: 'Bangladesh is a beautiful, lively country 😊 Rivers, green fields and trees are everywhere, and in the rainy season nature turns completely fresh. People here are very hospitable — they will invite even a stranger for tea. For food, hilsa, pitha and rice-and-fish have a taste of their own. Life in a big city like Dhaka is very busy, while village life is calm and slow. There are problems too, like unemployment and traffic, but people\'s warmth is what makes the country special.\n\nWhich part of Bangladesh are you from?',
+    },
+    tangail: {
+      bn: 'টাঙ্গাইল ঢাকার তুলনায় অনেক শান্ত আর আরামদায়ক জায়গা 😊 শহরটা খুব বড় নয়, তাই চলাফেরা সহজ, আর মানুষজনও বেশ আন্তরিক। এখানকার পোড়াবাড়ির চমচম খেলে বুঝবেন কেন এত বিখ্যাত, আর টাঙ্গাইলের শাড়ি তো সারা দেশেই পরিচিত। মধুপুরের দিকে গেলে আনারস বাগান আর সবুজ বন দেখা যায়। বড় শহরের হইচই ছাড়া, নিজের মতো করে থাকার জন্য টাঙ্গাইল বেশ ভালো জায়গা।\n\nআপনি কি টাঙ্গাইলেই থাকেন?',
+      en: 'Tangail is much calmer and more relaxed than Dhaka 😊 The town is not very big, so getting around is easy, and people are warm and friendly. Try the Porabari chomchom and you will see why it is so famous, and Tangail sarees are known all over the country. Towards Madhupur there are pineapple gardens and green forest. Without big-city noise, Tangail is a good place to live at your own pace.\n\nDo you live in Tangail?',
+    },
+    chattogram: {
+      bn: 'চট্টগ্রাম পাহাড় আর সমুদ্রের শহর 😊 বন্দরনগরী বলে কাজকর্মে ব্যস্ত, তবু পাহাড়ি রাস্তা আর কর্ণফুলী নদীর হাওয়া শহরটাকে আলাদা করে তোলে। পতেঙ্গা সৈকতে বিকেলে ঘুরতে যাওয়া এখানকার মানুষের প্রিয় অভ্যাস।\n\nআপনি কি চট্টগ্রামে থাকেন, নাকি বেড়াতে যাবেন?',
+      en: 'Chattogram is a city of hills and sea 😊 As the main port it is busy with work, but the hilly roads and the breeze from the Karnaphuli River give it a character of its own. An evening trip to Patenga beach is a favourite habit here.\n\nDo you live in Chattogram, or are you planning a visit?',
+    },
+    sylhet: {
+      bn: 'সিলেট সবুজে ঘেরা, শান্ত আর সুন্দর জায়গা 😊 চা বাগানের সারি, পাহাড় আর ঝরনা দেখলে মন ভালো হয়ে যায়। এখানকার মানুষের কথা বলার নিজস্ব ঢং আছে, আর সাত রঙের চা তো বিখ্যাতই।\n\nআপনি সিলেটের কোথায় থাকেন?',
+      en: 'Sylhet is green, calm and beautiful 😊 Rows of tea gardens, hills and waterfalls lift the mood. People here have their own way of speaking, and the seven-colour tea is famous.\n\nWhere in Sylhet are you from?',
+    },
+    khulna: {
+      bn: 'খুলনা নদীর ধারের শান্ত শহর 😊 সুন্দরবনের কাছাকাছি বলে এখান থেকে বনের দিকে যাওয়া সহজ। শহরটা ঢাকার মতো হইচইপূর্ণ নয়, চলাফেরা তুলনামূলক আরামদায়ক।\n\nআপনি কি খুলনায় থাকেন?',
+      en: 'Khulna is a calm riverside city 😊 Being close to the Sundarbans, it is an easy starting point for the forest. It is not as noisy as Dhaka, and getting around is comparatively relaxed.\n\nDo you live in Khulna?',
+    },
+    rajshahi: {
+      bn: 'রাজশাহী পরিষ্কার-পরিচ্ছন্ন আর শান্ত শহর হিসেবে পরিচিত 😊 পদ্মার পাড়ে বিকেলে হাঁটা খুব সুন্দর অভিজ্ঞতা। আর আমের মৌসুমে তো কথাই নেই — রাজশাহীর আমের স্বাদ সারা দেশে বিখ্যাত।\n\nআপনি কি রাজশাহীতে থাকেন?',
+      en: 'Rajshahi is known as a clean, calm city 😊 An evening walk by the Padma River is a lovely experience. And in mango season there is nothing to compare — Rajshahi mangoes are famous across the country.\n\nDo you live in Rajshahi?',
+    },
+    barishal: {
+      bn: 'বরিশাল নদী-খালের শহর 😊 এখানে নৌকা আর লঞ্চের জীবনটাই আলাদা মজার। শহরটা তুলনামূলক শান্ত, আর মানুষজন খুব আন্তরিক।\n\nআপনি কি বরিশালে থাকেন?',
+      en: 'Barishal is a city of rivers and canals 😊 Life around boats and launches has its own charm here. The city is comparatively calm, and people are very warm.\n\nDo you live in Barishal?',
+    },
+    rangpur: {
+      bn: 'রংপুর উত্তরবঙ্গের শান্ত শহর 😊 চারদিকে ধানক্ষেত আর খোলা আকাশ, জীবনযাপন তুলনামূলক ধীর আর আরামদায়ক। শীতকালে এখানে বেশ ঠান্ডা পড়ে।\n\nআপনি কি রংপুরে থাকেন?',
+      en: 'Rangpur is a calm city in the north 😊 Paddy fields and open sky all around, and life moves at a slower, relaxed pace. Winters here get quite cold.\n\nDo you live in Rangpur?',
+    },
+    mymensingh: {
+      bn: 'ময়মনসিংহ ব্রহ্মপুত্র নদীর ধারের শান্ত শহর 😊 নদীর পাড়ে বসে হাওয়া খাওয়া এখানকার মানুষের প্রিয় সময়। শহরটা শিক্ষাপ্রতিষ্ঠানের জন্যও পরিচিত।\n\nআপনি কি ময়মনসিংহে থাকেন?',
+      en: 'Mymensingh is a calm city on the bank of the Brahmaputra 😊 Sitting by the river enjoying the breeze is a favourite pastime here. The city is also known for its educational institutions.\n\nDo you live in Mymensingh?',
+    },
+    cumilla: {
+      bn: 'কুমিল্লা বেশ গোছানো আর ব্যস্ত শহর 😊 ঢাকা-চট্টগ্রাম পথের মাঝখানে বলে যাতায়াত সহজ। এখানকার রসমালাই খেলে আর ভুলতে পারবেন না।\n\nআপনি কি কুমিল্লায় থাকেন?',
+      en: 'Cumilla is a tidy, busy town 😊 Sitting on the Dhaka–Chattogram route makes travel easy. And once you taste its roshmalai, you will not forget it.\n\nDo you live in Cumilla?',
+    },
+    gazipur: {
+      bn: 'গাজীপুর ঢাকার কাছের শিল্পশহর 😊 কারখানা আর কর্মব্যস্ত মানুষে ভরা, তবু ভাওয়ালের বনের দিকে গেলে সবুজ আর শান্ত পরিবেশ পাওয়া যায়।\n\nআপনি কি গাজীপুরে থাকেন?',
+      en: 'Gazipur is an industrial city near Dhaka 😊 It is full of factories and working people, yet towards the Bhawal forest you find green, quiet surroundings.\n\nDo you live in Gazipur?',
+    },
+    coxsbazar: {
+      bn: 'কক্সবাজার মানেই লম্বা সমুদ্রসৈকত আর ঢেউয়ের শব্দ 😊 ভোরে বা সূর্যাস্তের সময় সৈকতে হাঁটা অসাধারণ লাগে। পর্যটকের ভিড় থাকে, তবু সমুদ্রের সামনে দাঁড়ালে মন শান্ত হয়ে যায়।\n\nআপনি কি কক্সবাজারে বেড়াতে যাওয়ার কথা ভাবছেন?',
+      en: "Cox's Bazar means a long sea beach and the sound of waves 😊 Walking on the beach at dawn or sunset feels wonderful. It gets crowded with tourists, but standing before the sea still calms the mind.\n\nAre you thinking of visiting Cox's Bazar?",
+    },
+    sundarbans: {
+      bn: 'সুন্দরবন একদম অন্যরকম জায়গা 😊 নদী-খালের মাঝে ঘন ম্যানগ্রোভ বন, নৌকায় ঘুরতে ঘুরতে হরিণ, বানর আর নানা পাখি দেখা যায়। রয়েল বেঙ্গল টাইগারের বাড়ি বলে একটু রোমাঞ্চও আছে।\n\nআপনি কি সুন্দরবনে যাওয়ার কথা ভাবছেন?',
+      en: 'The Sundarbans is like nowhere else 😊 Dense mangrove forest between rivers and canals; from a boat you can spot deer, monkeys and many birds. As the home of the Royal Bengal tiger, it has a thrill of its own.\n\nAre you thinking of visiting the Sundarbans?',
+    },
+  };
+  return A[place][lang];
 }
 // Casual / personal chat (2026-12-20 screenshot: "মা কেমন?" got the
 // honest-fail "যাচাই করা সঠিক উত্তরটা দিতে পারছি না" twice). Family
@@ -3562,6 +3668,7 @@ function localFallbackAnswer(rawText) {
   const topicMatch = text.match(/(?:about|on|সম্পর্কে|নিয়ে|বিষয়ে)\s+(.+?)[.!?।]*$/i);
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
   const casual = casualAnswer(text); if (casual) return casual;
+  const placeKemon = placeKemonAnswer(text); if (placeKemon) return placeKemon; // conversational known place, never TOPICS snippet
   const card = detailCardAnswer(text); if (card) return card; // detailed topic card, provider-free
   const govt = govtAnswer(text); if (govt) return govt; // verified govt steps, provider-free
   if (/^(bangla|বাংলা|banglay bolo|বাংলায় বলো|বাংলায় বলো)$/i.test(q))
