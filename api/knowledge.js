@@ -5263,6 +5263,179 @@ const CHUNKS = [
  ],
  "text": "- Mbps vs MBps: lowercase b = bits, uppercase B = bytes; 1 byte = 8 bits. Internet plans/speed tests quote Mbps (megabits/second); browser/download windows show MB/s (megabytes/second). Convert: MB/s = Mbps / 8; Mbps = MB/s x 8. So 100 Mbps line downloads at most 12.5 MB/s, 1 Gbps (1000 Mbps) at most 125 MB/s — download showing 12 MB/s on 100 Mbps plan is normal, not cheating. Real speed slightly below maximum due to overhead, Wi-Fi signal, server limit, other users. - Download time seconds = (file size MB x 8) / speed Mbps. Example 5,000 MB file at 100 Mbps: 5000x8/100 = 400 seconds = 6 min 40 sec ideal. - Guard: MB (1,000,000 bytes) vs MiB (1,048,576 bytes) small difference; big confusion is bits vs bytes factor 8. Check speed near router with cable/5GHz Wi-Fi before complaining to ISP.",
  "source": "Bits/bytes conversion standard (1 byte=8 bits, Mbps/8=MB/s, download-time formula) cross-checked networking explainers. Checked 2026-12-21."
+},
+{
+ "id": "jobs-coast-guard-recruitment-bd",
+ "topic": "jobs",
+ "keywords": [
+  "কোস্ট গার্ড নিয়োগ বিজ্ঞপ্তি",
+  "coast guard job circular bangladesh",
+  "jobs.coastguard.gov.bd আবেদন",
+  "bcg teletalk coast guard chakri",
+  "বাংলাদেশ কোস্ট গার্ড বেসামরিক পদ",
+  "coast guard driver office assistant niyog"
+ ],
+ "text": "- Bangladesh Coast Guard (বাংলাদেশ কোস্ট গার্ড) recruitment: official site coastguard.gov.bd; application portal is named in each circular (recent civilian circular used jobs.coastguard.gov.bd, earlier ones bcg.teletalk.com.bd) — never assume one permanent portal, never pay broker/dalal. Guard: civilian revenue-budget posts (stenographer, computer operator, driver, office assistant/support staff etc.) are NOT uniformed sailor enlistment; separate process. - Recent pattern (Oct 2026 civilian circular, CHECK OFFICIAL each time): age 18-32 on date in circular, education post-wise JSC/SSC/HSC/graduate + computer skill for operator posts, govt employees apply through proper channel/NOC, fee reported Tk 112 (grade 13-16) / Tk 56 (grade 17-20) paid by method named in circular within deadline. - Verify circular on coastguard.gov.bd notice board, match memo number/date; vacancies/dates/fees/payment method change every circular — CHECK OFFICIAL before applying/paying; job-site copies alone are not proof.",
+ "source": "Coast Guard Oct 2026 civilian circular secondary reports (coastguard.gov.bd, jobs.coastguard.gov.bd, age 18-32, fees 112/56) + 2025 bcg.teletalk pattern; vacancy count/payment method conflicted, omitted. Checked 2026-12-21; circular CHECK OFFICIAL."
+},
+{
+ "id": "jobs-fire-service-fscd-recruitment",
+ "topic": "jobs",
+ "keywords": [
+  "ফায়ার সার্ভিস নিয়োগ ফায়ারফাইটার",
+  "fire service fscd recruitment firefighter",
+  "fscd.teletalk.com.bd আবেদন",
+  "fireservice.gov.bd নিয়োগ বয়স",
+  "station officer bpsc fire service",
+  "firefighter boyos 18 20 chakri"
+ ],
+ "text": "- Fire Service and Civil Defence (ফায়ার সার্ভিস ও সিভিল ডিফেন্স): circulars at fireservice.gov.bd, application usually fscd.teletalk.com.bd, fee by Teletalk prepaid SMS to 16222 (FSCD space User ID, then FSCD space YES space PIN) within 72 hours — CHECK OFFICIAL circular for exact method. - Recent pattern (Apr 2026): largest post Firefighter, plus driver, office assistant, office support staff etc.; general posts age 18-32 but Firefighter/Nursing Attendant age 18-20, education post-wise Class 8/SSC/HSC/degree, unmarried + physical/medical/field tests for Firefighter/Driver, fee reported Tk 112/56 post-wise. Exact education/height/chest standards conflicted between job sites — read current official circular PDF, do not rely on copied summaries. - Guard: Station Officer (grade-12 non-cadre) is recruited through BPSC (bpsc.gov.bd), separate from FSCD Teletalk posts. Never pay anyone for job; dates/vacancies/fees CHECK OFFICIAL.",
+ "source": "FSCD Apr 2026 circular secondary reports (fireservice.gov.bd, fscd.teletalk.com.bd, SMS 16222, firefighter age 18-20) + Daily Star Station Officer via BPSC; physical standards conflicted, omitted. Checked 2026-12-21; circular CHECK OFFICIAL."
+},
+{
+ "id": "money-bo-account-share-market-bsec-cdbl",
+ "topic": "money",
+ "keywords": [
+  "BO অ্যাকাউন্ট কী শেয়ার বাজার",
+  "bo account beneficiary owner cdbl",
+  "শেয়ার কিনতে BO হিসাব লাগে",
+  "bsec cdbl dp broker account",
+  "bo account annual fee 150 taka",
+  "ipo abedon bo account"
+ ],
+ "text": "- BO account = Beneficiary Owner account: electronic account at Central Depository Bangladesh PLC (CDBL, cdbl.com.bd) holding listed shares/securities in your name; needed to trade shares and apply for IPO. Open through a Depository Participant (DP) — BSEC/CDBL-registered broker/merchant bank — with NID, bank account, photo, signature, mobile/email; online opening selecting DP also available. Regulator is BSEC (sec.gov.bd); exchanges DSE dse.com.bd, CSE cse.com.bd. - Fees CHECK OFFICIAL: annual BO maintenance reported cut Tk 450 to Tk 150/year from FY2025-26 (BSEC decision Sep 2025); opening fee varies by DP/broker — confirm DP/CDBL schedule before opening, arrears may apply. - Risk warning (not investment advice): share price can fall, capital can be lost, no return is guaranteed. Beware Facebook/YouTube rumours, guaranteed-profit and fake adviser scams; verify company news on BSEC/DSE/CSE official announcements, use only authorised intermediaries, never share BO/bank password or OTP.",
+ "source": "CDBL participants page cdbl.com.bd + BSEC investor education sec.gov.bd; BO fee Tk 150 FY2025-26 Financial Express/UNB Sep-Oct 2025. Checked 2026-12-21; fees CHECK OFFICIAL."
+},
+{
+ "id": "money-credit-card-dual-currency-travel-quota",
+ "topic": "money",
+ "keywords": [
+  "ডুয়াল কারেন্সি কার্ড পাসপোর্ট এন্ডোর্সমেন্ট ট্রাভেল কোটা",
+   "ডুয়াল কারেন্সি কার্ড",
+   "ট্রাভেল কোটা কার্ড",
+   "পাসপোর্ট এন্ডোর্সমেন্ট কার্ড",
+   "ক্রেডিট কার্ড ডুয়াল কারেন্সি পাসপোর্ট এন্ডোর্সমেন্ট",
+  "dual currency card passport endorsement bangladesh",
+  "travel quota 18000 dollar card",
+  "credit card interest 25 percent bangladesh bank",
+  "dollar part card passport chara chole na",
+  "erq account exporter retention quota"
+ ],
+ "text": "- Dual-currency/international card in Bangladesh: taka part works at home; dollar part for travel/foreign online payment normally needs passport + Authorized Dealer bank endorsement of travel-quota amount on passport + bank activation of foreign-currency/e-commerce feature. Card spending uses same annual travel entitlement, not extra. Bangladesh Bank FEPD circular 6 Sep 2026: adult resident travel quota up to USD 18,000/year (minor under 12: 50%), cash USD notes max USD 5,000 within it; online international card payment generally capped USD 300/transaction as reported — CHECK OFFICIAL bb.org.bd + own bank, limits change. Without passport endorsement dollar part generally does not work; prepaid/other-person card is not a safe substitute for official payments. - ERQ account is only for qualifying export earnings retained in foreign currency at AD bank (reported up to 50% software/ICT, 30% other services) — not a general way to buy dollars. - Credit card caution: Bangladesh Bank guideline reported interest cap 25%/year on outstanding balance only, interest-free period for purchases till due date, none for cash withdrawal; paying only minimum due avoids late fee but interest keeps growing — pay full statement balance by due date if possible. Never share PIN/OTP.",
+ "source": "Bangladesh Bank FEPD-1 Circular 33, 6 Sep 2026 travel quota USD 18,000 official PDF; endorsement/ERQ/credit-card guideline via TBS/New Age/Daily Star reports of BB circulars 2026. Checked 2026-12-21; limits CHECK OFFICIAL."
+},
+{
+ "id": "health-cpr-choking-first-aid",
+ "topic": "health",
+ "keywords": [
+  "সিপিআর কিভাবে দিতে হয় বুক চাপ দিতে হয়",
+   "সিপিআর কিভাবে দিতে হয় বুক চাপ",
+  "cpr chest compression 100 120 per minute",
+  "গলায় খাবার আটকে গেলে কী করবো",
+  "choking back blows abdominal thrusts",
+  "শিশুর গলায় আটকালে পেটে চাপ নয়",
+  "aed machine use heart attack first aid"
+ ],
+ "text": "- CPR (হৃদপিণ্ড বন্ধ/অজ্ঞান, স্বাভাবিক শ্বাস নেই): call 999 immediately (speaker), start chest compressions centre of chest, 100-120 per minute, adult depth 5-6 cm, allow chest recoil. Trained/willing: 30 compressions : 2 rescue breaths; untrained/unwilling: continuous hands-only compressions. Send someone for AED if available, switch on, follow voice prompts, resume compressions after shock/no-shock. Child depth about 5 cm, infant about 4 cm (one-third chest); trained paediatric rescuers give breaths more (5 initial, then 15:2) — follow current training/999 operator. - Choking adult/child over 1 year: if can cough/speak encourage coughing; if cannot cough/speak/breathe, lean forward up to 5 sharp back blows between shoulder blades, then up to 5 abdominal thrusts (fist above navel, pull in/up), alternate, call 999; CPR if becomes unresponsive. - Infant under 1 year: NEVER abdominal thrusts — face-down head lower than chest up to 5 back blows, then face-up up to 5 chest thrusts. General information only, not substitute for hands-on training.",
+ "source": "NHS/Resuscitation Council UK CPR + choking guidance (100-120/min, 5-6 cm, 30:2, back blows/abdominal thrusts, infant chest thrusts) + 999 Bangladesh emergency. Checked 2026-12-21."
+},
+{
+ "id": "health-anaemia-iron-deficiency",
+ "topic": "health",
+ "keywords": [
+  "রক্তশূন্যতা হিমোগ্লোবিন কত কম হলে",
+  "anaemia haemoglobin cutoff women 12 men 13",
+  "আয়রন ঘাটতি রক্তস্বল্পতা খাবার",
+  "iron deficiency anaemia symptoms food",
+  "গর্ভবতী আয়রন ফলিক অ্যাসিড ট্যাবলেট",
+  "rokto shunnota iron tablet pregnancy"
+ ],
+ "text": "- Anaemia (রক্তশূন্যতা): haemoglobin/red blood cells lower than normal, body gets less oxygen; tiredness, breathlessness, palpitations, pale skin, headache can occur but symptoms alone do not diagnose — blood test + cause-finding needed. Causes include iron/nutrient deficiency (most common nutritional cause), heavy menstruation, pregnancy/blood loss, infection, chronic disease, inherited disorders like thalassaemia. - WHO haemoglobin cut-offs (anaemia below, g/dL): non-pregnant women <12.0, men <13.0, pregnancy 1st/3rd trimester <11.0, 2nd <10.5; children cut-offs lower by age. Doctor interprets with age/pregnancy/illness. - Iron-rich foods: meat, lentils/beans/peas, dark-green leafy vegetables, fortified cereals, dried fruit. Pregnancy: WHO recommends daily 30-60 mg elemental iron + 400 microgram folic acid; Bangladesh programme reported 60 mg iron + 0.4 mg folic acid with 180+ tablets emphasis — current schedule CHECK OFFICIAL DGHS/IPHN/ANC provider, take only as advised. See doctor promptly: suspected anaemia, pregnancy symptoms, heavy bleeding, black/bloody stool, severe breathlessness.",
+ "source": "WHO Anaemia fact sheet + WHO 2024 haemoglobin cut-offs + WHO eLENA pregnancy IFA; NHS iron-deficiency foods; Bangladesh IFA programme peer-reviewed reports, schedule CHECK OFFICIAL. Checked 2026-12-21."
+},
+{
+ "id": "agriculture-mustard-sarisha-cultivation",
+ "topic": "agriculture",
+ "keywords": [
+  "সরিষা চাষের সময় কার্তিক মাস",
+  "mustard cultivation bangladesh rabi sarisha",
+  "bari sarisha 14 17 18 jat",
+  "সরিষা বীজের হার হেক্টর সারি দূরত্ব",
+  "sarisha chash aman dhaner por boro age",
+  "mustard harvest 75 90 days tori"
+ ],
+ "text": "- Mustard (সরিষা): Rabi winter oilseed, fits after Aman rice and before Boro with short-duration varieties. Sowing roughly mid-October to mid-November (Kartik), by region/soil moisture; short-duration type by early November helps escape disease peak. Sandy loam/loam, fine tilth, drainage, enough moisture for germination; does not tolerate waterlogging. - Varieties named in BARI/DAE sources: BARI Sarisha-14, -15, -17, -18, Binasarisha-9, Tori-7 — current recommended variety by district CHECK OFFICIAL DAE/BARI. Seed rate about 6-7 kg/hectare (rai types 7-8 kg/ha), row sowing 30 cm between rows eases weeding/fertilising. Duration: tori types about 70-90 days, rai types 90-120 days; BARI Sarisha-14 reported 75-90 days. Weed about 10-12 days and again 20-25 days after sowing before flowering. - Fertiliser/pesticide dose: CHECK DAE/BARI current recommendation + label, never guess. Mustard flowers also support bees/honey in winter.",
+ "source": "BARI handbook/trial summaries + DAE-linked reports (Kartik sowing, BARI Sarisha varieties, 6-7 kg/ha, 30 cm rows, tori 70-90 days). Checked 2026-12-21; variety/dose CHECK DAE."
+},
+{
+ "id": "agriculture-beekeeping-honey-bd",
+ "topic": "agriculture",
+ "keywords": [
+  "মৌমাছি পালন মধু চাষ বাংলাদেশ",
+  "beekeeping honey bangladesh apis cerana",
+  "মৌ বাক্স প্রশিক্ষণ বিসিক ডিএই",
+  "honey season december june mustard",
+  "খাঁটি মধু চেনার উপায় ভেজাল",
+  "apis dorsata sundarban honey wild"
+ ],
+ "text": "- Beekeeping in Bangladesh: Banglapedia records 4 honeybee species — Apis cerana indica (commercially raised in wooden box hives with removable frames), Apis mellifera (also boxed), Apis dorsata (wild, trees/cornices, Sundarbans honey collectors, not domesticated in boxes), Apis florea. Modern box: capped combs uncapped, honey extracted by centrifugal extractor without destroying comb; bees also pollinate 60+ crops. - Season: most honey December-June, peak February-April; boxes moved to mustard fields in winter, then litchi/coriander/other flowers by district. Training: DAE upazila training, BSCIC and Bangladesh Institute of Apiculture (est. 1981) — current dates/box supply/loan CHECK OFFICIAL. Learn with protective clothing/training before starting; sting allergy can be life-threatening — swelling of lips/throat or breathing difficulty call 999. - Honey purity: home tests cannot reliably prove purity, crystallisation alone is not proof of adulteration; BSTI standard BDS 1039:2022 limits include moisture max 23%, sucrose max 5% — buy BSTI-marked/trusted source, CHECK OFFICIAL BSTI.",
+ "source": "Banglapedia Bee/Honey/Apiculture/BIA (4 species, box hive, Dec-Jun peak Feb-Apr, DAE/BSCIC training) + BSTI BDS 1039:2022 limits + NHS anaphylaxis. Checked 2026-12-21; training CHECK OFFICIAL."
+},
+{
+ "id": "law-copyright-act-2023-bangladesh",
+ "topic": "law",
+ "keywords": [
+  "কপিরাইট আইন ২০২৩ রেজিস্ট্রেশন বাধ্যতামূলক",
+   "কপিরাইট আইন ২০২৩ বাংলাদেশ",
+  "copyright act 2023 bangladesh registration",
+  "লেখা ছবি ভিডিও কপি করলে কপিরাইট",
+  "copyright life plus 60 years bangladesh",
+  "copyright office registrar complaint",
+  "fair use education copying book bangladesh"
+ ],
+ "text": "- Copyright Act 2023 replaced Copyright Act 2000 (effective September 2023). Protected: original literary, dramatic, musical, artistic works, films, sound recordings, photographs, software/digital works, broadcasts/performances and folklore works. Copyright arises automatically on creation — registration with Copyright Office is NOT mandatory for protection, but certificate helps as evidence of ownership in dispute. - Duration: book/song/artwork published in author's lifetime generally author's life + 60 years (from next calendar year after death; joint work last surviving author); film/sound recording/photograph/software/anonymous/government works generally 60 years from publication — related rights can differ, check Act section. - Fair use/education: research, study, criticism, review, news, teaching/examination can be permitted within limits, but NOT blanket permission to copy whole book/course and sell/share; no verified Bangladesh 10% rule. Infringement: preserve evidence, complain Registrar of Copyrights/Copyright Office, Copyright Board/civil court injunction-damages, online platform takedown objection. Fees/procedure CHECK OFFICIAL Copyright Office.",
+ "source": "Copyright Act 2023 legal guides + Daily Star fair-use analysis 28 Mar 2024 + Wikimedia Commons BD duration summary; fee/procedure not official-verified. Checked 2026-12-21; CHECK OFFICIAL."
+},
+{
+ "id": "law-hindu-marriage-registration-2012",
+ "topic": "law",
+ "keywords": [
+  "হিন্দু বিবাহ নিবন্ধন আইন ২০১২",
+  "hindu marriage registration bangladesh optional",
+  "হিন্দু বিয়ে রেজিস্ট্রেশন বাধ্যতামূলক কি",
+  "hindu marriage registrar upazila certificate",
+  "hindu biye nibondhon boyos 21 18"
+ ],
+ "text": "- Registration of Hindu Marriage Act 2012 (Act 40 of 2012, in force 27 Jan 2013): registration of a Hindu marriage solemnized by Hindu Sastra/customs is OPTIONAL, not mandatory — section 3 says marriage may be registered, and validity is not affected by non-registration. Registration does not create the marriage or change divorce/succession law; certificate/copy is documentary proof (useful passport/visa, bank nominee, maintenance/inheritance disputes). - Registrar: government-appointed Hindu Marriage Registrar for each city-corporation area/upazila, under District Registrar/Inspector General of Registration supervision. Either party may apply after solemnization; marriages before Act can also be registered. Age bar: male below 21 or female below 18 marriage is not registrable under this Act. - Fee/documents/witnesses/local registrar list: prescribed by rules — CHECK OFFICIAL district registrar office; secondary Tk 1,000 claims not official-verified here.",
+ "source": "Legislative Division official PDF Registration of Hindu Marriage Act 2012 ss.3-13 (optional, validity unaffected, registrar, age 21/18). Checked 2026-12-21; fee CHECK OFFICIAL."
+},
+{
+ "id": "science-electric-power-kwh-unit",
+ "topic": "science",
+ "keywords": [
+  "তড়িৎ ক্ষমতা P VI কিলোওয়াট ঘণ্টা",
+  "electric power p vi kwh unit calculation",
+  "বিদ্যুৎ বিল ইউনিট কিভাবে হিসাব",
+  "100 watt bulb 10 hour 1 unit",
+  "bangladesh home voltage 220v 50hz",
+  "fan 75 watt monthly unit hisab"
+ ],
+ "text": "- Electric power P = V x I (watt = volt x ampere); for resistor P = I^2 R = V^2/R. Energy E = P x t. Electricity bill unit = 1 kWh (kilowatt-hour): 1 kW appliance running 1 hour = 1 unit = 3.6 x 10^6 joule. Formula: units = (watt/1000) x hours. - Examples: 100 W bulb 10 hours = 0.1 x 10 = 1 unit; 1000 W iron 2 hours = 2 units; 75 W fan 8 hours/day x 30 days = 0.075 x 8 x 30 = 18 units. At 220 V drawing 0.5 A, P = 110 W (school model; AC motor real power includes power factor P = VI cos phi, nameplate watt is easier for bill estimate). - Bangladesh home supply nominal 220 V, 50 Hz (actual voltage varies; wiring/safety advice CHECK OFFICIAL DPDC/DESCO/utility + licensed electrician). kW is power rate, kWh is energy used — do not mix.",
+ "source": "Standard physics P=VI, E=Pt, 1 kWh=3.6 MJ examples + IEC-derived Bangladesh 220V/50Hz listing. Checked 2026-12-21; voltage nominal."
+},
+{
+ "id": "study-periodic-table-first-20",
+ "topic": "study",
+ "keywords": [
+  "পর্যায় সারণি গ্রুপ পর্যায় প্রথম ২০ মৌল",
+  "periodic table groups periods first 20 elements",
+  "পারমাণবিক সংখ্যা ভর সংখ্যা পার্থক্য",
+  "atomic number mass number neutron calculation",
+  "যোজ্যতা গ্রুপ ১ ২ ১৩ ১৭",
+  "sodium electron configuration 2 8 1 valency"
+ ],
+ "text": "- Periodic table: 118 elements arranged by increasing atomic number, 7 periods (horizontal rows) and 18 groups (vertical columns). Same main group = same outer-shell/valence electrons, similar properties. Group 1 alkali metals, 2 alkaline-earth, 3-12 transition metals, 17 halogens, 18 noble gases. Valence electrons main groups: 1->1, 2->2, 13->3, 14->4, 15->5, 16->6, 17->7, 18->8 (helium 2). Common valency: group 1->1, 2->2, 13->3, 14->4, 15->3, 16->2, 17->1, 18->0. - First 20: H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca (atomic numbers 1-20). School shell model 2,8,8: Na 2,8,1; Mg 2,8,2; Cl 2,8,7; Ar 2,8,8; K 2,8,8,1; Ca 2,8,8,2 (simplified, not universal third-shell rule). - Atomic number Z = protons (identifies element; neutral atom electrons = protons). Mass number A = protons + neutrons, neutrons = A-Z. Atomic mass on table is average isotope mass, not always whole number. Argon (Z18) before potassium (Z19) although argon atomic mass higher.",
+ "source": "Chemistry LibreTexts groups/periods/valence + standard periodic table first-20/atomic number-mass definitions. Checked 2026-12-21; board wording CHECK NCTB."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
