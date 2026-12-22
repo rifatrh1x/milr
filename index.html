@@ -3059,6 +3059,13 @@ function verifiedAnswer(text, recentText) {
   if (/(বিস্তারিত|সব কিছু|সবকিছু|in detail|detailed|everything about|bistarito)/.test(q) && detailCardAnswer(raw)) return null;
   for (const item of VERIFIED_BANK) {
     if (!item.keys.some(k => q.includes(k))) continue;
+    // Generic gov entries (নামজারি/NID/পাসপোর্ট/জন্ম নিবন্ধন short lines)
+    // must not swallow a specific ask — "নামজারি ভুল সংশোধন কীভাবে করব?"
+    // got the generic mutation line instead of the verified e-mutation
+    // correction chunk (2026-12-22). Specific detail goes to the server
+    // knowledge bank, whose exact phrase now wins over search.
+    const genericGov = item.keys.some(k => ['নামজারি','এনআইডি','জাতীয় পরিচয়পত্র','nid card','ভোটার আইডি','পাসপোর্ট করব','জন্ম নিবন্ধন','birth registration','জন্ম সনদ'].includes(k));
+    if (genericGov && /(ভুল|সংশোধন|ফি|কত টাকা|কত দিন|হারালে|হারিয়েছি|আবেদন|কীভাবে করব|কিভাবে করব|নবায়ন|correction|fee|lost|renew|apply|how to)/.test(q)) return null;
     // Detail questions: only answer when the bank itself contains that
     // detail (memorial height, Padma opening/length, Lalbagh start year,
     // national dates). Anything else specific = honest unknown.
