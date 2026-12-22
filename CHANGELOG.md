@@ -1,3 +1,9 @@
+## 2026-12-22 — Second collected collection verified and added (1015 chunks)
+
+- Rifat collected topics 1001-1401 (401 topics) from other AI and approved verification/addition. Every topic checked against official/trusted sources; other-AI text never added as-is, errors corrected (wrong bank/institution websites, visa rules for Bangladeshis, table tennis 11-point games, Pohela Falgun 14 Feb, legal aid 16699), changing fees/dates/rates marked CHECK OFFICIAL, health chunks red flags + 999 no dosages.
+- Result: 347 new verified chunks added, 668 -> 1015. 54 topics already covered and duplicate-merged; 0 rejected. Batch JSON + per-topic notes in ~/workspace/milr-verify-dec22b/.
+- Tests: node --check OK, duplicate ids 0, new-chunk exact-phrase retrieval 341/347 top-1, routing-fix2 suite 16/16 incl. retrieval 26/26 (routing-fix3 20/21, only stale SW-version assertion). Backup: ~/workspace/milr-verify-dec22b/backup/knowledge.before.js (668 chunks).
+
 ## 2026-12-22 — Rifat's collected other-AI topics verified and added (668 chunks)
 
 - Rifat collected 599 distinct topics (1-1000, repeats skipped) from ChatGPT/Gemini and approved verification on 2026-12-22 evening. Every topic was checked against official/trusted sources; other-AI text was never added as-is, errors corrected (e.g. Farmers Card pilot status, high-school admission lottery vs test, maternity leave 120 days, BCS prelim pattern, doe.gov.bd not dofe.gov.bd), changing fees/dates marked CHECK OFFICIAL.
