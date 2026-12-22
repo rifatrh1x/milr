@@ -5704,6 +5704,10 @@ const CHUNKS = [
  "topic": "gov",
  "keywords": [
   "বিদেশ থেকে আসার ব্যাগেজ নিয়ম সোনা মোবাইল",
+   "বিদেশ থেকে আসলে কয়টা নতুন ফোন",
+   "সোনার গয়না শুল্ক ছাড়া কত গ্রাম",
+   "ব্যাগেজে সোনা মোবাইল শুল্কমুক্ত",
+   "gold jewellery duty free baggage phone",
   "bangladesh baggage rules 2025 gold 100 gram mobile",
   "ব্যাগেজ ঘোষণা কাস্টমস লাল চ্যানেল ডলার",
   "baggage declaration customs red channel cash 10000",
