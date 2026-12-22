@@ -1,3 +1,9 @@
+## 2026-12-23 — Third collected collection verified and added (1080 chunks)
+
+- Rifat collected topics 1402-1626 (225 topics) from other AI and approved verification/addition. Every topic checked against official/trusted sources; other-AI text never added as-is, errors corrected (legal-aid helpline 16699 not old 16430, pkb.gov.bd not pkbank.gov.bd, nagad.com.bd, ccie.gov.bd not ccitie.gov.bd, bfsa.gov.bd not bfda.gov.bd, BSTI 16119 not DNCRP 16121, Facebook Content Monetization invite-only since 31 Aug 2025, TikTok Creator Rewards not available in Bangladesh, Sajek closed to tourists since 22 Oct 2026), changing fees/dates/rates marked CHECK OFFICIAL, health chunks red flags + 999 no dosages.
+- Result: 65 new verified chunks added, 1015 -> 1080. 160 topics already covered and duplicate-merged; 0 rejected. Also updated existing district-bandarban chunk: 19 Dec 2026 administration ban on tourists/outsiders in Ruma, Rowangchhari and Thanchi until further notice (upgraded from 10 Dec advisory). Batch JSON + per-topic notes in ~/workspace/milr-verify-dec23/; source texts in ~/workspace/milr-other-ai-1626/.
+- Tests: node --check OK, duplicate ids 0, new-chunk exact-phrase retrieval 65/65 top-1 (after adding specific correction keywords to gov-epassport-correction-reissue), maternity leave 120 days and e-mutation correction still top-1. Backup: ~/workspace/milr-verify-dec23/backup/knowledge.before.js (1015 chunks).
+
 ## 2026-12-22 — Second collected collection verified and added (1015 chunks)
 
 - Rifat collected topics 1001-1401 (401 topics) from other AI and approved verification/addition. Every topic checked against official/trusted sources; other-AI text never added as-is, errors corrected (wrong bank/institution websites, visa rules for Bangladeshis, table tennis 11-point games, Pohela Falgun 14 Feb, legal aid 16699), changing fees/dates/rates marked CHECK OFFICIAL, health chunks red flags + 999 no dosages.
