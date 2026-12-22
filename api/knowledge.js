@@ -2888,10 +2888,17 @@ const CHUNKS = [
    "সেন্টমার্টিন নিয়ম",
    "Saint Martin rules",
    "saint martin travel pass",
-   "কক্সবাজার সেন্টমার্টিন"
+   "কক্সবাজার সেন্টমার্টিন",
+   "সেন্টমার্টিন যাওয়া যাবে",
+   "সেন্টমার্টিন ভ্রমণ",
+   "saint martin bhromon",
+   "saint martin jawa jabe",
+   "সেন্টমার্টিন খোলা আছে",
+   "সেন্টমার্টিন রাতে থাকা",
+   "can i visit saint martin"
   ],
   "source": "coxsbazar.gov.bd; Daily Star Saint Martin rules 10 Dec 2026 (Environment Ministry 27 Oct 2026 circular); verified 2026-12-17.",
-  "text": "- Cox's Bazar (কক্সবাজার) separate district, Chattogram Division; world's longest natural unbroken sandy sea beach, main tourism district; portal coxsbazar.gov.bd. Emergency 999, info 333.\n- Places: Laboni/Sugandha/Kolatoli beach, Inani + Patuartek, Himchhari, Marine Drive (Kolatoli to Teknaf), Saint Martin island (Teknaf upazila), Maheshkhali island (Adinath temple, only hilly island), Sonadia, Ramu Buddhist temples, Dulahazara Safari Park (Chakaria).\n- Institutions: Cox's Bazar Govt College, Cox's Bazar Medical College.\n- Transport: Chattogram-Cox's Bazar highway, Dhaka-Cox's Bazar direct train (iconic station, schedule CHECK railway), Cox's Bazar airport, boats to Maheshkhali/Saint Martin.\n- Saint Martin CURRENT rules 2026-27 (Environment Ministry circular 27 Oct 2026, reported Daily Star 10 Dec 2026): tourists 1 Nov 2026-15 Mar 2027 only, overnight stay allowed whole season, daily average cap 3,500, QR travel pass with ship ticket via Tourism Board-approved platform, Tk 100 conservation fee, approved ships only from Nuniyachhara jetty Cox's Bazar (NOT Teknaf), Chhera Dwip entry prohibited, no beach lights/loud music/barbecue at night. Rules change by notice: CHECK OFFICIAL before booking. Outside season ships stop.\n- Guards: Saint Martin is in Cox's Bazar/Teknaf, not Chattogram district. Sea bathing follow lifeguard + tide.",
+  "text": "- সেন্টমার্টিন ভ্রমণ নিয়ম (CURRENT 2026-27): সেন্টমার্টিন যাওয়া যাবে শুধু মৌসুমে — ১ নভেম্বর ২০২৬ থেকে ১৫ মার্চ ২০২৭, মৌসুমের বাইরে জাহাজ বন্ধ। দিনে গড়ে সর্বোচ্চ ৩,৫০০ পর্যটক, জাহাজের টিকিটের সঙ্গে QR travel pass লাগবে, অনুমোদিত জাহাজ শুধু কক্সবাজারের নুনিয়াছড়া জেটি থেকে (টেকনাফ থেকে নয়), ছেঁড়াদ্বীপে যাওয়া নিষিদ্ধ। Saint Martin: season 1 Nov 2026-15 Mar 2027 only, daily average cap 3,500, QR travel pass required, Chhera Dwip entry prohibited. সেন্টমার্টিন রাতে থাকা ও অন্য শর্ত বিজ্ঞপ্তি অনুযায়ী বদলাতে পারে — বুকিংয়ের আগে CHECK OFFICIAL।\n- Cox's Bazar (কক্সবাজার) separate district, Chattogram Division; world's longest natural unbroken sandy sea beach, main tourism district; portal coxsbazar.gov.bd. Emergency 999, info 333.\n- Places: Laboni/Sugandha/Kolatoli beach, Inani + Patuartek, Himchhari, Marine Drive (Kolatoli to Teknaf), Saint Martin island (Teknaf upazila), Maheshkhali island (Adinath temple, only hilly island), Sonadia, Ramu Buddhist temples, Dulahazara Safari Park (Chakaria).\n- Institutions: Cox's Bazar Govt College, Cox's Bazar Medical College.\n- Transport: Chattogram-Cox's Bazar highway, Dhaka-Cox's Bazar direct train (iconic station, schedule CHECK railway), Cox's Bazar airport, boats to Maheshkhali/Saint Martin.\n- Saint Martin CURRENT rules 2026-27 (Environment Ministry circular 27 Oct 2026, reported Daily Star 10 Dec 2026): tourists 1 Nov 2026-15 Mar 2027 only, overnight stay allowed whole season, daily average cap 3,500, QR travel pass with ship ticket via Tourism Board-approved platform, Tk 100 conservation fee, approved ships only from Nuniyachhara jetty Cox's Bazar (NOT Teknaf), Chhera Dwip entry prohibited, no beach lights/loud music/barbecue at night. Rules change by notice: CHECK OFFICIAL before booking. Outside season ships stop.\n- Guards: Saint Martin is in Cox's Bazar/Teknaf, not Chattogram district. Sea bathing follow lifeguard + tide.",
   "topic": "district"
  },
  {
@@ -2911,10 +2918,17 @@ const CHUNKS = [
    "সাজেক বন্ধ",
    "Sajek valley closed",
    "sajek rangamati",
-   "সাজেক রাঙ্গামাটি"
+   "সাজেক রাঙ্গামাটি",
+   "সাজেক যাওয়া যাবে",
+   "সাজেক ভ্রমণ",
+   "sajek bhromon",
+   "sajek jawa jabe",
+   "সাজেক খোলা আছে",
+   "সাজেক যাওয়া যাবে কি",
+   "can i visit sajek"
   ],
-  "source": "rangamati.gov.bd; Prothom Alo/Daily Star Sajek closure 22-23 Oct 2026 + Nov 2026 status reports; verified 2026-12-17.",
-  "text": "- Rangamati (রাঙ্গামাটি) district, Chattogram Division, Chittagong Hill Tracts; largest district by area in Bangladesh; Kaptai Lake, hills, waterfalls, ethnic diversity; portal rangamati.gov.bd. Emergency 999, info 333.\n- Places: Kaptai Lake + Kaptai hydroelectric dam (Karnaphuli River, Kaptai upazila), Sajek Valley, Hanging Bridge, Shuvolong waterfall, Rajban Bihar, Chakma Rajbari, Polwel Park.\n- Institutions: Rangamati Science and Technology University RMSTU, Rangamati Medical College.\n- Transport: Chattogram-Rangamati highway; boat/launch/speedboat on Kaptai Lake (wear life jacket).\n- Sajek guard: Sajek is in Baghaichhari upazila, RANGAMATI district — NOT Khagrachhari; road goes via Khagrachhari-Dighinala-Baghaihat army escort convoy. CURRENT: tourist travel to Sajek suspended by Rangamati district administration from 22 Oct 2026 until further notice (blockade/clashes, tourists evacuated; still closed in late Nov 2026 reports). Do NOT plan/book until administration lifts it; CHECK rangamati.gov.bd / DC office / resort before travel. When open: escort convoy times, NID registration at Baghaihat, foreigners need DC permission.\n- Rangamati = Kaptai Lake centred; Bandarban = high peaks — different districts.",
+  "source": "rangamati.gov.bd; Prothom Alo/Daily Star Sajek closure 22-23 Oct 2026 + Nov 2026 status reports; closure-first wording verified 2026-12-23.",
+  "text": "- সাজেক ভ্রমণ সতর্কতা (CURRENT): সাজেক যাওয়া যাবে না এখন — ২২ অক্টোবর ২০২৬ থেকে রাঙ্গামাটি জেলা প্রশাসন পর্যটকদের সাজেক ভ্রমণ পরবর্তী নির্দেশ না দেওয়া পর্যন্ত স্থগিত করেছে (অবরোধ/সংঘর্ষ, পর্যটকদের সরিয়ে নেওয়া হয়েছিল; নভেম্বর ২০২৬-এর খবরেও বন্ধ ছিল)। Sajek tourist travel SUSPENDED by Rangamati district administration from 22 Oct 2026 until further notice — Sajek is NOT open now, do not plan or book. সাজেক খোলা আছে কিনা যাওয়ার আগে rangamati.gov.bd / DC অফিসে যাচাই করুন — CHECK OFFICIAL, নির্দেশ বদলাতে পারে।\n- Rangamati (রাঙ্গামাটি) district, Chattogram Division, Chittagong Hill Tracts; largest district by area in Bangladesh; Kaptai Lake, hills, waterfalls, ethnic diversity; portal rangamati.gov.bd. Emergency 999, info 333.\n- Places: Kaptai Lake + Kaptai hydroelectric dam (Karnaphuli River, Kaptai upazila), Sajek Valley, Hanging Bridge, Shuvolong waterfall, Rajban Bihar, Chakma Rajbari, Polwel Park.\n- Institutions: Rangamati Science and Technology University RMSTU, Rangamati Medical College.\n- Transport: Chattogram-Rangamati highway; boat/launch/speedboat on Kaptai Lake (wear life jacket).\n- Sajek guard: Sajek is in Baghaichhari upazila, RANGAMATI district — NOT Khagrachhari; road goes via Khagrachhari-Dighinala-Baghaihat army escort convoy. CURRENT: tourist travel to Sajek suspended by Rangamati district administration from 22 Oct 2026 until further notice (blockade/clashes, tourists evacuated; still closed in late Nov 2026 reports). Do NOT plan/book until administration lifts it; CHECK rangamati.gov.bd / DC office / resort before travel. When open: escort convoy times, NID registration at Baghaihat, foreigners need DC permission.\n- Rangamati = Kaptai Lake centred; Bandarban = high peaks — different districts.",
   "topic": "district"
  },
  {
@@ -2956,10 +2970,13 @@ const CHUNKS = [
    "আলুটিলা গুহা",
    "রিসাং ঝরনা",
    "দেবতা পুকুর",
-   "মায়াবিনী লেক"
+   "মায়াবিনী লেক",
+   "খাগড়াছড়ি ভ্রমণ",
+   "khagrachhari bhromon",
+   "খাগড়াছড়ি থেকে সাজেক"
   ],
   "source": "khagrachhari.gov.bd + bangladesh.gov.bd; Sajek closure reports Oct-Nov 2026; verified 2026-12-17.",
-  "text": "- Khagrachhari (খাগড়াছড়ি) district, Chattogram Division, Hill Tracts; hills, cave, waterfalls; gateway road to Sajek; portal khagrachhari.gov.bd. Emergency 999, info 333.\n- Places: Alutila mysterious cave + Risang waterfall (Matiranga area), Horticulture Park hanging bridge, Debata Pukur (Nunchhari), Mayabini Lake, Tareng.\n- Institutions: Khagrachhari Govt College, Khagrachhari modern district sadar hospital.\n- Transport: road only (Dhaka/Chattogram bus, hill roads); NO direct railway in Khagrachhari.\n- Guards: Sajek Valley is NOT in Khagrachhari — it is Rangamati/Baghaichhari, reached via Khagrachhari-Dighinala; Sajek tourist travel suspended from 22 Oct 2026 until further notice, CHECK before travel. Alutila cave: carry torch/mashal, slippery rock. Rivers Chengi + Maini.",
+  "text": "- সাজেক সতর্কতা (CURRENT): খাগড়াছড়ি হয়ে সাজেক যাওয়ার পথ, কিন্তু সাজেক যাওয়া যাবে না এখন — ২২ অক্টোবর ২০২৬ থেকে পর্যটকদের সাজেক ভ্রমণ পরবর্তী নির্দেশ না দেওয়া পর্যন্ত স্থগিত (রাঙ্গামাটি জেলা প্রশাসন)। Sajek tourist travel suspended from 22 Oct 2026 until further notice; Sajek is in Rangamati/Baghaichhari, NOT Khagrachhari. যাওয়ার আগে CHECK OFFICIAL rangamati.gov.bd / DC অফিস।\n- Khagrachhari (খাগড়াছড়ি) district, Chattogram Division, Hill Tracts; hills, cave, waterfalls; gateway road to Sajek; portal khagrachhari.gov.bd. Emergency 999, info 333.\n- Places: Alutila mysterious cave + Risang waterfall (Matiranga area), Horticulture Park hanging bridge, Debata Pukur (Nunchhari), Mayabini Lake, Tareng.\n- Institutions: Khagrachhari Govt College, Khagrachhari modern district sadar hospital.\n- Transport: road only (Dhaka/Chattogram bus, hill roads); NO direct railway in Khagrachhari.\n- Guards: Sajek Valley is NOT in Khagrachhari — it is Rangamati/Baghaichhari, reached via Khagrachhari-Dighinala; Sajek tourist travel suspended from 22 Oct 2026 until further notice, CHECK before travel. Alutila cave: carry torch/mashal, slippery rock. Rivers Chengi + Maini.",
   "topic": "district"
  },
  {
@@ -12826,9 +12843,14 @@ const CHUNKS = [
   "মা ইলিশ নিষিদ্ধ সময়",
   "জাটকা ধরা নিষেধ",
   "hilsa ban October",
-  "ইলিশ GI"
- ],
- "text": "- ইলিশ বাংলাদেশের জাতীয় মাছ এবং বাংলাদেশি ইলিশের GI (ভৌগোলিক নির্দেশক) স্বীকৃতি আছে। নদী ও সাগর দুই জায়গাতেই পাওয়া যায়।\n- প্রধান প্রজনন মৌসুমে সরকার প্রতি বছর নির্দিষ্ট সময় ইলিশ আহরণ, পরিবহন, মজুদ ও ক্রয়-বিক্রয় নিষিদ্ধ করে; যেমন ২০২৫ সালে ৪-২৫ অক্টোবর মোট ২২ দিন 'মা ইলিশ সংরক্ষণ অভিযান' ছিল। তারিখ প্রতি বছর বদলাতে পারে—চলতি বছরের তারিখ মৎস্য অধিদপ্তর (fisheries.gov.bd) থেকে নিশ্চিত করুন, পুরোনো তারিখ ধরে নেবেন না।\n- জাটকা (ছোট/অপ্রাপ্তবয়স্ক ইলিশ) ধরা ও কারেন্ট জাল ব্যবহার আইনত নিষিদ্ধ; নিষিদ্ধ সময়ে ইলিশ কেনাও অপরাধ হতে পারে, জেল-জরিমানার বিধান আছে।\n- সমুদ্রে আলাদা দীর্ঘ নিষেধাজ্ঞার সময়ও থাকে (সব মাছের জন্য), সেটি মা ইলিশের সময়ের সঙ্গে গুলিয়ে ফেলবেন না।\n- জেলেদের সহায়তা/ভিজিএফ নীতিমালা অনুযায়ী মেলে, জেলে কার্ড ও স্থানীয় মৎস্য অফিসে খোঁজ নিন। পরামর্শ ১৬১২৩, জরুরি ৯৯৯।",
+   "ইলিশ GI",
+  "ইলিশ ধরা নিষেধ",
+  "ইলিশ ধরা যাবে",
+  "ilish dhora nishedh",
+  "hilsa fishing ban",
+  "মা ইলিশ অভিযান"
+  ],
+ "text": "- ইলিশ ধরা নিষেধ (মা ইলিশ সংরক্ষণ): প্রধান প্রজনন মৌসুমে সরকার প্রতি বছর নির্দিষ্ট সময় ইলিশ আহরণ, পরিবহন, মজুদ ও ক্রয়-বিক্রয় নিষিদ্ধ করে — ওই সময় ইলিশ ধরা যাবে না, কেনাও অপরাধ হতে পারে। Hilsa fishing ban: catching/transporting/selling hilsa is prohibited during the annual mother-hilsa conservation period. তারিখ প্রতি বছর বদলায় — চলতি তারিখ CHECK OFFICIAL fisheries.gov.bd।\n- ইলিশ বাংলাদেশের জাতীয় মাছ এবং বাংলাদেশি ইলিশের GI (ভৌগোলিক নির্দেশক) স্বীকৃতি আছে। নদী ও সাগর দুই জায়গাতেই পাওয়া যায়।\n- প্রধান প্রজনন মৌসুমে সরকার প্রতি বছর নির্দিষ্ট সময় ইলিশ আহরণ, পরিবহন, মজুদ ও ক্রয়-বিক্রয় নিষিদ্ধ করে; যেমন ২০২৫ সালে ৪-২৫ অক্টোবর মোট ২২ দিন 'মা ইলিশ সংরক্ষণ অভিযান' ছিল। তারিখ প্রতি বছর বদলাতে পারে—চলতি বছরের তারিখ মৎস্য অধিদপ্তর (fisheries.gov.bd) থেকে নিশ্চিত করুন, পুরোনো তারিখ ধরে নেবেন না।\n- জাটকা (ছোট/অপ্রাপ্তবয়স্ক ইলিশ) ধরা ও কারেন্ট জাল ব্যবহার আইনত নিষিদ্ধ; নিষিদ্ধ সময়ে ইলিশ কেনাও অপরাধ হতে পারে, জেল-জরিমানার বিধান আছে।\n- সমুদ্রে আলাদা দীর্ঘ নিষেধাজ্ঞার সময়ও থাকে (সব মাছের জন্য), সেটি মা ইলিশের সময়ের সঙ্গে গুলিয়ে ফেলবেন না।\n- জেলেদের সহায়তা/ভিজিএফ নীতিমালা অনুযায়ী মেলে, জেলে কার্ড ও স্থানীয় মৎস্য অফিসে খোঁজ নিন। পরামর্শ ১৬১২৩, জরুরি ৯৯৯।",
  "source": "Department of Fisheries fisheries.gov.bd (Ma Ilish campaign 2025: 4-25 Oct, 22 days); GI hilsa; krishi/fisheries call centre 16123; verified 2026-12-22"
 },
 {
@@ -16831,10 +16853,15 @@ const CHUNKS = [
   "সুন্দরবন বন্ধ কখন",
   "সুন্দরবনে যেতে কি পারমিট",
   "sundarban e jete permit",
-  "permit to visit the sundarbans"
- ],
+   "permit to visit the sundarbans",
+  "সুন্দরবন যাওয়া যাবে",
+  "সুন্দরবন ভ্রমণ",
+  "sundarban bhromon",
+  "sundarban jawa jabe",
+  "সুন্দরবন খোলা আছে"
+  ],
  "source": "Bangladesh Forest Department (bforest.gov.bd, sundarbantourism.bforest.gov.bd); verified 2026-12-23",
- "text": "- সুন্দরবন সংরক্ষিত ম্যানগ্রোভ বন ও বাঘের আবাস; নিজে নিজে ঢোকা যায় না—প্রতিটি দর্শনার্থীর বন বিভাগের পারমিট/পাস লাগে।\n- পারমিটের পথ: লাইসেন্সপ্রাপ্ত ট্যুর অপারেটরের মাধ্যমে (সবচেয়ে সহজ), খুলনার বিভাগীয় বন কর্মকর্তার (DFO) কাছে আবেদনে, বা বন বিভাগের ইকো-ট্যুরিজম পোর্টালে একদিনের টিকিটে—পোর্টাল sundarbantourism.bforest.gov.bd, মূল সাইট bforest.gov.bd।\n- অন্তত ৩ দিন আগে আবেদন/বুকিং করুন, গভীর বনের বহুদিনের সফরে আরও আগে; বুকিংয়ের সময় লিখিতভাবে নিশ্চিত করুন পারমিট, গাইড ও বনরক্ষী প্যাকেজে আছে কিনা।\n- কাগজ: বাংলাদেশিদের NID (মূল ও কপি), বিদেশিদের পাসপোর্ট ও বাংলাদেশের ভিসা; ফি জায়গা ও দর্শনার্থীর ধরনভেদে বদলায়, রসিদ নিন—CHECK OFFICIAL পোর্টালের ফি তালিকায়।\n- মোংলার কাছের করমজল একদিনের সফরে তুলনামূলক সহজ, তবে সেখানেও প্রবেশ ফি ও বন বিভাগের নিয়ম মানতে হয়।\n- বর্ষা মৌসুমে বন দর্শনার্থীদের জন্য বন্ধ থাকে (বছরভেদে তারিখ বদলায়)—যাওয়ার আগে CHECK OFFICIAL bforest.gov.bd-তে বন্ধের নোটিশ।\n- নিয়ম: একবার ব্যবহারের প্লাস্টিক নেওয়া যাবে না, বর্জ্য বনে ফেলা যাবে না, নদী/খালে নামা বা সাঁতার নয়, দল ছেড়ে একা হাঁটা নয়, বন্যপ্রাণীকে বিরক্ত করা নয়; জরুরিতে ৯৯৯।",
+ "text": "- সুন্দরবন ভ্রমণ সতর্কতা: সুন্দরবন যাওয়া যাবে শুধু বন বিভাগের পারমিট/পাস নিয়ে — নিজে নিজে ঢোকা যায় না; বর্ষা মৌসুমে বন দর্শনার্থীদের জন্য বন্ধ থাকে (বছরভেদে তারিখ বদলায়)। Sundarbans visit needs a Forest Department permit; closed to visitors in monsoon season. সুন্দরবন খোলা আছে কিনা যাওয়ার আগে CHECK OFFICIAL bforest.gov.bd-তে বন্ধের নোটিশ দেখুন।\n- সুন্দরবন সংরক্ষিত ম্যানগ্রোভ বন ও বাঘের আবাস; প্রতিটি দর্শনার্থীর বন বিভাগের পারমিট/পাস লাগে।\n- পারমিটের পথ: লাইসেন্সপ্রাপ্ত ট্যুর অপারেটরের মাধ্যমে (সবচেয়ে সহজ), খুলনার বিভাগীয় বন কর্মকর্তার (DFO) কাছে আবেদনে, বা বন বিভাগের ইকো-ট্যুরিজম পোর্টালে একদিনের টিকিটে—পোর্টাল sundarbantourism.bforest.gov.bd, মূল সাইট bforest.gov.bd।\n- অন্তত ৩ দিন আগে আবেদন/বুকিং করুন, গভীর বনের বহুদিনের সফরে আরও আগে; বুকিংয়ের সময় লিখিতভাবে নিশ্চিত করুন পারমিট, গাইড ও বনরক্ষী প্যাকেজে আছে কিনা।\n- কাগজ: বাংলাদেশিদের NID (মূল ও কপি), বিদেশিদের পাসপোর্ট ও বাংলাদেশের ভিসা; ফি জায়গা ও দর্শনার্থীর ধরনভেদে বদলায়, রসিদ নিন—CHECK OFFICIAL পোর্টালের ফি তালিকায়।\n- মোংলার কাছের করমজল একদিনের সফরে তুলনামূলক সহজ, তবে সেখানেও প্রবেশ ফি ও বন বিভাগের নিয়ম মানতে হয়।\n- বর্ষা মৌসুমে বন দর্শনার্থীদের জন্য বন্ধ থাকে (বছরভেদে তারিখ বদলায়)—যাওয়ার আগে CHECK OFFICIAL bforest.gov.bd-তে বন্ধের নোটিশ।\n- নিয়ম: একবার ব্যবহারের প্লাস্টিক নেওয়া যাবে না, বর্জ্য বনে ফেলা যাবে না, নদী/খালে নামা বা সাঁতার নয়, দল ছেড়ে একা হাঁটা নয়, বন্যপ্রাণীকে বিরক্ত করা নয়; জরুরিতে ৯৯৯।",
  "topic": "ভ্রমণ: সুন্দরবন ভ্রমণে পারমিট ও নিয়ম (Sundarbans visit permit)"
 }
 ];
