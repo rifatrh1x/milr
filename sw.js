@@ -6,7 +6,7 @@
    reliably replaces the old shell instead of the browser re-serving a
    cached copy; index.html registers with updateViaCache:'none', checks
    for updates on load/visible, and reloads once on controllerchange. */
-const CACHE = 'milr-v37-routing-fix3';
+const CACHE = 'milr-v38-messagecontent-fix';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'phase25.css', 'phase25.js', 'global.css', 'global.js', 'about.html', 'privacy.html', 'changelog.html'];
 const NAV_WAIT_MS = 3500; // navigation: wait this long for fresh HTML, then cached shell
 const ASSET_WAIT_MS = 2500; // other shell files: shorter wait, then cache
