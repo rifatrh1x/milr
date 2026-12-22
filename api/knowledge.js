@@ -5639,6 +5639,184 @@ const CHUNKS = [
  ],
  "text": "- Scabies (খোসপাঁচড়া): tiny mite burrows skin, intense itching especially night, rash/burrows finger webs, wrists, elbows, armpits, waist, groin/genitals; spreads close skin contact and sometimes bedding/clothing, not simply poor hygiene. Ringworm/dad is fungal ring-shaped dry itchy patch with raised edge, not a worm; scabies and ringworm treatment differ, so pharmacist/doctor diagnosis matters if unsure. - Scabies: treat patient and all household/close contacts same time even no symptoms, using clinician/pharmacist-recommended cream/lotion exactly as directed (commonly permethrin 5% whole body, repeat after 7 days when advised); wash bedding/clothing/towels hot soapy water and sun-dry, seal unwashable items at least 3 days. Itching can continue 1-4 weeks after successful treatment; return if new burrows/rash after 2-4 weeks, pus/yellow crust/fever/spreading pain. - Ringworm: antifungal cream as directed, keep area clean/dry, do not share towels, avoid steroid/combination fairness creams self-use because fungus can worsen/hide; scalp/nail/widespread, diabetes/weak immunity or no improvement needs doctor. Emergency: face/lip swelling, breathing difficulty, blistering skin, eye involvement.",
  "source": "WHO EMRO scabies guidance + MSF scabies guidelines (permethrin repeat 7 days, contacts simultaneous, bedding decontamination, itch persists) + WHO/NHS ringworm antifungal summaries. Checked 2026-12-22."
+},
+{
+ "id": "money-student-banking-account-bd",
+ "topic": "money",
+ "keywords": [
+  "ছাত্রদের ব্যাংক অ্যাকাউন্ট স্টুডেন্ট ব্যাংকিং বয়স",
+  "student banking account bangladesh bank age 25",
+  "স্কুল ব্যাংকিং অভিভাবক ১৮ বছরের নিচে",
+  "school banking guardian under 18 student account",
+  "chhatro bank account khulbo kivabe boyos",
+  "student account monthly deposit 25000 balance 3 lakh"
+ ],
+ "text": "- Student Banking (ছাত্রদের ব্যাংক অ্যাকাউন্ট), Bangladesh Bank: School Banking renamed Student Banking in Feb 2026 policy reports. Two groups: under 18 school/college students open and operate with father/mother/legal guardian, both student and guardian KYC/forms signed by guardian, no cheque book, debit/TakaPay card may be given, no service charge except govt fees reported; age 18-25 university students can open and operate alone, may get cheque book, debit/credit/international card subject bank approval, reported 50% discount on many bank charges except govt fees. - Limits reported for under-18: monthly deposit max Tk 25,000, balance max Tk 3 lakh, monthly withdrawal Tk 15,000, up to Tk 25,000 on guardian application. At 18 account converts to regular savings or 18-25 student banking with consent and full KYC; at 25 converts to regular savings with consent. - Documents usually: student birth registration/NID, student ID or latest tuition receipt, guardian NID and photo, nominee info; bank list varies CHECK bank. Minimum initial deposit old school banking guideline Tk 100, confirm current bank. - Guard: credit card/loan is not automatic, bank checks eligibility and guardian guarantee where required; never share OTP/PIN, scholarship/tuition money only through own account.",
+ "source": "Bangladesh Bank school banking guideline 2013 (age 6-below18, guardian, Tk100) + BB Feb 2026 Student Banking policy via TBS and Shahjalal Islami Bank summary (18-25, limits, cards). Checked 2026-12-22; bank charges CHECK OFFICIAL."
+},
+{
+ "id": "money-sme-cmsme-loan-bd",
+ "topic": "money",
+ "keywords": [
+  "ছোট ব্যবসার ঋণ এসএমই লোন জামানত ছাড়া",
+  "sme cmsme loan bangladesh bank refinancing women 5 percent",
+  "নতুন উদ্যোক্তা ঋণ ৭ শতাংশ পুনঃঅর্থায়ন",
+  "new entrepreneur cmsme loan collateral personal guarantee",
+  "chhoto bebshar loan kothay pabo ki lage",
+  "cmsme working capital refinancing 9 percent 2026"
+ ],
+ "text": "- SME/CMSME loan (ছোট ব্যবসার ঋণ): CMSME = cottage, micro, small and medium enterprise. Loan is taken from bank/financial institution branch, not directly from Bangladesh Bank; BB refinancing schemes lower rate for some groups. BB FAQ: women entrepreneurs and disabled persons in small enterprise max 5% under refinancing, new entrepreneurs cottage/micro/small max 7%, rural agro-processing industry max 7%; women can get up to Tk 25 lakh on personal guarantee under refinancing reports, new entrepreneur scheme may allow above Tk 10 lakh without collateral based banker-customer relation, venture and market. - June 2026 CMSME working-capital refinancing fund Tk 5,000 crore reported: active CMSME facing working capital shortage, bank max 9% to borrower, 3-6 months grace, CIB defaulter not eligible, bank bears recovery risk and may take collateral. Rates/schemes change CHECK OFFICIAL bank/BB. - Papers usually: trade licence, NID, TIN, bank statement, business proof/photos, project/business plan, guarantor, stock/mortgage papers if asked, IRC/ERC for import-export. CIB report is checked, existing default hurts. - Guard: no broker fee for guaranteed loan, read total interest/fees/EMI and collateral deed before signing, keep trade licence and tax papers updated.",
+ "source": "Bangladesh Bank SME and Special Programmes FAQ bb.org.bd (CMSME, 5%/7% refinancing, collateral types) + Jun 2026 CMSME Tk5,000cr working capital refinancing reports Dhaka Tribune/Ittefaq. Checked 2026-12-22; CHECK OFFICIAL."
+},
+{
+ "id": "jobs-youth-development-training-loan-dyd",
+ "topic": "jobs",
+ "keywords": [
+  "যুব উন্নয়ন প্রশিক্ষণ ঋণ ১৮ থেকে ৩৫",
+  "department youth development training loan dyd bangladesh",
+  "যুব উন্নয়ন অধিদপ্তর ফ্রিল্যান্সিং কম্পিউটার প্রশিক্ষণ",
+  "youth development freelancing training 18 35 hsc certificate",
+  "jubo unnoyon proshikkhon loan kivabe pabo",
+  "dyd upazila youth office training certificate self employment"
+ ],
+ "text": "- Department of Youth Development (যুব উন্নয়ন অধিদপ্তর, DYD) under Ministry of Youth and Sports: skill training for unemployed youth age 18-35 for self-employment. District/upazila youth offices and youth training centres run institutional and non-institutional trades by local demand: computer/ICT, freelancing, garment, block-batik, electrical/house wiring, electronics, refrigeration-AC, mobile servicing, livestock/poultry/fish, agriculture and others. Duration varies: short upazila courses days-weeks, many institutional courses 1-6 months, freelancing project reported 3 months/600 hours HSC age 18-35 in all 64 districts. - Apply through notice: official DYD/district/upazila office and dyd.gov.bd notices, some projects online form; eligibility education differs by trade, certificate after completion. Allowance/food/accommodation only if project notice says, do not assume every course pays. - After training, DYD microcredit/self-employment loan assistance and bank linkage may be available for trained youth/group, amount/service charge/terms change by programme and bank MoU, CHECK OFFICIAL upazila youth office. Training certificate alone does not guarantee loan or job. - Guard: verify notice on govt site/office, never pay broker for seat/loan, keep certificate and project plan for bank.",
+ "source": "DYD Activities 2024 official brochure (trades, upazila 7-21 days, certificate, loan assistance) + UNB/BSS 2026 DYD training and freelancing project reports age 18-35. Checked 2026-12-22; course/loan terms CHECK OFFICIAL."
+},
+{
+ "id": "gov-probashi-card-wewb-benefits",
+ "topic": "gov",
+ "keywords": [
+  "প্রবাসী কার্ড সুবিধা জনতা ব্যাংক পাইলট",
+   "প্রবাসী কার্ড",
+   "probashi card",
+   "প্রবাসী কার্ড সুবিধা",
+  "probashi card benefits dual currency debit janata bank",
+  "প্রবাসী কল্যাণ বোর্ড সদস্য মৃত্যু অনুদান ৩ লাখ",
+  "wewb membership death grant 300000 burial 35000",
+  "probashi kallyan card subidha ki ki",
+  "wage earners welfare board fee 5500 insurance 1000"
+ ],
+ "text": "- Two different things: (1) Probashi Card pilot announced 2026: dual-currency debit card first issued by Janata Bank, later Probashi Kallyan Bank, target reports 50,000 by Dec 2026 and 200,000 by Jun next year; announced benefits include airport lounge/meet-greet/priority immigration booth, ticket/hotel discount, hospital booth/discount, free body transport, returnee rehabilitation/insurance, priority land registration/mutation/utility/licence, remittance reward points/credit scoring/loan, priority NID/passport/consular. Eligibility/application/fee and which benefits are actually active CHECK OFFICIAL bank/ministry, pilot announcement is not guarantee every benefit everywhere. - (2) Wage Earners Welfare Board (WEWB, wewb.gov.bd) membership through BMET clearance or mission/portal.wewb.gov.bd: welfare fee reported Tk 5,500 from 1 Oct 2026 plus Tk 1,000 insurance. If covered worker dies abroad family grant Tk 3 lakh by bank transfer after documents, Tk 35,000 cheque at airport for transport/burial, body repatriation help, medical help sick/injured returnee and children scholarship as rules. - Guard: keep BMET clearance/membership proof, family bank account and heirship papers ready; claim through mission labour wing/WEWB/DEMO, no broker.",
+ "source": "UNB/bdnews24 Probashi Card pilot reports 2026 (Janata Bank, benefits, targets) + WEWB benefit/fee reports Sep-Oct 2026 (Tk5,500+1,000, Tk3 lakh, Tk35,000). Checked 2026-12-22; active benefits CHECK OFFICIAL."
+},
+{
+ "id": "gov-baggage-rules-2025-bd",
+ "topic": "gov",
+ "keywords": [
+  "বিদেশ থেকে আসার ব্যাগেজ নিয়ম সোনা মোবাইল",
+  "bangladesh baggage rules 2025 gold 100 gram mobile",
+  "ব্যাগেজ ঘোষণা কাস্টমস লাল চ্যানেল ডলার",
+  "baggage declaration customs red channel cash 10000",
+  "bidesh theke ashle koyta phone sona ana jabe",
+  "non tourist passenger baggage rules sro 261 312"
+ ],
+ "text": "- Bangladesh baggage rules for non-tourist passengers 2025 (NBR SRO 261 Jun 2025, amended SRO 312 Jul 2025): age 12 or above up to 65 kg baggage duty-free personal items, under 12 up to 40 kg, subject item list. Mobile: 2 used phones plus 1 new phone once per calendar year duty-free; BMET card expatriate staying abroad at least 6 months may bring 2 new phones duty-free per year reports. - Gold/silver jewellery: up to 100 g gold or 200 g silver once per year duty-free if declared, wearable ornaments. Gold bar up to 117 g/10 tola once per year with duty Tk 5,000 per tola/11.664 g, silver bar up to 234 g with scheduled duty; above limit or hidden can be confiscated. One laptop and listed personal items duty-free within rules. - Every arriving passenger submits baggage declaration online/paper as customs requires; declare dutiable goods, gold above limit, and cash above threshold in current rule, reports say cash declaration above USD 10,000 after 2025 change, CHECK OFFICIAL NBR/customs before travel because thresholds/list change. Use red channel if unsure, keep purchase receipts, commercial quantity is not personal baggage.",
+ "source": "NBR Non-Tourist Passenger Baggage Rules 2025 SRO 261 + SRO 312 amendment via Financial Express/Daily Star/Daily Sun (65kg, phones, gold, declaration). Checked 2026-12-22; CHECK OFFICIAL before travel."
+},
+{
+ "id": "law-court-case-status-online-bd",
+ "topic": "law",
+ "keywords": [
+  "কোর্ট মামলার খবর অনলাইনে কজ লিস্ট",
+  "court case status online bangladesh cause list judiciary",
+  "জেলা আদালত মামলা তারিখ অনলাইন আমার আদালত",
+  "district court case search causelist judiciary gov bd",
+  "mamlar tarikh online dekhbo kivabe case number",
+  "supreme court high court cause list case search"
+ ],
+ "text": "- Court case online Bangladesh: lower courts (district civil/criminal, magistrate, sessions, tribunals) use e-cause list causelist.judiciary.gov.bd, choose division/district/court type/court, open date cause list or search case number + year; shows parties, hearing date, short order/status/history where entered. Amar Adalat/My Court app and govt helpline 333 are also advertised for cause list info. - High Court Division and Appellate Division use Supreme Court supremecourt.gov.bd cause list/case search by division, bench/court, case type, number and year. Lawyer e-filing/MyCase is separate login system. - Limits: no single public NID/name database for all cases, name-only search may fail; wrong court/case type/year gives no result, online short order is not certified copy. For order sheet/judgment proof apply certified copy from concerned court record room/nakal khana through lawyer. - Guard: check next date with lawyer/court office before travel, do not pay unknown website/app for case status, never share OTP.",
+ "source": "Judiciary e-cause list causelist.judiciary.gov.bd and Supreme Court supremecourt.gov.bd cause list/case search, guides checked 2026-12-22 (lower vs Supreme Court routes, 333/Amar Adalat)."
+},
+{
+ "id": "law-flat-buying-deed-verify-bd",
+ "topic": "law",
+ "keywords": [
+  "ফ্ল্যাট কেনার আগে দলিল যাচাই রাজউক অনুমোদন",
+  "flat buying deed verification rajuk approved plan bangladesh",
+  "ফ্ল্যাট জমির খতিয়ান নামজারি ডিসিআর তল্লাশি",
+  "apartment cs sa rs bs khatian mutation dcr nec",
+  "flat kinte ki ki kagoj jachai korbo",
+  "developer power of attorney joint venture flat deed"
+ ],
+ "text": "- Flat buying verification Bangladesh: flat includes undivided share of land, so check whole land title plus building approval before advance. Lawyer should verify: seller/developer identity, title deed and chain/baya deeds about 25 years, CS/SA/RS/BS or city survey khatian chain matching mouza/dag/area/name, mutation khatian + DCR in owner name, updated land tax dakhila, non-encumbrance/talashi search at sub-registry for mortgage/earlier sale/agreement, court case/vested/khas risk where relevant. - Developer flat: registered joint venture agreement and registered power of attorney from landowner covering your flat, developer registration under Real Estate Development and Management Act 2010, RAJUK/other authority approved plan and land-use clearance matching floors/use/setback, completion/occupancy and utility papers for ready flat. Extra floor beyond approved plan is serious risk. - Payment by bank/pay order with registered agreement/receipt, clear handover date, flat size measurement method, parking, utility, registration/mutation cost and penalty. After registration apply mutation. - Guard: photocopy/brochure is not proof, certified copies from sub-registry/land office and independent lawyer opinion before big payment.",
+ "source": "Bangladesh flat/land title checklists cross-checked Dec 2026 (deed chain 25y, CS-SA-RS-BS, mutation/DCR, NEC, RAJUK plan, PoA/JDA, REHAB/Real Estate Act 2010). Checked 2026-12-22; lawyer verification needed."
+},
+{
+ "id": "gov-building-approval-rajuk-ecps",
+ "topic": "gov",
+ "keywords": [
+  "বাড়ি বানানোর অনুমোদন রাজউক প্ল্যান পাস",
+  "rajuk building plan approval ecps land use clearance",
+  "ঢাকায় বাড়ির নকশা অনুমোদন ফরম ১০১ ৩০১",
+  "dhaka construction permit planning permit occupancy certificate",
+  "bari bananor onumodon pourashava rajuk ki lage",
+  "rajuk approval architectural structural plumbing electrical drawing"
+ ],
+ "text": "- Building approval Dhaka RAJUK area: two main permissions, land use clearance/planning permit first, then construction permit/building plan approval, occupancy certificate after construction matching permit. RAJUK Electronic Construction Permitting System ECPS online since 2024 reports; land use Form 101, construction Form 301 in older/manual naming, confirm current ECPS form. - Papers/drawings usually: title deed and khatian chain, mutation/DCR, mouza/digital survey map, owner NID/photo, soil test where required, FAR/setback calculation, architectural, structural, plumbing and electrical drawings signed by RAJUK-enlisted architect/engineers, fire design/clearance for large/high building, utility clearances where required. DAP 2022-2035 land use/FAR rules apply in RAJUK area. - Outside RAJUK: city corporation/pourashava/upazila authority building approval by local rules, do not use RAJUK process there. Fees/time change and reports conflict, CHECK OFFICIAL RAJUK ECPS/rajuk.gov.bd or local authority before payment. - Guard: building extra floor/area beyond approved plan can face stop/demolition/fine and flat sale/loan problem; architect/engineer licence and approved sheet number verify.",
+ "source": "RAJUK ECPS/planning permit and construction permit guides cross-checked Dec 2026 (LUC then permit then occupancy, Form101/301, four drawings, DAP). Checked 2026-12-22; fees/time CHECK OFFICIAL."
+},
+{
+ "id": "transport-used-car-buying-brta-check",
+ "topic": "transport",
+ "keywords": [
+  "পুরনো গাড়ি কেনার আগে যাচাই বিআরটিএ নাম ট্রান্সফার",
+  "used car buying bangladesh brta ownership transfer check",
+  "গাড়ির ফিটনেস ট্যাক্স টোকেন চ্যাসিস ইঞ্জিন নম্বর যাচাই",
+  "car fitness tax token chassis engine number registration check",
+  "purano gari kinle name transfer kivabe",
+  "bsp brta vehicle fitness qr tax token verify"
+ ],
+ "text": "- Used car buying Bangladesh: before full payment check original digital registration certificate/smart card owner name matches seller, chassis and engine numbers physically match papers, fitness certificate valid, tax token/AIT paid with receipts, insurance, pending traffic e-case/fine and bank loan/hire-purchase clearance/NOC if loan was taken. BRTA Service Portal bsp.brta.gov.bd services include vehicle/fitness check and QR verification for e-fitness/e-tax token where available. - Ownership transfer is mandatory under Road Transport Act 2018 section 21 reports; notarised stamp deed alone does not change BRTA owner. Apply bsp.brta.gov.bd, pay fee by cc shown, TO/TTO forms, buyer TIN for private car, NID/photos/affidavit, original papers, vehicle inspection and buyer/seller biometric at BRTA circle as required, new smart card in buyer name. - Mechanic inspection separate: accident repair, odometer tamper, flood damage, engine/gearbox, tyres, papers expiry cost agree in writing who pays. - Guard: seller absent/refuses biometric, owner name mismatch, chassis tamper, loan hold or expired papers are stop signs; fees/AIT CHECK OFFICIAL BRTA portal.",
+ "source": "BRTA bsp.brta.gov.bd ownership transfer/fitness services + Road Transport Act 2018 s21 and Dec 2026 transfer guides (TO/TTO, TIN, biometric, loan NOC). Checked 2026-12-22; fees CHECK OFFICIAL."
+},
+{
+ "id": "money-etin-correction-bd",
+ "topic": "money",
+ "keywords": [
+  "টিআইএন সংশোধন নাম ঠিকানা মোবাইল ইমেইল",
+   "টিআইএন সংশোধন",
+   "tin correction",
+   "e-tin correction",
+   "টিন সংশোধন",
+  "e tin correction name address mobile email bangladesh",
+  "টিন সার্টিফিকেট ভুল সংশোধন এনআইডি রিভ্যালিডেট",
+  "tin certificate correction nid revalidate secure incometax",
+  "tin songshodhon kivabe korbo nam bhul",
+  "nbr call centre 09643717171 etin help"
+ ],
+ "text": "- e-TIN correction Bangladesh: official portal secure.incometax.gov.bd, correction free. Address, mobile, email and similar contact/personal fields usually Edit/Correct/Update or Change Contact after login, write update reason and save/submit; approval/status in account where shown. - Name and date of birth come from NID, cannot freely overwrite in e-TIN: correct NID first through Election Commission, then Revalidate in TIN system, then e-Return Profile Sync with TIN if return profile old. Gender correction reports via Edit/Correct/Update then sync. Parents name or circle transfer may need tax circle/DCT application with NID/supporting papers, guides conflict so ask circle/NBR. TIN number itself does not change. - Keep NID, utility bill for address, trade licence for business info if asked. Address change can affect tax circle, update before next return. NBR call centre reported 09643-717171 working hours. - Guard: type official address yourself, never pay agent/OTP for free correction, download updated certificate after approval.",
+ "source": "NBR e-TIN portal guidance cross-checked Dec 2026 (secure.incometax.gov.bd, contact edit, NID-first name/DOB revalidate, sync e-Return, call centre). Checked 2026-12-22."
+},
+{
+ "id": "money-vat-return-mushak-91",
+ "topic": "money",
+ "keywords": [
+  "ভ্যাট রিটার্ন মূসক ৯.১ মাসিক শেষ তারিখ",
+  "vat return mushak 9.1 monthly deadline 15 days bangladesh",
+  "মূসক রিটার্ন নিল রিটার্ন ২০ দিন ই ভ্যাট",
+  "nil vat return 20 days government bank insurer mushak",
+  "vat return kivabe dibo mushak 9.1 online",
+  "turnover tax mushak 9.2 vat return difference"
+ ],
+ "text": "- VAT return Mushak 9.1 Bangladesh: BIN-registered person files return online e-VAT vat.gov.bd for each tax period and pays net VAT. After 2026 changes, reports checked Dec 2026 say monthly return restored from 1 Oct 2026: generally within 15 days after month end, next working day if holiday; government/semi/autonomous bodies, banks, insurers and nil-return filers within 20 days. Nil return mandatory even no sale/purchase in month. - Mushak 9.1 reports taxable/exempt/zero-rated sales, output VAT, input VAT credit, VDS adjustment and net payable/refund/adjustment; Mushak 9.2 is turnover-tax enlisted return, other forms may apply no-input-credit cases, confirm current form in e-VAT. Pay by e-payment/A-Challan/Sonali gateway as portal shows, keep acknowledgement and registers/invoices. - Input credit needs valid Mushak invoice and conditions, wrong credit can be rejected with interest/penalty. Deadline extensions by NBR order happen, CHECK OFFICIAL nbr.gov.bd/vat.gov.bd for current month. - Guard: BIN password/OTP never share with unknown agent, file early before portal rush.",
+ "source": "VAT and SD Act 2012 s64 as amended Oct/Nov 2026 + NBR e-VAT guides Dec 2026 (monthly restored, 15/20 days, nil return, Mushak 9.1/9.2). Checked 2026-12-22; CHECK OFFICIAL current notice."
+},
+{
+ "id": "tech-imported-phone-duty-neir-bd",
+ "topic": "tech",
+ "keywords": [
+  "বিদেশ থেকে ফোন আনলে শুল্ক এনইআইআর রেজিস্ট্রেশন",
+   "বিদেশ থেকে ফোন আনলে",
+   "ফোন আনলে শুল্ক",
+   "phone duty neir",
+  "imported mobile phone duty neir registration bangladesh 43.43",
+  "নতুন ফোন কাস্টমস ডিউটি ১০ শতাংশ আমদানি",
+  "mobile import customs duty 10 percent total tax 43.43",
+  "bidesh theke phone anle tax registration lagbe",
+  "unofficial phone neir block three months expatriate"
+ ],
+ "text": "- Imported phone duty/NEIR Bangladesh: commercial import customs duty cut 25% to 10% on 1 Jan 2026 reports, total tax incidence imported handset reported 43.43% including VAT/advance taxes, locally manufactured duty 10% to 5%; rates can change CHECK OFFICIAL NBR/BTRC. Personal baggage is different: 1 new phone per year duty-free, 2 used, BMET expatriate 6+ months abroad 2 new duty-free under baggage rules, declare as required. - NEIR National Equipment Identity Register launched 1 Jan 2026 to detect unregistered/illegal handsets; reports: handsets already active before launch not disconnected at start, new unregistered handset gets notice/grace period reported up to 3 months to register, expatriate personal handset up to 3 months without registration, longer stay registration required. Registration route/documents/fee for duty-unpaid phone CHECK OFFICIAL neir.btrc.gov.bd/BTRC, do not pay random shop promise. - Buying phone: check IMEI KYD 16002 / *16161# / NEIR portal as BTRC directs, invoice/warranty and duty-paid status; unofficial cheap phone may block. Never share NID/OTP with seller for registration.",
+ "source": "TBS/Daily Star/UNB 1 Jan 2026 handset duty cut and NEIR launch + BTRC NEIR guidance from earlier chunk (KYD 16002, *16161#). Checked 2026-12-22; duty/registration CHECK OFFICIAL."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
