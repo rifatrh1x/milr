@@ -2631,8 +2631,8 @@ const DETAIL_CARDS = [
 function isBankTopicAsk(rawText) {
   const text = String(rawText || '');
   if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|সার্চ কর|search (it|this|for|the web|online)|google (it|this))/i.test(text)) return false;
-  const topic = /(মাতৃত্ব ছুটি|maternity leave|নামজারি|খতিয়ান|জন্ম নিবন্ধন|birth registration|nid|এনআইডি|জাতীয় পরিচয়পত্র|পাসপোর্ট|passport|ট্রেড লাইসেন্স|trade license|হোল্ডিং ট্যাক্স|ভূমি উন্নয়ন কর|দলিল|ভাতা|টিকা|ডেঙ্গু|ডায়াবেটিস|diabetes|রক্তচাপ|সাপে কামড়|mutation|khatian|মনিটাইজেশন|monetization|টিকটক থেকে আয়|tiktok (income|earn|creator)|ফেসবুক থেকে আয়|বান্দরবান (ভ্রমণ|যাওয়া|নিষেধ|বন্ধ)|bandarban (travel|tour|ban))/i.test(text);
-  const specific = /(কত দিন|কত টাকা|ফি|সংশোধন|ভুল|হারালে|হারিয়েছি|নবায়ন|কীভাবে|কিভাবে|কোথায়|আবেদন|কী করব|কি করব|লক্ষণ|যত্ন|how|fee|lost|renew|correction|apply)/i.test(text);
+  const topic = /(মাতৃত্ব ছুটি|maternity leave|নামজারি|খতিয়ান|জন্ম নিবন্ধন|birth registration|nid|এনআইডি|জাতীয় পরিচয়পত্র|পাসপোর্ট|passport|ট্রেড লাইসেন্স|trade license|হোল্ডিং ট্যাক্স|ভূমি উন্নয়ন কর|দলিল|ভাতা|টিকা|ডেঙ্গু|ডায়াবেটিস|diabetes|রক্তচাপ|সাপে কামড়|mutation|khatian|মনিটাইজেশন|monetization|টিকটক থেকে আয়|tiktok (income|earn|creator)|ফেসবুক থেকে আয়|বান্দরবান (ভ্রমণ|যাওয়া|নিষেধ|বন্ধ)|bandarban (travel|tour|ban)|(সাজেক|সেন্টমার্টিন|সেন্ট মার্টিন|সুন্দরবন|রুমা|থানচি|রোয়াংছড়ি) (যাওয়া|ভ্রমণ|খোলা|বন্ধ|নিষেধ|পারমিট)|(sajek|saint martin|sundarban) (bhromon|jawa jabe|travel|permit))/i.test(text);
+  const specific = /(কত দিন|কত টাকা|ফি|সংশোধন|ভুল|হারালে|হারিয়েছি|নবায়ন|কীভাবে|কিভাবে|কোথায়|আবেদন|কী করব|কি করব|লক্ষণ|যত্ন|যাওয়া যাবে|খোলা আছে|পারমিট|how|fee|lost|renew|correction|apply|permit)/i.test(text);
   return topic && specific;
 }
 function govtAnswer(rawText) {
@@ -3098,6 +3098,12 @@ function verifiedAnswer(text, recentText) {
     // correction chunk (2026-12-22). Specific detail goes to the server
     // knowledge bank, whose exact phrase now wins over search.
     const genericGov = item.keys.some(k => ['নামজারি','এনআইডি','জাতীয় পরিচয়পত্র','nid card','ভোটার আইডি','পাসপোর্ট করব','জন্ম নিবন্ধন','birth registration','জন্ম সনদ'].includes(k));
+    // Generic place lines (সুন্দরবন/কক্সবাজার short descriptions) must not
+    // swallow travel/permit/restriction asks — "সুন্দরবন যাওয়া যাবে?" got
+    // the mangrove description instead of the permit chunk (live
+    // 2026-12-23). Specific travel detail goes to the server bank.
+    const genericPlace = ['sundarbans','coxs-bazar'].includes(item.id);
+    if (genericPlace && /(যাওয়া যাবে|যেতে|ভ্রমণ|পারমিট|অনুমতি|খোলা|বন্ধ|নিষেধ|টিকিট|travel|permit|visit|bhromon|jawa jabe)/.test(q)) return null;
     if (genericGov && /(ভুল|সংশোধন|ফি|কত টাকা|কত দিন|হারালে|হারিয়েছি|আবেদন|কীভাবে করব|কিভাবে করব|নবায়ন|correction|fee|lost|renew|apply|how to)/.test(q)) return null;
     // Detail questions: only answer when the bank itself contains that
     // detail (memorial height, Padma opening/length, Lalbagh start year,
