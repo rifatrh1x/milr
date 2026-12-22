@@ -2030,11 +2030,15 @@ module.exports = async function handler(req, res) {
     return res.end();
   }
   if (req.method !== 'POST') return sendJson(res, 405, { error: 'method_not_allowed' });
-  if (rateLimited(req)) {
-    res.setHeader('Retry-After', '60');
-    return sendJson(res, 429, { error: 'rate_limited',
-      message: "I'm busy right now. Please try again in a minute. / আমি এখন একটু ব্যস্ত আছি, এক মিনিট পর আবার চেষ্টা করুন।" });
-  }
+  // NOTE (routing fix 3, 2026-12-22): the per-IP rate limit used to sit
+  // HERE, before the deterministic verified-bank answers below. Repeated
+  // UI testing (reloads, fresh chats, client retries, curl checks from
+  // the same NAT IP) pushed the browser past 15/min, so even a verified
+  // bank ask ("মাতৃত্ব ছুটি কত দিন?") got 429 and the client fell back to
+  // a Wikipedia snippet / generic line — while a single guest curl from
+  // a quiet moment answered correctly. Deterministic bank + cache hits
+  // cost no provider quota, so the rate limit now guards only the
+  // provider path (just before auth/gates below).
 
   let payload;
   try {
@@ -2108,6 +2112,11 @@ module.exports = async function handler(req, res) {
     res.write('data: ' + JSON.stringify({ delta: cached + safetyWarning(lastUser && lastUser.content, cached) }) + '\n\n');
     res.write('data: [DONE]\n\n');
     return res.end();
+  }
+  if (rateLimited(req)) {
+    res.setHeader('Retry-After', '60');
+    return sendJson(res, 429, { error: 'rate_limited',
+      message: "I'm busy right now. Please try again in a minute. / আমি এখন একটু ব্যস্ত আছি, এক মিনিট পর আবার চেষ্টা করুন।" });
   }
   const auth = await authState(req);
   const origin = req.headers && req.headers.origin;
