@@ -1054,7 +1054,7 @@ function casualAnswer(text) {
   // General personal-advice class ("কি করব বলো / ki korbo bolo / what
   // should I do"): give a helpful framework, never the honest-fail.
   if (/(কি করব|কী করব|কি করি|কী করি|কি করা উচিত|কী করা উচিত|পরামর্শ দাও|পরামর্শ চাই|ki korbo|ki kori|ki kora uchit|poramorsho dao|what should i do|give me advice|need advice)/i.test(q) &&
-      !/(অঙ্ক|গণিত|পরীক্ষায় উত্তর|math|exam answer|nid|এনআইডি|পাসপোর্ট|passport|জন্ম নিবন্ধন|birth registration|নামজারি|mutation|হারালে|হারিয়ে|সংশোধন|আবেদন|ভর্তি|admission|কার্ড|গলায়|আটকে|সিপিআর|cpr|choking|পুড়ে|burn|সাপে|snake bite|রক্ত|bleeding|অজ্ঞান|unconscious|শ্বাস|breathing|জ্বর|fever|ব্যথা|pain|হাসপাতাল|hospital|জরুরি|emergency|999|স্ট্রোক|stroke|হার্ট অ্যাটাক|heart attack|বুকে চাপ|chest pain|হাড় ভাঙ|fracture|বিষক্রিয়া|food poisoning|অ্যান্টিবায়োটিক|antibiotic|কিডনি|kidney|ক্যান্সার|cancer|খোসপাঁচড়া|scabies|ringworm|পরিবার পরিকল্পনা|family planning|বয়স্ক|elderly|কিশোর|adolescent|চোখের যত্ন|eye care|মুখ বাঁকা|কথা জড়া)/i.test(q))
+      !/(অঙ্ক|গণিত|পরীক্ষায় উত্তর|math|exam answer|nid|এনআইডি|পাসপোর্ট|passport|জন্ম নিবন্ধন|birth registration|নামজারি|mutation|হারালে|হারিয়ে|সংশোধন|আবেদন|ভর্তি|admission|কার্ড|গলায়|আটকে|সিপিআর|cpr|choking|পুড়ে|burn|সাপে|snake bite|রক্ত|bleeding|অজ্ঞান|unconscious|শ্বাস|breathing|জ্বর|fever|ব্যথা|pain|হাসপাতাল|hospital|জরুরি|emergency|999|স্ট্রোক|stroke|হার্ট অ্যাটাক|heart attack|বুকে চাপ|chest pain|হাড় ভাঙ|fracture|বিষক্রিয়া|food poisoning|অ্যান্টিবায়োটিক|antibiotic|কিডনি|kidney|ক্যান্সার|cancer|খোসপাঁচড়া|scabies|ringworm|পরিবার পরিকল্পনা|family planning|বয়স্ক|elderly|কিশোর|adolescent|চোখের যত্ন|eye care|মুখ বাঁকা|কথা জড়া|বিষণ্নতা|মন খুব খারাপ|আগ্রহ পাচ্ছি না|depressed|depression|উদ্বেগ|anxiety|আত্মহত্যা|suicide)/i.test(q))
     return /what should|advice/i.test(q)
       ? "Let's think it through together 😊\n- **Name the problem in one line:** what exactly is troubling you?\n- **Find the main reason:** is it health, study, money, family, or fear?\n- **Take one small step today:** the smallest useful action beats waiting for a perfect plan.\n- **Ask a trusted person:** a parent, teacher or good friend often sees what we miss.\n\nTell me a little more about your situation — I will help you make a clear plan."
       : 'চলুন একসঙ্গে ভেবে দেখি 😊\n- **সমস্যাটা এক লাইনে বলুন:** ঠিক কী নিয়ে চিন্তা হচ্ছে?\n- **মূল কারণটা খুঁজুন:** শরীর, পড়াশোনা, টাকা, পরিবার, নাকি ভয়?\n- **আজই ছোট্ট একটা ধাপ নিন:** নিখুঁত পরিকল্পনার অপেক্ষার চেয়ে ছোট কাজ শুরু করা ভালো।\n- **বিশ্বস্ত কারো পরামর্শ নিন:** বাবা-মা, শিক্ষক বা ভালো বন্ধু অনেক সময় আমরা যা দেখি না, তা দেখেন।\n\nআপনার অবস্থাটা একটু বিস্তারিত বলুন — আমি পরিষ্কার একটা পরিকল্পনা সাজিয়ে দিচ্ছি।';
@@ -1302,13 +1302,22 @@ const DETAIL_CARDS = [
 ];
 function govtAnswer(rawText) {
   const text = String(rawText || '');
+  // Fee asks go to the verified bank/provider; generic lines below
+  // state no fee amount (mirror of client guard).
+  if (/(ফি কত|কত টাকা|খরচ কত|ফি|fee|charge)/i.test(text)) return null;
   // Specific correction asks have their own verified chunks
   // (gov-emutation-correction, birth-registration correction): the
   // generic steps below must not swallow them (2026-12-22 live bug).
   if (/(নামজারি|mutation|ই-নামজারি|e-?mutation)/i.test(text) && /(ভুল|সংশোধন|correction|মিস কেস|mis case)/i.test(text)) return null;
   if (/(জন্ম নিবন্ধন|birth registration|birth certificate)/i.test(text) && /(ভুল|সংশোধন|correction)/i.test(text)) return null;
+  // Passport correction/reissue has its own verified chunk
+  // (gov-epassport-correction-reissue): the generic new-application
+  // steps below swallowed "ই-পাসপোর্ট সংশোধন কীভাবে করব?" because
+  // কীভাবে matched (2026-12-23 live bug).
+  if (/(পাসপোর্ট|passport)/i.test(text) && /(সংশোধন|ভুল|correction|reissue|songshodhon)/i.test(text)) return null;
+  if (/(খতিয়ান|khatian|পর্চা|porcha)/i.test(text) && /(তুল|কপি|ডাউনলোড|copy|download|tulbo)/i.test(text)) return null; // khatian copy: verified bank chunk
   const bn = /[\u0980-\u09FF]/.test(text) || /\b(kivabe|kibhabe|harale|songshodhon|korbo|jante|chai)\b/i.test(text);
-  if (/(nid|এনআইডি|জাতীয় পরিচয়পত্র)/i.test(text) && /(হারা|হারিয়ে|lost|reissue|পুনরায়|আবার তোলা)/i.test(text))
+  if (/(nid|এনআইডি|জাতীয় পরিচয়পত্র)/i.test(text) && /(হারা|হারিয়ে|harale|hariye|lost|reissue|পুনরায়|আবার তোলা)/i.test(text))
     return bn
       ? '**NID কার্ড হারালে:**\n- থানায় GD করা এখন বাধ্যতামূলক নয় (নির্বাচন কমিশন ২০২৫ সালের সেপ্টেম্বরে এই শর্ত তুলে দিয়েছে); নিজের সুরক্ষার জন্য চাইলে করতে পারেন\n- অফিসিয়াল পোর্টাল **services.nidw.gov.bd**-এ লগইন/অ্যাকাউন্ট ক্লেইম করে reissue আবেদন করুন\n- ফি দিয়ে রসিদ রাখুন, অনুমোদনের মেসেজ এলে অনলাইন কপি ডাউনলোড করুন\n- হেল্পলাইন: **105**\n\nসতর্কতা: OTP/পাসওয়ার্ড কাউকে দেবেন না, দালালের মাধ্যমে টাকা দেবেন না। ফি/নিয়ম অফিসিয়াল সাইটে যাচাই করে নিন।'
       : '**If you lose your NID card:**\n- A police GD is no longer mandatory (Election Commission removed it in September 2025); you may still do one for your own protection\n- Apply for reissue on the official portal **services.nidw.gov.bd**\n- Pay the fee, keep the receipt, and download the online copy after approval\n- Helpline: **105**\n\nNever share OTP/password or pay a broker. Verify fees/rules on the official site.';
@@ -1338,6 +1347,8 @@ function detailCardAnswer(rawText) {
   // not the general agriculture card (live bug 2026-12-21 morning).
   if (/(ভর্তি|জিপিএ|admission|gpa|আবেদন|নিয়োগ|চাকরি|যোগ্যতা|eligib|সার্কুলার|circular|রেজাল্ট|result|ফি কত|fee)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
+  if (/(মনিটাইজেশন|monetization|monetisation|থেকে আয়|earn money|creator rewards)/i.test(text)) return null; // monetization asks: verified bank, not entity card (live 2026-12-23)
+  if (/(ঋণ|লোন|loan)/i.test(text)) return null; // loan asks: verified bank, not topic card (কৃষি ঋণ vs agriculture card)
   if (/(দাম কত|price|আজকের|latest|খবর|news|আবহাওয়া|weather|স্কোর|score|বিল|bill)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null; // live asks are not cards
   const ask = extractTopicAsk(text);

@@ -470,11 +470,8 @@ const CHUNKS = [
    "সুন্দরবন",
    "কক্সবাজার",
    "সমুদ্র সৈকত",
-   "Sundarbans",
-   "Cox's Bazar",
-   "shundorbon",
-   "cox bazar",
-   "shomudro shoikot",
+     "shundorbon",
+    "shomudro shoikot",
    "রয়েল বেঙ্গল টাইগার",
    "Royal Bengal tiger",
    "mangrove"
@@ -582,10 +579,7 @@ const CHUNKS = [
   "keywords": [
    "ট্রেড লাইসেন্স",
    "ব্যবসার লাইসেন্স",
-   "সিটি কর্পোরেশন",
-   "পৌরসভা",
-   "ইউনিয়ন পরিষদ",
-   "trade licence",
+      "trade licence",
    "trade license",
    "business license",
    "e-trade licence",
@@ -677,8 +671,10 @@ const CHUNKS = [
    "১৬ বছর",
    "১৭ বছর",
    "16 years nid",
-   "17 years nid"
-  ],
+   "17 years nid",
+  "ভোটার হবো কীভাবে",
+  "voter hobo kivabe ki lagbe"
+ ],
   "source": "Election Commission NID service portal https://services.nidw.gov.bd (ec.gov.bd); age 18, Form-2, biometrics at upazila/thana election office, first NID free, helpline 105",
   "text": "EC পরিপত্র ২২ ফেব্রুয়ারি ২০২৬ অনুযায়ী আবেদনের দিনে বয়স ১৬ বা ১৭ বছর পূর্ণ হলেও NID নিবন্ধন করে NID পাওয়া যায়; ভোট দেওয়া যাবে না, ১৮ বছর পূর্ণ হলে নাম স্বয়ংক্রিয়ভাবে ভোটার তালিকায় উঠবে। বাংলাদেশি নাগরিকের বয়স ১৮ বছর পূর্ণ হলে ভোটার হিসেবে নিবন্ধন করে জাতীয় পরিচয়পত্র (NID) পাওয়া যায়; ভোটার নিবন্ধন আর NID একই প্রক্রিয়া। আবেদন শুরু হয় নির্বাচন কমিশনের NID সেবা পোর্টাল services.nidw.gov.bd-এ নতুন নিবন্ধন ফরম পূরণ করে; ফরমের প্রিন্ট ও কাগজপত্র নিয়ে উপজেলা বা থানা নির্বাচন অফিসে গিয়ে ছবি, আঙুলের ছাপ ও চোখের আইরিস (বায়োমেট্রিক) দিতে হয়। সাধারণত অনলাইন জন্ম নিবন্ধন সনদ, SSC/সমমানের সনদ (থাকলে), ঠিকানার প্রমাণ (বিদ্যুৎ বিল/ভাড়ার রসিদ/হোল্ডিং ট্যাক্স রসিদ) এবং বাবা-মায়ের NID-এর কপি লাগে। প্রথমবার ভোটার নিবন্ধন ও NID বিনামূল্যে। আগে নিবন্ধিত হয়ে থাকলে আবার আবেদন করা যাবে না—দ্বৈত নিবন্ধন শাস্তিযোগ্য। নিবন্ধন শেষ হলে SMS আসে এবং পোর্টাল থেকে অনলাইন NID কপি ডাউনলোড করা যায়। সাহায্যের জন্য নির্বাচন কমিশনের হেল্পলাইন ১০৫।",
   "topic": "সরকারি সেবা: নতুন ভোটার ও NID"
@@ -1397,8 +1393,10 @@ const CHUNKS = [
    "marriage registration",
    "nikah registrar",
    "kabinnama",
-   "biye registration"
-  ],
+   "biye registration",
+  "বিয়ে রেজিস্ট্রি",
+  "biye registry kivabe"
+ ],
   "text": "- Muslim marriage registration is compulsory in Bangladesh (Muslim Marriages and Divorces (Registration) Act 1974): licensed Nikah Registrar (kazi) for the area registers it; if kazi solemnises, registers at once; if someone else solemnises, bridegroom must report to kazi within 30 days. Non-registration is an offence but does not by itself void the marriage — proof problems arise for dower (denmohor), inheritance, visa. - Kabinnama/nikahnama records dower and whether divorce power is delegated to wife (talaq-e-tafweez) — read that column carefully. Collect attested copy + fee receipt. Minimum marriage age: 21 men, 18 women (Child Marriage Restraint Act 2017). - Fees by dower amount and online registration rollout change: CHECK OFFICIAL Law and Justice Division / local kazi office fee before paying; no nationwide online nikahnama verification assumed — verify entry with registering kazi.",
   "source": "Muslim Marriages and Divorces (Registration) Act 1974 ss.3-5; Child Marriage Restraint Act 2017; fee/online rules CHECK OFFICIAL (2022/2025 amendments reported Dec 2026)."
  },
@@ -1434,8 +1432,11 @@ const CHUNKS = [
    "পর্চা অনলাইন",
    "cs sa rs bs parthokko",
    "khatian online copy",
-   "porcha kivabe pabo"
-  ],
+   "porcha kivabe pabo",
+  "খতিয়ান তুলবো",
+  "খতিয়ানের কপি তুল",
+  "khatian tulbo kivabe"
+ ],
   "text": "- Khatian = record of rights for a mouza (who holds land, share, dag/plot numbers, class, area). Porcha in everyday speech = copy of khatian; strictly math porcha is draft copy given during survey for checking — final published/certified khatian counts. - Survey generations: CS Cadastral Survey (1888-1940, British, root record); SA State Acquisition (1956-early 1960s after zamindari abolition, many errors, not full field survey); RS Revisional Survey (from 1960s, district by district, often latest final); BS/BRS Bangladesh Survey (from 1990s, most recent in many districts, still finalising in places; Dhaka city survey separate). Mutation khatian is separate, opened by AC Land after transfer/inheritance. - Check/order copies: Ministry of Land DLRMS dlrms.land.gov.bd (older eporcha.gov.bd). District record room/settlement office also issues certified copies where online unavailable; copy fee CHECK OFFICIAL dlrms.land.gov.bd. Khatian alone is not deed of title — check deed chain + latest khatian + mutation + khajna before buying; take lawyer vetting for purchase.",
   "source": "https://dlrms.land.gov.bd (Ministry of Land DLRMS); DLRS survey history CS/SA/RS/BS as summarised Dec 2026."
  },
@@ -2004,8 +2005,10 @@ const CHUNKS = [
    "mosha dengue",
    "ডেঙ্গু বিপদ লক্ষণ",
    "dengue bipod lokkhon",
-   "dengue danger signs bangla"
-  ],
+   "dengue danger signs bangla",
+  "ডেঙ্গু জ্বর হলে",
+  "dengue jor hole"
+ ],
   "text": "General information only, not medical advice - see a doctor/health facility for fever in dengue season, especially children, pregnant people, elderly or chronic disease. Dengue has no specific antiviral medicine; rest, fluids and paracetamol/acetaminophen for fever as directed by a clinician/pharmacist. Do NOT take aspirin or ibuprofen/NSAID painkillers for suspected dengue unless a doctor says so, because bleeding risk can increase. Go to hospital/emergency immediately if warning signs appear, often 24-48 hours after fever falls: severe belly pain/tenderness, vomiting 3+ times in 24 hours or persistent vomiting, bleeding nose/gums, vomit blood or black/bloody stool, feeling very tired/restless/irritable, difficulty breathing, very little urine, cold/pale skin or fainting. Prevent: remove stagnant water in pots/tyres/roof, cover water containers, use mosquito net/repellent, wear long sleeves. Expert note: platelet number alone does not decide treatment; doctor assessment matters. - Dengue fever: fluids + rest, paracetamol only as clinician/pharmacist directs; NO self antibiotic, NO aspirin/ibuprofen/NSAID. Warning signs above = hospital now, do not wait for platelet report at home.",
   "source": "CDC Dengue treatment/warning signs https://www.cdc.gov/dengue/treatment/index.html ; WHO dengue guidance | CDC/WHO dengue guidance (existing source)."
  },
@@ -2035,8 +2038,11 @@ const CHUNKS = [
    "অ্যান্টিভেনম কোথায় পাব",
    "antivenom kothay pabo",
    "sape katle antivenom",
-   "snake antivenom hospital Bangladesh"
-  ],
+   "snake antivenom hospital Bangladesh",
+  "সাপে কামড়েছে",
+  "সাপে কেটেছে",
+  "sape kamreche"
+ ],
   "text": "General information only - snake bite is an emergency: call 999 / go to nearest hospital with antivenom capability immediately, do not wait for symptoms and do not go to ojha/traditional healer first. Keep person calm and still, keep bitten limb immobilised with splint/sling, remove rings/bangles/tight items/tabij before swelling, gently cover bite. Do NOT tie tight tourniquet/ligature, cut, suck venom, apply herbs/stone/chemicals/ice, or give aspirin/NSAID. If a tight band was already tied, do not release it before hospital staff/resuscitation are ready. Note time of bite and, only if safe, photo of snake - do not try to catch/kill it. Antivenom is hospital treatment decided by doctors after signs/tests; not every bite needs it, but only hospital assessment can decide. Expert note: painless night bite (possible krait) still needs urgent hospital care. - Antivenom in Bangladesh: DGHS supplied district hospitals and upazila health complexes ahead of monsoon (BSS 13 Jul 2026; health minister Sep 2026 said stock at every upazila complex), govt treatment free — go to NEAREST upazila health complex/district hospital immediately, call 999/16263 on the way if unsure. Stock can still run short locally (Chattogram shortage reported Jun 2026), so facility may refer onward — referral delay is dangerous, start at nearest facility, never ojha first.",
   "source": "Bangladesh DGHS Learner's Guide for Management of Snakebite (summary https://guidelines.abdullahdmc.com/topics/snake-bite/bd-dghs/ ); WHO snakebite first aid | BSS/DGHS 13 Jul 2026 antivenom all district+UHC; TBS Sep 2026 minister statement; Daily Star Jun 2026 local shortage — stock CHECK by going/calling, not waiting."
  },
@@ -2091,10 +2097,8 @@ const CHUNKS = [
    "মোবাইল সেবা অভিযোগ",
    "cyber safety",
    "ফিশিং",
-   "phishing link",
-   "facebook hack",
-   "অ্যাকাউন্ট হ্যাক"
-  ],
+   "phishing link"
+ ],
   "text": "Check SIMs registered under your NID (BTRC NEIR official method): from a mobile number registered with your NID, dial *16001#, enter last 4 digits of NID when asked; SMS lists mobile numbers registered under your NID across all operators. Compare with SIMs you actually own. Current enforced limit reported in 2025-2026 is 10 SIMs per NID across all operators combined (not per operator); proposals to reduce to 5 were reported but not to be treated as in force unless BTRC/operator official notice says so - check latest notice. If unknown/unused SIM appears: go to that operator's customer care centre with original NID, biometric verification, ask de-registration of specific number and keep reference; re-check *16001# after a few days. If operator does not help, BTRC hotline 100. Safety: *16001# needs only last 4 NID digits on your own phone; never give full NID photo, fingerprint, OTP/PIN to caller/shop for 'checking' or extra SIM registration. When buying SIM, confirm exactly one number is being registered with your fingerprint. - BTRC btrc.gov.bd, hotline 100 for telecom complaints after operator fails to solve. - Cyber safety: never click unknown lottery/prize/account-blocked links, never share OTP/PIN/password/full NID photo; turn on 2FA for email/Facebook/bank/MFS, strong unique passwords, update apps from official stores only. Hacked account: use official recovery immediately, change password, enable 2FA, warn contacts; blackmail/fraud: save screenshots/numbers/links, call 999 / GD at police, report in app. CERT cert.gov.bd for cyber incidents. No bank/operator/govt office asks OTP by phone.",
   "source": "BTRC NEIR Citizen official https://neir.btrc.gov.bd/ (*16001# method); BTRC/operator notices on 10-SIM limit cross-checked Dec 2026 | btrc.gov.bd/cert.gov.bd; OTP safety verified 2026-12-17"
  },
@@ -2203,8 +2207,11 @@ const CHUNKS = [
    "resume",
    "cv te ki ki thakbe",
    "CV references",
-   "chakrir cv format"
-  ],
+   "chakrir cv format",
+  "সিভি বানাবো",
+  "চাকরির সিভি বানাবো",
+  "cv banabo kivabe"
+ ],
   "text": "- CV (general guidance): 1 page for freshers (max 2), clear name + phone + email + district at top, then objective 2 lines, education (latest first, institute, year, result), skills with proof (projects, tools), experience/internship, language and computer skills. Use a professional email, recent formal photo only if asked, PDF file named YourName_CV.pdf. Never invent results, experience or certificates — employers verify. Tailor skills to the job circular; keep one master CV and edit copies. - Interview: research the organisation, prepare 'tell me about yourself' in 60 seconds, revise your subject basics and your own CV/projects, carry originals + copies listed in the call letter, dress formally, arrive early, answer honestly — say 'I don't know, but I will learn' instead of guessing wildly. For viva boards, know your district, your subject, and why you chose that post/cadre. - Never pay for a job offer letter; genuine employers do not sell jobs. - CV must-haves: full name, phone, email, short objective, education, skills, experience/projects, references if asked. Longer is NOT better — 1-2 pages relevant beats long padded CV.",
   "source": "General career guidance (no official source); document/verification points follow standard Bangladesh government/private recruitment practice — check each call letter. | General career guidance."
  },
@@ -2412,13 +2419,9 @@ const CHUNKS = [
   "id": "economy-ports-shipbuilding",
   "topic": "Bangladesh economy: seaports and shipbuilding",
   "keywords": [
-   "চট্টগ্রাম বন্দর",
-   "মংলা বন্দর",
-   "পায়রা বন্দর",
+     "পায়রা বন্দর",
    "জাহাজ নির্মাণ",
-   "Chattogram Port",
-   "Mongla Port",
-   "Payra Port",
+     "Payra Port",
    "shipbuilding Bangladesh",
    "bondor",
    "jahaj nirman",
@@ -2553,8 +2556,10 @@ const CHUNKS = [
    "hajj pre-registration",
    "how to register for hajj",
    "16136",
-   "হজ প্যাকেজ"
-  ],
+   "হজ প্যাকেজ",
+  "হজে যেতে চাই",
+  "hoje jete chai"
+ ],
   "text": "- Hajj from Bangladesh is managed by Ministry of Religious Affairs through official portal hajj.gov.bd (e-Hajj system), government and private (licensed agency) channels. Helpline 16136 in office hours (from abroad +8809602666707, except govt holidays). - Steps each year: pre-registration first (reported fee Tk 30,000, gives tracking/serial number; 18+ needs NID/passport), then ministry announces package/dates, primary registration with larger deposit, then final registration paying rest of package by deadline — unpaid primary registration is cancelled. Amounts, dates, age/health rules change every year by Saudi roadmap: CHECK OFFICIAL hajj.gov.bd notice for that year, never rely on last year's package price. - Government channel: register yourself on e-Hajj or via Union Digital Centre, Islamic Foundation offices, DC office, Dhaka Hajj Office (Ashkona). Private channel: only ministry-licensed Hajj agency — verify agency licence and pilgrim status on hajj.gov.bd before paying; pay through bank/official channel with receipt, never cash to an unknown person/Facebook page.",
   "source": "hajj.gov.bd official portal (pre-registration Tk 30,000, NID/passport, centres, helpline 16136) + Prothom Alo ministry notice report, checked Dec 2026; yearly amounts marked CHECK."
  },
@@ -2627,8 +2632,7 @@ const CHUNKS = [
   "id": "health-hypertension-diabetes-habits",
   "topic": "health",
   "keywords": [
-   "উচ্চ রক্তচাপ",
-   "ডায়াবেটিস প্রতিরোধ",
+    "ডায়াবেটিস প্রতিরোধ",
    "প্রেসার বেশি",
    "blood pressure",
    "diabetes",
@@ -2860,9 +2864,8 @@ const CHUNKS = [
    "কর্ণফুলী টানেল",
    "চন্দ্রনাথ",
    "মহামায়া লেক",
-   "CUET",
-   "চট্টগ্রাম বন্দর"
-  ],
+   "CUET"
+ ],
   "source": "chittagong.gov.bd district portal + bangladesh.gov.bd; other-AI entry verified 2026-12-17, not as-is.",
   "text": "- Chattogram (চট্টগ্রাম, old spelling Chittagong) district, Chattogram Division; commercial capital, main seaport on Karnaphuli River; HQ Chattogram city, portal chittagong.gov.bd, city corporation ccc.gov.bd. Emergency 999, govt info 333.\n- Places: Patenga sea beach, Foy's Lake, Bayezid Bostami shrine, Chandranath hill + Guliakhali beach (Sitakunda), Muhuri/Mohamaya Lake (Mirsharai), Karnaphuli Tunnel.\n- Institutions: University of Chattogram CU (Hathazari, NOT city centre), CUET (Raozan), Chattogram Medical College Hospital, CVASU veterinary university.\n- Transport: Dhaka-Chattogram highway, Chattogram railway station, Shah Amanat International Airport, seaport.\n- Guards: Cox's Bazar is a separate district, NOT a Chattogram upazila. Hill trails/waterfalls in Sitakunda-Mirsharai: check weather, monsoon flash flood risk, follow local guide/safety. Beach: tide + red-flag warnings. Tunnel/highway toll CHECK OFFICIAL.\n- Myths: কক্সবাজার চট্টগ্রামের উপজেলা = ভুল; CU শহরের মাঝখানে = ভুল, হাটহাজারীতে.",
   "topic": "district"
@@ -2928,8 +2931,17 @@ const CHUNKS = [
    "থানচি",
    "রুমা",
    "স্বর্ণমন্দির",
-   "সাঙ্গু"
-  ],
+   "সাঙ্গু",
+  "বান্দরবান ভ্রমণ",
+  "bandarban bhromon",
+  "tourists visit bandarban",
+  "রুমা যাওয়া যাবে",
+  "থানচি ভ্রমণ",
+  "রোয়াংছড়ি যাওয়া যাবে",
+  "ruma bhromon",
+  "thanchi bhromon",
+  "bandarban jawa jabe"
+ ],
   "source": "bandarban.gov.bd; TBS/Prothom Alo/FE district administration notice 10-11 Dec 2026; verified 2026-12-17.",
   "text": "- Bandarban (বান্দরবান) district, Chattogram Division, Hill Tracts; high peaks, cloud hills, forest; portal bandarban.gov.bd. Emergency 999, info 333.\n- Places: Nilgiri, Nilachal, Boga Lake + Keokradong (Ruma), Nafakhum + Amiakhum (Thanchi), Tajingdong, Buddha Dhatu Jadi Golden Temple (Balaghata, near town), Meghla, Shoilopropat, Sangu + Matamuhuri rivers.\n- Institutions: Bandarban Govt College, Bandarban Sadar Hospital.\n- Transport: Chattogram-Keranihat-Bandarban highway; chander gari jeep + boat in remote areas.\n- CURRENT restriction: Bandarban district administration notice 19 Dec 2026 BANS tourists/outsiders from Ruma, Rowangchhari and Thanchi upazilas until further notice (security, KNF attack 3 Dec; upgraded from 10 Dec advisory that also covered Chimbuk + Chimbuk-Thanchi road spots). Do NOT go; CHECK bandarban.gov.bd/DC office before any plan.\n- Normal rules when open: Ruma/Thanchi/Rowangchhari checkpost registration with NID copy + mobile, registered local guide mandatory, stay in permitted areas, foreigners via tour operator + DC permission. Golden Temple is near town, Nilgiri far on hilltop — not same place.",
   "topic": "district"
@@ -3783,8 +3795,11 @@ const CHUNKS = [
    "database primary key ki",
    "HTTP HTTPS parthokko",
    "operating system ki",
-   "computer science note bangla"
-  ],
+   "computer science note bangla",
+  "python শিখতে চাই",
+  "python shikhte chai",
+  "প্রোগ্রামিং শিখতে চাই"
+ ],
   "text": "- Start order: algorithm/flowchart thinking -> one language basics (variable, data type, if-else, loop, array/list, function) -> small projects -> debugging. Do not try all languages at once; problem solving + debugging is the real skill, code memorising is not. - C: int/float/char, if-else, for/while, array, function, pointer; good for logic/memory/system basics. Python: readable syntax, indentation matters; data, automation, web backend, AI/ML. Beginner either is fine: Python easier start, C deeper logic. - Web: HTML is markup language NOT programming language; it builds page structure (h1, p, a, div). CSS controls colour, layout, font, responsive design. Docs: developer.mozilla.org (MDN), docs.python.org/3. - Database/SQL: table, Primary Key = unique column identifying each record, Foreign Key links tables; SELECT/INSERT/UPDATE/DELETE. - Network: IP address, DNS (name to IP), HTTP vs HTTPS (HTTPS encrypted with SSL/TLS, safer), LAN/WAN, router/switch. - Operating system (Windows/Linux/Android): manages CPU process/thread, memory, files, devices between hardware and user. Course/syllabus details CHECK own institution (Tangail Polytechnic/BTEB notice).",
   "source": "MDN Web Docs + Python official docs; standard CS concepts verified 2026-12-17."
  },
@@ -3948,7 +3963,9 @@ const CHUNKS = [
   "facebook hacked recover account",
   "facebook.com/hacked",
   "facebook id hack hole ki korbo",
-  "two factor authentication facebook"
+  "two factor authentication facebook",
+  "ফেসবুক অ্যাকাউন্ট হ্যাক",
+  "facebook account hack hoyeche"
  ],
  "text": "- Facebook hacked: go to facebook.com/hacked on a phone/computer you have logged in from before and follow Meta steps, even if not fully sure. If email was changed, check old inbox for Meta message with link to reverse the change. If email/phone both lost, use facebook.com/login/identify on a familiar device, find account, choose no longer have access, complete identity check Meta asks (ID/selfie may be asked). - Secure email first if email also hacked. After recovery: change password, log out unknown devices (Accounts Centre > Password and security > Where you are logged in), turn on two-factor authentication (authenticator app preferred, or SMS), check Page/admin roles. - Safety: Meta has no general support phone number for personal hacked accounts; anyone asking money/password/OTP to recover account is a scammer. Never share password, OTP or 2FA code with anyone, including someone claiming to be Facebook/Meta.",
  "source": "Meta/Facebook Help Centre hacked-account steps (facebook.com/hacked, login/identify, Accounts Centre 2FA) summarised in checked guides Oct-Dec 2026; verified 2026-12-17."
@@ -5028,7 +5045,9 @@ const CHUNKS = [
   "otp code share korbo na",
   "backup codes google 2 step",
   "phishing link chena",
-  "password leak hole ki korbo"
+  "password leak hole ki korbo",
+  "পাসওয়ার্ড ভুলে গেছি",
+  "password vule gechi"
  ],
  "text": "- Different password every account: CISA advises long (at least 16 characters), random — mixed characters or passphrase 5-7 unrelated words — unique to one account. Password manager generates/stores/fills; remember one strong master passphrase. - Turn on two-factor/multi-factor authentication (2FA/MFA) wherever offered, email/banking/social first: authenticator app (new code ~30 seconds) or security key/passkey stronger than SMS (phishable/SIM-swap), but SMS 2FA still beats password alone. Save backup/recovery codes on paper safe at home, not only on phone. - Never share OTP/authenticator/backup codes with anyone; Google asks backup code only at sign-in, never calls to verify. - Phishing: distrust urgent code/payment messages, do not use links/numbers in message — open official app/site yourself. - Password leaked/reused: change immediately that account + everywhere reused (email first), sign out other devices, turn on 2FA.",
  "source": "CISA Four Cybersecurity Essentials cisa.gov (16+ chars, 5-7 word passphrase, password manager, MFA, phishing); Google Account Help 2-Step + NCSC breach guidance via summaries. Checked 2026-12-20."
@@ -5131,7 +5150,10 @@ const CHUNKS = [
   "পোড়ায় টুথপেস্ট ডিম তেল দেওয়া যাবে না",
   "agune pure gele ki korbo",
   "hot oil burn scald first aid",
-  "পোড়া ফোসকা ফাটানো যাবে না"
+  "পোড়া ফোসকা ফাটানো যাবে না",
+  "পুড়ে গেছি",
+  "হাতে পুড়ে গেছে",
+  "pure gechi ki korbo"
  ],
  "text": "- Burn/scald first aid: move away from heat/flame, then cool the burn under cool (not ice-cold) running tap water for 20 minutes as soon as possible — cooling within 3 hours still helps. Remove rings/watch/tight clothing near burn before swelling, unless stuck to skin. After cooling cover loosely with cling film or clean non-fluffy cloth; do not burst blisters. - NEVER apply ice, toothpaste, butter/ghee, oil, egg, turmeric/halud paste or creams — WHO says these deepen/contaminate injury and must be cleaned off in hospital. Keep rest of body warm (cool the burn, not the person), especially children/older people. - Go hospital urgently / call 999: large or deep burn, face/eyes/hands/genitals/joint burn, chemical or electrical burn, breathing difficulty/smoke inhalation, burn in baby/older person, white/charred/painless area. Chemical: brush off dry chemical, rinse long with running water. Electrical: switch off power first, do not touch person while connected.",
  "source": "WHO Burns fact sheet (Oct 2026 update summaries: cool water, no ice/oil/butter/toothpaste/pastes) + NHS burns first aid (20 minutes within 3 hours, cover, urgent signs). Checked 2026-12-21."
@@ -5449,7 +5471,10 @@ const CHUNKS = [
   "myocardial infarction emergency bangladesh",
   "হার্ট অ্যাটাক",
   "heart attack",
-  "বুকে চাপ ঘাম"
+  "বুকে চাপ ঘাম",
+  "বুকে ব্যথা হচ্ছে",
+  "বুকে ব্যথা হলে",
+  "buke betha hocche"
  ],
  "text": "- Heart attack (হার্ট অ্যাটাক): blood flow to part of heart muscle suddenly cut off, usually clot on ruptured fatty deposit in coronary artery; heart muscle starts dying within minutes — emergency, do not wait to see if it passes. - Warning signs: centre-chest pain/discomfort as pressure, tightness, squeezing or heaviness (not always sharp), may spread to one/both arms, shoulders, jaw, neck, back or upper belly; shortness of breath, nausea/vomiting, cold sweat, pale skin, light-headedness. Women, older people and people with diabetes may have breathlessness, unusual fatigue, indigestion-like discomfort or back/jaw pain without strong chest pain. - Act now: call 999 in Bangladesh / go to nearest hospital emergency immediately, sit/rest, do not drive yourself. Chew aspirin 300 mg only if available, not allergic, and emergency advice/clinician does not say otherwise; do not delay calling to find aspirin. Nitroglycerin only if previously prescribed for that person. If person becomes unconscious and not breathing normally, call 999 and start CPR if trained. - Guard: gas/indigestion can feel similar but chest pressure must be treated as heart attack until hospital ECG/tests prove otherwise; antacid relief does not rule it out.",
  "source": "WHO Heart attack fact sheet (symptoms, atypical women/older/diabetes, emergency care) + BHF/HSE aspirin 300mg chew if not allergic, sit/rest, call emergency. Checked 2026-12-22; Bangladesh emergency 999."
@@ -5466,7 +5491,9 @@ const CHUNKS = [
   "mini stroke tia symptoms go away",
   "স্ট্রোক",
   "stroke",
-  "মুখ বাঁকা কথা জড়ানো"
+  "মুখ বাঁকা কথা জড়ানো",
+  "স্ট্রোকের লক্ষণ",
+  "stroke er lokkhon"
  ],
  "text": "- Stroke (স্ট্রোক): brain blood supply blocked by clot or bleeding in brain; every minute matters, clot-busting treatment for clot type must be given within hours of first symptoms in hospital. - FAST test: F Face — ask to smile, one side droops/uneven; A Arms — raise both arms, one weak/numb/drifts down; S Speech — slurred, confused, cannot find words or understand; T Time — call 999 / go hospital emergency immediately and note time symptoms started or last seen well. Other sudden signs: one-side numbness/weakness leg, vision loss/blur/double, balance loss/dizziness/fall, sudden severe headache, confusion. - Do: call 999 now even if signs go away after minutes (possible TIA/mini-stroke, still urgent same-day emergency assessment), keep person safe, nothing to eat/drink if swallowing/speech affected, do not give aspirin/blood thinner at home because bleeding stroke must be excluded by scan first. - Prevention long term: control blood pressure/diabetes/cholesterol, no smoking, activity, less salt — doctor plan.",
  "source": "WHO Stroke fact sheet (emergency, clot treatment within hours) + NHS FAST face/arm/speech/time + CDC BE-FAST balance/eyes. Checked 2026-12-22; Bangladesh emergency 999, no home aspirin guard."
@@ -7108,7 +7135,9 @@ const CHUNKS = [
   "HTML CSS JavaScript",
   "frontend backend developer",
   "ওয়েবসাইট বানানো কাজ",
-  "GitHub portfolio"
+  "GitHub portfolio",
+  "ওয়েবসাইট বানাবো",
+  "website banabo kivabe"
  ],
  "text": "Web development (ওয়েব ডেভেলপমেন্ট) is building and maintaining websites and web applications. A practical path is HTML, CSS and JavaScript first, then one direction: frontend (responsive layout, a framework such as React/Next.js, API use) or backend (server, database, authentication, security), with Git/GitHub used from the start. Watching tutorials without writing code is the common failure; build real projects such as a business website, e-commerce product/cart flow, dashboard with login, and a form with validation, deploy them live, and keep clean GitHub repositories with README files. A degree helps for some companies, but junior hiring mainly tests projects, problem solving, debugging and communication. WordPress is still used by many small businesses, while custom development suits larger products. Protect user data, never hard-code passwords/API keys in public code, and test on mobile widths. Learning time and salary vary widely; do not promise a job or income in a fixed number of months. Apply for internships/junior roles with portfolio, GitHub and CV.",
  "source": "General career guidance; MDN/web platform basics; Checked 2026-12-22"
@@ -7220,7 +7249,9 @@ const CHUNKS = [
   "high temperature 38",
   "শিশুর জ্বর",
   "জ্বরে অ্যান্টিবায়োটিক",
-  "dengue fever warning"
+  "dengue fever warning",
+  "বাচ্চার জ্বর",
+  "শিশুর জ্বর হলে"
  ],
  "text": "Fever (জ্বর) is a symptom, usually temperature 38°C/100.4°F or above, most often from infection; it is not a disease by itself. Symptoms can include feeling hot or shivery, sweating, headache, body ache and weakness. Home care: rest, drink water/ORS/soup regularly, wear light clothing, sponge with normal-temperature water if uncomfortable, and measure temperature with a thermometer. Paracetamol may be used only as directed on the packet or by a doctor/pharmacist; Milr must not give a dose. Do not self-start antibiotics, and avoid ibuprofen/diclofenac type painkillers if dengue is suspected unless a doctor advises. See a doctor promptly if fever lasts more than 3 days, keeps returning, or the person is pregnant, elderly, has diabetes/heart/lung/kidney disease, or a baby is unwell. Emergency hospital/999 for breathing difficulty, chest pain, confusion, seizure, stiff neck, non-fading rash, bleeding, severe abdominal pain, little/no urine or inability to drink. Advice line 16263.",
  "source": "NHS fever guidance; DGHS dghs.gov.bd; Checked 2026-12-22"
@@ -8569,7 +8600,11 @@ const CHUNKS = [
   "চলতি হিসাব current account",
   "e-KYC account",
   "nominee নমিনি",
-  "KYC ফরম"
+  "KYC ফরম",
+  "ব্যাংক একাউন্ট খুলবো",
+  "ব্যাংক অ্যাকাউন্ট খুলবো",
+  "bank account khulbo",
+  "open a bank account"
  ],
  "text": "ব্যাংক অ্যাকাউন্ট খোলা (bank account opening): ব্যক্তিগত কাজে সঞ্চয়ী হিসাব (savings, ব্যালান্সে সুদ/মুনাফা মেলে), ব্যবসা ও ঘন লেনদেনে চলতি হিসাব (current, সাধারণত সুদ নেই)। শাখায় লাগে নিজের NID (বা পাসপোর্ট), ছবি, নমিনির ছবি ও পরিচয়পত্র, মোবাইল নম্বর, আয়ের উৎসের তথ্য; ঠিকানার প্রমাণ ও e-TIN ব্যাংকভেদে চাইতে পারে। ব্যবসার চলতি হিসাবে ট্রেড লাইসেন্স লাগে। অ্যাকাউন্ট খোলার ফরমের সঙ্গে KYC (Know Your Customer) ফরমে পরিচয়, ঠিকানা, পেশা ও প্রত্যাশিত লেনদেন সত্য করে লিখতে হয়। অনেক ব্যাংকে অ্যাপে e-KYC দিয়েও খোলা যায়: NID যাচাই ও সেলফি লাগে, শুরুতে লেনদেনের সীমা কম থাকতে পারে, পুরো KYC করলে সীমা বাড়ে। নমিনি ঠিক রাখুন, মৃত্যুর পর টাকা নমিনিই পান। প্রাথমিক জমা, সার্ভিস চার্জ ও সুদের হার ব্যাংকভেদে আলাদা ও বদলায় — খোলার আগে ব্যাংকের অফিসিয়াল চার্জের তালিকা দেখুন, কারও কাছে PIN/OTP দেবেন না।",
  "source": "Bangladesh Bank / BFIU KYC and e-KYC guidelines (bb.org.bd); bank account-opening requirements reported Dec 2026. Checked 2026-12-22."
@@ -10567,7 +10602,7 @@ const CHUNKS = [
   "সরকারি চাকরিতে মাতৃত্ব ছুটি ছয় মাস",
   "maternity leave denied complaint DIFE"
  ],
- "text": "- বাংলাদেশ শ্রম আইনের আওতাভুক্ত প্রতিষ্ঠানে কর্মরত নারী শ্রমিকের মাতৃত্ব সুবিধা (maternity benefit) ২০২৫-২৬ সালের সংশোধনীর পর ১২০ দিন—সম্ভাব্য প্রসবের আগে ৬০ দিন ও পরে ৬০ দিন—যা আগে ছিল ১১২ দিন (১৬ সপ্তাহ)। শর্তের মধ্যে আছে একই নিয়োগকর্তার অধীনে প্রসবের আগে অন্তত ছয় মাস চাকরি; আইনে জীবিত সন্তান সংখ্যা সংক্রান্ত সীমাও আছে, তাই নিজের ক্ষেত্রে প্রযোজ্য ধারা যাচাই করা জরুরি। সুবিধার অর্থ গড় মজুরির ভিত্তিতে হিসাব হয় এবং notice ও প্রসবের প্রমাণ জমা দেওয়ার নিয়ম আছে; মাতৃত্বের কারণে চাকরিচ্যুতির বিরুদ্ধে আইনি সুরক্ষাও রয়েছে। সরকারি কর্মচারীদের ক্ষেত্রে মাতৃত্ব ছুটি ছয় মাস, আর EPZ-এর ক্ষেত্রে আলাদা আইনে ১৬ সপ্তাহের বিধান থাকতে পারে—নিজের কর্মস্থলের ধরন অনুযায়ী নিয়ম আলাদা। ছুটির আবেদন লিখিতভাবে, চিকিৎসকের সনদসহ আগেই জমা দিয়ে প্রাপ্তি স্বীকার রাখুন। নিয়োগকর্তা অস্বীকার করলে Department of Inspection for Factories and Establishments (DIFE), শ্রম অধিদপ্তর বা শ্রম আদালতের সহায়তা নিন; আইনি সহায়তায় 16699। CHECK OFFICIAL: bdlaws.minlaw.gov.bd-তে হালনাগাদ শ্রম আইন।",
+ "text": "- বাংলাদেশ শ্রম আইনের আওতাভুক্ত প্রতিষ্ঠানে কর্মরত নারী শ্রমিকের মাতৃত্ব সুবিধা (maternity benefit) এখন মোট ১২০ দিন: সম্ভাব্য প্রসবের আগে ৬০ দিন ও পরে ৬০ দিন (২০২৫-২৬ সালের সংশোধনী)। আগের নিয়মে ১১২ দিন ছিল—সেটি এখন আর প্রযোজ্য নয়। শর্তের মধ্যে আছে একই নিয়োগকর্তার অধীনে প্রসবের আগে অন্তত ছয় মাস চাকরি; আইনে জীবিত সন্তান সংখ্যা সংক্রান্ত সীমাও আছে, তাই নিজের ক্ষেত্রে প্রযোজ্য ধারা যাচাই করা জরুরি। সুবিধার অর্থ গড় মজুরির ভিত্তিতে হিসাব হয় এবং notice ও প্রসবের প্রমাণ জমা দেওয়ার নিয়ম আছে; মাতৃত্বের কারণে চাকরিচ্যুতির বিরুদ্ধে আইনি সুরক্ষাও রয়েছে। সরকারি কর্মচারীদের ক্ষেত্রে মাতৃত্ব ছুটি ছয় মাস; EPZ-এর ক্ষেত্রে আলাদা আইন প্রযোজ্য হতে পারে—নিজের কর্মস্থলের ধরন অনুযায়ী নিয়ম আলাদা। ছুটির আবেদন লিখিতভাবে, চিকিৎসকের সনদসহ আগেই জমা দিয়ে প্রাপ্তি স্বীকার রাখুন। নিয়োগকর্তা অস্বীকার করলে Department of Inspection for Factories and Establishments (DIFE), শ্রম অধিদপ্তর বা শ্রম আদালতের সহায়তা নিন; আইনি সহায়তায় 16699। CHECK OFFICIAL: bdlaws.minlaw.gov.bd-তে হালনাগাদ শ্রম আইন।",
  "source": "Bangladesh Labour Act ss.45-50 as amended 2025 Ordinance/2026 Act (120 days, 60+60, six months service) via Daily Star and legal guides; govt employees six months; EPZ differs. Checked 2026-12-22."
 },
 {
@@ -11731,7 +11766,9 @@ const CHUNKS = [
   "bkash account khola",
   "বিকাশ অ্যাকাউন্ট খোলা",
   "bkash helpline 16247",
-  "bkash ussd *247#"
+  "bkash ussd *247#",
+  "বিকাশে টাকা পাঠাবো",
+  "bkash e taka pathabo"
  ],
  "text": "- বিকাশ (bKash Limited) বাংলাদেশের সবচেয়ে বহুল ব্যবহৃত মোবাইল ফাইন্যান্সিয়াল সার্ভিস (MFS); সেন্ড মানি, ক্যাশ আউট, বিল পেমেন্ট, মার্চেন্ট পেমেন্ট ও রেমিট্যান্স গ্রহণ করা যায়। অফিসিয়াল ওয়েবসাইট bkash.com, হেল্পলাইন 16247, USSD কোড *247#। হিসাব খুলতে নিজের NID ও নিজের নামে নিবন্ধিত সচল সিম ব্যবহার করুন। ক্যাশ আউট, সেন্ড মানি ও অন্যান্য চার্জ এবং লিমিট বদলায়—লেনদেনের আগে অ্যাপ বা অফিসিয়াল সাইটে বর্তমান চার্জ দেখুন। PIN ও OTP কখনো কাউকে দেবেন না; 'ভুল করে টাকা গেছে' বলে কেউ PIN/OTP চাইলে প্রতারণা ধরে নিন, নিজে অফিসিয়াল হেল্পলাইনে কল করুন, প্রয়োজনে 999।",
  "source": "bKash official site bkash.com; verified 2026-12-22"
@@ -15700,7 +15737,10 @@ const CHUNKS = [
   "ভায়া দলিল",
   "দায়মুক্তি সনদ EC",
   "non encumbrance certificate",
-  "বালাম বই তল্লাশি"
+  "বালাম বই তল্লাশি",
+  "দলিলটা আসল কিনা",
+  "dolil asol kina",
+  "land deed is genuine"
  ],
  "text": "- দলিল যাচাই মানে শুধু ফটোকপি দেখা নয়: সাব-রেজিস্ট্রি অফিসের বালাম বই/রেকর্ড থেকে তল্লাশি করে সার্টিফাইড কপি তুলে বিক্রেতার মূল দলিলের সঙ্গে পৃষ্ঠায় পৃষ্ঠায় মেলাতে হয়।\n- ভায়া দলিল (আগের দলিলগুলো) ধরে মালিকানার ধারাবাহিকতা দেখুন—সাধারণত ২৫ বছর বা মূল মালিক পর্যন্ত; প্রতিটি দলিলে ক্রেতা-বিক্রেতার নাম মিলতে হবে।\n- খতিয়ান (CS/SA/RS/BS ও নামজারি খতিয়ান), দাগ, মৌজা, পরিমাণ ও অংশ দলিলের সঙ্গে মিলিয়ে নিন; হালনাগাদ দাখিলা বিক্রেতার নামে আছে কি না দেখুন।\n- দায়মুক্তি/এনইসি (EC) সনদে বন্ধক বা দায় আছে কি না যাচাই করুন; খাস/অর্পিত সম্পত্তি, অধিগ্রহণ নোটিশ ও চলমান মামলা আছে কি না খোঁজ নিন।\n- কাগজ: দলিল নম্বর ও সাল, মৌজা/দাগ/খতিয়ান তথ্য, NID। ফি সরকারি তফসিল অনুযায়ী—CHECK OFFICIAL dor.gov.bd ও সংশ্লিষ্ট সাব-রেজিস্ট্রি অফিসে।\n- সতর্কতা: বায়না দেওয়ার আগেই যাচাই শেষ করুন, টাকা ব্যাংকের মাধ্যমে প্রকৃত মালিককে দিন; জটিল হলে আইনজীবী দিয়ে তল্লাশি করান। ভূমি সেবা হেল্পলাইন 16122।",
  "source": "Directorate of Registration (dor.gov.bd), Ministry of Land (land.gov.bd, helpline 16122); verified 2026-12-23"
@@ -15715,7 +15755,10 @@ const CHUNKS = [
   "দানপত্র দলিল",
   "gift deed registration",
   "হেবা রেজিস্ট্রি খরচ",
-  "নিকটাত্মীয় হেবা"
+  "নিকটাত্মীয় হেবা",
+  "হেবা করতে",
+  "heba korte",
+  "do a heba deed"
  ],
  "text": "- হেবা হলো বিনা মূল্যে সম্পত্তি দান; স্থাবর সম্পত্তির হেবা অবশ্যই রেজিস্ট্রিকৃত দলিলে করতে হয়—মৌখিক বা অরেজিস্ট্রিকৃত হেবায় মালিকানা বদলায় না, নামজারিও হয় না।\n- কম খরচের সুবিধা শুধু নির্দিষ্ট নিকটাত্মীয়দের মধ্যে: স্বামী-স্ত্রী, বাবা-মা ও সন্তান, দাদা-দাদি/নানা-নানি ও নাতি-নাতনি, সহোদর ভাই-বোন। এই তালিকার বাইরে (ভাতিজা, চাচা, শ্বশুরবাড়ির আত্মীয় ইত্যাদি) সাধারণ হারে খরচ পড়ে।\n- নিকটাত্মীয় হেবায় রেজিস্ট্রেশন ফি নির্দিষ্ট কম অঙ্কের (বর্তমানে ১০০ টাকা হিসেবে প্রচলিত) ও স্ট্যাম্পসহ ছোট ফি লাগে; সঠিক অঙ্ক CHECK OFFICIAL সংশ্লিষ্ট সাব-রেজিস্ট্রি অফিসে, কারণ ফি বদলাতে পারে।\n- কাগজ: দাতা-গ্রহীতার NID, মূল/ভায়া দলিল, হাল খতিয়ান ও নামজারি, দাখিলা, সম্পর্কের প্রমাণ (জন্ম নিবন্ধন/কাবিননামা/ওয়ারিশ সনদ)।\n- ধাপ: মালিকানা যাচাই → দলিলের খসড়া ও সম্পর্ক স্পষ্ট লেখা → সাব-রেজিস্ট্রি অফিসে রেজিস্ট্রি → গ্রহীতার নামে নামজারি ও দখল বুঝে নেওয়া।\n- সতর্কতা: সম্পূর্ণ হেবা সাধারণত ফিরিয়ে নেওয়া যায় না; শর্ত জুড়ে দিলে বা দখল না বদলালে বিরোধ হয়—রেজিস্ট্রির আগে আইনজীবী/দলিল লেখক দিয়ে খসড়া যাচাই করুন।",
  "source": "Registration Act 1908 s.17/78A, Directorate of Registration (dor.gov.bd); verified 2026-12-23"
@@ -15730,7 +15773,10 @@ const CHUNKS = [
   "baina dolil",
   "agreement for sale land",
   "বায়না রেজিস্ট্রি",
-  "বায়নার টাকা ফেরত"
+  "বায়নার টাকা ফেরত",
+  "বায়না করলে",
+  "bayna korle",
+  "bayna agreement"
  ],
  "text": "- বায়না দলিল হলো ভবিষ্যতে জমি/ফ্ল্যাট কেনার লিখিত চুক্তি—এতে মালিকানা বদলায় না; মালিকানা বদলায় চূড়ান্ত সাফ-কবলা রেজিস্ট্রিতে।\n- বায়না অবশ্যই লিখিত ও রেজিস্ট্রিকৃত হতে হয়; ২০২৬ সাল থেকে স্বাক্ষরের ৬০ দিনের মধ্যে রেজিস্ট্রির জন্য উপস্থাপন করতে হয় (আগে ছিল ৩০ দিন)। স্ট্যাম্পে লিখে নোটারি করলেই রেজিস্ট্রিকৃত বায়না হয় না।\n- দলিলে স্পষ্ট থাকতে হবে: মোট দাম, বায়নার অঙ্ক, বাকি টাকা ও সাফ-কবলার শেষ তারিখ, জমির মৌজা/খতিয়ান/দাগ/পরিমাণ ও সীমানা। তারিখ না লিখলে আইনে ছয় মাস ধরা হয়।\n- বিক্রেতা অস্বীকার করলে রেজিস্ট্রিকৃত বায়না থাকলেই আদালতে চুক্তি কার্যকর করার মামলা করা যায়, বাকি দাম আদালতে জমা দিয়ে; সাধারণত নির্ধারিত তারিখ থেকে এক বছরের মধ্যে মামলা করতে হয়।\n- কাগজ: ক্রেতা-বিক্রেতার NID, খতিয়ান/দলিলের কপি, দাখিলা। ফি সম্পত্তির মূল্য অনুযায়ী নির্দিষ্ট ধাপে—CHECK OFFICIAL dor.gov.bd ও সাব-রেজিস্ট্রি অফিসে।\n- সতর্কতা: মালিকানা, খতিয়ান ও দায়মুক্তি যাচাই না করে বড় বায়না দেবেন না; টাকা ব্যাংকের মাধ্যমে দিয়ে রসিদ রাখুন।",
  "source": "Registration Act 1908 s.17A (60 days from 2026), Transfer of Property Act s.54A, Specific Relief Act s.21A; verified 2026-12-23"
@@ -15746,7 +15792,10 @@ const CHUNKS = [
   "স্ট্যাম্প শুল্ক",
   "গেইন ট্যাক্স",
   "মৌজা রেট",
-  "dolil.gov.bd"
+  "dolil.gov.bd",
+  "জমি রেজিস্ট্রি করতে মোট কত",
+  "jomi registry korte mot koto",
+  "cost in total to register land"
  ],
  "text": "- সাফ-কবলা রেজিস্ট্রির খরচ একটা নয়, কয়েকটি খাতের যোগ: স্ট্যাম্প শুল্ক, রেজিস্ট্রেশন ফি, স্থানীয় সরকার কর ও উৎসে কর (গেইন ট্যাক্স), সঙ্গে ছোট নির্দিষ্ট ফি।\n- প্রচলিত হার অনুযায়ী স্ট্যাম্প শুল্ক দলিলমূল্যের ১.৫% ও রেজিস্ট্রেশন ফি ১%; স্থানীয় সরকার কর এলাকাভেদে ২% বা ৩%—হার বাজেটে বদলায়, তাই CHECK OFFICIAL dolil.gov.bd ও সাব-রেজিস্ট্রি অফিসে।\n- উৎসে কর মৌজা ও এলাকার শ্রেণি অনুযায়ী শতকরা হার বা শতকপ্রতি নির্দিষ্ট অঙ্কের মধ্যে যেটি বেশি; এটি সাধারণত বিক্রেতার খাত, বাকি খাতগুলো সাধারণত ক্রেতা দেয়—চুক্তিতে কে কোনটা দেবে লিখে নিন।\n- দলিলমূল্য সরকারি মৌজা রেটের (সর্বনিম্ন মূল্য) নিচে লেখা যায় না; কম লিখলে পরে কর ও মালিকানার প্রমাণে ঝামেলা হয়।\n- ফ্ল্যাট/ভবন হলে কাঠামোর ওপর আলাদা কর ও ক্ষেত্রবিশেষে ভ্যাট যোগ হতে পারে; হেবা, বণ্টননামা ইত্যাদি দলিলের হার সাফ-কবলার থেকে আলাদা।\n- সতর্কতা: দালালের মুখের হিসাব নয়—সরকারি চালান/পে-অর্ডারের খাত ও অঙ্ক মিলিয়ে টাকা জমা দিন, সব রসিদ সংরক্ষণ করুন। রেজিস্ট্রির পর নামজারির খরচ আলাদা।",
  "source": "Directorate of Registration (dor.gov.bd, dolil.gov.bd), NBR (nbr.gov.bd), Registration/Stamp/Income Tax Acts; verified 2026-12-23"
@@ -15760,7 +15809,10 @@ const CHUNKS = [
   "land buying checklist Bangladesh",
   "jomi kinte jachai",
   "জমি কেনার আগে যাচাই",
-  "খাস জমি যাচাই"
+  "খাস জমি যাচাই",
+  "জমি কিনতে যাচ্ছি",
+  "jomi kinte jacchi",
+  "buy a plot of land"
  ],
  "text": "- জমি কেনার আগে কাগজের ধারাবাহিকতা মেলান: ভায়া দলিল, CS/SA/RS/BS খতিয়ান, বিক্রেতার নামে নামজারি খতিয়ান ও হাল দাখিলা—নাম, দাগ, পরিমাণ ও অংশ সব জায়গায় এক হতে হবে।\n- সাব-রেজিস্ট্রি অফিসে তল্লাশি ও দায়মুক্তি (EC) যাচাই করুন; বন্ধক, মামলা, খাস/অর্পিত সম্পত্তি বা অধিগ্রহণের আওতায় আছে কি না খোঁজ নিন।\n- সরেজমিনে যান: সীমানা, দখল কার হাতে, রাস্তা আছে কি না, পাশের জমির মালিকদের সঙ্গে কথা বলুন; ম্যাপ/সার্ভে দিয়ে দাগ মিলিয়ে নিন।\n- ওয়ারিশি জমি হলে ওয়ারিশ সনদ ও সব ওয়ারিশের অংশ/সম্মতি যাচাই করুন; একজনের কাছ থেকে পুরো জমি কেনা ঝুঁকিপূর্ণ।\n- ধাপ: যাচাই শেষে রেজিস্ট্রিকৃত বায়না → সাফ-কবলা রেজিস্ট্রি → নিজের নামে নামজারি ও দাখিলা। বায়নার আগেই যাচাই শেষ করুন।\n- সতর্কতা: শুধু ফটোকপি বা দালালের কথায় টাকা দেবেন না; টাকা ব্যাংকে প্রকৃত মালিককে দিন। ভূমি সেবা হেল্পলাইন 16122, তথ্য land.gov.bd।",
  "source": "Ministry of Land (land.gov.bd, helpline 16122), Directorate of Registration (dor.gov.bd); verified 2026-12-23"
@@ -15774,7 +15826,9 @@ const CHUNKS = [
   "ongshidari bebsha",
   "partnership deed",
   "RJSC firm registration",
-  "অংশীদারি দলিল"
+  "অংশীদারি দলিল",
+  "অংশীদারি ব্যবসা শুরু",
+  "partnership business"
  ],
  "text": "- অংশীদারি ব্যবসা চলে অংশীদারি আইন ১৯৩২ অনুযায়ী; ফার্ম নিবন্ধন হয় RJSC (রেজিস্ট্রার অব জয়েন্ট স্টক কোম্পানিজ অ্যান্ড ফার্মস)-এ, সিটি কর্পোরেশনে নয়।\n- নিবন্ধন আইনে বাধ্যতামূলক না হলেও না করলে ফার্ম চুক্তি নিয়ে আদালতে মামলা করতে পারে না, অংশীদারও ফার্ম/অন্য অংশীদারের বিরুদ্ধে দলিল কার্যকর করতে পারে না—তাই নিবন্ধন করাই নিরাপদ।\n- প্রথমে অংশীদারি দলিল করুন: মূলধন, লাভের ভাগ, কাজের দায়িত্ব, ঋণ, অংশীদার বেরিয়ে যাওয়া/মৃত্যু ও ব্যবসা বন্ধের নিয়ম স্পষ্ট লিখুন; স্ট্যাম্প কাগজে স্বাক্ষর ও নোটারি করুন।\n- ধাপ: RJSC অনলাইন সিস্টেমে (ebrs.rjsc.gov.bd) নামের ছাড়পত্র → Form I আবেদন ও দলিল আপলোড → ফি পরিশোধ → নিবন্ধন সনদ। ফি ও স্ট্যাম্পের অঙ্ক CHECK OFFICIAL roc.gov.bd-তে।\n- কাগজ: সব অংশীদারের NID, e-TIN, ছবি, ব্যবসার ঠিকানার প্রমাণ। ফার্মের নিজের e-TIN, ট্রেড লাইসেন্স ও ব্যাংক হিসাব আলাদাভাবে লাগবে।\n- সতর্কতা: অংশীদারদের দায় সীমাহীন—ব্যক্তিগত সম্পত্তিও ঝুঁকিতে পড়তে পারে; বড় ব্যবসায় প্রাইভেট লিমিটেড কোম্পানির সঙ্গে তুলনা করে সিদ্ধান্ত নিন।",
  "source": "RJSC (roc.gov.bd, ebrs.rjsc.gov.bd), Partnership Act 1932; verified 2026-12-23"
@@ -15788,7 +15842,9 @@ const CHUNKS = [
   "somobay somiti",
   "সমবায় অধিদপ্তর",
   "coop.gov.bd",
-  "সমবায় সমিতি খোলা"
+  "সমবায় সমিতি খোলা",
+  "সমবায় সমিতি করতে",
+  "form a cooperative society"
  ],
  "text": "- সমবায় সমিতি নিবন্ধন করে সমবায় অধিদপ্তর, সমবায় সমিতি আইন ২০০১ অনুযায়ী; এটি RJSC-র সোসাইটি নিবন্ধন থেকে আলাদা।\n- প্রাথমিক সমিতিতে সাধারণত কমপক্ষে ২০ জন সদস্য লাগে; প্রত্যেকে শেয়ার কিনে সঞ্চয় জমা রাখেন। কেন্দ্রীয়/জাতীয় সমিতি হয় প্রাথমিক/কেন্দ্রীয় সমিতি মিলে, ব্যক্তি সরাসরি নয়।\n- ধাপ: সাংগঠনিক সভায় নাম, কর্মএলাকা, শেয়ার ও কমিটি ঠিক করে উপবিধি অনুমোদন → হিসাব ও আগামী ২ বছরের বাজেট তৈরি → চালানে ফি জমা → উপজেলা/জেলা সমবায় অফিসে আবেদন → পরিদর্শনের পর সনদ।\n- কাগজ: সদস্যদের স্বাক্ষরিত আবেদন, সভার রেজোলিউশন, উপবিধির কপি, হিসাব ও বাজেট, অফিস ভাড়ার প্রমাণ, NID ও নাগরিকত্ব সনদ।\n- ফি ছোট অঙ্কের হলেও বদলাতে পারে—CHECK OFFICIAL coop.gov.bd ও স্থানীয় সমবায় অফিসের নাগরিক সনদে (citizen charter)।\n- সতর্কতা: নিবন্ধনের পর অডিট, নির্বাচন ও হিসাবের নিয়ম মানতে হয়; সদস্যদের টাকা নিয়ে অনিয়ম করলে আইনগত ব্যবস্থা হয়—হিসাব স্বচ্ছ রাখুন।",
  "source": "Department of Cooperatives (coop.gov.bd), Co-operative Societies Act 2001; verified 2026-12-23"
@@ -15802,7 +15858,10 @@ const CHUNKS = [
   "ngo nibondhon",
   "NGOAB",
   "ngoab.gov.bd",
-  "বিদেশি অনুদান এনজিও"
+  "বিদেশি অনুদান এনজিও",
+  "এনজিও খুলতে চাই",
+  "ngo khulte chai",
+  "open an ngo"
  ],
  "text": "- এনজিও খুলতে প্রথমে একটি আইনি কাঠামো লাগে—সোসাইটি (RJSC), ট্রাস্ট দলিল, অলাভজনক কোম্পানি বা সমাজকল্যাণ নিবন্ধন; শুধু নাম দিয়ে কাজ শুরু করা যায় না।\n- বিদেশি অনুদান (প্রবাসী বাংলাদেশির অনুদানও এর মধ্যে পড়ে) নিয়ে স্বেচ্ছাসেবী কাজ করতে হলে এনজিও বিষয়ক ব্যুরো (NGOAB)-তে নিবন্ধন বাধ্যতামূলক, বিদেশি অনুদান আইন ২০১৬ অনুযায়ী।\n- ধাপ: সংবিধান/গঠনতন্ত্র ও কার্যনির্বাহী কমিটি তৈরি → প্রাথমিক নিবন্ধনের প্রমাণসহ NGOAB-তে আবেদন (ngoab.gov.bd) → সংশ্লিষ্ট মন্ত্রণালয়ের মতামত → নিবন্ধন সনদ; প্রকল্পের জন্য আলাদা অনুমোদন লাগতে পারে।\n- কাগজ: গঠনতন্ত্র, কমিটির সদস্যদের NID ও তথ্য, অফিসের ঠিকানা, তহবিলের উৎস ও ব্যবহারের পরিকল্পনা। ফি ও মেয়াদ CHECK OFFICIAL ngoab.gov.bd-তে।\n- নিবন্ধনের পর হিসাব, অডিট ও প্রতিবেদনের নিয়ম মানতে হয়; অনুমোদন ছাড়া বিদেশি টাকা নিলে নিবন্ধন বাতিল ও জরিমানা হতে পারে।\n- সতর্কতা: দেশীয় অনুদানেই সীমাবদ্ধ থাকলে NGOAB নিবন্ধন নাও লাগতে পারে, কিন্তু হিসাব ও করের নিয়ম তবু মানতে হয়—কাজ শুরুর আগে কোন নিবন্ধন লাগবে নিশ্চিত করুন।",
  "source": "NGO Affairs Bureau (ngoab.gov.bd), Foreign Donations (Voluntary Activities) Regulation Act 2016; verified 2026-12-23"
@@ -15816,7 +15875,9 @@ const CHUNKS = [
   "trust gothon",
   "ট্রাস্ট দলিল রেজিস্ট্রি",
   "charitable trust",
-  "ওয়াকফ ট্রাস্ট পার্থক্য"
+  "ওয়াকফ ট্রাস্ট পার্থক্য",
+  "ট্রাস্ট খুলতে চাই",
+  "trust khulte chai"
  ],
  "text": "- ট্রাস্টে একজন দাতা (সেটলর) সম্পত্তি ট্রাস্টিদের হাতে দেন নির্দিষ্ট উদ্দেশ্য বা সুবিধাভোগীদের জন্য; ট্রাস্টিরা দলিলের নিয়ম অনুযায়ী তা পরিচালনা করেন, নিজের সম্পত্তি হিসেবে নয়।\n- ব্যক্তিগত ট্রাস্ট চলে ট্রাস্ট আইন ১৮৮২ অনুযায়ী; দাতব্য/ধর্মীয় ট্রাস্টে আলাদা বিধানও প্রযোজ্য হতে পারে। ওয়াকফ এর থেকে আলাদা—ওয়াকফের নিবন্ধন ও প্রশাসন আলাদা কর্তৃপক্ষে।\n- ট্রাস্ট দলিলে স্পষ্ট থাকতে হবে: উদ্দেশ্য, প্রাথমিক সম্পত্তি, ট্রাস্টিদের নাম ও সংখ্যা, শূন্যপদ পূরণ ও অপসারণ, হিসাব-অডিট, বিলুপ্ত হলে সম্পত্তি কোথায় যাবে।\n- স্থাবর সম্পত্তি থাকলে দলিল সাব-রেজিস্ট্রি অফিসে রেজিস্ট্রি বাধ্যতামূলক; জমি ট্রাস্টিদের নামে নামজারি করতে হয়। স্ট্যাম্প ও ফি সম্পত্তির মূল্য অনুযায়ী—CHECK OFFICIAL dor.gov.bd ও সাব-রেজিস্ট্রি অফিসে।\n- রেজিস্ট্রির পর ট্রাস্টের e-TIN ও ব্যাংক হিসাব খুলুন; বিদেশি অনুদান নিলে NGOAB নিবন্ধন লাগবে।\n- সতর্কতা: ট্রাস্ট আর সোসাইটি এক নয়—সোসাইটি RJSC-তে সদস্যভিত্তিক, ট্রাস্ট দলিলভিত্তিক ও ট্রাস্টি-পরিচালিত। কোনটা উপযুক্ত, আইনজীবীর পরামর্শে ঠিক করুন।",
  "source": "Trusts Act 1882, Registration Act 1908, Directorate of Registration (dor.gov.bd); verified 2026-12-23"
@@ -15828,9 +15889,11 @@ const CHUNKS = [
   "আমদানি লাইসেন্স IRC",
   "IRC certificate Bangladesh",
   "amdani license",
-  "import registration certificate",
   "ccie.gov.bd",
-  "olm.ccie.gov.bd"
+  "olm.ccie.gov.bd",
+  "পণ্য আমদানি করতে",
+  "ponno amdani korte",
+  "import goods from abroad"
  ],
  "text": "- বাণিজ্যিকভাবে পণ্য আমদানি করতে IRC (Import Registration Certificate) লাগে; দেয় বাণিজ্য মন্ত্রণালয়ের অধীন আমদানি ও রপ্তানি প্রধান নিয়ন্ত্রকের দপ্তর (CCI&E)।\n- IRC দুই ধরনের মূলত: বাণিজ্যিক (বিক্রির জন্য আমদানি) ও শিল্প (কারখানার কাঁচামাল/যন্ত্র)। বার্ষিক আমদানির সীমা অনুযায়ী ক্যাটাগরি ও ফি ঠিক হয়—ছোট ক্যাটাগরি থেকে শুরু করা যায়।\n- আবেদন অনলাইনে CCI&E-র OLM পোর্টালে (olm.ccie.gov.bd); অফিসিয়াল সাইট ccie.gov.bd। সোর্সে থাকা ccitie.gov.bd ভুল ঠিকানা।\n- কাগজ সাধারণত: হাল ট্রেড লাইসেন্স, e-TIN ও আয়কর রিটার্ন জমার প্রমাণ, BIN, ব্যাংক সলভেন্সি সনদ, চেম্বার/সমিতির সদস্যপদ, মালিকের NID; কোম্পানি হলে RJSC কাগজ।\n- ফি ক্যাটাগরিভেদে কয়েক হাজার থেকে বড় অঙ্ক পর্যন্ত ও সঙ্গে ভ্যাট; মেয়াদ ও নবায়নের নিয়ম বদলাতে পারে—CHECK OFFICIAL ccie.gov.bd-তে।\n- সতর্কতা: IRC থাকলেই সব পণ্য আনা যায় না—আমদানি নীতিতে নিষিদ্ধ/শর্তযুক্ত পণ্য ও শুল্কের নিয়ম আলাদা; পণ্য আনার আগে HS কোড ধরে যাচাই করুন।",
  "source": "CCI&E (ccie.gov.bd, olm.ccie.gov.bd), Imports and Exports (Control) Act 1950; verified 2026-12-23"
@@ -15842,9 +15905,10 @@ const CHUNKS = [
   "রপ্তানি লাইসেন্স ERC",
   "ERC certificate Bangladesh",
   "roptani license",
-  "export registration certificate",
   "ccie.gov.bd ERC",
-  "olm.ccie.gov.bd"
+  "পণ্য রপ্তানি করতে",
+  "ponno roptani korte",
+  "export goods abroad"
  ],
  "text": "- বাণিজ্যিকভাবে পণ্য রপ্তানি করতে ERC (Export Registration Certificate) লাগে; দেয় CCI&E (আমদানি ও রপ্তানি প্রধান নিয়ন্ত্রকের দপ্তর), বাণিজ্য মন্ত্রণালয়ের অধীন।\n- আবেদন অনলাইনে OLM পোর্টালে (olm.ccie.gov.bd); অফিসিয়াল সাইট ccie.gov.bd। সোর্সে থাকা ccitie.gov.bd ভুল ঠিকানা।\n- কাগজ সাধারণত: হাল ট্রেড লাইসেন্স, e-TIN ও আয়কর রিটার্ন জমার প্রমাণ, BIN, ব্যাংক সলভেন্সি/মনোনীত ব্যাংকের তথ্য, চেম্বার/রপ্তানিকারক সমিতির সদস্যপদ, মালিকের NID; কোম্পানি হলে RJSC কাগজ।\n- IRC-র মতো সীমাভিত্তিক ক্যাটাগরি নেই; ফি নির্দিষ্ট অঙ্ক ও সঙ্গে ভ্যাট, নবায়ন ফি আলাদা—সঠিক অঙ্ক ও মেয়াদ CHECK OFFICIAL ccie.gov.bd-তে।\n- ERC-র পাশাপাশি পণ্যভেদে EPB, BSTI, ফাইটোস্যানিটারি বা ক্রেতার দেশের সনদ লাগতে পারে; ব্যাংকে EXP ফরমের প্রক্রিয়াও আলাদা।\n- সতর্কতা: ভুল সার্ভিসে ফি জমা দিলে ফেরত নাও পেতে পারেন; আবেদনের আগে আমদানি (IRC) না রপ্তানি (ERC) দরকার নিশ্চিত করুন।",
  "source": "CCI&E (ccie.gov.bd, olm.ccie.gov.bd), Imports and Exports (Control) Act 1950, EPB; verified 2026-12-23"
@@ -15858,7 +15922,10 @@ const CHUNKS = [
   "bsti certificate pabo kivabe",
   "বিএসটিআই অনুমোদন",
   "bsti.gov.bd",
-  "মানচিহ্ন লাইসেন্স"
+  "মানচিহ্ন লাইসেন্স",
+  "বিএসটিআই সার্টিফিকেট",
+  "bsti certificate",
+  "bsti certification"
  ],
  "text": "- BSTI-র বাধ্যতামূলক তালিকার পণ্য (প্যাকেটজাত খাবার, প্রসাধনী, সিমেন্ট, কেবল, বৈদ্যুতিক পণ্যসহ অনেক কিছু) CM (Certification Marks) লাইসেন্স ও মানচিহ্ন ছাড়া তৈরি, আমদানি বা বিক্রি করা যায় না।\n- দেশীয় প্রস্তুতকারক আবেদন করেন BSTI-তে (bsti.gov.bd): কারখানা পরিদর্শন ও নমুনা পরীক্ষায় বাংলাদেশ মান (BDS) পূরণ হলে লাইসেন্স মেলে, সাধারণত ৩ বছর মেয়াদি; আমদানি পণ্যে শুল্ক পর্যায়ে ছাড়পত্র (clearance) লাগে।\n- কাগজ সাধারণত: ট্রেড লাইসেন্স, TIN, ট্রেডমার্ক/ব্র্যান্ডের কাগজ, পণ্যের লেবেল, কারখানা ও মান নিয়ন্ত্রণের তথ্য।\n- ফি পণ্য, পরীক্ষা ও বিক্রির পরিমাণ অনুযায়ী বদলায়—CHECK OFFICIAL bsti.gov.bd-তে; তালিকায় আপনার পণ্য আছে কি না আগে যাচাই করুন, তালিকা হালনাগাদ হয়।\n- BSTI সনদ ব্র্যান্ডের মালিকানা দেয় না—নাম/লোগো রক্ষায় ট্রেডমার্ক আলাদা করে DPDT থেকে নিতে হয়।\n- সতর্কতা: ভেজাল/মানহীন পণ্যের অভিযোগে BSTI হটলাইন 16119; 16121 হলো ভোক্তা অধিকার অধিদপ্তরের নম্বর—দুটো গুলিয়ে ফেলবেন না।",
  "source": "BSTI (bsti.gov.bd, hotline 16119), BSTI Act 2018; verified 2026-12-23"
@@ -15872,7 +15939,9 @@ const CHUNKS = [
   "khadya license",
   "BFSA নিবন্ধন",
   "bfsa.gov.bd",
-  "রেস্টুরেন্ট খাদ্য নিবন্ধন"
+  "রেস্টুরেন্ট খাদ্য নিবন্ধন",
+  "খাদ্য লাইসেন্স",
+  "get a food licence"
  ],
  "text": "- খাদ্য ব্যবসার নিবন্ধন/লাইসেন্স দেয় বাংলাদেশ নিরাপদ খাদ্য কর্তৃপক্ষ (BFSA), নিরাপদ খাদ্য আইন ২০১৩ অনুযায়ী; অফিসিয়াল সাইট bfsa.gov.bd। সোর্সে থাকা bfda.gov.bd ভুল ঠিকানা।\n- ২০২৬ সালের নতুন বিধিমালায় (Safe Food Registration and Licence Regulations 2026) অনেক ধরনের খাদ্য ব্যবসায় নিবন্ধন বাধ্যতামূলক হয়েছে—রেস্টুরেন্ট, বেকারি, জুসের দোকান, ক্যাটারিং, প্যাকেটজাত খাবার প্রস্তুতকারক, আমদানিকারকসহ; বিশেষ/সাপ্লিমেন্ট খাবারে আলাদা লাইসেন্স লাগে।\n- নিবন্ধন/লাইসেন্সের মেয়াদ সাধারণত ৩ বছর, তারপর নবায়ন; প্রচলিত ব্যবসার প্রথম নিবন্ধন ফ্রি বলা হলেও ফি ও ফরম বদলাতে পারে—CHECK OFFICIAL bfsa.gov.bd ও জেলা কার্যালয়ে।\n- আবেদন BFSA/জেলা কার্যালয়ে, ধাপে ধাপে অনলাইনে যাচ্ছে; প্যাকেটে BFSA নিবন্ধন নম্বর ছাপতে হয়।\n- BFSA নিবন্ধন ট্রেড লাইসেন্সের বিকল্প নয়—ট্রেড লাইসেন্স, প্রয়োজনে BSTI CM লাইসেন্স ও পরিবেশ ছাড়পত্র আলাদা লাগতে পারে।\n- সতর্কতা: নিবন্ধন/লাইসেন্স ছাড়া খাদ্য ব্যবসা চালানো শাস্তিযোগ্য; ভেজাল খাবারের অভিযোগে ভোক্তা অধিকার হটলাইন 16121।",
  "source": "BFSA (bfsa.gov.bd), Safe Food Act 2013, Safe Food (Registration and Licence) Regulations 2026; verified 2026-12-23"
@@ -15886,7 +15955,10 @@ const CHUNKS = [
   "oshudher dokan license",
   "DGDA লাইসেন্স",
   "dgda.gov.bd",
-  "ফার্মেসি খোলার নিয়ম"
+  "ফার্মেসি খোলার নিয়ম",
+  "ওষুধের দোকান খুলতে",
+  "oshudher dokan khulte",
+  "open a pharmacy"
  ],
  "text": "- ওষুধের দোকান চালাতে ঔষধ প্রশাসন অধিদপ্তর (DGDA)-র ড্রাগ লাইসেন্স লাগে, ওষুধ ও কসমেটিকস আইন ২০২৩ অনুযায়ী; লাইসেন্স দোকানের ঠিকানাভিত্তিক—প্রতিটি শাখার আলাদা লাইসেন্স।\n- নিবন্ধিত ফার্মাসিস্ট ছাড়া লাইসেন্স হয় না: সাধারণ দোকানে কমপক্ষে সি-গ্রেড (ফার্মেসি টেকনিশিয়ান), মডেল ফার্মেসিতে উচ্চতর গ্রেডের ফার্মাসিস্ট লাগে; নিজের সনদ না থাকলে নিয়োগ দিতে হয়।\n- কাগজ সাধারণত: ট্রেড লাইসেন্স, দোকান ভাড়া/মালিকানার প্রমাণ, ফার্মাসিস্টের নিবন্ধন সনদ ও সম্মতিপত্র, মালিকের NID ও ছবি, TIN।\n- ধাপ: DGDA-র অনলাইন/জেলা কার্যালয়ে আবেদন ও ফি → ড্রাগ সুপারিনটেনডেন্টের পরিদর্শন (জায়গা, সংরক্ষণ, ফ্রিজ, ফার্মাসিস্টের উপস্থিতি) → লাইসেন্স। ফি ও নবায়নের মেয়াদ CHECK OFFICIAL dgda.gov.bd-তে।\n- লাইসেন্স ছাড়া ওষুধ বিক্রি, মেয়াদোত্তীর্ণ/অনিবন্ধিত ওষুধ রাখা বা প্রেসক্রিপশনের ওষুধ নিয়ম ছাড়া দেওয়া শাস্তিযোগ্য; দোকান সিলগালাও হতে পারে।\n- জরুরি অসুস্থতায় ওষুধের দোকানের পরামর্শে নির্ভর না করে চিকিৎসকের কাছে যান; স্বাস্থ্য বাতায়ন 16263, জরুরিতে 999।",
  "source": "DGDA (dgda.gov.bd), Drugs and Cosmetics Act 2023, Bangladesh Pharmacy Council; verified 2026-12-23"
@@ -15899,8 +15971,10 @@ const CHUNKS = [
   "private hospital licence Bangladesh",
   "hospital license dghs",
   "DGHS লাইসেন্স",
-  "dghs.gov.bd",
-  "ক্লিনিক হাসপাতাল অনুমোদন"
+  "ক্লিনিক হাসপাতাল অনুমোদন",
+  "বেসরকারি হাসপাতাল খুলতে",
+  "hospital khulte chai",
+  "open a private hospital"
  ],
  "text": "- বেসরকারি হাসপাতাল/ক্লিনিক (শয্যাসহ) চালাতে স্বাস্থ্য অধিদপ্তর (DGHS)-এর লাইসেন্স বাধ্যতামূলক, মেডিকেল প্র্যাকটিস ও বেসরকারি ক্লিনিক-ল্যাবরেটরি অধ্যাদেশ ১৯৮২ অনুযায়ী; লাইসেন্স ছাড়া রোগী ভর্তি করা যায় না।\n- শর্তের মধ্যে আছে: স্বাস্থ্যকর পরিবেশ ও রোগীপ্রতি পর্যাপ্ত জায়গা, শীতাতপ নিয়ন্ত্রিত অপারেশন থিয়েটার, নির্ধারিত যন্ত্রপাতি ও জরুরি ওষুধ, যোগ্য চিকিৎসক-নার্স ও কর্মী।\n- কাগজ সাধারণত: ট্রেড লাইসেন্স, TIN/কর সনদ, জায়গার মালিকানা/ভাড়ার প্রমাণ, পরিবেশ ছাড়পত্র, চিকিৎসক-নার্সদের নিবন্ধন নম্বর; নারকোটিক ওষুধ ব্যবহারে আলাদা লাইসেন্স।\n- আবেদন DGHS-এর অনলাইন হাসপাতাল সেবা ব্যবস্থাপনা (HSM) সিস্টেমে, dghs.gov.bd থেকে; পরিদর্শনের পর লাইসেন্স। ফি শয্যা/ধরন অনুযায়ী ও মেয়াদ বদলাতে পারে—CHECK OFFICIAL dghs.gov.bd-তে।\n- লাইসেন্স নম্বর প্রতিষ্ঠানে প্রদর্শন করতে হয়; শর্ত ভাঙলে DGHS পরিদর্শন করে লাইসেন্স বাতিল/বন্ধের ব্যবস্থা নিতে পারে।\n- রোগী হিসেবে ভর্তির আগে লাইসেন্স ও খরচের তালিকা দেখে নিন; জরুরি অবস্থায় 999, স্বাস্থ্য তথ্যে 16263।",
  "source": "DGHS (dghs.gov.bd), Medical Practice and Private Clinics and Laboratories (Regulation) Ordinance 1982; verified 2026-12-23"
@@ -15914,7 +15988,11 @@ const CHUNKS = [
   "clinic nibondhon",
   "ডায়াগনস্টিক সেন্টার লাইসেন্স",
   "DGHS diagnostic licence",
-  "প্যাথলজি ল্যাব লাইসেন্স"
+  "প্যাথলজি ল্যাব লাইসেন্স",
+  "ডায়াগনস্টিক সেন্টার খুলতে",
+  "diagnostic centre khulte",
+  "open a diagnostic centre",
+  "diagnostic center khulte"
  ],
  "text": "- ডায়াগনস্টিক সেন্টার/প্যাথলজি ল্যাব ও বহির্বিভাগভিত্তিক ক্লিনিকের লাইসেন্সও দেয় DGHS, একই ১৯৮২ সালের অধ্যাদেশ অনুযায়ী; শয্যাসহ ভর্তি সেবা থাকলে সেটি হাসপাতাল/ক্লিনিক লাইসেন্সের আওতায় পড়ে।\n- ডায়াগনস্টিক সেন্টার ক্যাটাগরিভেদে লাইসেন্স পায়—কোন পরীক্ষা (যেমন সিটি স্ক্যান/এমআরআই) করা যাবে তা ক্যাটাগরির ওপর নির্ভর করে; ক্যাটাগরির বাইরের পরীক্ষা করা যায় না।\n- কাগজ সাধারণত: ট্রেড লাইসেন্স, TIN/কর সনদ, জায়গার প্রমাণ, পরিবেশ ছাড়পত্র, প্যাথলজিস্ট/যোগ্য কর্মীদের সনদ ও নিবন্ধন তথ্য।\n- আবেদন DGHS-এর অনলাইন HSM সিস্টেমে (dghs.gov.bd); পরিদর্শনের পর লাইসেন্স। ফি ক্যাটাগরি ও এলাকাভেদে বদলায়, মেয়াদও হালনাগাদ হতে পারে—CHECK OFFICIAL dghs.gov.bd-তে।\n- প্রতিষ্ঠানে লাইসেন্স নম্বর ও পরীক্ষার মূল্য তালিকা প্রদর্শন করা উচিত; রিপোর্টে যোগ্য ব্যক্তির স্বাক্ষর আছে কি না দেখুন।\n- সতর্কতা: লাইসেন্সহীন ল্যাবের ভুল রিপোর্টে চিকিৎসা ভুল হতে পারে—গুরুত্বপূর্ণ পরীক্ষা নিবন্ধিত প্রতিষ্ঠানে করুন; জরুরিতে 999, স্বাস্থ্য বাতায়ন 16263।",
  "source": "DGHS (dghs.gov.bd), Medical Practice and Private Clinics and Laboratories (Regulation) Ordinance 1982; verified 2026-12-23"
@@ -15928,7 +16006,10 @@ const CHUNKS = [
   "school nibondhon",
   "স্কুল খোলার অনুমতি",
   "EIIN স্কুল",
-  "কিন্ডারগার্টেন নিবন্ধন"
+  "কিন্ডারগার্টেন নিবন্ধন",
+  "প্রাইভেট স্কুল খুলতে",
+  "private school khulte",
+  "open a private school"
  ],
  "text": "- বেসরকারি স্কুল কোন কর্তৃপক্ষে নিবন্ধন/অনুমোদন নেবে তা স্তর অনুযায়ী ঠিক হয়: প্রাথমিক/কিন্ডারগার্টেনে প্রাথমিক শিক্ষা অধিদপ্তর, নিম্ন মাধ্যমিকে মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর (DSHE), মাধ্যমিক/উচ্চমাধ্যমিকে সংশ্লিষ্ট শিক্ষা বোর্ড।\n- সরকার/বোর্ড স্বীকৃত নয় এমন বেসরকারি স্কুলের নিবন্ধন চলে বেসরকারি স্কুল নিবন্ধন অধ্যাদেশ ১৯৬২ অনুযায়ী; নিবন্ধন ছাড়া স্কুল চালানো যায় না।\n- যাচাই হয়: ভবন ও পরিবেশ উপযুক্ত কি না, শিক্ষক যোগ্য ও পর্যাপ্ত কি না, বেতন-ফি সুবিধার তুলনায় অস্বাভাবিক কি না, অনুমোদিত পাঠ্যক্রম ও বই চলছে কি না।\n- বোর্ড স্বীকৃতি ও EIIN পেতে জমি/ভবন, শিক্ষক, শিক্ষার্থী সংখ্যা ও ফলাফলের শর্ত পূরণ করে পরিদর্শনে উত্তীর্ণ হতে হয়; শর্ত ও ফি CHECK OFFICIAL সংশ্লিষ্ট বোর্ড/DSHE (dshe.gov.bd) ও শিক্ষা মন্ত্রণালয়ে (moedu.gov.bd)।\n- অভিভাবক হিসেবে ভর্তির আগে স্কুলের নিবন্ধন/স্বীকৃতি ও EIIN আছে কি না যাচাই করুন—স্বীকৃতি না থাকলে বোর্ড পরীক্ষায় অংশ নিতে সমস্যা হতে পারে।\n- সতর্কতা: শুধু সাইনবোর্ড বা বিজ্ঞাপন দেখে ভর্তি করাবেন না; অনুমোদনের কাগজ দেখতে চান। তথ্যের জন্য 333।",
  "source": "Registration of Private Schools Ordinance 1962, DSHE (dshe.gov.bd), Ministry of Education (moedu.gov.bd), education boards; verified 2026-12-23"
@@ -15942,7 +16023,11 @@ const CHUNKS = [
   "coaching center niyom",
   "কোচিং নীতি ২০১২",
   "শিক্ষক কোচিং নিষেধ",
-  "কোচিং ব্যবসা বন্ধ নীতিমালা"
+  "কোচিং ব্যবসা বন্ধ নীতিমালা",
+  "কোচিং সেন্টার খুলতে",
+  "coaching centre khulte",
+  "open a coaching centre",
+  "coaching center khulte"
  ],
  "text": "- কোচিং সেন্টারের জন্য শিক্ষা মন্ত্রণালয়ের আলাদা লাইসেন্স ব্যবস্থা নেই; বাণিজ্যিক প্রতিষ্ঠান হিসেবে স্থানীয় কর্তৃপক্ষের ট্রেড লাইসেন্স নিয়ে অনেকে চালান—তাই 'মন্ত্রণালয় অনুমোদিত কোচিং' দাবি যাচাই করে নিন।\n- শিক্ষকদের কোচিং ব্যবসা বন্ধ নীতিমালা ২০১২ অনুযায়ী সরকারি/বেসরকারি প্রতিষ্ঠানের শিক্ষক নিজ প্রতিষ্ঠানের শিক্ষার্থীকে কোচিং করাতে পারেন না এবং বাণিজ্যিক কোচিং সেন্টারের মালিক/সংশ্লিষ্ট হতে পারেন না; উচ্চ আদালত এই নীতি বহাল রেখেছেন।\n- অন্য প্রতিষ্ঠানের সর্বোচ্চ ১০ জন শিক্ষার্থীকে প্রতিষ্ঠানপ্রধানের লিখিত অনুমতিতে পড়ানো যায়; দুর্বল শিক্ষার্থীদের জন্য অভিভাবকের আবেদনে প্রতিষ্ঠানের ভেতরে অতিরিক্ত ক্লাসের ব্যবস্থা আছে, ফির হার নীতিমালায় বাঁধা।\n- শিক্ষার্থীকে কোচিংয়ে যেতে বাধ্য করা, ক্লাসের সময় কোচিং চালানো বা প্রশ্নফাঁসের প্রচারণা নিয়মবিরুদ্ধ; পরীক্ষার সময় কোচিং বন্ধের নির্দেশনা আসতে পারে—CHECK OFFICIAL moedu.gov.bd-তে।\n- অভিভাবক/শিক্ষার্থী হিসেবে ভর্তির আগে ফি, ফেরতের নিয়ম, শিক্ষকের পরিচয় ও ব্যাচের আকার লিখিতভাবে জেনে নিন; বড় অঙ্কের অগ্রিম দেওয়ার আগে সতর্ক হোন।\n- সতর্কতা: 'প্রশ্ন কমন' বা 'নিশ্চিত A+' ধরনের প্রতিশ্রুতি বিশ্বাস করবেন না; স্কুল/কলেজের ক্লাসই মূল ভিত্তি। তথ্যের জন্য 333।",
  "source": "Ministry of Education coaching policy 2012 (moedu.gov.bd), High Court verdict 2019; verified 2026-12-23"
@@ -15955,7 +16040,10 @@ const CHUNKS = [
   "HSC science group subjects",
   "hsc biggan bibhag bishoy",
   "HSC পদার্থ রসায়ন জীববিজ্ঞান",
-  "HSC চতুর্থ বিষয় বিজ্ঞান"
+  "HSC চতুর্থ বিষয় বিজ্ঞান",
+  "HSC বিজ্ঞান বিভাগে",
+  "hsc biggan bibhage",
+  "hsc science group"
  ],
  "text": "- HSC-তে সব বিভাগের আবশ্যিক বিষয়: বাংলা (১ম ও ২য় পত্র), ইংরেজি (১ম ও ২য় পত্র) ও ICT (এক পত্র)।\n- বিজ্ঞান বিভাগের মূল বিষয় পদার্থবিজ্ঞান ও রসায়ন (প্রতিটি ১ম ও ২য় পত্র); জীববিজ্ঞান ও উচ্চতর গণিতের মধ্যে একটি আবশ্যিক ধারার ও অন্যটি সাধারণত চতুর্থ (ঐচ্ছিক) বিষয় হিসেবে নেওয়া হয়—কলেজভেদে সাজানো বদলাতে পারে।\n- চতুর্থ বিষয় হিসেবে কৃষি শিক্ষা, ভূগোল, মনোবিজ্ঞান, পরিসংখ্যান ইত্যাদিও থাকতে পারে, কলেজে কোন বিষয় চালু আছে তার ওপর নির্ভর করে।\n- মেডিকেল/ডেন্টাল ভর্তিতে জীববিজ্ঞান গুরুত্বপূর্ণ, প্রকৌশলে পদার্থ-রসায়ন-উচ্চতর গণিত—ভবিষ্যৎ লক্ষ্য অনুযায়ী চতুর্থ বিষয় বাছুন, শুধু সহজ ভেবে নয়।\n- ব্যবহারিক (practical) নম্বর বিজ্ঞান বিষয়গুলোতে থাকে; ল্যাব ক্লাস ও ব্যবহারিক খাতা নিয়মিত রাখুন।\n- বিষয়, সিলেবাস ও নম্বর বণ্টন বছরভেদে বদলাতে পারে—CHECK OFFICIAL নিজের শিক্ষা বোর্ড ও NCTB (nctb.gov.bd)-তে।",
  "source": "Education boards, NCTB (nctb.gov.bd); verified 2026-12-23"
@@ -15968,7 +16056,10 @@ const CHUNKS = [
   "HSC humanities group subjects",
   "hsc manobik bibhag bishoy",
   "HSC পৌরনীতি অর্থনীতি",
-  "HSC মানবিক চতুর্থ বিষয়"
+  "HSC মানবিক চতুর্থ বিষয়",
+  "HSC মানবিক বিভাগে",
+  "hsc manobik bibhage",
+  "hsc humanities group"
  ],
  "text": "- HSC-তে সব বিভাগের আবশ্যিক বিষয়: বাংলা (১ম ও ২য় পত্র), ইংরেজি (১ম ও ২য় পত্র) ও ICT (এক পত্র)।\n- মানবিক বিভাগে কলেজের চালু বিষয় থেকে তিনটি মূল বিষয় বাছতে হয়—যেমন পৌরনীতি ও সুশাসন, অর্থনীতি, ইতিহাস, ইসলামের ইতিহাস ও সংস্কৃতি, ভূগোল, সমাজবিজ্ঞান, সমাজকর্ম, যুক্তিবিদ্যা, মনোবিজ্ঞান, ইসলাম শিক্ষা।\n- আরও একটি বিষয় চতুর্থ (ঐচ্ছিক) হিসেবে নেওয়া হয়; কোন বিষয় কোন কলেজে আছে তা ভর্তির আগেই জেনে নিন, সব কলেজে সব বিষয় থাকে না।\n- বিশ্ববিদ্যালয়ে আইন, অর্থনীতি, রাষ্ট্রবিজ্ঞান, ইংরেজি, সাংবাদিকতাসহ অনেক বিষয়ে মানবিক থেকে যাওয়া যায়; ভর্তি পরীক্ষায় বাংলা-ইংরেজি-সাধারণ জ্ঞান গুরুত্বপূর্ণ।\n- অর্থনীতি বা ভূগোল নিলে কিছু বিশ্ববিদ্যালয়/বিষয়ে সুবিধা মিলতে পারে—লক্ষ্য অনুযায়ী বিষয় বাছুন।\n- বিষয় তালিকা ও সিলেবাস বদলাতে পারে—CHECK OFFICIAL নিজের শিক্ষা বোর্ড ও NCTB (nctb.gov.bd)-তে।",
  "source": "Education boards, NCTB (nctb.gov.bd); verified 2026-12-23"
@@ -15981,7 +16072,10 @@ const CHUNKS = [
   "HSC business studies subjects",
   "hsc bebshay shikkha bishoy",
   "HSC হিসাববিজ্ঞান ফিন্যান্স",
-  "HSC ব্যবসায় সংগঠন"
+  "HSC ব্যবসায় সংগঠন",
+  "HSC ব্যবসায় শিক্ষা বিভাগে",
+  "hsc bebshay shikkha bibhage",
+  "hsc business studies"
  ],
  "text": "- HSC-তে সব বিভাগের আবশ্যিক বিষয়: বাংলা (১ম ও ২য় পত্র), ইংরেজি (১ম ও ২য় পত্র) ও ICT (এক পত্র)।\n- ব্যবসায় শিক্ষা বিভাগের মূল বিষয়: হিসাববিজ্ঞান, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, এবং ফিন্যান্স, ব্যাংকিং ও বীমা অথবা উৎপাদন ব্যবস্থাপনা ও বিপণন—প্রতিটি ১ম ও ২য় পত্র।\n- চতুর্থ (ঐচ্ছিক) বিষয় হিসেবে বাকি ব্যবসায় বিষয়টি বা পরিসংখ্যান, অর্থনীতি, ভূগোল, কৃষি শিক্ষা ইত্যাদি নেওয়া যায়, কলেজে চালু থাকা সাপেক্ষে।\n- হিসাববিজ্ঞানে নিয়মিত অঙ্ক অনুশীলন জরুরি; বিশ্ববিদ্যালয়ের বিবিএ/ব্যবসায় অনুষদে ভর্তিতে হিসাববিজ্ঞান ও ইংরেজি-গণিতের প্রস্তুতি কাজে লাগে।\n- ব্যাংক/ব্যবসায় ক্যারিয়ারের লক্ষ্য থাকলে ফিন্যান্স, ব্যাংকিং ও বীমা বিষয়টি মূল বা চতুর্থ যেকোনোভাবে রাখা উপকারী হতে পারে।\n- বিষয় ও সিলেবাস বদলাতে পারে—CHECK OFFICIAL নিজের শিক্ষা বোর্ড ও NCTB (nctb.gov.bd)-তে।",
  "source": "Education boards, NCTB (nctb.gov.bd); verified 2026-12-23"
@@ -15994,7 +16088,10 @@ const CHUNKS = [
   "SSC science group subjects",
   "ssc biggan bibhag bishoy",
   "SSC পদার্থ রসায়ন জীববিজ্ঞান উচ্চতর গণিত",
-  "SSC চতুর্থ বিষয়"
+  "SSC চতুর্থ বিষয়",
+  "SSC বিজ্ঞান বিভাগে",
+  "ssc biggan bibhage",
+  "ssc science group"
  ],
  "text": "- SSC-তে সব বিভাগের আবশ্যিক বিষয়ের মধ্যে আছে বাংলা, ইংরেজি, গণিত, ICT, ধর্ম ও নৈতিক শিক্ষা; সঙ্গে শারীরিক শিক্ষা/ক্যারিয়ার শিক্ষার মতো বিষয়ও থাকে।\n- বিজ্ঞান বিভাগের গ্রুপ বিষয়: বাংলাদেশ ও বিশ্বপরিচয়, পদার্থবিজ্ঞান ও রসায়ন; জীববিজ্ঞান ও উচ্চতর গণিতের একটি মূল ধারায় ও অন্যটি সাধারণত চতুর্থ (ঐচ্ছিক) বিষয় হিসেবে নেওয়া হয়।\n- পদার্থ, রসায়ন, জীববিজ্ঞান ও উচ্চতর গণিতে ব্যবহারিক অংশ থাকে—ল্যাব ও ব্যবহারিক খাতা অবহেলা করবেন না।\n- HSC-তে বিজ্ঞান নিতে চাইলে উচ্চতর গণিত রাখা সুবিধাজনক, মেডিকেলের লক্ষ্য থাকলে জীববিজ্ঞান—দুটোই রাখা গেলে ভবিষ্যতের পথ খোলা থাকে।\n- বিভাগ বাছাই নবম শ্রেণিতেই হয়; গণিত ও বিজ্ঞানে ভিত্তি দুর্বল হলে শুধু চাপে বিজ্ঞান নিলে ফল খারাপ হতে পারে—শিক্ষকের পরামর্শ নিন।\n- বিষয়, সিলেবাস (পূর্ণ/সংক্ষিপ্ত) ও নম্বর বণ্টন বছরভেদে বদলায়—CHECK OFFICIAL নিজের শিক্ষা বোর্ড ও NCTB (nctb.gov.bd)-তে।",
  "source": "Education boards, NCTB (nctb.gov.bd); verified 2026-12-23"
@@ -16008,7 +16105,12 @@ const CHUNKS = [
   "bideshe porashona scholarship",
   "সরকারি স্কলারশিপ বিদেশ",
   "Chevening MEXT Commonwealth",
-  "moedu scholarship"
+  "moedu scholarship",
+  "বিদেশে স্কলারশিপ নিয়ে",
+  "bideshe scholarship niye",
+  "abroad on a scholarship",
+  "Chevening scholarship",
+  "MEXT scholarship"
  ],
  "text": "- বাংলাদেশি শিক্ষার্থীদের জন্য পরিচিত সরকারি/আন্তর্জাতিক স্কলারশিপের মধ্যে আছে Chevening ও Commonwealth (যুক্তরাজ্য), MEXT (জাপান), Australia Awards, DAAD (জার্মানি), GKS (কোরিয়া), চীনা সরকারি বৃত্তি, Stipendium Hungaricum, Türkiye Burslari ও Erasmus Mundus।\n- কিছু স্কলারশিপে আবেদন সরাসরি অফিসিয়াল পোর্টালে, কিছুতে শিক্ষা মন্ত্রণালয়ের মাধ্যমিক ও উচ্চশিক্ষা বিভাগের মনোনয়ন লাগে (যেমন Commonwealth, MEXT, Stipendium Hungaricum)—বিজ্ঞপ্তি দেখুন moedu.gov.bd-তে।\n- বেশিরভাগ পূর্ণ বৃত্তি স্নাতকোত্তর/গবেষণা পর্যায়ে; স্নাতকে সুযোগ তুলনামূলক কম ও প্রতিযোগিতা বেশি। ইংরেজি দক্ষতা (IELTS), ভালো ফলাফল ও উদ্দেশ্য বিবরণী (SOP) প্রায় সবখানেই লাগে।\n- আবেদনের সময়সীমা প্রতি বছর বদলায় এবং অনেকগুলো এক বছর আগেই বন্ধ হয়ে যায়—CHECK OFFICIAL সংশ্লিষ্ট স্কলারশিপের নিজস্ব ওয়েবসাইটে, কোনো এজেন্সির কথায় নয়।\n- কাগজ সাধারণত: পাসপোর্ট, সনদ ও নম্বরপত্রের সত্যায়িত কপি, IELTS স্কোর, সুপারিশপত্র, SOP/গবেষণা প্রস্তাব।\n- সতর্কতা: স্কলারশিপ পাইয়ে দেওয়ার নামে টাকা চাইলে বা ভুয়া অফার লেটার দিলে প্রতারণা হতে পারে; অফিসিয়াল ইমেইল/পোর্টাল ছাড়া পেমেন্ট করবেন না।",
  "source": "Ministry of Education SHED (moedu.gov.bd), Chevening/Commonwealth/MEXT official pages; verified 2026-12-23"
@@ -16022,7 +16124,11 @@ const CHUNKS = [
   "ielts prostuti",
   "IELTS পরীক্ষা ফি বাংলাদেশ",
   "British Council IDP IELTS",
-  "IELTS band score"
+  "IELTS band score",
+  "IELTS পরীক্ষা দিতে",
+  "ielts porikkha dite",
+  "take the ielts test",
+  "British Council IELTS"
  ],
  "text": "- IELTS ইংরেজি দক্ষতার পরীক্ষা, চারটি অংশ: Listening (প্রায় ৩০ মিনিট), Reading (৬০ মিনিট), Writing (৬০ মিনিট, ২টি task) ও Speaking (১১–১৪ মিনিট, পরীক্ষকের সঙ্গে মুখোমুখি)। স্কোর ০–৯ band-এ দেওয়া হয়।\n- Academic সংস্করণ বিশ্ববিদ্যালয় ভর্তিতে, General Training কাজ/অভিবাসনে; যুক্তরাজ্যের কিছু ভিসায় IELTS for UKVI লাগে—কোনটা লাগবে প্রতিষ্ঠান/ভিসার শর্ত দেখে ঠিক করুন।\n- বাংলাদেশে পরীক্ষা নেয় British Council ও IDP—পরীক্ষা একই, কেন্দ্র ও তারিখ অনুযায়ী বাছুন; বর্তমানে কম্পিউটারভিত্তিক পরীক্ষাই প্রচলিত। বুকিং শুধু অফিসিয়াল সাইটে (ielts.org থেকে সংশ্লিষ্ট প্রদানকারীর পোর্টাল)।\n- নিবন্ধনে পাসপোর্ট/স্মার্ট NID লাগে এবং পরীক্ষার দিন একই মূল কাগজ নিতে হয়; নামের বানান কাগজের সঙ্গে হুবহু মেলান।\n- ফি বদলাতে থাকে (সাম্প্রতিক হিসেবে প্রায় ৩১ হাজার টাকার কাছাকাছি দেখা গেছে)—CHECK OFFICIAL British Council/IDP বাংলাদেশের বুকিং পেজে পেমেন্টের আগে।\n- প্রস্তুতি: অফিসিয়াল নমুনা প্রশ্নে সময় ধরে mock test দিন, Writing-এ মতামত গুছিয়ে লেখা ও Speaking-এ নিয়মিত বলার অনুশীলন করুন; মুখস্থ উত্তর band বাড়ায় না।",
  "source": "IELTS (ielts.org), British Council Bangladesh, IDP Bangladesh; verified 2026-12-23"
@@ -16036,7 +16142,10 @@ const CHUNKS = [
   "freelancer milestone payment",
   "freelancer.com fee 10 percent",
   "freelancer bid balance 20 dollar",
-  "freelancer.com kaj pabo kivabe"
+  "freelancer.com kaj pabo kivabe",
+  "Freelancer.com-এ কাজ পাব",
+  "freelancer.com e bid",
+  "bid for jobs on Freelancer.com"
  ],
  "source": "Freelancer.com Fees and Charges page (freelancer.com/feesandcharges); verified 2026-12-23",
  "text": "- Freelancer.com-এ কাজ পেতে প্রোফাইল ও পোর্টফোলিও সাজিয়ে প্রজেক্টে বিড করতে হয়; বিডে দাম, সময় ও কাজটা কীভাবে করবেন তা পরিষ্কার লিখুন, কপি-পেস্ট বিডে সাড়া কম মেলে।\n- ফ্রি সদস্যদের বিড সংখ্যা সীমিত এবং বিড করতে অ্যাকাউন্টে ন্যূনতম ব্যালেন্স রাখার শর্ত থাকতে পারে—বর্তমান শর্ত CHECK OFFICIAL freelancer.com/feesandcharges-এ।\n- ফি: ফ্রিল্যান্সারের প্রজেক্ট ফি সাধারণত ১০% বা ন্যূনতম $৫ (যেটা বেশি), ফিক্সড-প্রাইস কাজ গ্রহণের সময় কাটে; হার বদলাতে পারে, বিডের আগে CHECK OFFICIAL করুন।\n- নিরাপত্তা: ক্লায়েন্ট Milestone Payment ফান্ড করলেই কাজ শুরু করুন; ফান্ড না করে ফাইল/সোর্স পাঠাবেন না, প্ল্যাটফর্মের বাইরে পেমেন্ট বা যোগাযোগে অ্যাকাউন্ট ঝুঁকিতে পড়ে।\n- সতর্কতা: কেউ অগ্রিম ফি, গিফট কার্ড বা ব্যাংক তথ্য চাইলে সেটা প্রতারণা; সন্দেহজনক প্রজেক্ট রিপোর্ট করুন।\n- টাকা তোলার মাধ্যম ও ন্যূনতম পরিমাণ দেশভেদে বদলায়—উইথড্রয়ের আগে CHECK OFFICIAL freelancer.com-এর ফি পেজে।",
@@ -16050,7 +16159,10 @@ const CHUNKS = [
   "sonchoyi hisab cholti hisab parthokko",
   "চলতি হিসাব কাদের জন্য",
   "সঞ্চয়ী হিসাবে সুদ",
-  "current account business Bangladesh"
+  "current account business Bangladesh",
+  "সঞ্চয়ী নাকি চলতি হিসাব",
+  "savings account naki current account",
+  "savings or a current account"
  ],
  "source": "Bangladesh Bank (bb.org.bd), NCTB Finance and Banking textbook; verified 2026-12-23",
  "text": "- সঞ্চয়ী হিসাব ব্যক্তির সঞ্চয় ও দৈনন্দিন লেনদেনের জন্য; ব্যালেন্সে সাধারণত সুদ/মুনাফা মেলে, তবে মাসে উত্তোলনের সংখ্যা/পরিমাণে ব্যাংকের নিয়ম থাকতে পারে।\n- চলতি হিসাব ব্যবসা ও ঘন ঘন লেনদেনের জন্য; সাধারণত সুদ মেলে না, কিন্তু জমা-উত্তোলন ও চেক লেনদেনে সুবিধা বেশি, শর্তসাপেক্ষে ওভারড্রাফট হতে পারে।\n- কোনটা খুলবেন: চাকরি/ব্যক্তিগত সঞ্চয় হলে সঞ্চয়ী, দোকান/ব্যবসার প্রতিদিনের লেনদেন হলে চলতি—ট্রেড লাইসেন্সসহ ব্যবসার কাগজ চলতি হিসাবে লাগতে পারে।\n- খরচ: হিসাব রক্ষণাবেক্ষণ ফি, ন্যূনতম ব্যালেন্স, চেক বই ও কার্ড ফি ব্যাংকভেদে আলাদা—খোলার আগে ব্যাংকের Schedule of Charges CHECK OFFICIAL করুন।\n- আবগারি শুল্ক ও উৎস কর সরকারি বিধি অনুযায়ী কাটতে পারে; বছরে মোট কত কাটবে তা ব্যাংক থেকে জেনে নিন।\n- সতর্কতা: অন্যের ব্যবসার লেনদেন নিজের ব্যক্তিগত হিসাবে চালাবেন না; হিসাবের তথ্য ও PIN কারো সঙ্গে শেয়ার করবেন না।",
@@ -16064,7 +16176,10 @@ const CHUNKS = [
   "bektigoto rin bank",
   "পার্সোনাল লোন কত পাওয়া যায়",
   "personal loan documents",
-  "জামানত ছাড়া ঋণ"
+  "জামানত ছাড়া ঋণ",
+  "পার্সোনাল লোন নিতে",
+  "personal loan nite",
+  "personal loan can I get"
  ],
  "source": "Bangladesh Bank BRPD-1 Circular Letter No. 15 (5 May 2026) via bb.org.bd, The Daily Star; verified 2026-12-23",
  "text": "- ব্যক্তিগত ঋণ ব্যাংক থেকে আয়ের ভিত্তিতে নেওয়া ঋণ; বাংলাদেশ ব্যাংকের বিধিতে জামানত ছাড়া সর্বোচ্চ ১০ লাখ টাকা ও জামানতসহ সর্বোচ্চ ৪০ লাখ টাকা পর্যন্ত সীমা আছে (তরল জামানতের ঋণ ব্যতিক্রম)—সীমা বদলাতে পারে, CHECK OFFICIAL bb.org.bd-তে।\n- কারা পাবেন: নিয়মিত আয় (চাকরি/ব্যবসা) থাকতে হয়; ব্যাংক CIB রিপোর্টে আগের ঋণ/কার্ড পরিশোধের রেকর্ড দেখে, খেলাপি থাকলে ঋণ মেলে না।\n- কাগজ সাধারণত NID, ছবি, e-TIN, বেতনের সনদ/পে-স্লিপ বা ট্রেড লাইসেন্স, ব্যাংক স্টেটমেন্ট, প্রয়োজনে জামিনদারের কাগজ—ব্যাংকভেদে আলাদা।\n- খরচ: সুদের হার, প্রসেসিং ফি, বীমা ও আগাম পরিশোধের ফি মিলিয়ে মোট খরচ হিসাব করুন; শুধু কিস্তি দেখে সিদ্ধান্ত নেবেন না, হার CHECK OFFICIAL সংশ্লিষ্ট ব্যাংকে।\n- সতর্কতা: অনুমোদনহীন ঋণ অ্যাপ বা অগ্রিম ফি চাওয়া ব্যক্তি থেকে ঋণ নেবেন না; শুধু বাংলাদেশ ব্যাংক অনুমোদিত ব্যাংক/আর্থিক প্রতিষ্ঠান থেকে নিন।\n- কিস্তি দেরি হলে জরিমানা ও CIB-তে খারাপ রেকর্ড হয়, যা ভবিষ্যতের সব ঋণে বাধা দেয়—আয়ের সঙ্গে মিলিয়ে কিস্তি ঠিক করুন।",
@@ -16078,7 +16193,9 @@ const CHUNKS = [
   "credit card kivabe pabo",
   "ক্রেডিট কার্ডের সুদ",
   "minimum due credit card",
-  "credit card e-TIN CIB"
+  "credit card e-TIN CIB",
+  "credit card pete chai",
+  "get a credit card"
  ],
  "source": "Bangladesh Bank credit card guidelines (bb.org.bd), The Business Standard, New Age; verified 2026-12-23",
  "text": "- ক্রেডিট কার্ড ব্যাংকের দেওয়া ঋণসীমা; কেনাকাটা করে পরে বিল দিতে হয়। আবেদনে বয়স কমপক্ষে ১৮ বছর, আয়, e-TIN ও পরিষ্কার CIB রেকর্ড লাগে—যোগ্যতা ব্যাংকভেদে আলাদা।\n- বাংলাদেশ ব্যাংকের বিধিতে কার্ডের ঋণসীমা ও সুদের সর্বোচ্চ হার নির্ধারিত (সুদ সর্বোচ্চ ২৫% পর্যন্ত হতে পারে); বর্তমান সীমা/হার CHECK OFFICIAL bb.org.bd ও নিজের ব্যাংকে।\n- বিলের পুরো টাকা নির্ধারিত তারিখে দিলে সাধারণত সুদ লাগে না; শুধু minimum due দিলে বাকি টাকায় সুদ জমতে থাকে—এটাই সবচেয়ে বড় ফাঁদ।\n- নগদ তোলা (cash advance)-এ সাধারণত প্রথম দিন থেকেই সুদ ও ফি লাগে; জরুরি ছাড়া কার্ড থেকে নগদ তুলবেন না।\n- খরচ: বার্ষিক ফি, লেট ফি ও অন্যান্য চার্জ কার্ড নেওয়ার আগে Schedule of Charges-এ CHECK OFFICIAL করুন; না বুঝে কার্ড সক্রিয় করবেন না।\n- সতর্কতা: OTP/PIN কাউকে দেবেন না, সন্দেহজনক লেনদেন বা কার্ড হারালে সঙ্গে সঙ্গে ব্যাংকের ২৪ ঘণ্টার হেল্পলাইনে ব্লক করুন।",
@@ -16092,7 +16209,10 @@ const CHUNKS = [
   "debit card lost block",
   "কার্ড হারিয়ে গেছে ব্লক",
   "atm card block helpline",
-  "নতুন কার্ড পেতে কতদিন"
+  "নতুন কার্ড পেতে কতদিন",
+  "ডেবিট কার্ডটা হারিয়ে গেছে",
+  "atm card hariye geche",
+  "lost my debit card"
  ],
  "source": "Bangladesh Bank CIPC (bb.org.bd, 16236), bank card safety guidance; verified 2026-12-23",
  "text": "- কার্ড হারালে বা চুরি হলে প্রথম কাজ: সঙ্গে সঙ্গে ব্যাংকের ২৪ ঘণ্টার হেল্পলাইন বা ব্যাংকের অ্যাপ থেকে কার্ড ব্লক/হটলিস্ট করুন; দেরি করলে অন্য কেউ টাকা তুলতে পারে।\n- ব্লকের সময় ব্যাংক যে রেফারেন্স নম্বর দেবে তা লিখে রাখুন; শেষ লেনদেনগুলো মিলিয়ে দেখুন, অচেনা লেনদেন থাকলে তখনই অভিযোগ করুন।\n- নতুন কার্ডের জন্য শাখায় NID নিয়ে আবেদন করুন; প্রতিস্থাপন ফি ও সময় ব্যাংকভেদে আলাদা—CHECK OFFICIAL নিজের ব্যাংকে।\n- কার্ডের সঙ্গে PIN লিখে রাখা থাকলে বা কেউ PIN জেনে থাকলে নতুন কার্ডে অবশ্যই নতুন PIN সেট করুন।\n- সতর্কতা: ব্যাংক কখনো ফোনে PIN/OTP চায় না; কেউ কার্ড ফেরত দেওয়ার কথা বলে তথ্য চাইলে দেবেন না।\n- অভিযোগে সমাধান না পেলে বাংলাদেশ ব্যাংকের CIPC হেল্পলাইন 16236-এ (কর্মদিবসে অফিস সময়ে) যোগাযোগ করা যায়।",
@@ -16106,7 +16226,10 @@ const CHUNKS = [
   "চেক লেখার নিয়ম",
   "account payee cheque",
   "bearer cheque Bangladesh",
-  "চেক হারালে stop payment"
+  "চেক হারালে stop payment",
+  "চেক কীভাবে লিখতে হয়",
+  "cheque kivabe likhte hoy",
+  "fill out a bank cheque"
  ],
  "source": "Bangladesh Bank (bb.org.bd) banking guidance, Negotiable Instruments Act practice; verified 2026-12-23",
  "text": "- চেক লেখার সময় প্রাপকের নাম, টাকার পরিমাণ কথায় ও অঙ্কে, তারিখ ও নিজের স্বাক্ষর (ব্যাংকে দেওয়া নমুনা স্বাক্ষরের মতো) পরিষ্কারভাবে লিখুন; কাটাকুটি থাকলে চেক ফেরত আসতে পারে।\n- নিরাপত্তার জন্য চেকে 'A/C Payee' লিখে দিন—তাহলে টাকা শুধু প্রাপকের ব্যাংক হিসাবে জমা হবে, নগদ তোলা যাবে না। Bearer চেক যে কারো হাতে গেলে ঝুঁকি বেশি।\n- হিসাবে পর্যাপ্ত টাকা না থাকলে চেক ডিজঅনার (ফেরত) হয়; এতে ফি, ব্যাংক রেকর্ড খারাপ ও আইনি মামলা পর্যন্ত হতে পারে—টাকা নিশ্চিত না হয়ে চেক দেবেন না।\n- খালি চেকে স্বাক্ষর করে কাউকে দেবেন না; চেক বই ও স্বাক্ষরের নমুনা নিরাপদে রাখুন, চেকের নম্বর ও কাকে দিলেন তা লিখে রাখুন।\n- চেক পাতা/বই হারালে সঙ্গে সঙ্গে ব্যাংকে stop payment নির্দেশ দিন; চার্জ ব্যাংকভেদে আলাদা, CHECK OFFICIAL নিজের ব্যাংকে।\n- নতুন চেক বইয়ের আবেদন শাখা/অ্যাপে করা যায়; ফি ও পাতার সংখ্যা ব্যাংক অনুযায়ী বদলায়।",
@@ -16120,7 +16243,9 @@ const CHUNKS = [
   "e-statement bank Bangladesh",
   "স্টেটমেন্ট তুলতে কি লাগে",
   "bank statement for visa loan",
-  "সিলযুক্ত স্টেটমেন্ট"
+  "সিলযুক্ত স্টেটমেন্ট",
+  "bank statement tulbo",
+  "bank statement for a visa"
  ],
  "source": "Bangladesh Bank (bb.org.bd), bank e-statement services; verified 2026-12-23",
  "text": "- ব্যাংক স্টেটমেন্ট হলো নির্দিষ্ট সময়ে হিসাবের সব জমা-উত্তোলন ও ব্যালেন্সের বিবরণী; ঋণ, ভিসা, টেন্ডার বা আয়ের প্রমাণে এটি লাগে।\n- পাওয়ার উপায়: ব্যাংকের অ্যাপ/ইন্টারনেট ব্যাংকিং থেকে e-statement নিজে ডাউনলোড করা যায়; শাখা থেকে নিলে NID ও হিসাবের তথ্য লাগতে পারে।\n- ভিসা/ঋণের জন্য সাধারণত ব্যাংকের সিল ও কর্মকর্তার স্বাক্ষরসহ স্টেটমেন্ট চাওয়া হয়—কোন ধরনের লাগবে তা আগে জেনে নিন।\n- খরচ: e-statement সাধারণত ফ্রি; শাখার ছাপানো/সিলযুক্ত কপিতে ব্যাংকভেদে ফি থাকতে পারে—CHECK OFFICIAL নিজের ব্যাংকের Schedule of Charges-এ।\n- স্টেটমেন্ট পেয়ে লেনদেন মিলিয়ে দেখুন; ভুল বা অচেনা লেনদেন থাকলে দ্রুত ব্যাংকে অভিযোগ করুন।\n- সতর্কতা: স্টেটমেন্টে আর্থিক তথ্য থাকে—অযাচাইকৃত ওয়েবসাইট/ব্যক্তিকে পাঠাবেন না, ভুয়া স্টেটমেন্ট বানানো অপরাধ।",
@@ -16134,7 +16259,9 @@ const CHUNKS = [
   "অভিবাসন ঋণ",
   "migration loan probashi",
   "pkb.gov.bd",
-  "probashi bank helpline 16238"
+  "probashi bank helpline 16238",
+  "probashi kallyan bank theke loan",
+  "loan from Probashi Kallyan Bank"
  ],
  "source": "Probashi Kallyan Bank (pkb.gov.bd), The Business Standard, Ministry of Expatriates' Welfare; verified 2026-12-23",
  "text": "- প্রবাসী কল্যাণ ব্যাংক (PKB) সরকারি বিশেষায়িত ব্যাংক, বিদেশগামী ও ফেরত আসা কর্মীদের জন্য; অফিসিয়াল ওয়েবসাইট pkb.gov.bd (pkbank.gov.bd নয়), হেল্পলাইন 16238।\n- অভিবাসন ঋণ: বৈধভাবে বিদেশে কাজে যাওয়ার খরচে জামানত ছাড়া সর্বোচ্চ ৩ লাখ টাকা, সরল সুদে (প্রকাশিত হার ৯%) সর্বোচ্চ ৩ বছর মেয়াদে পাওয়া যায়—হার/সীমা বদলাতে পারে, CHECK OFFICIAL pkb.gov.bd-তে।\n- যোগ্যতা: বয়স ১৮–৬০, সংশ্লিষ্ট শাখার এলাকার স্থায়ী বাসিন্দা, দুজন জামিনদার (একজন আর্থিকভাবে সক্ষম, একজন পরিবারের/নিকটাত্মীয়) লাগে।\n- কাগজ সাধারণত NID, পাসপোর্ট, ভিসা ও BMET কার্ডের কপি, ছবি, জামিনদারের কাগজ; শাখায় সঞ্চয়ী হিসাব খুলতে হয়—পূর্ণ তালিকা শাখা থেকে জেনে নিন।\n- ফেরত আসা কর্মীদের জন্য পুনর্বাসন ঋণের ব্যবস্থাও আছে; পরিমাণ ও শর্ত CHECK OFFICIAL pkb.gov.bd-তে।\n- সতর্কতা: দালালকে টাকা দেবেন না, সরাসরি শাখায় আবেদন করুন; প্রতারণা/অভিযোগে প্রবাস বন্ধু কল সেন্টার 16135-এ জানান।",
@@ -16148,7 +16275,10 @@ const CHUNKS = [
   "RL number check",
   "recruiting agency licence verify",
   "raims.oep.gov.bd",
-  "bmet agency list check"
+  "bmet agency list check",
+  "ম্যানপাওয়ার এজেন্সিটা আসল",
+  "manpower agency ta asol",
+  "check if a recruiting agency"
  ],
  "source": "BMET (bmet.gov.bd), RAIMS (raims.oep.gov.bd), Overseas Employment and Migrants Act 2013; verified 2026-12-23",
  "text": "- বিদেশে কাজে পাঠানোর বৈধ এজেন্সির সরকারি রিক্রুটিং লাইসেন্স (RL নম্বর) থাকতেই হবে; টাকা দেওয়ার আগে এজেন্সির পুরো নাম, RL নম্বর ও অফিসের ঠিকানা লিখে নিন।\n- যাচাই: BMET-এর RAIMS তালিকায় (raims.oep.gov.bd, bmet.gov.bd থেকে লিংক) RL নম্বর/নাম দিয়ে খুঁজুন; লাইসেন্সের অবস্থা Active ও মেয়াদ ভবিষ্যতের তারিখ পর্যন্ত আছে কিনা দেখুন।\n- নাম, ঠিকানা ও ফোন তালিকার সঙ্গে হুবহু মিলতে হবে; কাছাকাছি নামের ভুয়া প্রতিষ্ঠান থেকে সতর্ক থাকুন, অফিসে নিজে গিয়ে লাইসেন্সের কপি দেখুন।\n- সন্দেহ হলে জেলা কর্মসংস্থান ও জনশক্তি অফিসে (DEMO) খোঁজ নিন অথবা প্রবাস বন্ধু কল সেন্টার 16135-এ (টোল-ফ্রি) ফোন করুন।\n- সব টাকা রসিদসহ ব্যাংক/অফিসিয়াল মাধ্যমে দিন; রসিদ ছাড়া নগদ বা ব্যক্তিগত হিসাবে টাকা দেবেন না, চুক্তিপত্রের কপি নিজের কাছে রাখুন।\n- প্রতারণা হলে প্রমাণ (রসিদ, চুক্তি, মেসেজ) সংরক্ষণ করে BMET/DEMO ও থানায় অভিযোগ করুন; জরুরি প্রয়োজনে 999।",
@@ -16162,7 +16292,10 @@ const CHUNKS = [
   "fake visa check",
   "work visa verify embassy",
   "ভুয়া ভিসা চেনা",
-  "visa number check online"
+  "visa number check online",
+  "ভিসা দিয়েছে সেটা আসল কিনা",
+  "visa diyeche seta asol",
+  "verify if my work visa"
  ],
  "source": "BMET (bmet.gov.bd), destination-country embassy/visa portal guidance, Probash Bandhu 16135; verified 2026-12-23",
  "text": "- ভিসা সত্য কিনা তা শুধু যে দেশ ভিসা দিয়েছে সেই দেশই নিশ্চিত করতে পারে—তাদের অফিসিয়াল ভিসা-চেক পোর্টাল বা দূতাবাসের মাধ্যমে যাচাই করুন, এজেন্টের পাঠানো লিংকে নয়।\n- যাচাইয়ে ভিসা নম্বর ও পাসপোর্ট নম্বর দিয়ে নামের বানান, জন্মতারিখ, ভিসার ধরন, মেয়াদ ও নিয়োগকর্তা/স্পনসর মিলিয়ে দেখুন।\n- কাজের ভিসা হলে চুক্তিপত্রে নিয়োগকর্তার নাম, পদ ও বেতন ভিসার তথ্যের সঙ্গে মিলতে হবে; ভিজিট/ট্যুরিস্ট ভিসায় বিদেশে কাজ করা যায় না।\n- লাল সংকেত: এজেন্ট ভিসা নম্বর না দিয়ে শুধু ছবি/স্ক্রিনশট পাঠায়, টিকিট কাটার চাপ দেয়, বা পুরো টাকা আগেই চায়—তাহলে টাকা দেওয়া বন্ধ করুন।\n- বিদেশে কাজে যাওয়ার ক্ষেত্রে আসল ভিসার পাশাপাশি BMET-এর বহির্গমন ছাড়পত্র (স্মার্ট কার্ড) লাগে; ছাড়পত্র ছাড়া যাত্রা ঝুঁকিপূর্ণ।\n- সন্দেহ হলে প্রবাস বন্ধু কল সেন্টার 16135 বা সংশ্লিষ্ট দূতাবাসে খোঁজ নিন; টিকিট কাটার আগে ভিসার মেয়াদ আবার CHECK OFFICIAL করুন।",
@@ -16179,7 +16312,9 @@ const CHUNKS = [
   "passport e nam vul songshodhon",
   "epassport reissue correction",
   "পাসপোর্টে জন্মতারিখ ভুল",
-  "epassport.gov.bd correction"
+  "epassport.gov.bd correction",
+  "passport e namer banan vul",
+  "spelled wrong in my passport"
  ],
  "source": "Department of Immigration and Passports (epassport.gov.bd), Ministry of Home Affairs notification 2025; verified 2026-12-23",
  "text": "- পাসপোর্টে নাম/জন্মতারিখ/পিতা-মাতার নাম ভুল থাকলে আলাদা সংশোধন ফি নয়, re-issue আবেদন করে নতুন পাসপোর্ট নিতে হয়; আবেদন epassport.gov.bd-তে।\n- প্রাপ্তবয়স্কদের ক্ষেত্রে NID-এর তথ্যই চূড়ান্ত ধরা হয়—তাই পাসপোর্টের আগে NID ভুল থাকলে নির্বাচন কমিশনের মাধ্যমে NID সংশোধন করে নিন, নইলে আবেদন আটকে যাবে।\n- ধাপ: অনলাইনে re-issue বেছে পুরনো পাসপোর্টের তথ্য দিন, সংশোধিত তথ্য NID অনুযায়ী হুবহু লিখুন, পৃষ্ঠা/মেয়াদ/ডেলিভারির ধরন বেছে ফি পরিশোধ করুন, তারপর অফিসে বায়োমেট্রিক দিন।\n- কাগজ সাধারণত পুরনো পাসপোর্ট, NID, প্রয়োজনে শিক্ষাগত সনদ; স্বামী/স্ত্রীর নাম যোগ-বিয়োগে কাবিননামা/তালাকের কাগজ, ঠিকানা বদলে ঠিকানার প্রমাণ লাগতে পারে।\n- খরচ: পৃষ্ঠা (৪৮/৬৪), মেয়াদ (৫/১০ বছর) ও ডেলিভারির গতির ওপর পুরো re-issue ফি লাগে—বর্তমান ফি CHECK OFFICIAL epassport.gov.bd-তে।\n- সতর্কতা: নাম বদলালে পুরনো ভিসা/টিকিটে প্রভাব পড়তে পারে; ভুয়া ওয়েবসাইট বা দালাল এড়িয়ে শুধু অফিসিয়াল পোর্টালে পেমেন্ট করুন।",
@@ -16194,7 +16329,8 @@ const CHUNKS = [
   "charitrik sonod",
   "prottoyon.gov.bd",
   "চেয়ারম্যান চারিত্রিক সনদ",
-  "character certificate union parishad"
+  "character certificate union parishad",
+  "get a character certificate"
  ],
  "source": "Local Government Division e-Prottoyon (prottoyon.gov.bd), union parishad citizen charters; verified 2026-12-23",
  "text": "- চারিত্রিক সনদ হলো স্থানীয় সরকার প্রতিষ্ঠানের দেওয়া প্রাথমিক প্রত্যয়ন যে আপনি ওই এলাকার বাসিন্দা এবং স্থানীয়ভাবে আপনার বিরুদ্ধে জানা কোনো খারাপ তথ্য নেই; চাকরি, ভর্তি বা ভিসার কাগজে লাগতে পারে।\n- কোথায় পাবেন: নিজের ইউনিয়ন পরিষদ, পৌরসভা বা সিটি কর্পোরেশনের ওয়ার্ড কাউন্সিলর অফিসে; অনেক এলাকায় অনলাইনে আবেদন করা যায় সরকারি প্রত্যয়ন পোর্টালে prottoyon.gov.bd — আপনার এলাকা যুক্ত আছে কিনা পোর্টালেই দেখা যাবে।\n- কাগজপত্র: NID বা জন্ম নিবন্ধনের কপি, ছবি, চালু মোবাইল নম্বর; অনেক জায়গায় ওয়ার্ড সদস্যের সুপারিশ ও হালনাগাদ করের রসিদ চাওয়া হয়।\n- ধাপ: আবেদন জমা → অফিসের যাচাই → চেয়ারম্যান/কাউন্সিলরের সইসহ সনদ; সাধারণত দ্রুত পাওয়া যায়, তবে সময় অফিসভেদে বদলায়।\n- ফি: জাতীয় একক ফি নেই, এলাকাভেদে বিনামূল্যে বা নামমাত্র হতে পারে — অফিসের সিটিজেন চার্টার দেখুন, টাকা দিলে অবশ্যই রসিদ নিন, দালালকে টাকা দেবেন না।\n- সতর্কতা: চারিত্রিক সনদ আর পুলিশ ক্লিয়ারেন্স এক নয়; বিদেশ যাওয়া বা অনেক চাকরিতে পুলিশ ক্লিয়ারেন্স আলাদা করে লাগে। ফি ও নিয়ম CHECK OFFICIAL prottoyon.gov.bd ও নিজের অফিসে; সরকারি তথ্যে 333।",
@@ -16208,8 +16344,8 @@ const CHUNKS = [
   "income certificate Bangladesh",
   "ayer sonod",
   "বার্ষিক আয়ের সনদ",
-  "prottoyon.gov.bd",
-  "বৃত্তির জন্য আয়ের সনদ"
+  "বৃত্তির জন্য আয়ের সনদ",
+  "get an income certificate"
  ],
  "source": "Local Government Division e-Prottoyon (prottoyon.gov.bd), union parishad citizen charters; verified 2026-12-23",
  "text": "- আয়ের সনদে স্থানীয় সরকার প্রতিষ্ঠান প্রত্যয়ন করে আপনি বা আপনার পরিবারের মাসিক/বার্ষিক আয় কত; বৃত্তি, ফি মওকুফ, ভাতা, ঋণ বা ভিসার আবেদনে লাগে। কোনটা লাগবে — মাসিক না বার্ষিক — আবেদনকারী প্রতিষ্ঠান থেকে আগে জেনে নিন।\n- কোথায় পাবেন: নিজের ঠিকানার ইউনিয়ন পরিষদ (চেয়ারম্যান), পৌরসভা (মেয়র/কাউন্সিলর) বা সিটি কর্পোরেশনের ওয়ার্ড কাউন্সিলর অফিসে; অনেক এলাকায় অনলাইনে prottoyon.gov.bd পোর্টালে আবেদন করা যায়।\n- কাগজপত্র: NID বা জন্ম নিবন্ধন, ছবি, ঠিকানার প্রমাণ; থাকলে বেতন স্লিপ, ব্যবসা বা পেশার প্রমাণ — অফিস যাচাই করে আয় বসায়।\n- ধাপ: আবেদন (অনলাইন/অফিসে) → যাচাই → সইসহ সনদ সংগ্রহ; অনলাইনে আবেদন করলে আবেদনের কপি প্রিন্ট করে রাখুন।\n- ফি এলাকা ও সনদের ধরনভেদে বদলায়, জাতীয় একক ফি নেই — পোর্টালে/সিটিজেন চার্টারে দেখুন, রসিদ নিন।\n- সতর্কতা: ভুয়া বা কমিয়ে দেখানো আয় সনদ দিলে বৃত্তি/ভাতা বাতিল ও আইনি জটিলতা হতে পারে; কর রিটার্নের তথ্যের সঙ্গে মিল রাখুন। ফি ও নিয়ম CHECK OFFICIAL prottoyon.gov.bd; সরকারি তথ্যে 333।",
@@ -16224,7 +16360,10 @@ const CHUNKS = [
   "vgf chal",
   "ভিজিএফ চাল কত কেজি",
   "ddm.gov.bd",
-  "ঈদে ভিজিএফ চাল"
+  "ঈদে ভিজিএফ চাল",
+  "ঈদে সরকারি চালের কার্ড",
+  "vgf er chal",
+  "get VGF rice"
  ],
  "source": "Ministry of Disaster Management and Relief / DDM (ddm.gov.bd), World Bank VGF program brief; verified 2026-12-23",
  "text": "- ভিজিএফ (VGF = Vulnerable Group Feeding) হলো দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়ের মানবিক খাদ্য সহায়তা: দরিদ্র ও দুর্যোগে ক্ষতিগ্রস্ত পরিবারকে বিনামূল্যে চাল/গম দেওয়া হয়, সাধারণত ঈদ ও দুর্যোগের সময় বরাদ্দ অনুযায়ী।\n- এটি সবার জন্য নিয়মিত মাসিক রেশন কার্ড নয়; কোন সময়ে, কোন এলাকায়, কত কেজি দেওয়া হবে তা সরকারি বরাদ্দ ও নির্দেশনায় ঠিক হয় — পরিমাণ প্রতি বার একই থাকে না।\n- তালিকা তৈরি হয় স্থানীয়ভাবে: ইউনিয়ন পরিষদ/পৌরসভা ও উপজেলা প্রশাসনের যাচাইয়ে দুস্থ ও অতিদরিদ্র পরিবার বাছাই করা হয়; খোলা অনলাইন আবেদনে নাম ওঠে না।\n- যোগ্য মনে হলে নিজের ইউনিয়ন পরিষদ/ওয়ার্ড ও উপজেলা দুর্যোগ ব্যবস্থাপনা অফিসে খোঁজ নিন; NID ও পরিবারের তথ্য প্রস্তুত রাখুন।\n- তালিকায় নাম তুলতে বা কার্ড পেতে কাউকে টাকা দেবেন না; অনিয়ম দেখলে উপজেলা প্রশাসন বা 333-এ অভিযোগ করুন।\n- বরাদ্দ, পরিমাণ ও যোগ্যতার শর্ত বদলাতে পারে — CHECK OFFICIAL ddm.gov.bd ও স্থানীয় প্রশাসনের নোটিশে।",
@@ -16238,7 +16377,10 @@ const CHUNKS = [
   "ashrayan project house",
   "ashrayan ghor",
   "ভূমিহীন গৃহহীন ঘর",
-  "সরকারি ঘর পাওয়ার নিয়ম"
+  "সরকারি ঘর পাওয়ার নিয়ম",
+  "সরকারি ঘর পাওয়ার উপায়",
+  "sarkari ghor pawar upay",
+  "house under the Ashrayan project"
  ],
  "source": "Ashrayan project / district and upazila administration notices, news reporting on current status; verified 2026-12-23",
  "text": "- আশ্রয়ণ প্রকল্পে ভূমিহীন ও গৃহহীন পরিবারকে জমিসহ ঘর দিয়ে পুনর্বাসন করা হয়; ১৯৯৭ সাল থেকে চলা এই প্রকল্পে ধাপে ধাপে অনেক পরিবার ঘর পেয়েছে।\n- সবার জন্য খোলা অনলাইন আবেদন ফরম নেই: উপজেলা পর্যায়ের কমিটি যাচাই করে ভূমিহীন-গৃহহীনদের তালিকা তৈরি করে, তালিকায় নাম উঠলেই বরাদ্দের প্রশ্ন আসে।\n- যোগ্য মনে হলে নিজের ইউনিয়ন পরিষদ ও উপজেলা প্রশাসন/ভূমি অফিসে খোঁজ নিন; পরিবার প্রধানের NID, জন্ম নিবন্ধন, ছবি ও ভূমিহীন অবস্থার তথ্য প্রস্তুত রাখুন।\n- ঘর ও জমির পরিমাণ, বরাদ্দের ধাপ এবং প্রকল্পের বর্তমান গতি সময় ও এলাকাভেদে বদলায় — পুরনো খবর বা ফেসবুক পোস্ট দেখে নিশ্চিত হবেন না।\n- সতর্কতা: ঘর পাইয়ে দেওয়ার নামে কেউ টাকা চাইলে দেবেন না, এটি প্রতারণার সাধারণ ফাঁদ; অভিযোগ উপজেলা প্রশাসন বা 333-এ জানান।\n- বর্তমান অবস্থা ও তালিকার নিয়ম CHECK OFFICIAL নিজের উপজেলা প্রশাসন ও জেলা প্রশাসনের নোটিশে।",
@@ -16252,7 +16394,10 @@ const CHUNKS = [
   "diabetes control bangla",
   "diabetes hole ki korbo",
   "রক্তে সুগার কমানোর উপায়",
-  "diabetes lokkhon"
+  "diabetes lokkhon",
+  "ডায়াবেটিস ধরা পড়েছে",
+  "diabetes dhora poreche",
+  "diagnosed with diabetes"
  ],
  "source": "WHO diabetes fact sheet, DGHS; verified 2026-12-23",
  "text": "- ডায়াবেটিসে শরীর ইনসুলিন ঠিকমতো তৈরি বা ব্যবহার করতে পারে না, ফলে রক্তে সুগার বেড়ে যায়। লক্ষণ হতে পারে বেশি তৃষ্ণা, ঘন ঘন প্রস্রাব, ঝাপসা দেখা, ক্লান্তি ও অকারণে ওজন কমা; টাইপ-২ ডায়াবেটিসে অনেকদিন লক্ষণ নাও থাকতে পারে।\n- নিশ্চিত হতে রক্ত পরীক্ষা লাগে — ফার্মেসির একবারের মাপে নিজে রোগ নির্ণয় বা ওষুধ শুরু/বন্ধ করবেন না, চিকিৎসকের পরামর্শ নিন।\n- নিয়ন্ত্রণের ভিত্তি: পরিমিত খাবার (মিষ্টি পানীয় ও অতিরিক্ত ভাত-রুটি কম), নিয়মিত হাঁটা/ব্যায়াম, ওজন নিয়ন্ত্রণ, ধূমপান ছাড়া এবং চিকিৎসকের দেওয়া ওষুধ নিয়মিত খাওয়া।\n- নিয়মিত সুগার, রক্তচাপ, চোখ, কিডনি ও পায়ের পরীক্ষা করান; পায়ে ক্ষত হলে অবহেলা করবেন না, কারণ ডায়াবেটিসে ক্ষত শুকাতে দেরি হয়।\n- বিপদচিহ্ন: খুব বেশি সুগারের সঙ্গে বমি, পেটব্যথা, দ্রুত শ্বাস, অতিরিক্ত ঘুমঘুম ভাব বা অজ্ঞান হলে সঙ্গে সঙ্গে হাসপাতালে যান, জরুরিতে 999।\n- পরামর্শের জন্য স্বাস্থ্য বাতায়ন 16263; ওষুধের ডোজ নিজে বদলাবেন না।",
@@ -16266,7 +16411,10 @@ const CHUNKS = [
   "high blood pressure bangla",
   "pressure beshi hole ki korbo",
   "রক্তচাপ কত হলে বিপদ",
-  "hypertension control"
+  "hypertension control",
+  "প্রেশার সবসময় বেশি",
+  "pressure sobsomoy beshi",
+  "blood pressure is always high"
  ],
  "source": "WHO hypertension fact sheet, DGHS; verified 2026-12-23",
  "text": "- উচ্চ রক্তচাপ (হাইপারটেনশন) মানে ধমনিতে রক্তের চাপ স্বাভাবিকের চেয়ে বেশি থাকা; বেশিরভাগ মানুষের কোনো লক্ষণ থাকে না, তাই মেপে না দেখলে বোঝা যায় না।\n- একবারের মাপে সিদ্ধান্ত নয়: শান্ত হয়ে বসে সঠিক মাপের কাফে কয়েকবার মাপুন, বেশি থাকলে চিকিৎসক নিশ্চিত করবেন।\n- নিয়ন্ত্রণে সাহায্য করে: লবণ কম খাওয়া, ওজন নিয়ন্ত্রণ, নিয়মিত হাঁটা, ধূমপান ও তামাক ছাড়া, মদ এড়ানো এবং পর্যাপ্ত ঘুম।\n- চিকিৎসক ওষুধ দিলে প্রতিদিন নিয়মিত খান; চাপ স্বাভাবিক লাগলেও নিজে থেকে ওষুধ বন্ধ বা ডোজ বদলাবেন না।\n- অনিয়ন্ত্রিত রক্তচাপে হার্ট অ্যাটাক, স্ট্রোক ও কিডনি ক্ষতির ঝুঁকি বাড়ে, তাই নিয়মিত চেকআপ জরুরি।\n- বিপদচিহ্ন: প্রচণ্ড মাথাব্যথা, বুকব্যথা, শ্বাসকষ্ট, ঝাপসা দেখা বা শরীরের একপাশ দুর্বল হলে দেরি না করে হাসপাতালে যান, জরুরিতে 999; পরামর্শে স্বাস্থ্য বাতায়ন 16263।",
@@ -16280,7 +16428,10 @@ const CHUNKS = [
   "heart disease symptoms bangla",
   "hridrog lokkhon",
   "বুকে ব্যথা হাঁটলে শ্বাসকষ্ট",
-  "heart failure symptoms"
+  "heart failure symptoms",
+  "হাঁটলেই বুকে ব্যথা",
+  "hatlei buke betha",
+  "breathlessness when walking"
  ],
  "source": "WHO cardiovascular diseases fact sheet, DGHS; verified 2026-12-23",
  "text": "- হৃদরোগ একটাই রোগ নয়: হার্টের ধমনি সরু হওয়া, হার্ট ফেইলিওর, অনিয়মিত হৃৎস্পন্দনসহ নানা ধরন আছে, তাই লক্ষণও ধরনভেদে বদলায়।\n- সাধারণ সতর্ক লক্ষণ: হাঁটলে বা পরিশ্রমে বুকে চাপ/ব্যথা, শ্বাসকষ্ট, অস্বাভাবিক ক্লান্তি, বুক ধড়ফড়, পা ফোলা বা শুয়ে থাকলে শ্বাসকষ্ট বেড়ে যাওয়া।\n- এমন লক্ষণ বারবার হলে নিজে ওষুধ না খেয়ে চিকিৎসক দেখান; ECG, রক্ত পরীক্ষা বা ইকোসহ পরীক্ষা লাগবে কিনা চিকিৎসক ঠিক করবেন।\n- ঝুঁকি কমাতে ধূমপান ছাড়ুন, রক্তচাপ ও ডায়াবেটিস নিয়ন্ত্রণে রাখুন, লবণ-চর্বি কম খান এবং নিয়মিত হাঁটুন।\n- বিপদচিহ্ন: বুকে চাপা ব্যথা হাত/চোয়াল/পিঠে ছড়ানো, ঘাম, বমি ভাব বা শ্বাসকষ্ট হলে হার্ট অ্যাটাক হতে পারে — সঙ্গে সঙ্গে 999-এ কল করে হাসপাতালে যান, নিজে গাড়ি চালাবেন না।\n- পরামর্শের জন্য স্বাস্থ্য বাতায়ন 16263; বুকব্যথাকে গ্যাস্ট্রিক ভেবে দেরি করবেন না।",
@@ -16294,7 +16445,10 @@ const CHUNKS = [
   "depression bangla help",
   "bishonnota",
   "মন খারাপ দুই সপ্তাহ",
-  "depression lokkhon"
+  "depression lokkhon",
+  "দুই সপ্তাহ ধরে মন খুব খারাপ",
+  "kono kaje agroho pachhi na",
+  "felt depressed and lost interest"
  ],
  "source": "WHO depression fact sheet, DGHS Shastho Batayon 16263; verified 2026-12-23",
  "text": "- বিষণ্নতা সাধারণ মন খারাপ নয়: প্রায় প্রতিদিন মন খারাপ/শূন্য লাগা বা আগের পছন্দের কাজে আগ্রহ হারানো অন্তত দুই সপ্তাহ ধরে থাকলে এটি বিষণ্নতা হতে পারে।\n- অন্য লক্ষণ: ঘুম ও খিদের পরিবর্তন, অতিরিক্ত ক্লান্তি, মনোযোগ কমা, নিজেকে মূল্যহীন মনে হওয়া, ভবিষ্যৎ নিয়ে হতাশা।\n- এটি দুর্বলতা বা লজ্জার বিষয় নয়, চিকিৎসায় ভালো হয়; উপজেলা/জেলা হাসপাতাল বা মানসিক স্বাস্থ্য বিশেষজ্ঞের কাছে যান, শুরুতে স্বাস্থ্য বাতায়ন 16263-তে পরামর্শ নিতে পারেন।\n- নিজের যত্ন: নিয়মিত ঘুম ও খাবার, প্রতিদিন কিছুটা হাঁটা, বিশ্বস্ত মানুষের সঙ্গে যোগাযোগ রাখা, মদ/নেশা এড়ানো — এগুলো চিকিৎসার সহায়ক, বিকল্প নয়।\n- মানসিক রোগের ওষুধ নিজে শুরু বা হঠাৎ বন্ধ করবেন না; শুধু চিকিৎসকের পরামর্শে খান।\n- বিপদচিহ্ন: নিজেকে ক্ষতি করা বা আত্মহত্যার চিন্তা এলে একা থাকবেন না — বিশ্বস্ত কাউকে জানান, সঙ্গে সঙ্গে 999-এ কল করুন বা কাছের হাসপাতালের জরুরি বিভাগে যান।",
@@ -16308,7 +16462,9 @@ const CHUNKS = [
   "anxiety bangla help",
   "udbeg",
   "অতিরিক্ত দুশ্চিন্তা",
-  "panic attack hole ki korbo"
+  "panic attack hole ki korbo",
+  "sobsomoy otirikto dushchinta",
+  "feel anxious all the time"
  ],
  "source": "WHO mental disorders fact sheet (anxiety disorders), DGHS Shastho Batayon 16263; verified 2026-12-23",
  "text": "- উদ্বেগ মানে অতিরিক্ত ভয় ও দুশ্চিন্তা যা নিয়ন্ত্রণ করা কঠিন এবং পড়াশোনা, কাজ বা ঘুমে ব্যাঘাত ঘটায়; মাঝে মাঝে দুশ্চিন্তা স্বাভাবিক, কিন্তু দীর্ঘদিন চললে চিকিৎসা দরকার হতে পারে।\n- লক্ষণ হতে পারে অস্থিরতা, মনোযোগে সমস্যা, পেশিতে টান, ঘুমের সমস্যা, বুক ধড়ফড় বা হঠাৎ তীব্র ভয়ের আক্রমণ (প্যানিক অ্যাটাক)।\n- প্যানিকের সময় ধীরে গভীর শ্বাস নিন, বসে পড়ুন এবং মনে রাখুন এটি সাধারণত কিছুক্ষণে কমে; তবে প্রথমবার বুকব্যথা/শ্বাসকষ্ট হলে হার্টের সমস্যা বাদ দিতে হাসপাতালে পরীক্ষা করান।\n- সাহায্য করে: নিয়মিত ঘুম, ব্যায়াম, চা-কফি ও নেশা কমানো, দুশ্চিন্তার সময় নির্দিষ্ট করে ভাবা এবং বিশ্বস্ত মানুষের সঙ্গে কথা বলা।\n- উদ্বেগ দৈনন্দিন জীবন থামিয়ে দিলে চিকিৎসক/মানসিক স্বাস্থ্য বিশেষজ্ঞ দেখান; কথা-ভিত্তিক থেরাপি কার্যকর, ওষুধ লাগলে শুধু চিকিৎসকের পরামর্শে।\n- নিজেকে ক্ষতির চিন্তা এলে সঙ্গে সঙ্গে 999-এ কল করুন; পরামর্শে স্বাস্থ্য বাতায়ন 16263।",
@@ -16322,7 +16478,9 @@ const CHUNKS = [
   "first aid box contents",
   "first aid baksho",
   "বাসার ফার্স্ট এইড বক্স",
-  "home first aid kit"
+  "home first aid kit",
+  "ফার্স্ট এইড বক্সে কী কী",
+  "first aid box e ki ki"
  ],
  "source": "American Red Cross / Canadian Red Cross first aid kit contents; verified 2026-12-23",
  "text": "- বাসায় একটি প্রাথমিক চিকিৎসা বাক্স রাখুন সবার জানা, শিশুদের নাগালের বাইরের জায়গায়; গাড়ি বা কর্মস্থলেও ছোট একটি রাখা ভালো।\n- মূল জিনিস: নানা মাপের ব্যান্ড-এইড, জীবাণুমুক্ত গজ প্যাড, রোলার ব্যান্ডেজ, ত্রিকোণ ব্যান্ডেজ, আঠালো টেপ, অ্যান্টিসেপটিক ওয়াইপ/সাবান, একবার ব্যবহারের গ্লাভস।\n- আরও রাখুন: কাঁচি, চিমটা (টুইজার), সেফটি পিন, থার্মোমিটার, ঠান্ডা কমপ্রেস/আইস প্যাক এবং প্রাথমিক চিকিৎসার নির্দেশিকা বই বা কার্ড।\n- বাক্সে জরুরি নম্বরের তালিকা রাখুন: 999, স্বাস্থ্য বাতায়ন 16263, কাছের হাসপাতাল ও পরিবারের নম্বর; নিয়মিত ওষুধ থাকলে আলাদা করে চিহ্নিত রাখুন।\n- মেয়াদ শেষের তারিখ মাঝে মাঝে দেখুন, ব্যবহারের পর শেষ হয়ে যাওয়া জিনিস আবার ভরে রাখুন; ভেজা বা নোংরা ব্যান্ডেজ ব্যবহার করবেন না।\n- সতর্কতা: বাক্স প্রাথমিক সাহায্যের জন্য, চিকিৎসার বিকল্প নয় — বেশি রক্তপাত, অজ্ঞান, শ্বাসকষ্ট বা বড় পোড়ায় 999-এ কল করে হাসপাতালে যান। ওষুধ শিশুদের হাতের নাগালে রাখবেন না।",
@@ -16336,7 +16494,10 @@ const CHUNKS = [
   "online shopping fraud Bangladesh",
   "online kenakata protarona",
   "ফেসবুক পেজ টাকা নিয়ে পণ্য দেয়নি",
-  "অগ্রিম টাকা দিয়ে পণ্য পাইনি"
+  "অগ্রিম টাকা দিয়ে পণ্য পাইনি",
+  "টাকা দিয়েছি কিন্তু পণ্য পাইনি",
+  "taka diyechi kintu ponno paini",
+  "paid an online shop but never received"
  ],
  "source": "DNCRP (dncrp.gov.bd, dncrp.com, hotline 16121), Consumers' Right Protection Act 2009 sec 60; verified 2026-12-23",
  "text": "- সতর্ক সংকেত: অস্বাভাবিক কম দাম, শুধু অগ্রিম বিকাশ/নগদে টাকা চাওয়া, পেজের ঠিকানা-ফোন না থাকা, তাড়াহুড়া করে পেমেন্ট চাপ দেওয়া এবং OTP/পিন চাওয়া।\n- নিরাপদ কেনাকাটা: পরিচিত ওয়েবসাইট/পেজ থেকে কিনুন, ক্যাশ অন ডেলিভারি থাকলে তা বেছে নিন, পণ্য হাতে পেয়ে যাচাই করে টাকা দিন এবং অর্ডারের স্ক্রিনশট ও রসিদ রেখে দিন।\n- প্রতারণা হলে প্রমাণ গুছিয়ে রাখুন: পেজ/ওয়েবসাইটের লিংক, কথোপকথনের স্ক্রিনশট, পেমেন্টের ট্রানজেকশন নম্বর ও তারিখ।\n- অভিযোগ: জাতীয় ভোক্তা-অধিকার সংরক্ষণ অধিদপ্তরের হটলাইন 16121-এ পরামর্শ নিন এবং লিখিত/অনলাইন অভিযোগ করুন dncrp.com পোর্টালে; ঘটনার ৩০ দিনের মধ্যে অভিযোগ করা জরুরি।\n- টাকা পাঠানো মোবাইল ব্যাংকিং/ব্যাংকেও দ্রুত জানান, হিসাব সুরক্ষিত করতে পিন/পাসওয়ার্ড বদলে ফেলুন; OTP কাউকে দেবেন না।\n- বড় অঙ্কের প্রতারণা বা হুমকি থাকলে নিকটস্থ থানায় জিডি/অভিযোগ করুন; জরুরি বিপদে 999।",
@@ -16351,7 +16512,10 @@ const CHUNKS = [
   "dropshipping Bangladesh",
   "dropshipping business bd",
   "dropshiping kivabe shuru korbo",
-  "সাপ্লায়ার দিয়ে অনলাইন ব্যবসা"
+  "সাপ্লায়ার দিয়ে অনলাইন ব্যবসা",
+  "ড্রপশিপিং ব্যবসা কিভাবে",
+  "dropshipping kivabe shuru",
+  "dropshipping business in bangladesh"
  ],
  "text": "- ড্রপশিপিং মানে নিজের গুদামে পণ্য না রেখে অর্ডার পেলে সাপ্লায়ার/পাইকারি বিক্রেতা সরাসরি ক্রেতার কাছে পণ্য পাঠায়; বিক্রেতা মার্কেটিং, অর্ডার ও গ্রাহকসেবার দায়িত্বে থাকে।\n- শুরুতে নির্ভরযোগ্য সাপ্লায়ারের সঙ্গে লিখিতভাবে ঠিক করুন: পাইকারি দাম, মান, প্যাকেজিং, ডেলিভারির সময়, রিটার্ন/বদলির খরচ কে দেবে এবং COD টাকা কবে পাবেন।\n- বাংলাদেশের ভেতরের সাপ্লায়ার হলে কুরিয়ার ও COD সুবিধা সহজ; বিদেশ থেকে পণ্য এলে কাস্টমস শুল্ক, আমদানি বিধি ও দীর্ঘ ডেলিভারি সময়ের কথা ক্রেতাকে আগেই স্পষ্ট জানাতে হবে।\n- ব্যবসা বড় হলে ট্রেড লাইসেন্স, e-TIN ও অনলাইন বিক্রেতার DBID লাগতে পারে—বর্তমান নিয়ম CHECK OFFICIAL বাণিজ্য মন্ত্রণালয়/স্থানীয় কর্তৃপক্ষের সাইটে।\n- সাধারণ ভুল: সাপ্লায়ারের ছবি দেখেই বিজ্ঞাপন দেওয়া, নিজে নমুনা পণ্য না দেখা, ডেলিভারি সময় গোপন করা—এতে রিটার্ন ও অভিযোগ বাড়ে।\n- সতর্কতা: 'ঘরে বসে দ্রুত ধনী' কোর্স, নিষিদ্ধ/নকল পণ্য ও অন্যের ব্র্যান্ডের ছবি ব্যবহার এড়িয়ে চলুন; আয়ের কোনো নিশ্চয়তা নেই। ভোক্তা অভিযোগে DNCRP হটলাইন 16121।",
  "source": "Ministry of Commerce DBID guidance, DNCRP 16121, Bangladesh Bank payment rules (bb.org.bd) ; verified 2026-12-23"
@@ -16365,7 +16529,9 @@ const CHUNKS = [
   "cash on delivery Bangladesh",
   "cod delivery charge",
   "cash on delivery kivabe",
-  "পণ্য হাতে পেয়ে টাকা দেওয়া"
+  "পণ্য হাতে পেয়ে টাকা দেওয়া",
+  "cash on delivery te taka",
+  "how does cash on delivery"
  ],
  "text": "- ক্যাশ অন ডেলিভারি (COD) মানে ক্রেতা পণ্য হাতে পেয়ে ডেলিভারি ম্যান/কুরিয়ারকে নগদ বা অনুমোদিত ডিজিটাল মাধ্যমে দাম পরিশোধ করেন; এতে ক্রেতার আস্থা বাড়ে।\n- বিক্রেতার ধাপ: অর্ডার ফোনে নিশ্চিত করুন, পণ্যের দাম ও ডেলিভারি চার্জ আলাদা করে স্পষ্ট জানান, তারপর কুরিয়ারে পাঠিয়ে ট্র্যাকিং নম্বর ক্রেতাকে দিন।\n- কুরিয়ার COD টাকা সংগ্রহ করে চুক্তি অনুযায়ী নির্দিষ্ট দিনে বিক্রেতার ব্যাংক/মোবাইল ব্যাংকিং হিসাবে পাঠায়; COD ফি ও রিটার্ন চার্জ কুরিয়ারভেদে আলাদা—চুক্তিতে লিখিত রাখুন।\n- ঝুঁকি: ক্রেতা পণ্য না নিলে যাওয়া-আসার ডেলিভারি খরচ বিক্রেতার ক্ষতি হয়; তাই ভুয়া অর্ডার কমাতে ফোনে যাচাই করুন, প্রয়োজনে শুধু ডেলিভারি চার্জ অগ্রিম নেওয়ার শর্ত আগেই জানান।\n- ক্রেতা হিসেবে প্যাকেটের অবস্থা দেখে টাকা দিন, মেমো/রসিদ রাখুন; পার্সেল খুলে দেখা যাবে কিনা তা কুরিয়ারের নীতিমালার ওপর নির্ভর করে—অর্ডারের আগেই জেনে নিন।\n- প্রতারণা বা ভুল পণ্যে প্রথমে বিক্রেতা ও কুরিয়ারে অভিযোগ করুন; সমাধান না হলে ভোক্তা অধিকার অধিদপ্তর (DNCRP) হটলাইন 16121।",
  "source": "DNCRP consumer hotline 16121, courier COD practice in Bangladesh ; verified 2026-12-23"
@@ -16379,7 +16545,9 @@ const CHUNKS = [
   "sslcommerz merchant account",
   "payment gateway Bangladesh",
   "sslcommerz kivabe nibo",
-  "অনলাইন পেমেন্ট নেওয়ার উপায়"
+  "অনলাইন পেমেন্ট নেওয়ার উপায়",
+  "sslcommerz কিভাবে চালু",
+  "sslcommerz account kivabe"
  ],
  "text": "- SSLCommerz বাংলাদেশের একটি অনলাইন পেমেন্ট গেটওয়ে—এক অ্যাকাউন্টেই ওয়েবসাইট/অ্যাপে কার্ড, বিকাশ/নগদ/রকেটসহ মোবাইল ব্যাংকিং ও ইন্টারনেট ব্যাংকিংয়ে পেমেন্ট নেওয়া যায়। অফিসিয়াল সাইট sslcommerz.com।\n- মার্চেন্ট অ্যাকাউন্ট খুলতে সাধারণত লাগে: হালনাগাদ ট্রেড লাইসেন্স, e-TIN, DBID, মালিকের NID ও ছবি, ব্যবসার ব্যাংক হিসাব ও চেকের পাতা এবং স্বাক্ষরিত মার্চেন্ট ফর্ম; ব্যবসার ধরনভেদে তালিকা বদলায়।\n- ওয়েবসাইটে দাম, রিটার্ন/রিফান্ড নীতি, শর্তাবলি ও গোপনীয়তা নীতি স্পষ্ট থাকতে হয়; আবেদন ও যাচাইয়ের পর API/প্লাগইন যোগ করে স্যান্ডবক্সে পরীক্ষা করে তারপর লাইভ করতে হয়।\n- খরচ: প্রকাশিত Basic প্ল্যানে এককালীন সেটআপ ফি ও প্রতি সফল লেনদেনে শতকরা কমিশন আছে (কার্ডভেদে হার আলাদা হতে পারে)—সঠিক অঙ্ক ও VAT প্রযোজ্য কিনা CHECK OFFICIAL sslcommerz.com/pricing পেজে, চুক্তির আগে লিখিতভাবে নিন।\n- সেটেলমেন্ট নির্ধারিত ব্যাংক হিসাবে যায়; রিফান্ড ও চার্জব্যাকের দায় সাধারণত মার্চেন্টের—নীতিমালা মন দিয়ে পড়ুন।\n- সতর্কতা: কার্ডের তথ্য নিজের সার্ভারে রাখবেন না, HTTPS ব্যবহার করুন; ভুয়া 'গেটওয়ে এজেন্ট'কে টাকা দেবেন না, শুধু অফিসিয়াল সাইট থেকে আবেদন করুন।",
  "source": "SSLCommerz official site/pricing/onboarding (sslcommerz.com), Bangladesh Bank PSO licensing ; verified 2026-12-23"
@@ -16393,7 +16561,13 @@ const CHUNKS = [
   "youtube monetization Bangladesh",
   "youtube partner program requirements",
   "youtube monetization kivabe pabo",
-  "1000 subscriber 4000 hours"
+  "1000 subscriber 4000 hours",
+  "ইউটিউব মনিটাইজেশন পেতে",
+  "youtube monetization pete",
+  "requirements for youtube monetization",
+  "ইউটিউব মনিটাইজেশন",
+  "ইউটিউব থেকে আয়",
+  "youtube monetization"
  ],
  "text": "- ইউটিউব থেকে বিজ্ঞাপনের আয় পেতে YouTube Partner Program (YPP)-এ যোগ দিতে হয়; বাংলাদেশ YPP-এর যোগ্য দেশের তালিকায় আছে।\n- বিজ্ঞাপন আয়ের মূল শর্ত: ১,০০০ সাবস্ক্রাইবার এবং শেষ ১২ মাসে ৪,০০০ ঘণ্টা বৈধ পাবলিক ওয়াচ টাইম, অথবা শেষ ৯০ দিনে ১ কোটি (10 million) বৈধ পাবলিক Shorts ভিউ।\n- সঙ্গে লাগে: মনিটাইজেশন নীতিমালা মেনে চলা, Google অ্যাকাউন্টে 2-Step Verification চালু, এবং একটি সক্রিয় AdSense for YouTube অ্যাকাউন্ট যুক্ত করা। আবেদন YouTube Studio থেকে।\n- কম সাবস্ক্রাইবারের (৫০০) আগাম সুবিধার স্তর সব দেশে চালু নয়—বাংলাদেশে তা পাওয়া যাচ্ছে কিনা CHECK OFFICIAL support.google.com/youtube পেজে; শর্ত ও তারিখ বদলাতে পারে, আবেদনের আগে অফিসিয়াল পেজ দেখুন।\n- অন্যের ভিডিও/গান কপি, পুনরায় আপলোড বা কৃত্রিম ভিউ/সাবস্ক্রাইবার কিনলে আবেদন বাতিল এমনকি চ্যানেল বন্ধ হতে পারে; নিজের মৌলিক কনটেন্টই নিরাপদ।\n- সতর্কতা: মনিটাইজেশন মানেই নির্দিষ্ট আয় নয়—আয় ভিউ, দেশ ও বিজ্ঞাপনদাতার ওপর নির্ভর করে; 'মনিটাইজেশন কিনে দেওয়ার' প্রতারণা থেকে দূরে থাকুন।",
  "source": "YouTube Help Partner Program pages (support.google.com/youtube) ; verified 2026-12-23"
@@ -16407,7 +16581,12 @@ const CHUNKS = [
   "facebook monetization Bangladesh",
   "facebook content monetization invite",
   "facebook monetization kivabe pabo",
-  "ফেসবুক পেজ মনিটাইজেশন"
+  "ফেসবুক পেজ মনিটাইজেশন",
+  "ফেসবুক মনিটাইজেশন",
+  "facebook monetization pete",
+  "facebook content monetization",
+  "ফেসবুক থেকে আয়",
+  "facebook monetization"
  ],
  "text": "- ফেসবুকের আগের আলাদা প্রোগ্রামগুলো (in-stream ads, Ads on Reels, Performance Bonus) বন্ধ হয়ে এখন মূল প্রোগ্রাম Facebook Content Monetization; এটি বর্তমানে আমন্ত্রণভিত্তিক (invite-only)।\n- তাই পুরনো '৫,০০০ ফলোয়ার + ৬০,০০০ মিনিট' শর্ত এখন আর প্রযোজ্য নয়; Meta কোনো নির্দিষ্ট ফলোয়ার/ভিউ লক্ষ্য প্রকাশ করে না—যোগ্য মনে হলে Meta নিজে আমন্ত্রণ পাঠায়।\n- মৌলিক শর্ত: বয়স ১৮+, Facebook Page অথবা Professional Mode চালু প্রোফাইল, অন্তত ৩০ দিনের প্রতিষ্ঠিত উপস্থিতি, যোগ্য দেশে বসবাস (বাংলাদেশ তালিকায় আছে) এবং Partner Monetization Policies মেনে চলা।\n- আমন্ত্রণ না এলে Professional Dashboard / Meta Business Suite-এর Monetization অংশে নিজের যোগ্যতা দেখুন এবং সেখানে থাকা interest form পূরণ করা যায়—তবে তা আমন্ত্রণের নিশ্চয়তা দেয় না।\n- Stars-এর মতো আলাদা সুবিধার নিজস্ব শর্ত আছে (যেমন নির্দিষ্ট সময় ধরে ফলোয়ার সংখ্যা)—কোনটি আপনার পেজে চালু আছে CHECK OFFICIAL Meta Business Help Centre / নিজের ড্যাশবোর্ডে।\n- সতর্কতা: অন্যের ভিডিও পুনরায় আপলোড, ভুয়া ফলোয়ার/ভিউ কেনা বা 'মনিটাইজেশন সেটআপ করে দেব' প্রতারণায় টাকা দিলে পেজের আয় বন্ধ হতে পারে; আয়ের কোনো নিশ্চয়তা নেই।",
  "source": "Meta Business Help Centre Facebook Content Monetization pages ; verified 2026-12-23"
@@ -16421,7 +16600,12 @@ const CHUNKS = [
   "tiktok monetization Bangladesh",
   "tiktok creator rewards Bangladesh",
   "tiktok theke ay kivabe",
-  "টিকটক ক্রিয়েটর রিওয়ার্ডস"
+  "টিকটক ক্রিয়েটর রিওয়ার্ডস",
+  "টিকটক থেকে আয়",
+  "tiktok theke taka income",
+  "earn money from tiktok",
+  "টিকটক মনিটাইজেশন",
+  "tiktok monetization"
  ],
  "text": "- সোজা উত্তর: TikTok Creator Rewards Program (ভিউ অনুযায়ী TikTok-এর সরাসরি পেমেন্ট) বর্তমানে মাত্র কয়েকটি নির্দিষ্ট দেশে চালু; বাংলাদেশ সেই তালিকায় নেই।\n- অর্থাৎ বাংলাদেশে বসে শুধু ফলোয়ার/ভিউ বাড়ালেই TikTok থেকে সরাসরি ভিউ-ভিত্তিক আয় পাওয়া যায় না—দেশের তালিকা বদলালে CHECK OFFICIAL TikTok Creator Academy / অ্যাপের Creator tools অংশে।\n- বাংলাদেশের ক্রিয়েটরদের বাস্তব আয়ের পথ সাধারণত: ব্র্যান্ড/দোকানের প্রচার (স্পনসর পোস্ট), নিজের পণ্য/সেবা বিক্রি, লাইভে দর্শকের উপহার (যেখানে চালু আছে) এবং অন্য প্ল্যাটফর্মে দর্শক নিয়ে যাওয়া।\n- VPN বা অন্য দেশের ভুয়া ঠিকানা/অ্যাকাউন্ট দেখিয়ে প্রোগ্রামে ঢোকার চেষ্টা নিয়মবিরুদ্ধ; ধরা পড়লে আয় বাতিল ও অ্যাকাউন্ট বন্ধ হতে পারে।\n- ব্র্যান্ডের কাজ নিলে শর্ত ও পেমেন্ট লিখিত রাখুন, অগ্রিম ছাড়া বড় কাজ করবেন না, আর বিজ্ঞাপন হলে তা স্পষ্টভাবে জানান।\n- সতর্কতা: 'টিকটক মনিটাইজেশন চালু করে দেব' বলে টাকা চাওয়া প্রতারণা; আয়ের কোনো নিশ্চয়তা নেই, কারও কথায় কোর্স/ফলোয়ার কিনবেন না।",
  "source": "TikTok Creator Academy Creator Rewards eligibility country list ; verified 2026-12-23"
@@ -16435,7 +16619,10 @@ const CHUNKS = [
   "cyber security basics Bangladesh",
   "online nirapotta kivabe",
   "cirt.gov.bd অভিযোগ",
-  "হ্যাক থেকে বাঁচার উপায়"
+  "হ্যাক থেকে বাঁচার উপায়",
+  "হ্যাকারদের থেকে নিজেকে কিভাবে রক্ষা",
+  "online e nirapod thakbo",
+  "protect myself from online scams"
  ],
  "text": "- সাইবার নিরাপত্তা মানে নিজের ফোন, অ্যাকাউন্ট ও তথ্যকে হ্যাক, প্রতারণা ও ভাইরাস থেকে রক্ষা করা; বেশিরভাগ আক্রমণ হয় ভুয়া লিংক, OTP চাওয়া ও দুর্বল পাসওয়ার্ডের মাধ্যমে।\n- মূল অভ্যাস: প্রতিটি অ্যাকাউন্টে আলাদা শক্তিশালী পাসওয়ার্ড, টু-ফ্যাক্টর অথেনটিকেশন (2FA) চালু, OTP/PIN কাউকে না দেওয়া এবং অচেনা লিংক/APK ডাউনলোড না করা।\n- ফোন ও অ্যাপ নিয়মিত আপডেট রাখুন, শুধু অফিসিয়াল অ্যাপ স্টোর থেকে অ্যাপ নিন, গুরুত্বপূর্ণ ছবি/কাগজের ব্যাকআপ রাখুন।\n- সন্দেহজনক মেসেজে তাড়াহুড়ো করবেন না—ব্যাংক/বিকাশ/সরকারি অফিস কখনো ফোনে OTP বা পাসওয়ার্ড চায় না; নিজে অফিসিয়াল নম্বর/অ্যাপে যাচাই করুন।\n- প্রতিষ্ঠান বা বড় ধরনের সাইবার ঘটনায় জাতীয় টিম BGD e-GOV CIRT-এর সাইট cirt.gov.bd-তে incident report করা যায়; ব্যক্তিগত প্রতারণা/হ্যাকের অভিযোগে পুলিশের সাইবার ইউনিট ও নিকটস্থ থানা, জরুরি বিপদে 999।\n- টাকা চলে গেলে দেরি না করে নিজের ব্যাংক/মোবাইল ব্যাংকিংয়ের অফিসিয়াল হটলাইনে জানান এবং স্ক্রিনশট/নম্বর প্রমাণ হিসেবে সংরক্ষণ করুন।",
  "source": "BGD e-GOV CIRT (cirt.gov.bd), Bangladesh Police cyber units, 999 ; verified 2026-12-23"
@@ -16449,7 +16636,10 @@ const CHUNKS = [
   "ai tools kivabe bebohar korbo",
   "AI দিয়ে কাজ করা",
   "ai tool bangla",
-  "ফ্রি AI টুল"
+  "ফ্রি AI টুল",
+  "ai টুল দিয়ে কিভাবে",
+  "ai tool diye kivabe",
+  "use ai tools safely"
  ],
  "text": "- AI টুল (চ্যাটবট, ছবি/ভিডিও তৈরি, লেখা সাজানো, অনুবাদ ইত্যাদি) কাজ দ্রুত করতে সাহায্য করে, কিন্তু উত্তর সবসময় সঠিক হয় না—গুরুত্বপূর্ণ তথ্য অফিসিয়াল সূত্রে যাচাই করুন।\n- ভালো ফল পেতে স্পষ্ট করে লিখুন: কী চান, কার জন্য, কোন ভাষায়, কত বড়; একবারে না হলে ধাপে ধাপে সংশোধন করে নিন।\n- ব্যক্তিগত গোপন তথ্য (NID নম্বর, ব্যাংক/কার্ড তথ্য, পাসওয়ার্ড, OTP) AI টুলে দেবেন না; অন্যের ছবি/লেখা অনুমতি ছাড়া ব্যবহারে কপিরাইট ও গোপনীয়তার ঝুঁকি থাকে।\n- পড়াশোনা/পরীক্ষায় AI দিয়ে হুবহু উত্তর বসানো শেখার ক্ষতি করে এবং প্রতিষ্ঠানের নিয়ম ভাঙতে পারে—বোঝার জন্য ব্যবহার করুন, নিজের ভাষায় লিখুন।\n- ফ্রি ও পেইড প্ল্যানের সীমা, দাম ও শর্ত টুলভেদে বদলায়—টাকা দেওয়ার আগে CHECK OFFICIAL সংশ্লিষ্ট টুলের অফিসিয়াল সাইটে; ভুয়া 'প্রিমিয়াম অ্যাকাউন্ট' বিক্রেতা থেকে দূরে থাকুন।\n- চাকরি/ব্যবসায় AI-এর তৈরি লেখা/ছবি ব্যবহারের আগে নিজে পড়ে ঠিক করুন; ভুল তথ্য প্রকাশের দায় আপনারই থাকবে।",
  "source": "General AI tool provider terms and safety guidance ; verified 2026-12-23"
@@ -16463,7 +16653,10 @@ const CHUNKS = [
   "domain hosting Bangladesh",
   "com.bd domain price",
   "domain hosting kivabe kinbo",
-  "btcl domain registration"
+  "btcl domain registration",
+  "ডোমেইন আর হোস্টিং কিভাবে",
+  "domain ar hosting kotha theke",
+  "buy a domain and hosting"
  ],
  "text": "- ডোমেইন হলো ওয়েবসাইটের ঠিকানা (যেমন yourshop.com), আর হোস্টিং হলো যেখানে ওয়েবসাইটের ফাইল থাকে; দুটোই সাধারণত বছরভিত্তিক ভাড়া নিতে হয়, একবার কিনলেই চিরদিনের নয়।\n- বাংলাদেশের .com.bd / .bd ডোমেইনের রেজিস্ট্রি BTCL; আবেদনে সাধারণত NID এবং প্রতিষ্ঠানের ক্ষেত্রে ট্রেড লাইসেন্স জাতীয় কাগজ লাগে, পেমেন্ট বিকাশ/নগদ/ekPay দিয়েও করা যায়।\n- .com.bd ও .bd-এর সরকারি ফি BTCL-এর রেট তালিকা অনুযায়ী বদলাতে পারে (ছাড়ের অফার থাকতে পারে, VAT আলাদা হতে পারে)—কেনার আগে CHECK OFFICIAL domain.btcl.gov.bd সাইটে।\n- .com জাতীয় আন্তর্জাতিক ডোমেইন দেশি/বিদেশি কোম্পানি থেকে কেনা যায়; বিদেশি সাইটে সাধারণত আন্তর্জাতিক পেমেন্ট চালু কার্ড লাগে, দেশি বিক্রেতার কাছে বিকাশ/নগদে কেনা যায়।\n- সবচেয়ে জরুরি সতর্কতা: ডোমেইন ও হোস্টিং অ্যাকাউন্ট নিজের নাম ও নিজের ইমেইলে খুলুন; অন্যের অ্যাকাউন্টে থাকলে পরে ওয়েবসাইট হারানোর ঝুঁকি থাকে। নবায়নের তারিখ মনে রাখুন, মেয়াদ শেষ হলে অন্য কেউ নামটি নিয়ে নিতে পারে।\n- হোস্টিং কেনার আগে দেখুন: স্টোরেজ, ব্যাকআপ, SSL (https) ফ্রি কিনা, সাপোর্ট ও নবায়নের দাম; প্রথম বছরের ছাড়ের দাম দেখে নয়, নবায়নের দাম জেনে সিদ্ধান্ত নিন।",
  "source": "BTCL domain registry and rate page (domain.btcl.gov.bd) ; verified 2026-12-23"
@@ -16477,7 +16670,8 @@ const CHUNKS = [
   "constitution of Bangladesh",
   "songbidhan Bangladesh",
   "সংবিধানের অনুচ্ছেদ কয়টি",
-  "সংবিধান সংশোধনী কয়টি"
+  "সংবিধান সংশোধনী কয়টি",
+  "bangladesh er songbidhan"
  ],
  "text": "- বাংলাদেশের সংবিধান দেশের সর্বোচ্চ আইন; গণপরিষদে গৃহীত হয় ৪ নভেম্বর ১৯৭২ এবং কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২।\n- মূল সংবিধানে ১১টি ভাগ (Part), ১৫৩টি অনুচ্ছেদ ও তফসিল রয়েছে; সংশোধনীর মাধ্যমে পরে কিছু নতুন অনুচ্ছেদ (যেমন ৭ক, ৪৭ক) যুক্ত হয়েছে।\n- দ্বিতীয় ভাগে রাষ্ট্র পরিচালনার মূলনীতি এবং তৃতীয় ভাগে নাগরিকের মৌলিক অধিকার (অনুচ্ছেদ ২৬–৪৭ক) আছে।\n- সংবিধান সংশোধন করতে জাতীয় সংসদে মোট সদস্যের অন্তত দুই-তৃতীয়াংশের ভোট লাগে (অনুচ্ছেদ ১৪২); এখন পর্যন্ত ১৭টি সংশোধনী হয়েছে, সর্বশেষটি ২০১৮ সালে।\n- সাম্প্রতিক বছরগুলোতে কিছু বিধান নিয়ে আদালতের রায় ও সংস্কার প্রস্তাব আলোচনায় আছে—বর্তমান অবস্থা জানতে হালনাগাদ অফিসিয়াল পাঠ দেখুন।\n- অফিসিয়াল পাঠ পাওয়া যায় আইন মন্ত্রণালয়ের Laws of Bangladesh সাইটে: bdlaws.minlaw.gov.bd; পরীক্ষার জন্য পুরনো বইয়ের তথ্য হালনাগাদ কিনা যাচাই করুন।",
  "source": "Banglapedia Constitution entry, Laws of Bangladesh (bdlaws.minlaw.gov.bd) ; verified 2026-12-23"
@@ -16491,7 +16685,10 @@ const CHUNKS = [
   "local government Bangladesh",
   "sthanio sorkar bebostha",
   "ইউনিয়ন উপজেলা জেলা পরিষদ পার্থক্য",
-  "lgd.gov.bd"
+  "lgd.gov.bd",
+  "স্থানীয় সরকার ব্যবস্থা",
+  "sthaniyo sarkar bebostha",
+  "how does local government"
  ],
  "text": "- বাংলাদেশে স্থানীয় সরকার দুই ধারায় চলে: গ্রামাঞ্চলে ইউনিয়ন পরিষদ, উপজেলা পরিষদ ও জেলা পরিষদ; শহরে পৌরসভা ও সিটি কর্পোরেশন।\n- সবচেয়ে নিচের স্তর ইউনিয়ন পরিষদ (গ্রাম) ও পৌরসভা/সিটি কর্পোরেশনের ওয়ার্ড (শহর)—জন্ম নিবন্ধন, নাগরিক সনদ, ওয়ারিশ সনদ জাতীয় সেবা সাধারণত এখান থেকেই শুরু হয়।\n- উপজেলা পরিষদ উপজেলা পর্যায়ের উন্নয়ন ও সেবা সমন্বয় করে, যেখানে উপজেলা নির্বাহী অফিসার (UNO) প্রশাসনিক প্রধান হিসেবে কাজ করেন।\n- জেলা পরিষদ জেলা পর্যায়ের স্থানীয় সরকার প্রতিষ্ঠান; আর জেলা প্রশাসক (DC) কেন্দ্রীয় সরকারের মাঠ প্রশাসনের প্রধান—দুটি আলাদা ভূমিকা।\n- স্থানীয় সরকার প্রতিষ্ঠানের সংখ্যা ও নির্বাচন/প্রশাসক সংক্রান্ত অবস্থা সময়ে সময়ে বদলায়—হালনাগাদ তথ্য CHECK OFFICIAL স্থানীয় সরকার বিভাগ lgd.gov.bd ও জাতীয় তথ্য বাতায়নে।\n- সেবা নিতে যাওয়ার আগে কোন অফিসে যেতে হবে জেনে নিন; সরকারি তথ্যের জন্য 333, জরুরি বিপদে 999। রসিদ ছাড়া অতিরিক্ত টাকা দেবেন না।",
  "source": "Local Government Division (lgd.gov.bd), National Information Portal ; verified 2026-12-23"
@@ -16505,7 +16702,10 @@ const CHUNKS = [
   "zilla parishad Bangladesh",
   "jela porishod kaj ki",
   "জেলা পরিষদ চেয়ারম্যান",
-  "district council Bangladesh"
+  "district council Bangladesh",
+  "জেলা পরিষদ আসলে কী",
+  "jela parishad er kaj",
+  "what does a zilla parishad"
  ],
  "text": "- জেলা পরিষদ হলো জেলা পর্যায়ের স্থানীয় সরকার প্রতিষ্ঠান; প্রতিটি জেলায় একটি করে জেলা পরিষদ আছে এবং এর কার্যালয় সাধারণত জেলা সদরে।\n- এর কাজের মধ্যে আছে জেলা পর্যায়ের উন্নয়ন প্রকল্প, সড়ক/সেতু ও অবকাঠামো রক্ষণাবেক্ষণ, শিক্ষা-সংস্কৃতি ও সামাজিক কল্যাণমূলক কাজে সহায়তা এবং নিজস্ব সম্পত্তি/বাজার ব্যবস্থাপনা।\n- জেলা পরিষদ আর জেলা প্রশাসন (DC অফিস) এক নয়: DC কেন্দ্রীয় সরকারের মাঠ প্রশাসনের প্রধান, আর জেলা পরিষদ স্থানীয় সরকার প্রতিষ্ঠান।\n- নেতৃত্ব নির্বাচন/প্রশাসক নিয়োগের অবস্থা সময়ভেদে বদলাতে পারে—বর্তমান দায়িত্বপ্রাপ্ত কে, তা CHECK OFFICIAL সংশ্লিষ্ট জেলা পরিষদ/জেলা প্রশাসনের সাইটে।\n- সাধারণ নাগরিক সনদ, জন্ম নিবন্ধন বা ভূমি সেবা জেলা পরিষদ থেকে হয় না—সেগুলোর জন্য ইউনিয়ন পরিষদ/পৌরসভা, উপজেলা ও ভূমি অফিসে যেতে হয়।\n- কোনো প্রকল্প/অনুদানের আবেদনে লিখিত রসিদ ও আবেদন নম্বর রাখুন; দালালের মাধ্যমে টাকার বিনিময়ে কাজ করানোর প্রতিশ্রুতিতে বিশ্বাস করবেন না। তথ্যের জন্য 333।",
  "source": "Local Government Division (lgd.gov.bd), district administration portals ; verified 2026-12-23"
@@ -16518,8 +16718,10 @@ const CHUNKS = [
   "সিটি কর্পোরেশন কী",
   "city corporation Bangladesh",
   "city corporation seba kivabe pabo",
-  "সিটি কর্পোরেশন ট্রেড লাইসেন্স",
-  "হোল্ডিং ট্যাক্স সিটি কর্পোরেশন"
+  "হোল্ডিং ট্যাক্স সিটি কর্পোরেশন",
+  "সিটি কর্পোরেশন থেকে কী কী সেবা",
+  "city corporation theke ki ki seba",
+  "services does a city corporation"
  ],
  "text": "- সিটি কর্পোরেশন বড় শহরের স্থানীয় সরকার প্রতিষ্ঠান; মেয়র ও ওয়ার্ড কাউন্সিলরদের নেতৃত্বে ওয়ার্ডভিত্তিক সেবা দেওয়া হয়। দেশে সিটি কর্পোরেশনের সংখ্যা ও নেতৃত্বের অবস্থা বদলাতে পারে—CHECK OFFICIAL lgd.gov.bd।\n- প্রধান সেবা: জন্ম/মৃত্যু নিবন্ধন, নাগরিক সনদ, ট্রেড লাইসেন্স, হোল্ডিং ট্যাক্স, বর্জ্য ব্যবস্থাপনা, মশক নিধন, সড়কবাতি ও নগর অবকাঠামো রক্ষণাবেক্ষণ।\n- সেবা সাধারণত নিজ ওয়ার্ডের আঞ্চলিক/ওয়ার্ড অফিস বা কর্পোরেশনের অনলাইন পোর্টাল থেকে শুরু হয়; NID/জন্ম নিবন্ধন ও ঠিকানার প্রমাণ সঙ্গে রাখুন।\n- কর/ফি কর্পোরেশন ও এলাকাভেদে তফসিল অনুযায়ী হয়—অনলাইনে বা নির্ধারিত ব্যাংকে রসিদসহ পরিশোধ করুন, নগদে অচেনা ব্যক্তিকে টাকা দেবেন না।\n- বর্জ্য, জলাবদ্ধতা, মশা বা সড়কবাতির অভিযোগে সংশ্লিষ্ট কর্পোরেশনের হটলাইন/অ্যাপ/ওয়ার্ড অফিসে জানান এবং অভিযোগ নম্বর রাখুন।\n- ভবন নির্মাণের অনুমোদন সব শহরে সিটি কর্পোরেশন দেয় না (ঢাকায় RAJUKসহ আলাদা কর্তৃপক্ষ আছে)—কাজ শুরুর আগে কোন কর্তৃপক্ষের অনুমতি লাগবে যাচাই করুন। জরুরিতে 999, তথ্যে 333।",
  "source": "Local Government Division (lgd.gov.bd), city corporation portals ; verified 2026-12-23"
@@ -16533,7 +16735,10 @@ const CHUNKS = [
   "pourashava Bangladesh",
   "pourosova seba kivabe pabo",
   "পৌরসভা ট্রেড লাইসেন্স",
-  "পৌর কর হোল্ডিং ট্যাক্স"
+  "পৌর কর হোল্ডিং ট্যাক্স",
+  "পৌরসভা থেকে কী কী সেবা",
+  "pouroshova theke ki ki seba",
+  "services does a municipality"
  ],
  "text": "- পৌরসভা হলো ছোট ও মাঝারি শহরের স্থানীয় সরকার প্রতিষ্ঠান; মেয়র ও ওয়ার্ড কাউন্সিলরদের মাধ্যমে ওয়ার্ডভিত্তিক নাগরিক সেবা দেওয়া হয়।\n- প্রধান সেবা: জন্ম/মৃত্যু নিবন্ধন, নাগরিক ও ওয়ারিশ সনদ, ট্রেড লাইসেন্স, পৌর কর/হোল্ডিং ট্যাক্স, বর্জ্য অপসারণ, সড়কবাতি ও পৌর সড়ক রক্ষণাবেক্ষণ।\n- সেবার জন্য সাধারণত পৌরসভা কার্যালয় বা ওয়ার্ড কাউন্সিলরের অফিসে যেতে হয়; NID/জন্ম নিবন্ধন, ঠিকানার প্রমাণ ও প্রয়োজনীয় কাগজ সঙ্গে নিন।\n- কর ও ফি পৌরসভার শ্রেণি ও তফসিল অনুযায়ী আলাদা হয়—রসিদ ছাড়া টাকা দেবেন না, বকেয়া থাকলে লিখিত হিসাব চেয়ে নিন।\n- পৌর এলাকায় বাড়ি/দোকান নির্মাণ বা ব্যবসা শুরুর আগে পৌরসভার অনুমতি/লাইসেন্স লাগবে কিনা জেনে নিন; অনুমতি ছাড়া নির্মাণে জরিমানা/ভাঙার ঝুঁকি থাকে।\n- নেতৃত্ব নির্বাচন/প্রশাসক সংক্রান্ত হালনাগাদ অবস্থা CHECK OFFICIAL lgd.gov.bd ও সংশ্লিষ্ট পৌরসভার সাইটে। সরকারি তথ্যে 333, জরুরিতে 999।",
  "source": "Local Government Division (lgd.gov.bd), pourashava portals ; verified 2026-12-23"
@@ -16542,13 +16747,16 @@ const CHUNKS = [
  "id": "travel-chattogram-port-customs",
  "keywords": [
   "চট্টগ্রাম বন্দর পণ্য খালাস",
-  "চট্টগ্রাম বন্দর",
   "Chattogram Port",
   "cpa.gov.bd",
   "chattogram bondor ponno khalas",
   "C&F agent chattogram port",
   "বন্দর থেকে মাল খালাস কিভাবে",
-  "Bill of Entry ASYCUDA"
+  "Bill of Entry ASYCUDA",
+  "চট্টগ্রাম বন্দর থেকে আমদানি",
+  "chattogram bondor theke mal khalas",
+  "through chattogram port",
+  "চট্টগ্রাম বন্দর"
  ],
  "source": "Chattogram Port Authority (cpa.gov.bd), Bangladesh Customs/NBR ASYCUDA process; verified 2026-12-23",
  "text": "- চট্টগ্রাম বন্দর কর্ণফুলী নদীর তীরে দেশের প্রধান সমুদ্রবন্দর; বন্দর চালায় চট্টগ্রাম বন্দর কর্তৃপক্ষ (CPA), অফিসিয়াল সাইট cpa.gov.bd।\n- বন্দর আর কাস্টমস আলাদা: পণ্যের শুল্ক-কর ও খালাসের অনুমতি কাস্টম হাউসের (জাতীয় রাজস্ব বোর্ডের অধীনে), বন্দর কর্তৃপক্ষ বার্থ, হ্যান্ডলিং ও গেটের কাজ দেখে।\n- ধাপ: লাইসেন্সপ্রাপ্ত C&F এজেন্ট ASYCUDA সিস্টেমে Bill of Entry জমা দেন, কাস্টমস যাচাই ও শুল্ক নির্ধারণের পর শুল্ক পরিশোধ করে রিলিজ নিতে হয়।\n- তারপর শিপিং লাইনের Delivery Order ও বন্দরের পাওনা পরিশোধ করে গেট পাস নিয়ে পণ্য বের করা হয়; বন্দরে ঢুকতে প্রবেশ পাস লাগে।\n- কাগজ সাধারণত: Bill of Lading, বাণিজ্যিক ইনভয়েস, প্যাকিং লিস্ট, L/C বা পেমেন্ট নথি, BIN/TIN, আমদানি লাইসেন্স (IRC) ও পণ্যভেদে অনুমতিপত্র।\n- সতর্কতা: নথিতে ভুল বা খালাসে দেরি হলে ডেমারেজ/স্টোরেজ চার্জ বাড়ে; অপরিচিত দালাল নয়, লাইসেন্সপ্রাপ্ত C&F এজেন্ট ব্যবহার করুন।\n- শুল্ক, বন্দর চার্জ ও নিয়ম বদলাতে পারে—CHECK OFFICIAL cpa.gov.bd ও কাস্টমসের নোটিশে; সরকারি তথ্যে ৩৩৩, জরুরিতে ৯৯৯।",
@@ -16564,7 +16772,9 @@ const CHUNKS = [
   "mongla bondor ponno khalas",
   "মোংলা বন্দর কোথায়",
   "Mongla Custom House",
-  "খুলনা মোংলা বন্দর"
+  "খুলনা মোংলা বন্দর",
+  "mongla bondor diye ponno khalas",
+  "clearance work at mongla port"
  ],
  "source": "Mongla Port Authority (mpa.gov.bd), Bangladesh Customs/NBR ASYCUDA process; verified 2026-12-23",
  "text": "- মোংলা বন্দর বাগেরহাটের মোংলায় পশুর নদীর তীরে; দক্ষিণ-পশ্চিমাঞ্চলের (খুলনা-যশোর-সাতক্ষীরা-বাগেরহাট) জন্য সুবিধাজনক সমুদ্রবন্দর, চালায় মোংলা বন্দর কর্তৃপক্ষ (MPA), সাইট mpa.gov.bd।\n- কোন বন্দরে পণ্য নামবে তা জাহাজ বুকিংয়ের সময়ই ঠিক হয়—Bill of Lading-এ মোংলা পোর্ট অব ডিসচার্জ থাকতে হয়, পরে বদলানো কঠিন।\n- কাস্টমস প্রক্রিয়া জাতীয় নিয়মেই: মোংলা কাস্টম হাউসে ASYCUDA-তে Bill of Entry, যাচাই ও শুল্ক পরিশোধের পর খালাস; C&F এজেন্টকে ওই স্টেশনে লাইসেন্সপ্রাপ্ত/সক্রিয় হতে হয়, চট্টগ্রামের এজেন্টই যথেষ্ট নাও হতে পারেন।\n- কাগজ সাধারণত: শিপিং নথি (Bill of Lading), ইনভয়েস, প্যাকিং লিস্ট, BIN/TIN, আমদানি লাইসেন্স ও পণ্যভেদে অনুমতিপত্র; আমদানি নিষেধাজ্ঞা আগেই যাচাই করুন।\n- নদীপথের চ্যানেলের গভীরতা ও জোয়ার-ভাটার ওপর জাহাজ চলাচল নির্ভর করে, তাই বার্থিং/খালাসের সময় বদলাতে পারে।\n- পদ্মা সেতু চালুর পর ঢাকার সঙ্গে মোংলার সড়ক যোগাযোগ আগের চেয়ে সরাসরি হয়েছে, তবু রুট ও খরচ পণ্যভেদে হিসাব করুন।\n- শুল্ক, বন্দর চার্জ ও নিয়ম বদলাতে পারে—CHECK OFFICIAL mpa.gov.bd ও মোংলা কাস্টম হাউসে; সরকারি তথ্যে ৩৩৩, জরুরিতে ৯৯৯।",
@@ -16580,7 +16790,10 @@ const CHUNKS = [
   "bus ticket online katbo kivabe",
   "bdtickets bus",
   "বোর্ডিং পয়েন্ট বাস টিকিট",
-  "বাস টিকিট রিফান্ড"
+  "বাস টিকিট রিফান্ড",
+  "অনলাইনে বাসের টিকিট",
+  "online e bus er ticket",
+  "book a bus ticket online"
  ],
  "source": "Shohoz terms (shohoz.com), BRTA fare chart, DNCRP 16121; verified 2026-12-23",
  "text": "- বাংলাদেশে বাস টিকিটের একক সরকারি সাইট নেই; অনলাইনে কেনা যায় টিকিট প্ল্যাটফর্মে (যেমন Shohoz, bdtickets, Jatri), অপারেটরের নিজের ওয়েবসাইট/অ্যাপে, বা মোবাইল ব্যাংকিং অ্যাপের ভেতরের সেবায়।\n- ধাপ: রুট ও তারিখ দিয়ে খুঁজুন, অপারেটর-সময়-আসন বেছে সবচেয়ে জরুরি বোর্ডিং পয়েন্ট (কোন কাউন্টার থেকে উঠবেন) মিলিয়ে নিন, তারপর পেমেন্ট করুন।\n- পেমেন্টের পর SMS/ইমেইলে টিকিট নম্বর (PNR), আসন ও বোর্ডিং পয়েন্ট আসে—স্ক্রিনশট ও SMS দুটোই রাখুন, কাউন্টারে দেখাতে হতে পারে।\n- ছাড়ার অন্তত ৩০ মিনিট আগে সঠিক কাউন্টারে পৌঁছান; ভুল বোর্ডিং পয়েন্টে গেলে বা দেরি হলে বাস ছেড়ে যেতে পারে এবং টিকিট বাতিলও হতে পারে।\n- বাতিল/রিফান্ডের নিয়ম অপারেটর ও প্ল্যাটফর্মভেদে আলাদা; ঈদ/উৎসবের টিকিট অনেক ক্ষেত্রে বাতিল-রিফান্ড হয় না—কেনার আগেই শর্ত পড়ুন।\n- ভাড়া বেশি নিলে টিকিট/পেমেন্টের প্রমাণ রেখে BRTA-র ভাড়ার চার্টের সঙ্গে মিলিয়ে অভিযোগ করুন; ভোক্তা অভিযোগে ১৬১২১, জরুরিতে ৯৯৯।\n- সতর্কতা: অপরিচিত ফেসবুক পেজ/লিংকে অগ্রিম টাকা পাঠাবেন না; ভাড়া ও সার্ভিস চার্জসহ মোট দাম দেখে পেমেন্ট করুন, নিয়ম বদলালে CHECK OFFICIAL প্ল্যাটফর্ম/অপারেটরের শর্তে।",
@@ -16596,7 +16809,10 @@ const CHUNKS = [
   "লাল পতাকা সমুদ্র সৈকত",
   "rip current কক্সবাজার",
   "কক্সবাজার লাইফগার্ড",
-  "সমুদ্রে সাঁতার কক্সবাজার"
+  "সমুদ্রে সাঁতার কক্সবাজার",
+  "কক্সবাজারে সমুদ্রে নামা",
+  "cox bazar e somudre nama",
+  "safe to swim at cox's bazar"
  ],
  "source": "Cox's Bazar district administration beach management, Sea-Safe Lifeguard guidance, BMD 1090; verified 2026-12-23",
  "text": "- কক্সবাজারের সৈকত অনেক লম্বা হলেও লাইফগার্ড পাহারা থাকে শুধু ব্যস্ত অংশে (কলাতলী, সুগন্ধা, লাবনী পয়েন্টের নির্ধারিত জোনে); নির্জন অংশে পাহারা নাও থাকতে পারে।\n- সমুদ্রে নামুন শুধু লাইফগার্ডের নির্ধারিত লাল-হলুদ পতাকার মাঝের জোনে ও তাদের নির্দেশ মেনে; লাল পতাকা মানে পানিতে নামা নিষেধ।\n- এখানে রিপ কারেন্ট (স্থানীয় ভাষায় খাল) ও গভীর গর্তের ঝুঁকি আছে: টানে পড়লে স্রোতের বিপরীতে সাঁতার না কেটে শান্ত থেকে ভেসে থাকুন, হাত তুলে সাহায্য চান, সম্ভব হলে তীরের সমান্তরালে সরে আসুন।\n- সাঁতার না জানলে হাঁটু/কোমরের বেশি গভীরে যাবেন না, শিশুদের চোখের আড়াল করবেন না, মদ/নেশা করে পানিতে নামবেন না।\n- বর্ষায় ও ঘূর্ণিঝড়/সতর্ক সংকেত চলাকালে সমুদ্রে নামবেন না; যাওয়ার আগে আবহাওয়া দেখুন (আবহাওয়ার তথ্যে ১০৯০, সরকারি তথ্যে ৩৩৩)।\n- হোটেল/খাবারের দাম আগেই নিশ্চিত করুন, NID ও বুকিং তথ্য সঙ্গে রাখুন, সৈকতে প্লাস্টিক/বর্জ্য ফেলবেন না।\n- বিপদে লাইফগার্ড/ট্যুরিস্ট পুলিশকে জানান ও জরুরি নম্বর ৯৯৯-এ কল করুন; পতাকা ও জোনের নিয়ম দিনভেদে বদলাতে পারে—CHECK OFFICIAL জেলা প্রশাসন/লাইফগার্ডের নির্দেশে।",
@@ -16612,7 +16828,10 @@ const CHUNKS = [
   "sundarban bhromon permit",
   "সুন্দরবন বন বিভাগ অনুমতি",
   "করমজল সুন্দরবন",
-  "সুন্দরবন বন্ধ কখন"
+  "সুন্দরবন বন্ধ কখন",
+  "সুন্দরবনে যেতে কি পারমিট",
+  "sundarban e jete permit",
+  "permit to visit the sundarbans"
  ],
  "source": "Bangladesh Forest Department (bforest.gov.bd, sundarbantourism.bforest.gov.bd); verified 2026-12-23",
  "text": "- সুন্দরবন সংরক্ষিত ম্যানগ্রোভ বন ও বাঘের আবাস; নিজে নিজে ঢোকা যায় না—প্রতিটি দর্শনার্থীর বন বিভাগের পারমিট/পাস লাগে।\n- পারমিটের পথ: লাইসেন্সপ্রাপ্ত ট্যুর অপারেটরের মাধ্যমে (সবচেয়ে সহজ), খুলনার বিভাগীয় বন কর্মকর্তার (DFO) কাছে আবেদনে, বা বন বিভাগের ইকো-ট্যুরিজম পোর্টালে একদিনের টিকিটে—পোর্টাল sundarbantourism.bforest.gov.bd, মূল সাইট bforest.gov.bd।\n- অন্তত ৩ দিন আগে আবেদন/বুকিং করুন, গভীর বনের বহুদিনের সফরে আরও আগে; বুকিংয়ের সময় লিখিতভাবে নিশ্চিত করুন পারমিট, গাইড ও বনরক্ষী প্যাকেজে আছে কিনা।\n- কাগজ: বাংলাদেশিদের NID (মূল ও কপি), বিদেশিদের পাসপোর্ট ও বাংলাদেশের ভিসা; ফি জায়গা ও দর্শনার্থীর ধরনভেদে বদলায়, রসিদ নিন—CHECK OFFICIAL পোর্টালের ফি তালিকায়।\n- মোংলার কাছের করমজল একদিনের সফরে তুলনামূলক সহজ, তবে সেখানেও প্রবেশ ফি ও বন বিভাগের নিয়ম মানতে হয়।\n- বর্ষা মৌসুমে বন দর্শনার্থীদের জন্য বন্ধ থাকে (বছরভেদে তারিখ বদলায়)—যাওয়ার আগে CHECK OFFICIAL bforest.gov.bd-তে বন্ধের নোটিশ।\n- নিয়ম: একবার ব্যবহারের প্লাস্টিক নেওয়া যাবে না, বর্জ্য বনে ফেলা যাবে না, নদী/খালে নামা বা সাঁতার নয়, দল ছেড়ে একা হাঁটা নয়, বন্যপ্রাণীকে বিরক্ত করা নয়; জরুরিতে ৯৯৯।",
