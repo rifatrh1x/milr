@@ -2614,8 +2614,26 @@ const DETAIL_CARDS = [
 '**হিন্দু ধর্ম** বিশ্বের প্রাচীনতম ধর্মগুলোর একটি, মূলত ভারতীয় উপমহাদেশে বিকশিত।\n\n- ধর্মগ্রন্থ: বেদ, উপনিষদ, গীতা, রামায়ণ, মহাভারত\n- কর্ম, ধর্ম, মোক্ষ ও পুনর্জন্ম ধারণা গুরুত্বপূর্ণ\n- বড় উৎসব: দুর্গাপূজা, দীপাবলি, হোলি\n- বাংলাদেশে হিন্দু সম্প্রদায় দ্বিতীয় বৃহত্তম ধর্মীয় গোষ্ঠী',
 '**Hinduism** is one of the oldest religions, developed mainly in the Indian subcontinent.\n\n- Scriptures: Vedas, Upanishads, Gita, Ramayana, Mahabharata\n- Key ideas: karma, dharma, moksha and rebirth\n- Major festivals: Durga Puja, Diwali, Holi\n- Hindus are the second-largest religious group in Bangladesh'],
 ];
+// Specific factual ask on a verified-bank topic (govt service, maternity
+// leave, health): a Wikipedia/search snippet must never answer it when
+// the server brain fails — snippets contradict the bank (live 2026-12-22:
+// "মাতৃত্ব ছুটি কত দিন?" -> Wikipedia motherhood-penalty). Explicit
+// Wikipedia/search asks are excluded and keep working.
+function isBankTopicAsk(rawText) {
+  const text = String(rawText || '');
+  if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|সার্চ কর|search (it|this|for|the web|online)|google (it|this))/i.test(text)) return false;
+  const topic = /(মাতৃত্ব ছুটি|maternity leave|নামজারি|খতিয়ান|জন্ম নিবন্ধন|birth registration|nid|এনআইডি|জাতীয় পরিচয়পত্র|পাসপোর্ট|passport|ট্রেড লাইসেন্স|trade license|হোল্ডিং ট্যাক্স|ভূমি উন্নয়ন কর|দলিল|ভাতা|টিকা|ডেঙ্গু|ডায়াবেটিস|diabetes|রক্তচাপ|সাপে কামড়|mutation|khatian)/i.test(text);
+  const specific = /(কত দিন|কত টাকা|ফি|সংশোধন|ভুল|হারালে|হারিয়েছি|নবায়ন|কীভাবে|কিভাবে|কোথায়|আবেদন|কী করব|কি করব|লক্ষণ|যত্ন|how|fee|lost|renew|correction|apply)/i.test(text);
+  return topic && specific;
+}
 function govtAnswer(rawText) {
   const text = String(rawText || '');
+  // Specific correction/fee/lost/renew asks go to the server verified
+  // bank, never these generic lines (mirror of verifiedAnswer's
+  // genericGov guard; live 2026-12-22 "নামজারি ভুল সংশোধন" got the
+  // generic mutation line from localFallbackAnswer -> govtAnswer).
+  // None of the lines below states a fee amount, so any fee ask passes.
+  if (/(ফি কত|কত টাকা|ফি|fee|charge)/i.test(text)) return null;
   const bn = /[\u0980-\u09FF]/.test(text) || /\b(kivabe|kibhabe|harale|songshodhon|korbo|jante|chai)\b/i.test(text);
   if (/(nid|এনআইডি|জাতীয় পরিচয়পত্র)/i.test(text) && /(হারা|হারিয়ে|lost|reissue|পুনরায়|আবার তোলা)/i.test(text))
     return bn
@@ -2625,14 +2643,17 @@ function govtAnswer(rawText) {
     return bn
       ? '**NID সংশোধন:**\n- অফিসিয়াল পোর্টাল **services.nidw.gov.bd**-এ আবেদন করুন\n- নাম/জন্মতারিখের প্রমাণ হিসেবে SSC/সমমান সনদ সবচেয়ে গুরুত্বপূর্ণ; না থাকলে পাসপোর্ট/জন্ম নিবন্ধনসহ অন্য প্রমাণ লাগতে পারে\n- হারানো কার্ডের reissue আর সংশোধন একসঙ্গে হয় না — আগে reissue, পরে সংশোধন\n- হেল্পলাইন: **105**\n\nফি ও কাগজপত্র অফিসিয়াল সাইটে যাচাই করে নিন, দালাল এড়িয়ে চলুন।'
       : '**NID correction:**\n- Apply on the official portal **services.nidw.gov.bd**\n- SSC/equivalent certificate is the key proof for name/date-of-birth correction; other proof may be needed\n- Lost-card reissue and correction cannot be done together — reissue first\n- Helpline: **105**\n\nVerify fees and documents on the official site; avoid brokers.';
-  if (/(পাসপোর্ট|passport)/i.test(text) && /(কিভাবে|কীভাবে|করবো|করতে|আবেদন|apply|how|নতুন|new|renew|নবায়ন)/i.test(text))
+  if (/(পাসপোর্ট|passport)/i.test(text) && /(হারালে|হারিয়েছি|lost|সংশোধন|correction|নবায়ন|renew)/i.test(text)) return null; // specific: server bank
+  if (/(পাসপোর্ট|passport)/i.test(text) && /(কিভাবে|কীভাবে|করবো|করতে|আবেদন|apply|how|নতুন|new)/i.test(text))
     return bn
       ? '**ই-পাসপোর্ট করতে:**\n- অফিসিয়াল সাইট **epassport.gov.bd**-এ অনলাইনে আবেদন ফর্ম পূরণ করুন\n- ফি সরকারি মাধ্যমে জমা দিয়ে রসিদ রাখুন\n- নির্ধারিত তারিখে পাসপোর্ট অফিসে ছবি ও ফিঙ্গারপ্রিন্টের জন্য যান (NID/জন্ম নিবন্ধনসহ প্রয়োজনীয় কাগজ নিন)\n- তৈরি হলে SMS/ডেলিভারি স্লিপ অনুযায়ী সংগ্রহ করুন\n\nফি ও কাগজপত্রের তালিকা অফিসিয়াল সাইটে যাচাই করে নিন।'
       : '**To get an e-passport:**\n- Apply online at the official site **epassport.gov.bd**\n- Pay the fee through official channels and keep the receipt\n- Visit the passport office on your appointment date for photo and fingerprints with required documents\n- Collect it when notified\n\nVerify fees and document list on the official site.';
+  if (/(জন্ম নিবন্ধন|birth registration|birth certificate)/i.test(text) && /(ভুল|সংশোধন|হারালে|correction|lost)/i.test(text)) return null; // specific: server bank
   if (/(জন্ম নিবন্ধন|birth registration|birth certificate)/i.test(text))
     return bn
       ? '**জন্ম নিবন্ধন:**\n- অফিসিয়াল সাইট **bdris.gov.bd**-এ আবেদন করুন\n- আবেদনের প্রিন্ট ও মূল কাগজপত্র (জন্মের প্রমাণ, বাবা-মায়ের NID/জন্ম নিবন্ধন) নিয়ে ইউনিয়ন পরিষদ/পৌরসভা/সিটি কর্পোরেশন কার্যালয়ে যান\n- সনদ নম্বর **১৭ ডিজিটের**; যাচাই: **everify.bdris.gov.bd**\n- সংশোধনও একই সাইটে আবেদন করে অফিসে জমা দিতে হয়\n\nফি ও সময় অফিসিয়াল সাইটে যাচাই করে নিন।'
       : '**Birth registration:**\n- Apply at the official site **bdris.gov.bd**\n- Take the printed application and original documents to the Union Parishad / municipality / city corporation office\n- The certificate number is **17 digits**; verify at **everify.bdris.gov.bd**\n- Corrections are also applied for on the same site and submitted at the office\n\nVerify fees and timing on the official site.';
+  if (/(নামজারি|mutation|খতিয়ান|khatian)/i.test(text) && /(ভুল|সংশোধন|হারালে|correction|lost|certified|কপি)/i.test(text)) return null; // specific: server bank
   if (/(নামজারি|mutation|খতিয়ান|khatian)/i.test(text))
     return bn
       ? '**জমির নামজারি (মিউটেশন):**\n- অনলাইনে আবেদন: **mutation.land.gov.bd**\n- দলিল, খতিয়ান, ওয়ারিশ সনদ (প্রযোজ্য হলে) ও NIDসহ কাগজপত্র লাগে\n- আবেদনের পর ভূমি অফিসে শুনানি/যাচাই হয়, ফি সরকারি মাধ্যমে দিন\n- অবস্থা অনলাইনে ট্র্যাক করা যায়\n\nফি ও কাগজপত্র অফিসিয়াল সাইট/ভূমি অফিসে যাচাই করে নিন।'
@@ -3278,6 +3299,17 @@ async function generateReply(opts) {
           openLogin();
           return finish(uiLang()==='bn' ? 'আপনার ৩টি ফ্রি মেসেজ শেষ 😊 ফ্রি সাইন ইন করলেই আবার চ্যাট করতে পারবেন।' : "You've enjoyed 3 free messages 😊 Sign in free to keep chatting.");
         }
+        if (!reply && lastUser && isBankTopicAsk(lastUser.text)) {
+          // Verified-bank topic: one more server retry WITHOUT the
+          // polluted search context, then honest-fail. The free brain +
+          // Wikipedia snippet path is what produced the wrong live
+          // answers, so it is skipped for these asks.
+          await sleep(1500, brainOpts.signal);
+          const third = await askServerBrain(onToken, Object.assign({}, brainOpts, { searchContext: null }));
+          if (third && third.meta) trustMeta = third.meta;
+          if (third && third.reply) reply = third.reply;
+          if (!reply) throw new Error('bank-topic-server-failed');
+        }
         if (!reply) {
           try { reply = await askFreeBrain(noteEl, onToken, retryOpts); }
           catch (freeErr) {
@@ -3377,6 +3409,10 @@ function sourcesAnswer(sources, userText) {
     const local = localFallbackAnswer(userText);
     if (local && !isWeakFallbackReply(local)) return local;
   }
+  // Verified-bank topic + specific ask: never answer from a Wikipedia/
+  // search snippet (it contradicted the bank live). Null here makes the
+  // caller honest-fail / keep the message for resend instead.
+  if (userText && isBankTopicAsk(userText)) return null;
   if (!sources || !sources.length) return null;
   let usable = sources.filter(r => r && String(r.snippet || '').trim().length >= 25);
   if (!usable.length) return null;
@@ -5991,8 +6027,30 @@ async function offerInstall() {
   return true;
 }
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+  // Stale-shell fix (2026-12-22): without updateViaCache:'none' the
+  // browser may serve sw.js itself from HTTP cache for up to 24h, so a
+  // new index.html never arrives; and with no controllerchange reload a
+  // page opened from the old cached shell stays old all session.
+  const hadSwController = !!navigator.serviceWorker.controller;
+  let swReloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadSwController || swReloading) return; // first install: no reload
+    try {
+      if (sessionStorage.getItem('milr_sw_reloaded')) return; // once per tab session, never loop
+      sessionStorage.setItem('milr_sw_reloaded', '1');
+    } catch (e) {}
+    swReloading = true;
+    location.reload();
+  });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then(reg => {
+        reg.update().catch(() => {});
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') reg.update().catch(() => {});
+        });
+      })
+      .catch(() => {});
   });
 }
 </script>
