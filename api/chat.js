@@ -1823,7 +1823,7 @@ function kbAnswer(rawText) {
   const bn = /[\u0980-\u09FF]/.test(text) || /\b(ki|kivabe|kothay|harale|songshodhon|jante|chai)\b/i.test(text);
   const c = hits[0];
   const queryWords = (text.toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu) || []).filter(w => w.length >= 3);
-  const segments = String(c.text || '').split(/\s+-\s+|\n/).map(x => x.trim()).filter(x => x.length >= 30);
+  const segments = String(c.text || '').split(/\s+-\s+|\n/).map(x => x.trim().replace(/^-\s+/, '')).filter(x => x.length >= 30);
   const scored = segments.map(seg => {
     const low = seg.toLowerCase();
     let sc = 0;
@@ -1850,6 +1850,9 @@ function kbAnswer(rawText) {
 // Explicit search/Wikipedia requests and fresh-info asks still search.
 function kbExactWins(rawText) {
   const text = String(rawText || '');
+  // Creative/task asks containing an exact phrase ("মাতৃত্ব ছুটি নিয়ে
+  // গল্প লেখো") belong to the provider, never the deterministic bank.
+  if (/(গল্প|কবিতা|ক্যাপশন|পোস্ট লিখ|লিখে দাও|কুইজ|অনুবাদ|জোকস|ছড়া|গান লিখ|গান বানাও|story|poem|caption|write (a|me|an)|quiz|translate|joke)/i.test(text)) return false;
   if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|খুঁজুন|সার্চ কর|সার্চ করে|গুগল কর|গুগল করে|ইন্টারনেটে দেখ|ওয়েবে দেখ|search (it|this|for|the web|online)|look (it|this) up|google (it|this))/i.test(text)) return false;
   if (/(আজকের|সর্বশেষ|বর্তমান দাম|এখন দাম|দাম কত|কত দাম|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ডলারের দাম|সোনার দাম|আবহাওয়া|আজকের খবর|রেজাল্ট কবে|রুটিন|latest|today|current price|price today|live score|exchange rate|gold price|weather|breaking news|result date|routine)/i.test(text)) return false;
   try { return !!exactPhraseHit(text); } catch (e) { return false; }
@@ -2071,6 +2074,30 @@ module.exports = async function handler(req, res) {
     res.write('data: [DONE]\n\n');
     return res.end();
   }
+  // Exact verified-bank phrase: answer deterministically from the bank
+  // BEFORE cache and BEFORE the provider race (after instantAnswer,
+  // whose curated direct answers — e.g. Tangail chomchom — stay first) (2026-12-22 live fail:
+  // kbExactWins only stripped searchContext and ordered the no-provider
+  // fallback, so with providers alive the LLM still answered
+  // "মাতৃত্ব ছুটি কত দিন?" from the Wikipedia look-alike and
+  // "নামজারি ভুল সংশোধন" with a generic line — under a Verified label).
+  // Explicit Wikipedia/search, fresh-info and creative asks are excluded
+  // inside kbExactWins; detailed-card topics keep card precedence, as in
+  // finalLocalAnswer. Like instantAnswer, this bypasses guest/provider
+  // quota: it is a local verified lookup, no provider cost.
+  if (!image && lastUser && kbExactWins(lastUser.content) && !detailCardAnswer(lastUser.content)) {
+    const kbText = kbAnswer(lastUser.content);
+    if (kbText) {
+      res.statusCode = 200;
+      res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+      res.setHeader('Cache-Control', 'no-cache, no-transform');
+      res.write(sseMeta(trustMeta(lastUser.content, '')));
+      res.write('data: ' + JSON.stringify({ delta: kbText + safetyWarning(lastUser.content, kbText) }) + '\n\n');
+      res.write('data: [DONE]\n\n');
+      return res.end();
+    }
+  }
+
   const cKey = cacheKey(messages, image, searchContext);
   const cached = cacheGet(cKey);
   if (cached) {
