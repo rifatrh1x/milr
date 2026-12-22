@@ -5436,6 +5436,174 @@ const CHUNKS = [
  ],
  "text": "- Periodic table: 118 elements arranged by increasing atomic number, 7 periods (horizontal rows) and 18 groups (vertical columns). Same main group = same outer-shell/valence electrons, similar properties. Group 1 alkali metals, 2 alkaline-earth, 3-12 transition metals, 17 halogens, 18 noble gases. Valence electrons main groups: 1->1, 2->2, 13->3, 14->4, 15->5, 16->6, 17->7, 18->8 (helium 2). Common valency: group 1->1, 2->2, 13->3, 14->4, 15->3, 16->2, 17->1, 18->0. - First 20: H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca (atomic numbers 1-20). School shell model 2,8,8: Na 2,8,1; Mg 2,8,2; Cl 2,8,7; Ar 2,8,8; K 2,8,8,1; Ca 2,8,8,2 (simplified, not universal third-shell rule). - Atomic number Z = protons (identifies element; neutral atom electrons = protons). Mass number A = protons + neutrons, neutrons = A-Z. Atomic mass on table is average isotope mass, not always whole number. Argon (Z18) before potassium (Z19) although argon atomic mass higher.",
  "source": "Chemistry LibreTexts groups/periods/valence + standard periodic table first-20/atomic number-mass definitions. Checked 2026-12-21; board wording CHECK NCTB."
+},
+{
+ "id": "health-heart-attack-warning-999",
+ "topic": "health",
+ "keywords": [
+  "হার্ট অ্যাটাকের লক্ষণ বুকে চাপ",
+  "heart attack symptoms chest pressure 999",
+  "বুকে ব্যথা হাতে চোয়ালে ছড়ায় ঘাম",
+  "heart attack aspirin 300mg chew",
+  "hart attack buk betha ki korbo",
+  "myocardial infarction emergency bangladesh"
+ ],
+ "text": "- Heart attack (হার্ট অ্যাটাক): blood flow to part of heart muscle suddenly cut off, usually clot on ruptured fatty deposit in coronary artery; heart muscle starts dying within minutes — emergency, do not wait to see if it passes. - Warning signs: centre-chest pain/discomfort as pressure, tightness, squeezing or heaviness (not always sharp), may spread to one/both arms, shoulders, jaw, neck, back or upper belly; shortness of breath, nausea/vomiting, cold sweat, pale skin, light-headedness. Women, older people and people with diabetes may have breathlessness, unusual fatigue, indigestion-like discomfort or back/jaw pain without strong chest pain. - Act now: call 999 in Bangladesh / go to nearest hospital emergency immediately, sit/rest, do not drive yourself. Chew aspirin 300 mg only if available, not allergic, and emergency advice/clinician does not say otherwise; do not delay calling to find aspirin. Nitroglycerin only if previously prescribed for that person. If person becomes unconscious and not breathing normally, call 999 and start CPR if trained. - Guard: gas/indigestion can feel similar but chest pressure must be treated as heart attack until hospital ECG/tests prove otherwise; antacid relief does not rule it out.",
+ "source": "WHO Heart attack fact sheet (symptoms, atypical women/older/diabetes, emergency care) + BHF/HSE aspirin 300mg chew if not allergic, sit/rest, call emergency. Checked 2026-12-22; Bangladesh emergency 999."
+},
+{
+ "id": "health-stroke-fast-signs-999",
+ "topic": "health",
+ "keywords": [
+  "স্ট্রোক চেনা মুখ বাঁকা হাত দুর্বল",
+  "stroke fast face arm speech time",
+  "কথা জড়ানো একপাশ দুর্বল স্ট্রোক",
+  "stroke symptoms sudden weakness 999",
+  "stroke hole ki korbo mukh beka",
+  "mini stroke tia symptoms go away"
+ ],
+ "text": "- Stroke (স্ট্রোক): brain blood supply blocked by clot or bleeding in brain; every minute matters, clot-busting treatment for clot type must be given within hours of first symptoms in hospital. - FAST test: F Face — ask to smile, one side droops/uneven; A Arms — raise both arms, one weak/numb/drifts down; S Speech — slurred, confused, cannot find words or understand; T Time — call 999 / go hospital emergency immediately and note time symptoms started or last seen well. Other sudden signs: one-side numbness/weakness leg, vision loss/blur/double, balance loss/dizziness/fall, sudden severe headache, confusion. - Do: call 999 now even if signs go away after minutes (possible TIA/mini-stroke, still urgent same-day emergency assessment), keep person safe, nothing to eat/drink if swallowing/speech affected, do not give aspirin/blood thinner at home because bleeding stroke must be excluded by scan first. - Prevention long term: control blood pressure/diabetes/cholesterol, no smoking, activity, less salt — doctor plan.",
+ "source": "WHO Stroke fact sheet (emergency, clot treatment within hours) + NHS FAST face/arm/speech/time + CDC BE-FAST balance/eyes. Checked 2026-12-22; Bangladesh emergency 999, no home aspirin guard."
+},
+{
+ "id": "health-broken-bone-fracture-first-aid",
+ "topic": "health",
+ "keywords": [
+  "হাড় ভাঙলে প্রথম সাহায্য সাপোর্ট",
+  "broken bone fracture first aid splint",
+  "হাড় বেরিয়ে এলে ঢোকাবো না",
+  "fracture do not straighten bone xray",
+  "har bhenge gele ki korbo",
+  "sprain vs fracture difference xray"
+ ],
+ "text": "- Suspected broken bone/fracture (হাড় ভাঙা): pain, swelling, bruising, deformity, difficulty/unable to move or bear weight; sprain/strain can look similar — only X-ray confirms. - First aid: keep person still, support injured part in position found with hand/cushion/clothing padding above and below injury, prevent unnecessary movement; arm may be supported with sling against body if comfortable. Remove rings/watch/tight items near injury early before swelling. Open fracture/bone visible: cover with sterile dressing/clean non-fluffy cloth, pressure around wound not over protruding bone to control bleeding, never push bone back. - Never straighten/realign limb or put dislocation back — can damage nerves/blood vessels. Call 999 / hospital emergency for open fracture, large bone thigh/hip/pelvis/back/neck suspected, heavy bleeding, pale/cold/clammy shock signs, numb/blue fingers-toes, severe pain or cannot move. Neck/back injury: do not move unless immediate danger, support head in line with body. Avoid food/drink if surgery/anaesthetic may be needed, unless clinician advises.",
+ "source": "British Red Cross broken bone first aid + St John Ambulance fractures (support above/below, open fracture dressing, never realign, emergency transfer). Checked 2026-12-22; Bangladesh emergency 999."
+},
+{
+ "id": "health-food-poisoning-ors-warning",
+ "topic": "health",
+ "keywords": [
+  "খাবারে বিষক্রিয়া বমি ডায়রিয়া ওরস",
+  "food poisoning vomiting diarrhoea ors",
+  "পচা খাবার খেয়ে পেট ব্যথা জ্বর",
+  "food poisoning dehydration blood stool doctor",
+  "khabare bishokriya hole ki korbo",
+  "who five keys safer food clean separate cook"
+ ],
+ "text": "- Food poisoning (খাবারে বিষক্রিয়া): illness from contaminated food/drink germs or chemicals; nausea/vomiting, diarrhoea sometimes bloody, stomach cramps/pain, fever, headache, weakness. Main danger is dehydration. - Home care if alert and can drink: small frequent sips ORS/oral saline and safe fluids, rest, light food when able; do not self-start antibiotic or anti-diarrhoea medicine, especially children/bloody stool — clinician decides. Continue breastfeeding for babies, seek advice early for infants. - See doctor/hospital urgently: cannot keep fluids down, very little/no urine, dry mouth, sunken eyes, dizziness/faint, unusual sleepiness/confusion, blood/black stool or vomit, high fever, severe/worsening belly pain, vomiting >2 days or diarrhoea >3 days adult (sooner child/older/pregnant/diabetes/kidney/weak immunity), blurred vision/swallowing difficulty/muscle weakness. Very watery rice-water stool with fast dehydration can be cholera — ORS + hospital immediately. - WHO five keys safer food: keep clean, separate raw/cooked, cook thoroughly, safe temperatures, safe water/raw materials.",
+ "source": "NIDDK food poisoning symptoms/dehydration/seek care + WHO Five Keys to Safer Food + NHS-style duration warnings via reviewed summaries. Checked 2026-12-22; no self antibiotic guard."
+},
+{
+ "id": "health-antibiotic-resistance-red-label-bd",
+ "topic": "health",
+ "keywords": [
+  "অ্যান্টিবায়োটিক নিজে নিজে খাওয়া ক্ষতি",
+  "antibiotic resistance self medication bangladesh",
+  "লাল লেবেল অ্যান্টিবায়োটিক প্রেসক্রিপশন",
+  "antibiotic red label dgda registered physician",
+  "antibiotic course majhe bondho korle",
+  "cold flu antibiotic kaj kore na virus"
+ ],
+ "text": "- Antibiotic resistance (অ্যান্টিবায়োটিক রেজিস্ট্যান্স): bacteria learn to survive antibiotic, so infection becomes harder/costlier to treat; overuse/misuse in people and agriculture drives it. Antibiotics treat bacterial infections, not common cold/flu/most viral sore throat/cough. - Bangladesh rule on pack: red identification mark/label on antibiotics for human and veterinary use from Dec 2022, text says do not take/use without prescription of registered physician (DGDA/WHO Bangladesh). Pharmacy suggestion alone is not prescription. - Safe use: take only prescribed antibiotic, exact dose/time/duration doctor gave; do not share, do not use leftover/old prescription for new illness, do not demand antibiotic for viral illness, tell doctor allergy/pregnancy/kidney-liver disease/other medicines. If severe rash, swelling lips/tongue, breathing difficulty after antibiotic call 999. Fever/pain medicine and fluids may help viral illness, but worsening/breathing difficulty/dehydration needs doctor. - Guard: stopping/starting by feeling better alone can mislead; if side effect or no improvement, contact prescriber instead of switching yourself.",
+ "source": "WHO Bangladesh red label antibiotics DGDA Dec 2022 + WHO AMR Bangladesh packaging/stewardship 2024 (self-medication, Watch overuse). Checked 2026-12-22."
+},
+{
+ "id": "health-kidney-protection-ckd-tests",
+ "topic": "health",
+ "keywords": [
+  "কিডনি ভালো রাখা উপায় পরীক্ষা",
+  "kidney disease prevention creatinine urine acr",
+  "ডায়াবেটিস উচ্চ রক্তচাপ কিডনি ক্ষতি",
+  "chronic kidney disease symptoms swelling foamy urine",
+  "kidni bhalo rakhbo kivabe pani",
+  "painkiller ibuprofen kidney damage"
+ ],
+ "text": "- Kidney protection (কিডনি): chronic kidney disease often has no early symptoms; diabetes and high blood pressure are leading causes, also heart disease, obesity, smoking, repeated kidney infection/stones, long misuse of some painkillers. WHO notes kidney disease in about 1 in 5 people with hypertension and 4 in 10 with diabetes. - Protect: control blood pressure and blood sugar with doctor plan, less salt, balanced food, regular activity/healthy weight, no smoking, drink water normally unless doctor restricts fluid; avoid self-medicating anti-inflammatory painkillers such as ibuprofen/diclofenac especially if kidney disease/dehydration/older/pregnant — ask clinician/pharmacist. - Tests doctor may use: blood creatinine/eGFR and urine albumin-creatinine ratio (ACR)/urine test, blood pressure; diabetes/hypertension/heart disease/family kidney disease need regular testing as advised. Warning signs later: foamy/bloody urine, much less urine, swelling feet/face, breathlessness, nausea, itching, unusual tiredness — see doctor promptly, emergency if breathless/chest pain/confusion/no urine. Dialysis/transplant decisions are specialist only; herbal cure claims are unsafe.",
+ "source": "WHO kidney disease resolution/fact sheet summaries (hypertension/diabetes link, control BP/diabetes) + NHS-style kidney protection/NSAID caution. Checked 2026-12-22; tests clinician-decided."
+},
+{
+ "id": "health-family-planning-services-bd",
+ "topic": "health",
+ "keywords": [
+  "পরিবার পরিকল্পনা সেবা কোথায় পাবো",
+  "family planning methods bangladesh dgfp",
+  "জন্মনিয়ন্ত্রণ পিল ইনজেকশন ইমপ্লান্ট কপারটি",
+  "contraceptive pill injectable implant iucd condom",
+  "poribar porikolpona community clinic uhfuc",
+  "long acting reversible contraception larc bangladesh"
+ ],
+ "text": "- Family planning (পরিবার পরিকল্পনা) Bangladesh: Directorate General of Family Planning (DGFP) is main government body; services through community clinics, satellite clinics, Union Health and Family Welfare Centres (UHFWC), Upazila Health Complex, Maternal and Child Welfare Centres, district hospitals and Family Welfare Assistant/Family Welfare Visitor field network; availability varies by facility/day — CHECK local facility/DGFP. - Methods commonly offered/counselled: male condom, oral pill, injectable, implant, IUCD/Copper-T, permanent methods for eligible couples after counselling/consent; emergency contraception and method switching need provider/pharmacist advice promptly, especially missed pill/unprotected sex. Long-acting implant/IUCD and permanent methods usually need trained provider facility, not home. - Choice depends health, breastfeeding, blood pressure/migraine/smoking, future pregnancy plan and side effects — provider screening matters; condom also protects against sexually transmitted infections/HIV, other methods do not. Seek care urgently: severe belly pain, heavy bleeding, faint, severe headache/vision change on pill, implant/IUCD thread missing with pregnancy symptoms. Fees/stock/camp dates change — CHECK OFFICIAL local facility, never broker.",
+ "source": "DGFP role + Bangladesh facility surveys 2014/2017 (UHFWC FWV, pill/injectable/condom availability, LARC lower) + community/satellite clinic network studies. Checked 2026-12-22; local availability CHECK OFFICIAL."
+},
+{
+ "id": "health-adolescent-health-menstrual-nutrition",
+ "topic": "health",
+ "keywords": [
+  "কিশোর কিশোরীর স্বাস্থ্য মাসিক পুষ্টি",
+  "adolescent health menstrual hygiene anaemia",
+  "মাসিকের সময় পরিচ্ছন্নতা প্যাড বদলানো",
+  "teenage girl iron food heavy period doctor",
+  "kishori shastho mashik betha",
+  "adolescent mental health sleep exercise screen"
+ ],
+ "text": "- Adolescent health (কিশোর-কিশোরী, age 10-19): growth, puberty, nutrition, sleep, activity, mental health and safety all matter. Girls risk anaemia from growth + menstrual blood loss + low iron food; Bangladesh adolescent anaemia has been reported high in studies, exact current rate depends survey — do not quote one rate as final. Iron foods: meat/egg/fish, lentils/beans, dark-green leafy vegetables, fortified food; vitamin-C food with plant iron helps absorption. Iron/folic tablet only programme/provider advice. - Menstrual hygiene: use clean pad/cloth/menstrual product, change regularly and when wet, wash hands before/after, wash reusable cloth with soap, dry fully in sun/air, store clean; bathe normally. Period pain mild can be eased heat/rest; see doctor if very heavy bleeding soaking quickly, bleeding >7 days, severe pain missing school repeatedly, faint/pale/breathless, fever/foul discharge, no period by age 15 or periods stop after starting. - Daily: balanced meals, outdoor activity, enough sleep, limit sugary drinks/screen late night, no smoking/vaping/alcohol, talk trusted adult/doctor for mood/self-harm thoughts — emergency 999 if immediate danger.",
+ "source": "WHO adolescent/anaemia guidance + UNICEF Bangladesh MICS 2025 menstrual materials/privacy data + Bangladesh adolescent anaemia studies. Checked 2026-12-22; rates survey-dependent."
+},
+{
+ "id": "health-older-people-care-falls",
+ "topic": "health",
+ "keywords": [
+  "বয়স্ক মানুষের যত্ন পড়ে যাওয়া প্রতিরোধ",
+  "older people care falls prevention home safety",
+  "বুড়ো বাবা মা ওষুধ চোখ কান পরীক্ষা",
+  "elderly balance exercise medicine review vision",
+  "boyosko manush jotno pore jawa",
+  "dementia confusion older person doctor"
+ ],
+ "text": "- Older people care (বয়স্ক যত্ন): severe weakness, frequent falls, confusion, incontinence, depression, persistent pain and loneliness are not simply normal ageing — assess treatable causes. WHO ICOPE focuses mobility, cognition, hearing, vision, nutrition, mood and continence together. - Falls prevention: balance/strength exercise as able, review medicines causing dizziness/low BP with doctor (never stop yourself), eye/hearing check, safe footwear, home hazards remove loose mats/cords/clutter, good light, bathroom grab support/non-slip, walking aid if advised. After fall with head injury, blood-thinner use, vomiting, confusion, severe pain/deformity, cannot bear weight call 999/hospital. - Daily care: regular meals/protein as doctor allows, fluids unless restricted, activity/social contact, sleep routine, vaccination/health checks as advised, blood pressure/diabetes medicine list kept updated. Sudden confusion can be infection/dehydration/medicine problem — urgent doctor, not wait. Respect independence/privacy, involve older person in decisions; carer also needs rest/support.",
+ "source": "WHO Falls fact sheet + WHO ICOPE ageing (mobility/cognition/hearing/vision/nutrition/mood/continence, medicine/vision/home hazard review). Checked 2026-12-22."
+},
+{
+ "id": "health-cancer-warning-signs-early-check",
+ "topic": "health",
+ "keywords": [
+  "ক্যান্সারের সতর্ক লক্ষণ গোটা রক্তপাত",
+  "cancer warning signs lump bleeding weight loss",
+  "ওজন কমে যাওয়া ক্ষত শুকায় না কাশি",
+  "early cancer diagnosis biopsy screening",
+  "cancer lokkhon hole doctor test",
+  "breast lump painless nipple discharge check"
+ ],
+ "text": "- Cancer warning signs (ক্যান্সার সতর্ক লক্ষণ): most such signs have other causes and do not prove cancer, but new/persistent/unexplained change should be checked early because early-found cancer may be easier to treat. - Get doctor check: new lump/swelling anywhere incl breast/neck/armpit/groin even painless, unusual bleeding/bruising, blood urine/stool/vomit/cough, bleeding between periods/after sex/after menopause, weight loss without trying, appetite loss, unusual tiredness, night sweats/fever returning, persistent pain, sore/ulcer mouth/skin not healing, white/red mouth patch, hoarseness/cough persisting, swallowing difficulty, bowel/bladder habit change, mole/wart change size/colour/bleeding. - Doctor may examine and arrange blood tests, imaging, endoscopy or biopsy; biopsy tissue examination confirms many cancers, symptom list alone cannot diagnose. Screening is testing people without symptoms for some cancers where programme offers it — local availability/age CHECK OFFICIAL DGHS/hospital. Urgent 999/hospital: vomiting blood, black tarry stool/heavy bleeding, faint, breathlessness, severe pain. Avoid herbal cure/delay and tobacco/areca nut/alcohol risk.",
+ "source": "WHO Cancer fact sheet + WHO Guide to Cancer Early Diagnosis common symptoms table (breast/cervix/colorectal/oral) + NHS-style red flags. Checked 2026-12-22; screening CHECK OFFICIAL."
+},
+{
+ "id": "health-eye-care-screen-20-20-20",
+ "topic": "health",
+ "keywords": [
+  "চোখের যত্ন মোবাইল কম্পিউটার ২০ ২০ ২০",
+  "eye care screen 20 20 20 rule",
+  "চোখ জ্বালা শুকনো মাথা ব্যথা স্ক্রিন",
+  "digital eye strain dry eyes blink distance",
+  "mobile beshi dekhle chokh kharap",
+  "blue light glasses evidence eye strain"
+ ],
+ "text": "- Eye care with screens (চোখের যত্ন): long near focus + blinking less can cause digital eye strain — dry/burning eyes, blur, headache, tired eyes; this discomfort usually temporary, screen blue light at ordinary use has not been shown to permanently damage retina, and blue-light glasses are not essential for most people. - 20-20-20 rule: every 20 minutes look at something about 20 feet/6 metres away for 20 seconds, blink fully; longer break after continuous work. Screen about arm length, top at/slightly below eye level, brightness match room, reduce glare, good posture, children outdoor daylight time and breaks. Do not rub eyes with dirty hands; artificial tears/eye drops only pharmacist/doctor advice, never steroid/antibiotic drops self-started. - Eye test/doctor if persistent blur, one-eye vision change, double vision, eye pain/redness with vision change, light flashes/floaters shower/curtain shadow, injury/chemical splash — chemical rinse clean water and emergency care immediately. Diabetes/hypertension need regular eye checks as advised.",
+ "source": "WHO 20-20-20 screen break message + American Optometric Association/American Academy Ophthalmology digital eye strain guidance summaries. Checked 2026-12-22."
+},
+{
+ "id": "health-scabies-ringworm-skin-itch",
+ "topic": "health",
+ "keywords": [
+  "দাদ খোসপাঁচড়া চুলকানি চিকিৎসা",
+  "scabies ringworm itching treatment household",
+  "রাতে চুলকানি আঙুলের ফাঁকে ফুসকুড়ি",
+  "scabies permethrin whole family wash bedding",
+  "dad khos pachra hole ki korbo",
+  "fungal ringworm antifungal cream steroid na"
+ ],
+ "text": "- Scabies (খোসপাঁচড়া): tiny mite burrows skin, intense itching especially night, rash/burrows finger webs, wrists, elbows, armpits, waist, groin/genitals; spreads close skin contact and sometimes bedding/clothing, not simply poor hygiene. Ringworm/dad is fungal ring-shaped dry itchy patch with raised edge, not a worm; scabies and ringworm treatment differ, so pharmacist/doctor diagnosis matters if unsure. - Scabies: treat patient and all household/close contacts same time even no symptoms, using clinician/pharmacist-recommended cream/lotion exactly as directed (commonly permethrin 5% whole body, repeat after 7 days when advised); wash bedding/clothing/towels hot soapy water and sun-dry, seal unwashable items at least 3 days. Itching can continue 1-4 weeks after successful treatment; return if new burrows/rash after 2-4 weeks, pus/yellow crust/fever/spreading pain. - Ringworm: antifungal cream as directed, keep area clean/dry, do not share towels, avoid steroid/combination fairness creams self-use because fungus can worsen/hide; scalp/nail/widespread, diabetes/weak immunity or no improvement needs doctor. Emergency: face/lip swelling, breathing difficulty, blistering skin, eye involvement.",
+ "source": "WHO EMRO scabies guidance + MSF scabies guidelines (permethrin repeat 7 days, contacts simultaneous, bedding decontamination, itch persists) + WHO/NHS ringworm antifungal summaries. Checked 2026-12-22."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
