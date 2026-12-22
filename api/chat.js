@@ -374,7 +374,7 @@ function rateLimited(req) {
 // access). Signed-in users send a Supabase access token; it is verified
 // against Supabase Auth before the limit is lifted.
 const crypto = require('crypto');
-const { knowledgeContext, knowledgeMeta, retrieveKnowledge, sourceLabelOf, verifiedDateOf } = require('./knowledge');
+const { knowledgeContext, knowledgeMeta, retrieveKnowledge, sourceLabelOf, verifiedDateOf, exactPhraseHit } = require('./knowledge');
 const { PERSONAS, buildServerSystemPrompt } = require('./prompt');
 const GUEST_FREE_MESSAGES = 3;
 const GUEST_IP_DAILY_CAP = 60;
@@ -1302,6 +1302,11 @@ const DETAIL_CARDS = [
 ];
 function govtAnswer(rawText) {
   const text = String(rawText || '');
+  // Specific correction asks have their own verified chunks
+  // (gov-emutation-correction, birth-registration correction): the
+  // generic steps below must not swallow them (2026-12-22 live bug).
+  if (/(নামজারি|mutation|ই-নামজারি|e-?mutation)/i.test(text) && /(ভুল|সংশোধন|correction|মিস কেস|mis case)/i.test(text)) return null;
+  if (/(জন্ম নিবন্ধন|birth registration|birth certificate)/i.test(text) && /(ভুল|সংশোধন|correction)/i.test(text)) return null;
   const bn = /[\u0980-\u09FF]/.test(text) || /\b(kivabe|kibhabe|harale|songshodhon|korbo|jante|chai)\b/i.test(text);
   if (/(nid|এনআইডি|জাতীয় পরিচয়পত্র)/i.test(text) && /(হারা|হারিয়ে|lost|reissue|পুনরায়|আবার তোলা)/i.test(text))
     return bn
@@ -1802,6 +1807,15 @@ function kbAnswer(rawText) {
   const text = String(rawText || '');
   let hits = [];
   try { hits = retrieveKnowledge(text, 2).filter(c => (c._score || 0) >= 6); } catch (e) { hits = []; }
+  // Exact-phrase chunk first: generic neighbours ("নামজারি") must not
+  // answer a specific ask ("নামজারি ভুল সংশোধন") ahead of its own chunk.
+  try {
+    const exact = exactPhraseHit(text);
+    if (exact && exact.chunk) {
+      hits = [Object.assign({}, exact.chunk, { _score: 99 })]
+        .concat(hits.filter(h => h.id !== exact.chunk.id));
+    }
+  } catch (e) {}
   if (!hits.length) return null;
   const normText = text.toLowerCase().replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\bscholl\b/g,'school').replace(/\bcollage\b/g,'college');
   if (/(technical school|টেকনিক্যাল স্কুল|polytechnic|পলিটেকনিক)/i.test(normText) &&
@@ -1818,11 +1832,27 @@ function kbAnswer(rawText) {
     return { seg, sc };
   }).sort((a, b) => b.sc - a.sc);
   const picked = scored.filter(x => x.sc > 0).slice(0, 5).map(x => x.seg);
-  const body = (picked.length ? picked : segments.slice(0, 4)).join('\n- ').slice(0, 1600);
+  let body = (picked.length ? picked : segments.slice(0, 4)).join('\n- ');
+  if (body.length > 1600) { // never cut mid-sentence in the UI
+    const cut = body.slice(0, 1600);
+    const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '), cut.lastIndexOf('\n- '));
+    body = (end > 880 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '')).trim();
+  }
   const src = sourceLabelOf(c);
   const ver = verifiedDateOf(c);
   return (bn ? 'যাচাই করা তথ্য অনুযায়ী:\n- ' : 'From verified information:\n- ') + body +
     (src ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + src + (ver ? ' | ' + (bn ? 'যাচাই: ' : 'Verified: ') + ver : '') : '');
+}
+
+// Exact verified-bank phrase wins over web/Wikipedia (2026-12-22 live
+// bug: "মাতৃত্ব ছুটি কত দিন?" answered from Wikipedia "মাতৃত্বের শাস্তি"
+// although the bank chunk matches the exact phrase and says 120 days).
+// Explicit search/Wikipedia requests and fresh-info asks still search.
+function kbExactWins(rawText) {
+  const text = String(rawText || '');
+  if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|খুঁজুন|সার্চ কর|সার্চ করে|গুগল কর|গুগল করে|ইন্টারনেটে দেখ|ওয়েবে দেখ|search (it|this|for|the web|online)|look (it|this) up|google (it|this))/i.test(text)) return false;
+  if (/(আজকের|সর্বশেষ|বর্তমান দাম|এখন দাম|দাম কত|কত দাম|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ডলারের দাম|সোনার দাম|আবহাওয়া|আজকের খবর|রেজাল্ট কবে|রুটিন|latest|today|current price|price today|live score|exchange rate|gold price|weather|breaking news|result date|routine)/i.test(text)) return false;
+  try { return !!exactPhraseHit(text); } catch (e) { return false; }
 }
 
 // Final local answer ordering: explicit Wikipedia -> Wikipedia first;
@@ -1835,6 +1865,12 @@ function finalLocalAnswer(rawText, searchContext) {
   }
   const card = detailCardAnswer(text);
   if (card) return card;
+  // Exact verified phrase beats a Wikipedia/search snippet; otherwise
+  // the previous order (search snippet, then bank) is unchanged.
+  if (kbExactWins(text)) {
+    const kb = kbAnswer(text);
+    if (kb) return kb;
+  }
   return searchContextAnswer(text, searchContext) || kbAnswer(text) || localFallbackAnswer(text);
 }
 
@@ -1943,6 +1979,10 @@ function trustMeta(lastUserText, searchContext) {
     return { confidence: 'verified', label: '✅ Verified',
       source: 'Milr verified knowledge bank', verified: '2026-12-20', kb: kb.slice(0, 2) };
   }
+  if (kb.length && kbExactWins(lastUserText)) {
+    return { confidence: 'verified', label: '✅ Verified',
+      source: kb[0].source, verified: kb[0].verified || '', kb: kb.slice(0, 2) };
+  }
   if (searchContext) {
     const urls = String(searchContext).match(/https?:\/\/[^\s)]+/g) || [];
     const hosts = [];
@@ -2015,6 +2055,9 @@ module.exports = async function handler(req, res) {
   }
 
   const lastUser = [...messages].reverse().find((m) => m.role === 'user');
+  // Exact verified-bank phrase: ignore client auto-search context so a
+  // Wikipedia look-alike cannot outrank the bank in the provider prompt.
+  if (!image && lastUser && kbExactWins(lastUser.content)) searchContext = '';
   const blockedMessage = lastUser ? moderationBlock(lastUser.content) : null;
   if (blockedMessage) return sendJson(res, 400, { error: 'blocked', message: blockedMessage });
 
@@ -2053,7 +2096,7 @@ module.exports = async function handler(req, res) {
   if (!user) commitGuest(res, gate);
   // Wikipedia rescue (see fetchWikipediaContext): client search may
   // have timed out; never answer an explicit Wikipedia ask blind.
-  if (!searchContext && !image && lastUser) {
+  if (!searchContext && !image && lastUser && !kbExactWins(lastUser.content)) {
     try { searchContext = await fetchWikipediaContext(lastUser.content); } catch (e) { searchContext = ''; }
   }
 

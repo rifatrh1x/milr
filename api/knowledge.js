@@ -11034,4 +11034,26 @@ function knowledgeContext(query){
       return '- ['+c.id+'] '+c.text+(meta?'\n  Source: '+meta:'');
     }).join('\n');
 }
-module.exports={CHUNKS,retrieveKnowledge,knowledgeContext,knowledgeMeta,verifiedDateOf,sourceLabelOf};
+// Strong exact-phrase hit (2026-12-22 routing fix): the longest bank
+// keyword phrase literally present in the query. "মাতৃত্ব ছুটি" and
+// "নামজারি ভুল সংশোধন" matched exactly, yet client auto-search sent a
+// Wikipedia context ("মাতৃত্বের শাস্তি") that outranked the verified bank
+// in the provider prompt and in the extractive fallback. Callers use
+// this to let an exact verified phrase win over web/Wikipedia, while
+// explicit search/Wikipedia and fresh-info asks still search.
+function exactPhraseHit(query){
+  const q=norm(query); if(!q.trim()) return null;
+  let best=null;
+  for(const c of CHUNKS){
+    for(const kw of c.keywords||[]){
+      const kk=norm(kw).trim();
+      // Phrase (has a space) or a long single term only: short generic
+      // keywords ("নামজারি", "NID") must not suppress search by themselves.
+      if(kk.length<8 || (!kk.includes(' ') && kk.length<10)) continue;
+      if(!q.includes(kk)) continue;
+      if(!best || kk.length>best.keyword.length) best={chunk:c,keyword:kk};
+    }
+  }
+  return best;
+}
+module.exports={CHUNKS,retrieveKnowledge,knowledgeContext,knowledgeMeta,verifiedDateOf,sourceLabelOf,exactPhraseHit};
