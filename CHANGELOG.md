@@ -1,3 +1,9 @@
+## 2026-12-23 — Bandarban ban moved to chunk opening (1080 chunks, no count change)
+
+- Live re-test after routing fix: 8/10 pass; "বান্দরবান ভ্রমণ করা যাবে?" and "রুমা যাওয়া যাবে এখন?" returned the verified district-bandarban answer WITHOUT the Ruma/Rowangchhari/Thanchi tourist ban. Root cause: the 19 Dec 2026 ban was the chunk's 5th bullet, in English; kbAnswer segment scoring matches query words, so the Bangla questions scored the generic places segment and the ban segment was dropped from the answer.
+- Fix: ban is now the chunk's FIRST segment, in Bangla + English with the natural query words (বান্দরবান ভ্রমণ, রুমা যাওয়া যাবে না, থানচি ভ্রমণ বন্ধ), CHECK OFFICIAL wording, source line updated to the 19 Dec notice. Rest of chunk unchanged.
+- Tests: both questions exact-hit + retrieve top-1 district-bandarban, ban segment is kbAnswer's top-scored picked segment for both; maternity, e-mutation correction, TikTok income, Facebook monetization still exact-hit/top-1; node --check OK; duplicate ids 0; total 1080. Backup: ~/workspace/milr-verify-dec23/backup/knowledge.before-bandarban.js.
+
 ## 2026-12-23 — Live-test routing fix: natural-question keys (1080 chunks, no count change)
 
 - Signed-in live tests after the 1080 deploy: 1 pass, 4 fail. Root causes: (1) new chunks' keywords were title+qualifier phrases ("টিকটক থেকে আয় বাংলাদেশ", "ফেসবুক মনিটাইজেশন শর্ত") that never appear inside natural questions, so exactPhraseHit missed and web search/provider answered; (2) server govtAnswer generic passport branch matched "কীভাবে" and swallowed "ই-পাসপোর্ট সংশোধন কীভাবে করব?" before the bank path (client already had the guard); (3) maternity chunk mentioned the old 112-day/16-week rule beside the new 120 days and a provider paraphrase blended them into "8+8 weeks".
