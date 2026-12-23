@@ -24,8 +24,11 @@ const CHUNKS = [
    "এনআইডি সংশোধন ফি",
    "nid gd",
    "nid download",
-   "nid helpline 105"
-  ],
+   "nid helpline 105",
+  "nid te nam vul asche",
+  "এনআইডিতে নাম ভুল এসেছে",
+  "nid nam vul songshodhon kivabe"
+ ],
   "text": "- Authority: Election Commission Secretariat, National Identity Registration Wing (NID Wing), Nirbachan Bhaban, Agargaon, Dhaka-1207; 514 upazila/thana election offices nationwide. Official portal services.nidw.gov.bd, site nidw.gov.bd. Helpline 105 (also +88 01708-501261), Sun-Thu 9am-5pm, email info@nidw.gov.bd. - Lost/damaged card reissue: GD at police station is NOT mandatory — EC removed the GD condition in September 2025 (decision 4 Sep, notice 9 Sep 2025); GD only optional for own protection against misuse. Steps: log in / claim account on portal (NID number + date of birth + mobile/email; NID Wallet face verification may be needed) -> reissue application -> choose regular/urgent, pay fee -> keep receipt -> approval message by mobile/email -> download online copy. - Reissue fees (EC letter 30 Jul 2026, incl. 15% VAT): 1st time regular Tk 115, urgent Tk 345; 2nd time regular 345, urgent 575; 3rd time onwards regular 575, urgent 1,150. - Correction fees (same 30 Jul 2026 letter, VAT incl.): printed/visible info (name, parents name, date of birth) 1st Tk 230, 2nd 345, later 460; non-printed info (profession, education etc.) 1st 115, 2nd 230, later 345. - Lost-card reissue and correction cannot be done together: reissue first, then correction. - Correction categories: office order 5 Jul 2026 stopped correction service at Dhaka Electoral Training Institute building for categories Ka-1, Ka, Kha-1, Kha, Ga-1, Ga (only Gha category stays with Director General); those categories are now settled by field officers (assistant upazila/thana, upazila/thana, additional district, district, additional regional, regional election officers) — service is NOT closed, go to own area election office / apply online. Applications that can be done online are no longer taken as hard copy. Whether central ETI service resumed: নিশ্চিত না — check 105 or local election office. - Name/date-of-birth correction proof: SSC/equivalent certificate first; otherwise service book/MPO (govt employees) or attested passport, birth registration, driving licence, trade licence or marriage certificate. - Online copy download from services.nidw.gov.bd is free; use only this official portal, never look-alike sites/apps. - Penalty (nidw.gov.bd offences page): false information or taking more than one NID — up to 1 year imprisonment or Tk 20,000 fine or both. - Safety: never share OTP, password or NID number/photo with anyone who asks by phone/Facebook; EC never asks OTP. Pay only official channels (bKash/Nagad/Rocket Govt Fees), never a broker. - For any fee/rule/date answer end with: official site-এ যাচাই করে নিন: services.nidw.gov.bd. - Myths: GD ছাড়া হারানো কার্ড তোলা যায় না = ভুল; হারানো ও সংশোধন একসাথে হয় = ভুল; যেকোনো সাইট থেকে NID ডাউনলোড নিরাপদ = ভুল; NID আর জন্ম নিবন্ধন একই সেবা = না, আলাদা.",
   "source": "services.nidw.gov.bd + nidw.gov.bd official (helpline 105, Agargaon, 514 offices, offences page); EC GD removal Sep 2025 + fee letter 30 Jul 2026 + correction office order 5 Jul 2026 reported Dhaka Tribune/Ittefaq/Daily Campus; verified 2026-12-17 against official + news, other-AI entry not added as-is."
  },
@@ -673,7 +676,10 @@ const CHUNKS = [
    "16 years nid",
    "17 years nid",
   "ভোটার হবো কীভাবে",
-  "voter hobo kivabe ki lagbe"
+  "voter hobo kivabe ki lagbe",
+  "ভোটার হতে কত বছর",
+  "কত বছর হলে ভোটার হওয়া যায়",
+  "voter hote koto bochor lage"
  ],
   "source": "Election Commission NID service portal https://services.nidw.gov.bd (ec.gov.bd); age 18, Form-2, biometrics at upazila/thana election office, first NID free, helpline 105",
   "text": "EC পরিপত্র ২২ ফেব্রুয়ারি ২০২৬ অনুযায়ী আবেদনের দিনে বয়স ১৬ বা ১৭ বছর পূর্ণ হলেও NID নিবন্ধন করে NID পাওয়া যায়; ভোট দেওয়া যাবে না, ১৮ বছর পূর্ণ হলে নাম স্বয়ংক্রিয়ভাবে ভোটার তালিকায় উঠবে। বাংলাদেশি নাগরিকের বয়স ১৮ বছর পূর্ণ হলে ভোটার হিসেবে নিবন্ধন করে জাতীয় পরিচয়পত্র (NID) পাওয়া যায়; ভোটার নিবন্ধন আর NID একই প্রক্রিয়া। আবেদন শুরু হয় নির্বাচন কমিশনের NID সেবা পোর্টাল services.nidw.gov.bd-এ নতুন নিবন্ধন ফরম পূরণ করে; ফরমের প্রিন্ট ও কাগজপত্র নিয়ে উপজেলা বা থানা নির্বাচন অফিসে গিয়ে ছবি, আঙুলের ছাপ ও চোখের আইরিস (বায়োমেট্রিক) দিতে হয়। সাধারণত অনলাইন জন্ম নিবন্ধন সনদ, SSC/সমমানের সনদ (থাকলে), ঠিকানার প্রমাণ (বিদ্যুৎ বিল/ভাড়ার রসিদ/হোল্ডিং ট্যাক্স রসিদ) এবং বাবা-মায়ের NID-এর কপি লাগে। প্রথমবার ভোটার নিবন্ধন ও NID বিনামূল্যে। আগে নিবন্ধিত হয়ে থাকলে আবার আবেদন করা যাবে না—দ্বৈত নিবন্ধন শাস্তিযোগ্য। নিবন্ধন শেষ হলে SMS আসে এবং পোর্টাল থেকে অনলাইন NID কপি ডাউনলোড করা যায়। সাহায্যের জন্য নির্বাচন কমিশনের হেল্পলাইন ১০৫।",
@@ -804,8 +810,11 @@ const CHUNKS = [
    "pregnant vaccine Td",
    "Td tika",
    "tika card hariye gele",
-   "vaccine card lost"
-  ],
+   "vaccine card lost",
+  "বাচ্চার টিকা কবে দিতে হয়",
+  "শিশুর টিকা কবে দিতে হয়",
+  "bacchar tika kobe dite hoy"
+ ],
   "source": "DGHS Expanded Programme on Immunization (EPI) national schedule via WHO/UNICEF reporting; TCV at 15 months in routine EPI from 1 Aug 2026 | DGHS EPI schedule Dec 2024 + HPV girls 10 Jul 2025 + TCV 15mo 1 Aug 2026 via WHO/UNICEF/BSS reporting checked 17 Dec 2026.",
   "text": "বাংলাদেশে শিশুদের নিয়মিত টিকা দেওয়া হয় সরকারি EPI কর্মসূচিতে, সম্পূর্ণ বিনামূল্যে—কমিউনিটি ক্লিনিক, উপজেলা স্বাস্থ্য কমপ্লেক্স, সরকারি হাসপাতাল ও নির্ধারিত টিকাদান কেন্দ্রে। মূল সূচি হলো: জন্মের পর যত তাড়াতাড়ি সম্ভব BCG (যক্ষ্মা); ৬, ১০ ও ১৪ সপ্তাহ বয়সে পেন্টাভ্যালেন্ট (ডিপথেরিয়া, হুপিং কাশি, ধনুষ্টংকার, হেপাটাইটিস বি ও Hib), মুখে খাওয়ার পোলিও (OPV) এবং PCV টিকার ডোজগুলো, সঙ্গে নির্ধারিত বয়সে ইনজেকশন পোলিও (fIPV); ৯ মাসে MR-১ এবং ১৫ মাসে MR-২ (হাম ও রুবেলা); ২০২৬ সালের ১ আগস্ট থেকে ১৫ মাস বয়সে টাইফয়েডের TCV টিকাও নিয়মিত সূচিতে যুক্ত হয়েছে। কোনো ডোজের তারিখ মিস হয়ে গেলে ভয় না পেয়ে টিকা কার্ড নিয়ে নিকটস্থ EPI কেন্দ্রে গেলে স্বাস্থ্যকর্মী পরের তারিখ ঠিক করে দেবেন। টিকা কার্ড যত্নে রাখতে হবে এবং কার্ডে লেখা তারিখই চূড়ান্ত—সূচি বদলালে কেন্দ্র থেকে জানা যাবে। - Also in EPI: HPV single dose for girls aged 10 years (from Jul 2025, school/centre campaign as announced); Td (tetanus-diphtheria, older name TT) for women 15-49 years in 5-dose schedule and in pregnancy as health worker advises — card/centre date is final. Keep EPI card safely for school admission/travel proof; if card lost or dose missed, go to nearest EPI centre/community clinic with child — health worker checks record and sets catch-up date, do not restart from zero on own decision. EPI vaccines are free at govt centres; private vaccine price/brand is separate — CHECK centre.",
   "topic": "স্বাস্থ্য: শিশুর টিকা (EPI) সূচি"
@@ -4872,7 +4881,9 @@ const CHUNKS = [
   "govt job age limit 32 bcs",
   "age limit 32 bcs",
   "chakrir boyos sima koto",
-  "সরকারি চাকরির বয়সসীমা কত বছর"
+  "সরকারি চাকরির বয়সসীমা কত বছর",
+  "সরকারি চাকরির বয়স কত পর্যন্ত",
+  "sorkari chakrir boyos koto porjonto"
  ],
  "text": "- Maximum entry age for direct recruitment: 32 years for all BCS cadres and non-cadre government jobs, and autonomous/statutory/public non-financial corporation posts whose previous limit was 30-32. First set by Ordinance 11 of 2024 (18 Nov 2024), BCS rules amended SRO 412-Law/2024 (BCS 21-32), made permanent law Apr 2026 (Act 2 of 2026, reported). - Important exception: posts whose own recruitment rules already fixed a HIGHER limit (e.g. 35/40/45 for some specialist/experienced posts) keep that higher limit — the 32 law does not reduce existing higher limits. - Minimum age and the cut-off date (age counted on which date) come from each circular — read the circular, not Facebook posts. No separate higher age for quota groups in the general law; circular is final. Age is counted from SSC certificate date of birth normally — mismatch between NID and certificate must be fixed before applying. CHECK OFFICIAL circular on bpsc.gov.bd / organisation site / Teletalk application page before paying fee.",
  "source": "Prothom Alo + Daily Star + Financial Express 5-6 Apr 2026 parliament reports; Ordinance 11 of 2024 + 2025 amendment preserving >32 limits; checked 2026-12-20. Circular CHECK OFFICIAL."
@@ -7266,7 +7277,9 @@ const CHUNKS = [
   "জ্বরে অ্যান্টিবায়োটিক",
   "dengue fever warning",
   "বাচ্চার জ্বর",
-  "শিশুর জ্বর হলে"
+  "শিশুর জ্বর হলে",
+  "জ্বর হয়েছে কি করব",
+  "jor hoyeche ki korbo"
  ],
  "text": "Fever (জ্বর) is a symptom, usually temperature 38°C/100.4°F or above, most often from infection; it is not a disease by itself. Symptoms can include feeling hot or shivery, sweating, headache, body ache and weakness. Home care: rest, drink water/ORS/soup regularly, wear light clothing, sponge with normal-temperature water if uncomfortable, and measure temperature with a thermometer. Paracetamol may be used only as directed on the packet or by a doctor/pharmacist; Milr must not give a dose. Do not self-start antibiotics, and avoid ibuprofen/diclofenac type painkillers if dengue is suspected unless a doctor advises. See a doctor promptly if fever lasts more than 3 days, keeps returning, or the person is pregnant, elderly, has diabetes/heart/lung/kidney disease, or a baby is unwell. Emergency hospital/999 for breathing difficulty, chest pain, confusion, seizure, stiff neck, non-fading rash, bleeding, severe abdominal pain, little/no urine or inability to drink. Advice line 16263.",
  "source": "NHS fever guidance; DGHS dghs.gov.bd; Checked 2026-12-22"
@@ -8619,7 +8632,10 @@ const CHUNKS = [
   "ব্যাংক একাউন্ট খুলবো",
   "ব্যাংক অ্যাকাউন্ট খুলবো",
   "bank account khulbo",
-  "open a bank account"
+  "open a bank account",
+  "ব্যাংকে একাউন্ট খুলতে কি লাগে",
+  "ব্যাংকে অ্যাকাউন্ট খুলতে কি লাগে",
+  "bank e account khulte ki lage"
  ],
  "text": "ব্যাংক অ্যাকাউন্ট খোলা (bank account opening): ব্যক্তিগত কাজে সঞ্চয়ী হিসাব (savings, ব্যালান্সে সুদ/মুনাফা মেলে), ব্যবসা ও ঘন লেনদেনে চলতি হিসাব (current, সাধারণত সুদ নেই)। শাখায় লাগে নিজের NID (বা পাসপোর্ট), ছবি, নমিনির ছবি ও পরিচয়পত্র, মোবাইল নম্বর, আয়ের উৎসের তথ্য; ঠিকানার প্রমাণ ও e-TIN ব্যাংকভেদে চাইতে পারে। ব্যবসার চলতি হিসাবে ট্রেড লাইসেন্স লাগে। অ্যাকাউন্ট খোলার ফরমের সঙ্গে KYC (Know Your Customer) ফরমে পরিচয়, ঠিকানা, পেশা ও প্রত্যাশিত লেনদেন সত্য করে লিখতে হয়। অনেক ব্যাংকে অ্যাপে e-KYC দিয়েও খোলা যায়: NID যাচাই ও সেলফি লাগে, শুরুতে লেনদেনের সীমা কম থাকতে পারে, পুরো KYC করলে সীমা বাড়ে। নমিনি ঠিক রাখুন, মৃত্যুর পর টাকা নমিনিই পান। প্রাথমিক জমা, সার্ভিস চার্জ ও সুদের হার ব্যাংকভেদে আলাদা ও বদলায় — খোলার আগে ব্যাংকের অফিসিয়াল চার্জের তালিকা দেখুন, কারও কাছে PIN/OTP দেবেন না।",
  "source": "Bangladesh Bank / BFIU KYC and e-KYC guidelines (bb.org.bd); bank account-opening requirements reported Dec 2026. Checked 2026-12-22."
@@ -11783,7 +11799,10 @@ const CHUNKS = [
   "bkash helpline 16247",
   "bkash ussd *247#",
   "বিকাশে টাকা পাঠাবো",
-  "bkash e taka pathabo"
+  "bkash e taka pathabo",
+  "বিকাশে টাকা পাঠালে চার্জ",
+  "বিকাশ সেন্ড মানি চার্জ কত",
+  "bkash send money charge koto"
  ],
  "text": "- বিকাশ (bKash Limited) বাংলাদেশের সবচেয়ে বহুল ব্যবহৃত মোবাইল ফাইন্যান্সিয়াল সার্ভিস (MFS); সেন্ড মানি, ক্যাশ আউট, বিল পেমেন্ট, মার্চেন্ট পেমেন্ট ও রেমিট্যান্স গ্রহণ করা যায়। অফিসিয়াল ওয়েবসাইট bkash.com, হেল্পলাইন 16247, USSD কোড *247#। হিসাব খুলতে নিজের NID ও নিজের নামে নিবন্ধিত সচল সিম ব্যবহার করুন। ক্যাশ আউট, সেন্ড মানি ও অন্যান্য চার্জ এবং লিমিট বদলায়—লেনদেনের আগে অ্যাপ বা অফিসিয়াল সাইটে বর্তমান চার্জ দেখুন। PIN ও OTP কখনো কাউকে দেবেন না; 'ভুল করে টাকা গেছে' বলে কেউ PIN/OTP চাইলে প্রতারণা ধরে নিন, নিজে অফিসিয়াল হেল্পলাইনে কল করুন, প্রয়োজনে 999।",
  "source": "bKash official site bkash.com; verified 2026-12-22"
@@ -11797,7 +11816,9 @@ const CHUNKS = [
   "nagad account khola",
   "নগদ অ্যাকাউন্ট খোলা",
   "nagad helpline 16167",
-  "nagad ussd *167#"
+  "nagad ussd *167#",
+  "nagad account khulte ki lage",
+  "নগদ একাউন্ট খুলতে কি লাগে"
  ],
  "text": "- নগদ বাংলাদেশ ডাক বিভাগের সঙ্গে যুক্ত ডিজিটাল ফাইন্যান্সিয়াল সার্ভিস (MFS); সেন্ড মানি, ক্যাশ আউট, বিল পেমেন্ট এবং নির্ধারিত সরকারি ভাতা/সহায়তা গ্রহণে ব্যবহৃত হয়। অফিসিয়াল ওয়েবসাইট nagad.com.bd, হেল্পলাইন 16167, USSD কোড *167#। হিসাব খুলতে নিজের NID ও নিজের নামে নিবন্ধিত সচল সিম ব্যবহার করুন। ক্যাশ আউট, সেন্ড মানি ও অন্যান্য চার্জ এবং লিমিট বদলায়—লেনদেনের আগে অ্যাপ বা অফিসিয়াল সাইটে বর্তমান চার্জ দেখুন। PIN ও OTP কখনো কাউকে দেবেন না; 'ভুল করে টাকা গেছে' বলে কেউ PIN/OTP চাইলে প্রতারণা ধরে নিন, নিজে অফিসিয়াল হেল্পলাইনে কল করুন, প্রয়োজনে 999।",
  "source": "Nagad official site nagad.com.bd; verified 2026-12-22"
@@ -16587,7 +16608,9 @@ const CHUNKS = [
   "requirements for youtube monetization",
   "ইউটিউব মনিটাইজেশন",
   "ইউটিউব থেকে আয়",
-  "youtube monetization"
+  "youtube monetization",
+  "কত সাবস্ক্রাইবার হলে টাকা পাওয়া যায়",
+  "youtube theke taka pete koto subscriber lage"
  ],
  "text": "- ইউটিউব থেকে বিজ্ঞাপনের আয় পেতে YouTube Partner Program (YPP)-এ যোগ দিতে হয়; বাংলাদেশ YPP-এর যোগ্য দেশের তালিকায় আছে।\n- বিজ্ঞাপন আয়ের মূল শর্ত: ১,০০০ সাবস্ক্রাইবার এবং শেষ ১২ মাসে ৪,০০০ ঘণ্টা বৈধ পাবলিক ওয়াচ টাইম, অথবা শেষ ৯০ দিনে ১ কোটি (10 million) বৈধ পাবলিক Shorts ভিউ।\n- সঙ্গে লাগে: মনিটাইজেশন নীতিমালা মেনে চলা, Google অ্যাকাউন্টে 2-Step Verification চালু, এবং একটি সক্রিয় AdSense for YouTube অ্যাকাউন্ট যুক্ত করা। আবেদন YouTube Studio থেকে।\n- কম সাবস্ক্রাইবারের (৫০০) আগাম সুবিধার স্তর সব দেশে চালু নয়—বাংলাদেশে তা পাওয়া যাচ্ছে কিনা CHECK OFFICIAL support.google.com/youtube পেজে; শর্ত ও তারিখ বদলাতে পারে, আবেদনের আগে অফিসিয়াল পেজ দেখুন।\n- অন্যের ভিডিও/গান কপি, পুনরায় আপলোড বা কৃত্রিম ভিউ/সাবস্ক্রাইবার কিনলে আবেদন বাতিল এমনকি চ্যানেল বন্ধ হতে পারে; নিজের মৌলিক কনটেন্টই নিরাপদ।\n- সতর্কতা: মনিটাইজেশন মানেই নির্দিষ্ট আয় নয়—আয় ভিউ, দেশ ও বিজ্ঞাপনদাতার ওপর নির্ভর করে; 'মনিটাইজেশন কিনে দেওয়ার' প্রতারণা থেকে দূরে থাকুন।",
  "source": "YouTube Help Partner Program pages (support.google.com/youtube) ; verified 2026-12-23"
@@ -16606,7 +16629,9 @@ const CHUNKS = [
   "facebook monetization pete",
   "facebook content monetization",
   "ফেসবুক থেকে আয়",
-  "facebook monetization"
+  "facebook monetization",
+  "ফেসবুক পেজ থেকে আয় কিভাবে হয়",
+  "facebook page theke ay kivabe hoy"
  ],
  "text": "- ফেসবুকের আগের আলাদা প্রোগ্রামগুলো (in-stream ads, Ads on Reels, Performance Bonus) বন্ধ হয়ে এখন মূল প্রোগ্রাম Facebook Content Monetization; এটি বর্তমানে আমন্ত্রণভিত্তিক (invite-only)।\n- তাই পুরনো '৫,০০০ ফলোয়ার + ৬০,০০০ মিনিট' শর্ত এখন আর প্রযোজ্য নয়; Meta কোনো নির্দিষ্ট ফলোয়ার/ভিউ লক্ষ্য প্রকাশ করে না—যোগ্য মনে হলে Meta নিজে আমন্ত্রণ পাঠায়।\n- মৌলিক শর্ত: বয়স ১৮+, Facebook Page অথবা Professional Mode চালু প্রোফাইল, অন্তত ৩০ দিনের প্রতিষ্ঠিত উপস্থিতি, যোগ্য দেশে বসবাস (বাংলাদেশ তালিকায় আছে) এবং Partner Monetization Policies মেনে চলা।\n- আমন্ত্রণ না এলে Professional Dashboard / Meta Business Suite-এর Monetization অংশে নিজের যোগ্যতা দেখুন এবং সেখানে থাকা interest form পূরণ করা যায়—তবে তা আমন্ত্রণের নিশ্চয়তা দেয় না।\n- Stars-এর মতো আলাদা সুবিধার নিজস্ব শর্ত আছে (যেমন নির্দিষ্ট সময় ধরে ফলোয়ার সংখ্যা)—কোনটি আপনার পেজে চালু আছে CHECK OFFICIAL Meta Business Help Centre / নিজের ড্যাশবোর্ডে।\n- সতর্কতা: অন্যের ভিডিও পুনরায় আপলোড, ভুয়া ফলোয়ার/ভিউ কেনা বা 'মনিটাইজেশন সেটআপ করে দেব' প্রতারণায় টাকা দিলে পেজের আয় বন্ধ হতে পারে; আয়ের কোনো নিশ্চয়তা নেই।",
  "source": "Meta Business Help Centre Facebook Content Monetization pages ; verified 2026-12-23"

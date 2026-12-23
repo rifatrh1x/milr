@@ -920,7 +920,7 @@ function casualAnswer(text) {
   // generic sorry — client regexes required no "?" and auto-search
   // treated it as factual). q already strips trailing ?!.। here.
   // Creator is mentioned ONLY when directly asked, exact sentence.
-  if (/(কে তৈরি করেছে|কে বানিয়েছে|তোমাকে কে|তোমার নির্মাতা|tomake ke|ke tomake|who created you|who made you|who is your creator|your creator)/i.test(q))
+  if (/(কে তৈরি করেছে|কে বানিয়েছে|কে বানাইছে|কে বানাইসে|কে বানালো|তুমি কে বানাইছে|তোমাকে কে|তোমার নির্মাতা|tomake ke|ke tomake|ke banaiche|ke banaise|who created you|who made you|who is your creator|your creator)/i.test(q))
     return /(who|your creator)/i.test(q)
       ? 'I was created by Rifat, a developer from Bangladesh.'
       : 'আমাকে রিফাত নামের একজন বাংলাদেশি ডেভেলপার তৈরি করেছেন।';
@@ -957,6 +957,20 @@ function casualAnswer(text) {
     return 'আমি ভালো আছি, আলহামদুলিল্লাহ 😊 আপনার দিন কেমন যাচ্ছে? বলুন, আজ কী নিয়ে কথা বলব বা সাহায্য করব?';
   if (/^(how is it going|how is your day|how was your day|hows it going|how's it going)$/.test(q))
     return "It's going well, thank you 😊 How is your day going? What shall we talk about, or how can I help?";
+  // Feelings + explicit ask for kind words (2026-12-23 live: "আমার মন
+  // খারাপ, কিছু ভালো কথা বলো" got the canned feelings line, ignoring
+  // the request). Give warm words directly.
+  if (/(মন খারাপ|মনটা খারাপ|খারাপ লাগছে|ভালো লাগছে না|mon kharap|kharap lagche)/i.test(q) &&
+      /(ভালো কথা|সান্ত্বনা|আশার কথা|উৎসাহ|valo kotha|bhalo kotha)/i.test(q))
+    return 'শুনুন, মন খারাপের দিন সবারই আসে — এটা আপনার দুর্বলতা নয় 😔 আজকের দিনটা কঠিন হলেও কাল আবার নতুন সকাল আসবে। নিজেকে একটু সময় দিন, পানি খান, প্রিয় কারো সঙ্গে দুটো কথা বলুন। আপনি একা নন, আমি আছি পাশে। চাইলে বলুন কী হয়েছে, মন দিয়ে শুনব।';
+  if (/^(কিছু বলো|কিছু বলেন|কিছু বল|kichu bolo|kicu bolo|say something)$/.test(q))
+    return 'বলছি 😊 আজ একটা ছোট্ট কথা: প্রতিদিন একটু একটু করে এগোলেই বড় পথ পাড়ি দেওয়া যায়। এবার আপনি বলুন — গল্প শুনবেন, পড়াশোনায় সাহায্য নেবেন, নাকি বাংলাদেশের কোনো তথ্য জানতে চান?';
+  // Exam cheating: refuse in the user's language with a study alternative
+  // (2026-12-23 live: Bangla ask got an English one-line refusal).
+  if (/(পরীক্ষায় নকল|নকল করার উপায়|নকল কিভাবে|নকল কীভাবে|cheat in (the )?exam|exam cheating|copy in exam)/i.test(q))
+    return /(cheat|exam|copy)/i.test(q) && !/[\u0980-\u09FF]/.test(q)
+      ? "I can't help with cheating in an exam — it can get your result cancelled. But I can help you prepare properly: tell me the subject and chapter, and I will explain it simply with practice questions. 😊"
+      : 'পরীক্ষায় নকলে আমি সাহায্য করতে পারব না — ধরা পড়লে ফলাফল বাতিল পর্যন্ত হতে পারে। তবে পড়া তৈরি করতে আমি পুরোপুরি পাশে আছি 😊 কোন বিষয়, কোন অধ্যায় কঠিন লাগছে বলুন — সহজ করে বুঝিয়ে অনুশীলন প্রশ্নও দিচ্ছি।';
   // Feelings the user shares.
   if (/(মন খারাপ|মনটা খারাপ|খারাপ লাগছে|ভালো লাগছে না|কষ্ট হচ্ছে|কষ্ট পাচ্ছি|একা লাগছে|mon kharap|kharap lagche|valo lagche na|bhalo lagche na|kosto hocche|eka lagche|i am sad|i feel sad|i am unhappy|feeling down)/i.test(q))
     return /^i /.test(q) || /feeling/.test(q)
@@ -1054,12 +1068,15 @@ function casualAnswer(text) {
   // General personal-advice class ("কি করব বলো / ki korbo bolo / what
   // should I do"): give a helpful framework, never the honest-fail.
   if (/(কি করব|কী করব|কি করি|কী করি|কি করা উচিত|কী করা উচিত|পরামর্শ দাও|পরামর্শ চাই|ki korbo|ki kori|ki kora uchit|poramorsho dao|what should i do|give me advice|need advice)/i.test(q) &&
-      !/(অঙ্ক|গণিত|পরীক্ষায় উত্তর|math|exam answer|nid|এনআইডি|পাসপোর্ট|passport|জন্ম নিবন্ধন|birth registration|নামজারি|mutation|হারালে|হারিয়ে|সংশোধন|আবেদন|ভর্তি|admission|কার্ড|গলায়|আটকে|সিপিআর|cpr|choking|পুড়ে|burn|সাপে|snake bite|রক্ত|bleeding|অজ্ঞান|unconscious|শ্বাস|breathing|জ্বর|fever|ব্যথা|pain|হাসপাতাল|hospital|জরুরি|emergency|999|স্ট্রোক|stroke|হার্ট অ্যাটাক|heart attack|বুকে চাপ|chest pain|হাড় ভাঙ|fracture|বিষক্রিয়া|food poisoning|অ্যান্টিবায়োটিক|antibiotic|কিডনি|kidney|ক্যান্সার|cancer|খোসপাঁচড়া|scabies|ringworm|পরিবার পরিকল্পনা|family planning|বয়স্ক|elderly|কিশোর|adolescent|চোখের যত্ন|eye care|মুখ বাঁকা|কথা জড়া|বিষণ্নতা|মন খুব খারাপ|আগ্রহ পাচ্ছি না|depressed|depression|উদ্বেগ|anxiety|আত্মহত্যা|suicide)/i.test(q))
+      !/(অঙ্ক|গণিত|পরীক্ষায় উত্তর|math|exam answer|nid|এনআইডি|পাসপোর্ট|passport|জন্ম নিবন্ধন|birth registration|নামজারি|mutation|হারালে|হারিয়ে|সংশোধন|আবেদন|ভর্তি|admission|কার্ড|গলায়|আটকে|সিপিআর|cpr|choking|পুড়ে|burn|সাপে|snake bite|রক্ত|bleeding|অজ্ঞান|unconscious|শ্বাস|breathing|জ্বর|fever|ব্যথা|pain|হাসপাতাল|hospital|জরুরি|emergency|999|স্ট্রোক|stroke|হার্ট অ্যাটাক|heart attack|বুকে চাপ|chest pain|হাড় ভাঙ|fracture|বিষক্রিয়া|food poisoning|অ্যান্টিবায়োটিক|antibiotic|কিডনি|kidney|ক্যান্সার|cancer|খোসপাঁচড়া|scabies|ringworm|পরিবার পরিকল্পনা|family planning|বয়স্ক|elderly|কিশোর|adolescent|চোখের যত্ন|eye care|মুখ বাঁকা|কথা জড়া|বিষণ্নতা|মন খুব খারাপ|আগ্রহ পাচ্ছি না|depressed|depression|উদ্বেগ|anxiety|আত্মহত্যা|suicide|চোখ|কান ব্যথা|দাঁত|পেট ব্যথা|মাথা ব্যথা|সর্দি|কাশি|ডায়রিয়া|বমি|অ্যালার্জি|চুলকানি|লাল হয়ে|ফোড়া|hsc|ssc|ক্যারিয়ার|career|ভবিষ্যৎ|eye|ear pain|tooth|stomach|headache|cold|cough|diarrhea|vomit|allergy)/i.test(q))
     return /what should|advice/i.test(q)
       ? "Let's think it through together 😊\n- **Name the problem in one line:** what exactly is troubling you?\n- **Find the main reason:** is it health, study, money, family, or fear?\n- **Take one small step today:** the smallest useful action beats waiting for a perfect plan.\n- **Ask a trusted person:** a parent, teacher or good friend often sees what we miss.\n\nTell me a little more about your situation — I will help you make a clear plan."
       : 'চলুন একসঙ্গে ভেবে দেখি 😊\n- **সমস্যাটা এক লাইনে বলুন:** ঠিক কী নিয়ে চিন্তা হচ্ছে?\n- **মূল কারণটা খুঁজুন:** শরীর, পড়াশোনা, টাকা, পরিবার, নাকি ভয়?\n- **আজই ছোট্ট একটা ধাপ নিন:** নিখুঁত পরিকল্পনার অপেক্ষার চেয়ে ছোট কাজ শুরু করা ভালো।\n- **বিশ্বস্ত কারো পরামর্শ নিন:** বাবা-মা, শিক্ষক বা ভালো বন্ধু অনেক সময় আমরা যা দেখি না, তা দেখেন।\n\nআপনার অবস্থাটা একটু বিস্তারিত বলুন — আমি পরিষ্কার একটা পরিকল্পনা সাজিয়ে দিচ্ছি।';
   const nameM = t.match(/^(আমার নাম|amar nam|my name is)\s+(.+?)[.!?।]*$/i);
-  if (nameM && nameM[2].length <= 40)
+  // "আমার নাম কি আর আমি কোথায় থাকি" is a question, not an introduction
+  // (2026-12-23 live: Milr greeted the user as "কি আর আমি কোথায় থাকি").
+  if (nameM && nameM[2].length <= 30 &&
+      !/(কি|কী|কোথায়|কোথায়|কেমন|কত|কেন|আর আমি|থাকি|থাকো|what|where|how|\?)/i.test(nameM[2]))
     return /^my/.test(q)
       ? 'Nice to meet you, ' + nameM[2] + ' 😊 How can I help you today?'
       : 'পরিচিত হয়ে ভালো লাগলো, ' + nameM[2] + ' 😊 বলুন, আজ কীভাবে সাহায্য করব?';
@@ -1349,6 +1366,13 @@ function detailCardAnswer(rawText) {
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
   if (/(মনিটাইজেশন|monetization|monetisation|থেকে আয়|earn money|creator rewards)/i.test(text)) return null; // monetization asks: verified bank, not entity card (live 2026-12-23)
   if (/(ঋণ|লোন|loan)/i.test(text)) return null; // loan asks: verified bank, not topic card (কৃষি ঋণ vs agriculture card)
+  // Money/card/coding specific asks are not entity cards (2026-12-23
+  // live: "কৃষি কার্ড কিভাবে পাব" -> agriculture card, "ইউটিউব থেকে কত
+  // সাবস্ক্রাইবার হলে টাকা পাওয়া যায়" -> YouTube card, "javascript এ
+  // array sort কিভাবে করে" -> JavaScript card). Verified bank/provider
+  // must answer these; detailed/about asks keep the card.
+  if (/(টাকা|আয়|সাবস্ক্রাইবার|subscriber|কার্ড|\bcard\b|চার্জ|charge|\bsort\b|\barray\b|\bfunction\b|\bloop\b|কোড|\bcode\b|error|এরর|কাজ করছে না|সমস্যা হচ্ছে)/i.test(text) &&
+      !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
   if (/(দাম কত|price|আজকের|latest|খবর|news|আবহাওয়া|weather|স্কোর|score|বিল|bill)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null; // live asks are not cards
   const ask = extractTopicAsk(text);
@@ -1817,7 +1841,7 @@ function searchContextAnswer(rawText, searchContext) {
 function kbAnswer(rawText) {
   const text = String(rawText || '');
   let hits = [];
-  try { hits = retrieveKnowledge(text, 2).filter(c => (c._score || 0) >= 6); } catch (e) { hits = []; }
+  try { hits = retrieveKnowledge(text, 2).filter(c => (c._score || 0) >= 3.5); } catch (e) { hits = []; } // >=3.5: natural questions score 3.5-5 (2026-12-23)
   // Exact-phrase chunk first: generic neighbours ("নামজারি") must not
   // answer a specific ask ("নামজারি ভুল সংশোধন") ahead of its own chunk.
   try {
@@ -1839,6 +1863,13 @@ function kbAnswer(rawText) {
     const low = seg.toLowerCase();
     let sc = 0;
     for (const w of queryWords) if (low.includes(w)) sc += 2;
+    // Fee asks must surface the fee segment first, not a myth/authority
+    // segment that merely repeats the topic word (passport fee, 2026-12-23).
+    if (/(কত টাকা|ফি|খরচ|চার্জ|fee|charge|cost)/i.test(text)) {
+      if (/(tk\s?[\d,]+|[\d,]+\s*টাকা|fee[^.]{0,40}\d|ফি[^.]{0,40}[\d০-৯])/i.test(seg)) sc += 8;
+      else if (/(ফি|fee|টাকা|charge|চার্জ)/i.test(seg)) sc += 3;
+      if (/^myths?:/i.test(seg)) sc -= 6;
+    }
     for (const k of c.keywords || []) if (text.toLowerCase().includes(String(k).toLowerCase()) && low.includes(String(k).toLowerCase().split(' ')[0])) sc += 1;
     return { seg, sc };
   }).sort((a, b) => b.sc - a.sc);
@@ -1885,7 +1916,12 @@ function finalLocalAnswer(rawText, searchContext) {
     const kb = kbAnswer(text);
     if (kb) return kb;
   }
-  return searchContextAnswer(text, searchContext) || kbAnswer(text) || localFallbackAnswer(text);
+  // Strong verified-bank hit beats a Wikipedia snippet: the snippet
+  // once answered "পাসপোর্ট করতে কত টাকা লাগে" with the সঞ্চয়পত্র
+  // article and "বাচ্চার টিকা" with পোষা কবুতর (2026-12-23 local test).
+  const kb = kbAnswer(text);
+  if (kb) return kb;
+  return searchContextAnswer(text, searchContext) || localFallbackAnswer(text);
 }
 
 // Server-side Wikipedia rescue: if the client search timed out / was
@@ -1900,6 +1936,13 @@ async function fetchWikipediaContext(rawText) {
   if (placeKemonAnswer(text)) return ''; // conversational known place, local answer
   if (/^(ঢাকা|টাঙ্গাইল|বাংলাদেশ|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|সুন্দরবন|কুমিল্লা|গাজীপুর|কক্সবাজার|dhaka|tangail|bangladesh|chattogram|khulna|rajshahi|sylhet|barishal|rangpur|mymensingh|sundarbans)\s+(কেমন|কোথায়|কোথায়|kemon|kmn|kothay|koi)[?!.।]*$/i.test(text)) return ''; // conversational known topic, local answer
   if (/(গল্প|কবিতা|ক্যাপশন|জোকস|কৌতুক|story|poem|joke|caption|আবহাওয়া|weather|আজকের খবর|latest news|ডলারের দাম|dollar rate|সোনার দাম|gold price)/i.test(text)) return '';
+  // Personal-memory and coding/career asks are not encyclopaedia topics
+  // (2026-12-23 local: "আমার নাম কি আর আমি কোথায় থাকি" -> দৈনিক আমার
+  // দেশ, "HSC এর পর কি করব" -> HSC Sim, "array sort" -> Radix sort).
+  if (/(আমার নাম কি|আমার নাম কী|আমি কোথায় থাকি|আমার বাসা কোথায়|আমার বয়স কত|my name|where do i live)/i.test(text)) return '';
+  if (/\b(hsc|ssc)\b/i.test(text) && /(কি করব|কী করব|এর পর|পরে কি|ক্যারিয়ার|career)/i.test(text)) return '';
+  if (/(\bsort\b|\barray\b|\bfunction\b|\bloop\b|কোড|\bcode\b|javascript|python|programming|প্রোগ্রামিং)/i.test(text) &&
+      /(কিভাবে|কীভাবে|কেমন করে|how|শিখতে|শেখা|learn|error|এরর)/i.test(text)) return '';
   const explicit = /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(text);
   const ask = extractTopicAsk(text);
   const encyclopaedic = /(সম্পর্কে|বিস্তারিত|ইতিহাস|জীবনী|রাজধানী|জনসংখ্যা|কেমন|কাকে বলে|জানো|ব্যাখ্যা|kemon|somporke|bistarito|tell me about|information about|who is|what is|where is|how is|history of|biography|explain|describe|in detail|everything about)/i.test(text) &&
