@@ -1368,6 +1368,7 @@ function detailCardAnswer(rawText) {
   // not the general agriculture card (live bug 2026-12-21 morning).
   if (/(ভর্তি|জিপিএ|admission|gpa|আবেদন|নিয়োগ|চাকরি|যোগ্যতা|eligib|সার্কুলার|circular|রেজাল্ট|result|ফি কত|fee)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
+  if (/(অফার|offer|ডাটা প্যাক|data pack|internet pack|ussd)/i.test(text) && !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null; // offer/pack asks: verified bank/specific, not topic card (2026-12-23)
   if (/(মনিটাইজেশন|monetization|monetisation|থেকে আয়|earn money|creator rewards)/i.test(text)) return null; // monetization asks: verified bank, not entity card (live 2026-12-23)
   if (/(ঋণ|লোন|loan)/i.test(text)) return null; // loan asks: verified bank, not topic card (কৃষি ঋণ vs agriculture card)
   // Money/card/coding specific asks are not entity cards (2026-12-23
@@ -1622,6 +1623,15 @@ function specificAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bn = /[\u0980-\u09FF]/.test(text);
+  // Mobile internet offer: specific service ask, never the generic
+  // internet topic card (live fail 2026-12-23: exact phrase answered
+  // with the internet card via detailCardAnswer attribute branch,
+  // before the exact verified-bank path could run).
+  if (/(ইন্টারনেট|internet|ডাটা|data|মোবাইল|mobile|\bgp\b|grameenphone|robi|banglalink|teletalk|airtel)/i.test(text) &&
+      /(অফার|offer|প্যাক|pack|ussd)/i.test(text) &&
+      /(দেখ|কিভাবে|কীভাবে|কিন|চেক|check|dekh|kivabe|how|কোড|code|কম দামে|price)/i.test(text)) {
+    return bn ? '**মোবাইল ইন্টারনেট অফার দেখতে:** অফার প্রতিদিন বদলায়, তাই অফিসিয়াল অ্যাপ/USSD-তে যাচাই করুন (CHECK OFFICIAL):\n\n- **Grameenphone:** MyGP অ্যাপ বা *121*3#\n- **Robi/Airtel:** My Robi/My Airtel অ্যাপ বা *123#\n- **Banglalink:** MyBL অ্যাপ বা *121*3#\n- **Teletalk:** MyTeletalk অ্যাপ বা *111#\n\nপ্যাক কেনার আগে দেখুন: মোট GB, মেয়াদ (validity), রাতের/দিনের আলাদা ডাটা কিনা, অটো-রিনিউ আছে কিনা, দামে VAT/SDসহ কিনা।\n\nব্যালেন্স/ডাটা বাকি দেখা: GP *121*1*4#, Robi/Airtel *3#, Banglalink *5000*500#, Teletalk *152# (কোড বদলাতে পারে — অ্যাপে যাচাই করুন)।\n\nঅচেনা লিংক/Facebook পেজের ‘ফ্রি ইন্টারনেট’ অফারে ক্লিক করবেন না, OTP দেবেন না — প্রতারণা হয়। সমস্যা হলে অপারেটরের কাস্টমার কেয়ার, তারপর BTRC (btrc.gov.bd)।\n\nসূত্র: Operator apps/USSD menus (GP/Robi/Banglalink/Teletalk), BTRC btrc.gov.bd | যাচাই: 2026-12-23' : '**To check mobile internet offers:** offers change daily, so verify in the official app/USSD (CHECK OFFICIAL):\n\n- **Grameenphone:** MyGP app or *121*3#\n- **Robi/Airtel:** My Robi/My Airtel app or *123#\n- **Banglalink:** MyBL app or *121*3#\n- **Teletalk:** MyTeletalk app or *111#\n\nBefore buying check: total GB, validity days, day/night data split, auto-renew, and whether VAT/SD is included.\n\nBalance/data left: GP *121*1*4#, Robi/Airtel *3#, Banglalink *5000*500#, Teletalk *152# (codes can change — verify in the app).\n\nNever click unknown “free internet” links or share OTPs. For problems: operator care, then BTRC (btrc.gov.bd).\n\nSource: Operator apps/USSD menus (GP/Robi/Banglalink/Teletalk), BTRC btrc.gov.bd | Verified: 2026-12-23';
+  }
   // Phone battery draining / not charging
   if (/(ফোন|মোবাইল|phone|mobile)/i.test(text) && /(চার্জ থাকে না|চার্জ ধরে না|চার্জ শেষ|ব্যাটারি|charge thake na|charge dhore na|battery|charge hocche na|চার্জ হচ্ছে না|চার্জ হয় না)/i.test(text)) {
     return bn
@@ -1739,7 +1749,7 @@ function instantAnswer(messages, image, searchContext) {
   // Search context supplied (client/Wikipedia): factual asks must use it
   // (extractive/provider path), not the instant topic card. Casual chat
   // still answers instantly and never needs search.
-  if (searchContext && !casualAnswer(lastText) && !placeKemonAnswer(lastText) && !detailCardAnswer(lastText)) return null;
+  if (searchContext && !casualAnswer(lastText) && !placeKemonAnswer(lastText) && !detailCardAnswer(lastText) && !specificAnswer(lastText)) return null;
   if (searchContext && /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(lastText) && !casualAnswer(lastText)) return null;
   return specificAnswer(lastText) || factAnswer(lastText); // original case
 }
