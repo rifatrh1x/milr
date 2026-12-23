@@ -2030,7 +2030,13 @@ function kbExactWins(rawText) {
   // গল্প লেখো") belong to the provider, never the deterministic bank.
   if (/(গল্প|কবিতা|ক্যাপশন|পোস্ট লিখ|লিখে দাও|কুইজ|অনুবাদ|জোকস|ছড়া|গান লিখ|গান বানাও|story|poem|caption|write (a|me|an)|quiz|translate|joke)/i.test(text)) return false;
   if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|খুঁজুন|সার্চ কর|সার্চ করে|গুগল কর|গুগল করে|ইন্টারনেটে দেখ|ওয়েবে দেখ|search (it|this|for|the web|online)|look (it|this) up|google (it|this))/i.test(text)) return false;
-  if (/(আজকের|সর্বশেষ|বর্তমান দাম|এখন দাম|দাম কত|কত দাম|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ডলারের দাম|সোনার দাম|আবহাওয়া|আজকের খবর|রেজাল্ট কবে|রুটিন|latest|today|current price|price today|live score|exchange rate|gold price|weather|breaking news|result date|routine)/i.test(text)) return false;
+  if (/(আজকের|সর্বশেষ|বর্তমান দাম|এখন দাম|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ডলারের দাম|সোনার দাম|আবহাওয়া|আজকের খবর|রেজাল্ট কবে|রুটিন|latest|today|current price|price today|live score|exchange rate|gold price|weather|breaking news|result date|routine)/i.test(text)) return false;
+  // Named-service price asks with an exact verified-bank phrase
+  // ("বাংলাদেশে স্টারলিংকের মাসিক দাম কত", eSIM/fee prices) must use the
+  // bank's checked price + CHECK OFFICIAL note, not web search: live
+  // 2026-12-23 search returned irrelevant "price" dictionary/shop pages
+  // and Milr said it was not sure although the bank had Tk4,200/6,000.
+  // Truly fresh prices (gold/dollar/today/latest above) still search.
   try { return !!exactPhraseHit(text, bankChunks()); } catch (e) { return false; }
 }
 
