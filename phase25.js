@@ -191,7 +191,9 @@ function hubMore(body){
  lite.onchange=()=>{save('milr_lite',lite.checked);document.body.classList.toggle('lite',lite.checked);};
  hc.onchange=()=>{save('milr_hc',hc.checked);document.body.classList.toggle('hicontrast',hc.checked);};
  $id('dlData').onclick=()=>{
-  const data={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('milr')===0)data[k]=localStorage.getItem(k);}
+  /* SECURITY: never export session/token/secret values (milr_session
+     holds Supabase access+refresh tokens). Export user data only. */
+  const data={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('milr')===0&&!/(session|token|secret|password|passwd|api[_-]?key|_key$|auth|credential)/i.test(k))data[k]=localStorage.getItem(k);}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='milr-my-data.json';a.click();
  };
  $id('expPdf').onclick=()=>{closeModal('hubModal');const b=$id('printBtn');if(b)b.click();};
