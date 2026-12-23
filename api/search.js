@@ -77,8 +77,38 @@ const WIKI_UA = 'MilrSearch/1.0 (https://milr-gamma.vercel.app)';
 
 function sendJson(res, status, obj) {
   res.statusCode = status;
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('Content-Type', 'application/json');
   res.end(JSON.stringify(obj));
+}
+
+// Rate guard (best effort, per serverless instance — same honest limit
+// as chat.js): search burns Tavily/upstream quota, so cap per IP.
+// Cache hits are checked BEFORE this and stay free.
+const SEARCH_RATE_PER_MINUTE = 20;
+const SEARCH_RATE_LIMIT = 90; // per 10 min per IP
+const SEARCH_RATE_WINDOW_MS = 10 * 60 * 1000;
+const searchRateBuckets = new Map();
+function searchClientIp(req) {
+  const forwarded = req.headers && req.headers['x-forwarded-for'];
+  if (typeof forwarded === 'string' && forwarded.trim()) return forwarded.split(',')[0].trim();
+  if (req.socket && req.socket.remoteAddress) return req.socket.remoteAddress;
+  return 'unknown';
+}
+function searchRateLimited(req) {
+  const now = Date.now();
+  const ip = searchClientIp(req);
+  let stamps = (searchRateBuckets.get(ip) || []).filter((t) => now - t < SEARCH_RATE_WINDOW_MS);
+  stamps.push(now);
+  searchRateBuckets.set(ip, stamps);
+  if (searchRateBuckets.size > 5000) {
+    for (const [key, value] of searchRateBuckets) {
+      if (!value.length || now - value[value.length - 1] >= SEARCH_RATE_WINDOW_MS) searchRateBuckets.delete(key);
+    }
+  }
+  const lastMinute = stamps.filter((t) => now - t < 60000).length;
+  return lastMinute > SEARCH_RATE_PER_MINUTE || stamps.length > SEARCH_RATE_LIMIT;
 }
 
 async function fetchWithTimeout(url, options, timeoutMs) {
@@ -93,9 +123,6 @@ async function fetchWithTimeout(url, options, timeoutMs) {
 
 function cleanText(value, maxChars) {
   const s = String(value || '')
-    .replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&quot;/gi, '"')
-    .replace(/&#0?39;|&apos;/gi, "'").replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&')
-    .replace(/<[^>]*>/g, ' ') // raw/encoded HTML must never reach the answer (live Tangail leak 2026-12-23)
     .replace(/\s+/g, ' ')
     // Tag-stripping leaves "Bangladesh ." — pull punctuation back in.
     .replace(/\s+([.,;:!?%\)\]])/g, '$1')
@@ -1009,6 +1036,11 @@ module.exports = async function handler(req, res) {
     if (cached) {
       res.setHeader('Cache-Control', 'public, max-age=300');
       return sendJson(res, 200, { results: cached });
+    }
+    if (searchRateLimited(req)) {
+      res.setHeader('Retry-After', '60');
+      res.setHeader('Cache-Control', 'no-store');
+      return sendJson(res, 429, { results: [], error: 'rate_limited' });
     }
 
     const deadline = Date.now() + TOTAL_TIMEOUT_MS;
