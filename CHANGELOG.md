@@ -1,3 +1,53 @@
+## 2026-12-23 — Afternoon research batch (1128 chunks)
+
+- Daily research (afternoon; local bank first synced to the live 1116-chunk
+  bank so today's people-demand/mobile-offer chunks were not overwritten,
+  then 12 uncovered gaps added): eSIM in Bangladesh (GP official Tk400 new /
+  Tk249 migration, *#06# EID check, biometric + QR), Starlink Bangladesh
+  (BTRC licence 29 Apr 2025, Lite Tk4,200 / Residential Tk6,000, kit price
+  CHECK OFFICIAL), BDS dental admission (common MBBS/BDS test, GPA 8.50 +
+  Biology 3.50 example, 545 govt seats), AFMC admission (age max 20,
+  GPA 8.50, physical/eyesight, afmc.edu.bd), environment clearance ECC
+  (Rules 2023 Green/Yellow/Orange/Red, ecc.doe.gov.bd), fire licence
+  (Act 2003 s.4 warehouse/workshop, inspection, floor-area fee, renew by
+  30 June), RTI application (20/30 working days, appeal 30 days,
+  Information Commission), village court (limit Tk3,00,000 after 2024
+  amendment, no lawyers, 30/60-day filing), insurance claim complaint to
+  IDRA (Insurance Act s.72 90 days, hotline 16130 CHECK), railway ticket
+  refund slabs (Tk40 or 10/25/50/75%, none under 6 hours, Eid
+  non-refundable, 8 business days), watermelon cultivation (BAMIS,
+  late Jan-early Feb sowing, 2m pits, 30-35-day seedlings), mushroom
+  cultivation and government training (Savar institute,
+  mushroomproject.gov.bd, buy-back scam warning).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-23-pm/.
+
+## 2026-12-23 — Phase 1 database foundation (staged, DB off by default, 1092 chunks)
+
+- Rifat approved Phase 1 (database + retrieval foundation, free only, no money).
+  Backup first: ~/workspace/milr-backup-before-phase1-db-dec23/.
+- New: db/001_milr_schema.sql (milr_categories, milr_sources,
+  milr_knowledge_chunks with nullable vector(384) embedding placeholder,
+  milr_feedback, milr_usage_daily, milr_update_history; milr_ prefix so it
+  can live in a separate free project or inside Rifav's), db/002 RLS
+  (anon = read active chunks only, no public writes; feedback/usage/history
+  server-only) + milr_bump_usage / milr_keyword_search / milr_match_chunks.
+- db/export-seed.js exports all 1092 chunks losslessly (duplicate ids 0,
+  1002 with verified dates, 1 without source) to JSON + upsert SQL seed.
+- api/db.js access layer behind env (MILR_DB_ENABLED + MILR_SUPABASE_*):
+  disabled = zero behaviour change, no network; enabled = 10-min cached DB
+  bank, synchronous request path, small/empty DB bank rejected, any error
+  falls back to local bank. chat.js/report.js/admin.js wired through it;
+  knowledge.js retrieval gained an optional chunk-list parameter
+  (default local bank, byte-identical output proven against backup).
+- Tests: node --check all api/db files; db/test-phase1.js 94/94 pass
+  (maternity/Sajek/TikTok/Facebook/e-mutation/e-passport/Saint Martin/
+  Sundarbans/NID/Bandarban/chomchom/chest-pain regressions, old-vs-new
+  equivalence, seed round-trip, fake-DB load, fallback paths).
+- NOT deployed live and DB NOT created: needs Rifat's one-sitting Supabase
+  free project + SQL run + Vercel env (steps in db/README.md, cost 0).
+  Live Milr unchanged until then.
+
 ## 2026-12-23 — Morning research batch (1092 chunks)
 
 - Daily research (morning, study/jobs queue; most 2026-12-21 queue topics already covered by the 599+401+225 verified collections, so 12 uncovered gaps chosen): NU Degree Pass admission (no test, SSC/HSC GPA merit, nu.ac.bd), NU Masters vs Preliminary to Masters (45%/CGPA 2.25 examples), trademark registration DPDT (one class per application, TM-4/1/9/11, Tk28,000 official fees + VAT CHECK, 7 then 10-year renewal), patent DPDT (Patent Act 2023 in force 27 Feb 2025, 20 years, examination request within 36 months, utility model 8 years), provident fund and gratuity (Labour Act s.264 7-8% matched, s.2(10) 30/45 days), resignation notice and compensation (s.27 60 days, 2026 tiers 7/15/30 days), garment minimum wage (2023 gazette Tk12,500 grade 4, 9% increment reports, Nov 2026 Tk17,000 board proposal NOT confirmed final gazette — restriction first), freelancer income-tax exemption (Sixth Schedule to 30 Jun 2027, bank-transfer condition, return still required), Marine Academy cadet admission (science only, GPA 3.75/age 22/physical-eyesight examples, dos.gov.bd), NHTTI hotel/tourism courses (official fees, admission.nhtti.gov.bd), BUTEX admission (science, GPA 4.00 + 16.50 subject points example, 630 seats), DUET admission for diploma engineers only (SSC GPA 3.00, diploma CGPA 3.00, passing-year window).
