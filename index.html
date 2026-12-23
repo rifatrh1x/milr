@@ -3188,6 +3188,17 @@ async function generateReply(opts) {
   }, ms));
   const clearWait = () => waitTimers.forEach(clearTimeout);
 
+
+  // Fresh deterministic asks (news/score/weather/rate/gold) are answered
+  // by the server from live sources with citations inline; client
+  // auto-search for them only appended irrelevant/old Sources items
+  // (live 2026-12-23). Skip it unless the user turned search on.
+  function isFreshDeterministicAsk(text) {
+    const q = String(text || '').trim();
+    if (!q || q.length > 140) return false;
+    if (/^(কি খবর|কী খবর|ki khobor)/i.test(q)) return false;
+    return /(আজকের|এখনকার|সকালের|সর্বশেষ|তাজা|ব্রেকিং|টাঙ্গাইলের|দেশের|বাংলাদেশের)\s*(খবর|সংবাদ|হেডলাইন)|^(খবর|সংবাদ)\s+(দাও|বলো|জানাও)|খবর\s+(দাও|বলো|জানাও)|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ক্রিকেট.*(স্কোর|লাইভ|ম্যাচ)|ফুটবল.*(স্কোর|লাইভ|ম্যাচ|আজকের)|আজকের.*(ম্যাচ|খেলা|ফুটবল|ক্রিকেট)|আবহাওয়া|ডলারের (দাম|রেট)|সোনার দাম|live score|today'?s (news|matches|fixtures)|latest news|breaking news|weather (today|in)|dollar rate|gold price/i.test(q);
+  }
   let sources = null, searchNote = '', searchContext = null, serverCountedGuest = false, trustMeta = null;
   let streamRow = null, partial = '', lastRender = 0;
   const onToken = (delta, full) => {
@@ -3219,7 +3230,7 @@ async function generateReply(opts) {
     // Verified-bank answers never carry the client's auto-search sources:
     // live 2026-12-22 a bn.wikipedia.org source sat under a Verified
     // answer the search had not produced.
-    const verifiedMeta = !!(trustMeta && trustMeta.confidence === 'verified');
+    const verifiedMeta = !!(trustMeta && (trustMeta.confidence === 'verified' || trustMeta.deterministic));
     if (ok && sources && !verifiedMeta) msg.sources = sources; // sources only under a real answer, never under a failure/limit note
     if (searchNote && !verifiedMeta && !isWeakFallbackReply(replyText)) msg.searchNote = searchNote; // never claim an answer under an honest-fail
     c.messages.push(msg);
@@ -3246,7 +3257,7 @@ async function generateReply(opts) {
       }
     }
     let searchFailed = false;
-    if ((searchOn || (lastUser && needsAutoSearch(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
+    if ((searchOn || (lastUser && needsAutoSearch(lastUser.text) && !isFreshDeterministicAsk(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
       noteEl.textContent = t('searching');
       try {
         const detailedAsk = !!((extractTopicAsk(lastUser.text) || {}).detailed) ||
@@ -3350,7 +3361,7 @@ async function generateReply(opts) {
     // A brain that only managed the honest-fail/generic fallback must not
     // bury search/Wikipedia results already in hand (live Tangail bug:
     // server local-fallback text was accepted as a real reply).
-    if (reply && sources && !(trustMeta && trustMeta.confidence === 'verified') && isWeakFallbackReply(reply)) {
+    if (reply && sources && !(trustMeta && (trustMeta.confidence === 'verified' || trustMeta.deterministic)) && isWeakFallbackReply(reply)) {
       const fromSources = sourcesAnswer(sources, lastUser && lastUser.text);
       if (fromSources) { reply = fromSources; trustMeta = null; }
     }
