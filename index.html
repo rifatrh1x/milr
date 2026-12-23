@@ -3463,10 +3463,13 @@ function sourcesAnswer(sources, userText) {
   const best = picks[0];
   const wiki = /wikipedia\.org/.test(best.url || '');
   const srcs = [...new Set(picks.map(r => r.url).filter(Boolean))];
+  const stripHtml = (t) => String(t || '').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"').replace(/&#0?39;|&apos;/gi, "'").replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   return (bn ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী')
              : (wiki ? 'According to Wikipedia' : 'From web search')) +
-    (best.title ? ' — **' + best.title + '**' : '') + ':\n\n' +
-    trimToSentence(picks.map(r => String(r.snippet).trim()).join('\n\n'), detailed ? 2600 : 900) +
+    (best.title ? ' — **' + stripHtml(best.title) + '**' : '') + ':\n\n' +
+    trimToSentence(picks.map(r => stripHtml(r.snippet)).join('\n\n'), detailed ? 2600 : 900) +
     (srcs.length ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + srcs.join(' , ') : '');
 }
 // Conversational "X কেমন? / X kemon? / how is X?" for KNOWN places
