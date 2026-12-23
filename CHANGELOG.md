@@ -13,14 +13,20 @@
   30 June), RTI application (20/30 working days, appeal 30 days,
   Information Commission), village court (limit Tk3,00,000 after 2024
   amendment, no lawyers, 30/60-day filing), insurance claim complaint to
-  IDRA (Insurance Act s.72 90 days, hotline 16130 CHECK), railway ticket
-  refund slabs (Tk40 or 10/25/50/75%, none under 6 hours, Eid
-  non-refundable, 8 business days), watermelon cultivation (BAMIS,
+  IDRA (Insurance Act s.72 90 days, hotline 16130 CHECK), cattle lumpy
+  skin disease (DLS notice, no specific cure, vaccination, isolate and
+  call upazila livestock office), watermelon cultivation (BAMIS,
   late Jan-early Feb sowing, 2m pits, 30-35-day seedlings), mushroom
   cultivation and government training (Savar institute,
   mushroomproject.gov.bd, buy-back scam warning).
 - Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
-  Staged ~/workspace/milr-research-2026-12-23-pm/.
+  First live test: railway answer correct in substance but slab table
+  wrong in provider wording, village-court limit only in source line,
+  Starlink price missed — fixed same run with natural-question keys
+  (village court / Starlink / existing railway-ticket-refund chunk,
+  whose slabs were already correct; duplicate railway chunk merged out
+  and replaced by lumpy skin disease), village no-imprisonment and
+  Starlink price-first wording. Staged ~/workspace/milr-research-2026-12-23-pm/.
 
 ## 2026-12-23 — Phase 1 database foundation (staged, DB off by default, 1092 chunks)
 
