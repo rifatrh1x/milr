@@ -1311,7 +1311,11 @@ const CHUNKS = [
    "train ticket cancel",
    "টিকিট বাতিল",
    "railway refund",
-   "train er ticket ferot"
+   "train er ticket ferot",
+   "টিকিট বাতিল করলে কত টাকা ফেরত",
+   "ট্রেন ছাড়ার আগে টিকিট বাতিল রিফান্ড",
+   "train ticket batil korle koto taka ferot",
+   "ticket cancel 5 hours before train refund"
   ],
   "text": "Bangladesh Railway domestic e-ticket refund (official e-ticket terms, eticket.railway.gov.bd / Rail Sheba app): deduction from fare by time before departure — 48h or more: Tk 40 or 10% (whichever more); 24-48h: Tk 40 or 25%; 12-24h: Tk 40 or 50%; 6-12h: Tk 40 or 75%; under 6h: no refund. Online service charge is never refunded. Eid advance tickets are non-refundable. Online cancel only for tickets bought online/app and NOT printed at a counter (printed/counter tickets: refund counter at departure station). Cancel in account Purchase History with OTP; confirming releases the seat. Refund goes back to the original payment method (bKash/Nagad/Rocket/card), up to 8 business days. Rules change, especially Eid — CHECK eticket.railway.gov.bd terms before cancelling; support@eticket.railway.gov.bd for e-ticket problems.",
   "source": "Bangladesh Railway e-ticketing terms (train.shohoz.com terms page + eticket.railway.gov.bd refund table as read Nov-Dec 2026): deduction slabs, service charge, Eid non-refundable, 8 working days."
@@ -17498,9 +17502,13 @@ const CHUNKS = [
   "স্টারলিংক কিটের দাম বাংলাদেশ",
   "starlink kit price bangladesh residential lite",
   "স্যাটেলাইট ইন্টারনেট বাংলাদেশ স্টারলিংক",
-  "starlink order bangladesh official site"
- ],
- "text": "- হ্যাঁ, Starlink বাংলাদেশে বৈধভাবে চালু: BTRC ২০২৫ সালের ২৯ এপ্রিল Starlink Services Bangladesh-কে ১০ বছরের NGSO স্যাটেলাইট অপারেটর ও রেডিও কমিউনিকেশন লাইসেন্স দিয়েছে, সেবা শুরু ২০ মে ২০২৫।\n- মাসিক প্যাকেজ (চালুর সময় থেকে প্রকাশিত, বদলাতে পারে): Residential Lite মাসে ৪,২০০ টাকা (আনলিমিটেড, ব্যস্ত সময়ে গতি কমতে পারে), Residential মাসে ৬,০০০ টাকা (আনলিমিটেড, বেশি গতি); ব্যবসায়িক/Roam প্যাকেজ আলাদা দামে আছে।\n- যন্ত্রের খরচই বড় বাধা: চালুর সময় এককালীন সেটআপ/কিট প্রায় ৪৭,০০০ টাকা ছিল, পরে কিটের তালিকা-দাম ও ছাড় বদলেছে (Mini/Standard আলাদা) — কেনার আগে starlink.com-এর বাংলাদেশ পেজে চলতি কিট দাম, ভাড়া/কিস্তির শর্ত ও শিপিং CHECK OFFICIAL করুন, ফেসবুক পেজের দামে টাকা পাঠাবেন না।\n- কার জন্য উপযোগী: যেখানে ফাইবার/মোবাইল নেটওয়ার্ক দুর্বল (দূরবর্তী এলাকা, চর, অফিসের ব্যাকআপ); সাধারণ বাসার জন্য স্থানীয় ব্রডব্যান্ডের চেয়ে অনেক বেশি খরচ। ডিশের জন্য খোলা আকাশের দিকে বাধাহীন জায়গা ও স্থির বিদ্যুৎ লাগে।",
+  "starlink order bangladesh official site",
+   "স্টারলিংকের মাসিক দাম কত",
+   "বাংলাদেশে স্টারলিংকের দাম",
+   "starlink masik dam koto bangladesh",
+   "starlink monthly price bangladesh 4200"
+  ],
+ "text": "- দাম প্রথমে: Residential Lite মাসে ৪,২০০ টাকা, Residential মাসে ৬,০০০ টাকা (কিট/সেটআপ খরচ আলাদা, CHECK OFFICIAL)। হ্যাঁ, Starlink বাংলাদেশে বৈধভাবে চালু: BTRC ২০২৫ সালের ২৯ এপ্রিল Starlink Services Bangladesh-কে ১০ বছরের NGSO স্যাটেলাইট অপারেটর ও রেডিও কমিউনিকেশন লাইসেন্স দিয়েছে, সেবা শুরু ২০ মে ২০২৫।\n- মাসিক প্যাকেজ (চালুর সময় থেকে প্রকাশিত, বদলাতে পারে): Residential Lite মাসে ৪,২০০ টাকা (আনলিমিটেড, ব্যস্ত সময়ে গতি কমতে পারে), Residential মাসে ৬,০০০ টাকা (আনলিমিটেড, বেশি গতি); ব্যবসায়িক/Roam প্যাকেজ আলাদা দামে আছে।\n- যন্ত্রের খরচই বড় বাধা: চালুর সময় এককালীন সেটআপ/কিট প্রায় ৪৭,০০০ টাকা ছিল, পরে কিটের তালিকা-দাম ও ছাড় বদলেছে (Mini/Standard আলাদা) — কেনার আগে starlink.com-এর বাংলাদেশ পেজে চলতি কিট দাম, ভাড়া/কিস্তির শর্ত ও শিপিং CHECK OFFICIAL করুন, ফেসবুক পেজের দামে টাকা পাঠাবেন না।\n- কার জন্য উপযোগী: যেখানে ফাইবার/মোবাইল নেটওয়ার্ক দুর্বল (দূরবর্তী এলাকা, চর, অফিসের ব্যাকআপ); সাধারণ বাসার জন্য স্থানীয় ব্রডব্যান্ডের চেয়ে অনেক বেশি খরচ। ডিশের জন্য খোলা আকাশের দিকে বাধাহীন জায়গা ও স্থির বিদ্যুৎ লাগে।",
  "source": "BTRC licence 29 Apr 2025 and launch 20 May 2025, Residential Tk6,000 / Lite Tk4,200, setup Tk47,000 at launch via Daily Star/Reuters/UNB reports; kit prices changed later. Verified 2026-12-23; CHECK OFFICIAL starlink.com Bangladesh page."
 },
 {
@@ -17590,9 +17598,13 @@ const CHUNKS = [
   "ইউনিয়ন পরিষদ গ্রাম আদালত কোন মামলা হয়",
   "village court union parishad chairman five members",
   "গ্রাম আদালতে উকিল দেওয়া যায় কিনা",
-  "gram adalat lawyer allowed appeal 30 days"
- ],
- "text": "- সীমা প্রথমে: গ্রাম আদালত ইউনিয়ন এলাকার ছোট বিরোধের জন্য, সব মামলার জন্য নয়। গ্রাম আদালত আইন ২০০৬ (২০২৪ সালের সংশোধনীসহ) অনুযায়ী তফসিলভুক্ত ছোট ফৌজদারি ও দেওয়ানি বিষয়ে সর্বোচ্চ ৩,০০,০০০ টাকা পর্যন্ত দাবি/ক্ষতিপূরণের বিচার হয়; এর বেশি হলে বা তফসিলের বাইরে হলে নিয়মিত আদালতে যেতে হয়। জমির মালিকানা নির্ধারণ গ্রাম আদালতের কাজ নয়, দখল ফেরতের দাবি দখলচ্যুতির এক বছরের মধ্যে হতে হয়।\n- কোন বিষয়: চুক্তি/রসিদ অনুযায়ী পাওনা টাকা, অস্থাবর সম্পত্তি ফেরত বা ক্ষতি, গবাদিপশুর ক্ষতি, কৃষিশ্রমিকের মজুরি, স্ত্রীর বকেয়া ভরণপোষণসহ তফসিলের দেওয়ানি বিষয় এবং ছোট চুরি, মারধর, প্রতারণার মতো তফসিলের ছোট ফৌজদারি বিষয়। হত্যা, ধর্ষণ, ডাকাতির মতো গুরুতর অপরাধ গ্রাম আদালতে হয় না।\n- পদ্ধতি: যে ইউনিয়নে ঘটনা/কারণ ঘটেছে সেখানকার ইউনিয়ন পরিষদ চেয়ারম্যানের কাছে নির্ধারিত ফরমে আবেদন; ফি খুব কম (ফৌজদারিতে ১০ টাকা, দেওয়ানিতে ২০ টাকা বলে প্রতিবেদনে আছে — অফিসে CHECK OFFICIAL)। সময়সীমা কঠোর: ফৌজদারি আবেদন ঘটনার ৩০ দিনের মধ্যে, দেওয়ানি সাধারণত ৬০ দিনের মধ্যে।\n- বিচার করেন চেয়ারম্যানসহ পাঁচ সদস্যের প্যানেল (দুই পক্ষের মনোনীত দুজন করে); আইনজীবী দিয়ে মামলা পরিচালনা করা যায় না, আগে আপসের চেষ্টা হয়। ৩:২ ভোটের সিদ্ধান্তের বিরুদ্ধে ৩০ দিনের মধ্যে আপিলের সুযোগ আছে (ফৌজদারিতে প্রথম শ্রেণির জুডিশিয়াল ম্যাজিস্ট্রেট, দেওয়ানিতে দেওয়ানি বিচারক)। এটি সাধারণ তথ্য, নিজের মামলায় আইনজীবীর পরামর্শ নিন।",
+  "gram adalat lawyer allowed appeal 30 days",
+   "গ্রাম আদালতে কত টাকা পর্যন্ত",
+   "গ্রাম আদালতে কত টাকার মামলা করা যায়",
+   "gram adalat koto taka porjonto mamla",
+   "village court maximum amount 3 lakh"
+  ],
+ "text": "- সীমা প্রথমে: গ্রাম আদালত ইউনিয়ন এলাকার ছোট বিরোধের জন্য, সব মামলার জন্য নয়। গ্রাম আদালত আইন ২০০৬ (২০২৪ সালের সংশোধনীসহ) অনুযায়ী তফসিলভুক্ত ছোট ফৌজদারি ও দেওয়ানি বিষয়ে সর্বোচ্চ ৩,০০,০০০ টাকা পর্যন্ত দাবি/ক্ষতিপূরণের বিচার হয়; এর বেশি হলে বা তফসিলের বাইরে হলে নিয়মিত আদালতে যেতে হয়। গ্রাম আদালত কারাদণ্ড দিতে পারে না, ক্ষতিপূরণ/পাওনা আদায়ই মূল প্রতিকার। জমির মালিকানা নির্ধারণ গ্রাম আদালতের কাজ নয়, দখল ফেরতের দাবি দখলচ্যুতির এক বছরের মধ্যে হতে হয়।\n- কোন বিষয়: চুক্তি/রসিদ অনুযায়ী পাওনা টাকা, অস্থাবর সম্পত্তি ফেরত বা ক্ষতি, গবাদিপশুর ক্ষতি, কৃষিশ্রমিকের মজুরি, স্ত্রীর বকেয়া ভরণপোষণসহ তফসিলের দেওয়ানি বিষয় এবং ছোট চুরি, মারধর, প্রতারণার মতো তফসিলের ছোট ফৌজদারি বিষয়। হত্যা, ধর্ষণ, ডাকাতির মতো গুরুতর অপরাধ গ্রাম আদালতে হয় না।\n- পদ্ধতি: যে ইউনিয়নে ঘটনা/কারণ ঘটেছে সেখানকার ইউনিয়ন পরিষদ চেয়ারম্যানের কাছে নির্ধারিত ফরমে আবেদন; ফি খুব কম (ফৌজদারিতে ১০ টাকা, দেওয়ানিতে ২০ টাকা বলে প্রতিবেদনে আছে — অফিসে CHECK OFFICIAL)। সময়সীমা কঠোর: ফৌজদারি আবেদন ঘটনার ৩০ দিনের মধ্যে, দেওয়ানি সাধারণত ৬০ দিনের মধ্যে।\n- বিচার করেন চেয়ারম্যানসহ পাঁচ সদস্যের প্যানেল (দুই পক্ষের মনোনীত দুজন করে); আইনজীবী দিয়ে মামলা পরিচালনা করা যায় না, আগে আপসের চেষ্টা হয়। ৩:২ ভোটের সিদ্ধান্তের বিরুদ্ধে ৩০ দিনের মধ্যে আপিলের সুযোগ আছে (ফৌজদারিতে প্রথম শ্রেণির জুডিশিয়াল ম্যাজিস্ট্রেট, দেওয়ানিতে দেওয়ানি বিচারক)। এটি সাধারণ তথ্য, নিজের মামলায় আইনজীবীর পরামর্শ নিন।",
  "source": "Village Courts Act 2006 as amended 2013 and 2024 (pecuniary limit Tk3,00,000, Schedule matters, no lawyers, 30/60-day filing, appeal) via bdlaws-based guides and Daily Star/FE reports. Verified 2026-12-23; fee CHECK OFFICIAL union parishad."
 },
 {
@@ -17610,21 +17622,21 @@ const CHUNKS = [
  "text": "- প্রথম ধাপ বীমা কোম্পানির কাছেই: দাবির সব কাগজ জমা দিয়ে তারিখসহ প্রাপ্তি রসিদ নিন। বীমা আইন ২০১০-এর ৭২ ধারা অনুযায়ী প্রয়োজনীয় সব কাগজ পাওয়ার পর বৈধ দাবি ৯০ দিনের মধ্যে নিষ্পত্তির বিধান আছে বলে IDRA নির্দেশিকায় উল্লেখ থাকে; দেরি বা প্রত্যাখ্যান হলে লিখিত কারণ চান।\n- কোম্পানি সমাধান না করলে নিয়ন্ত্রক সংস্থা বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (IDRA)-তে অভিযোগ করুন: অনলাইন অভিযোগ ফরম idra.org.bd / e-service.idra.org.bd-তে, পলিসি নম্বর, কোম্পানির নাম, যোগাযোগের তথ্য ও ঘটনার বিবরণ দিয়ে; পলিসির কপি, জমার রসিদ, প্রত্যাখ্যানপত্র/চিঠিপত্রের কপি সংযুক্ত করুন। হটলাইন ১৬১৩০ (কল করার আগে idra.org.bd-তে নম্বর CHECK OFFICIAL)।\n- সতর্কতা: পলিসি কেনার আগে কোম্পানি IDRA-র লাইসেন্সপ্রাপ্ত কিনা যাচাই করুন, প্রিমিয়াম কোম্পানির অফিসিয়াল মাধ্যমে দিয়ে রসিদ নিন, এজেন্টের ব্যক্তিগত বিকাশে টাকা দেবেন না। মেয়াদ শেষ (maturity), মৃত্যু, দুর্ঘটনা ও স্বাস্থ্য দাবির কাগজ আলাদা আলাদা হয়, পলিসির শর্ত পড়ুন।\n- IDRA-তেও সমাধান না হলে দেওয়ানি আদালত/ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরের পথ থাকতে পারে; বড় অঙ্কে আইনজীবীর পরামর্শ নিন।",
  "source": "Insurance Act 2010 s.72 (90-day settlement) and IDRA policyholder complaint route/hotline 16130 via IDRA site summaries cross-checked Dec 2026. Verified 2026-12-23; CHECK OFFICIAL idra.org.bd."
 },
-{
- "id": "transport-railway-ticket-refund-cancel",
- "topic": "যাতায়াত: ট্রেনের টিকিট বাতিল ও রিফান্ড (Railway ticket refund)",
+ {
+ "id": "livestock-lumpy-skin-disease-cattle-bd",
+ "topic": "প্রাণিসম্পদ: গরুর লাম্পি স্কিন রোগ (Lumpy skin disease)",
  "keywords": [
-  "ট্রেনের টিকিট বাতিল করলে কত টাকা ফেরত পাব",
-  "bangladesh railway ticket cancellation refund percentage",
-  "train ticket cancel korle koto taka ferot pabo",
-  "eticket railway refund 48 hours 10 percent deduction",
-  "ঈদের টিকিট রিফান্ড হয় কিনা",
-  "eid ticket non refundable bangladesh railway",
-  "টিকিটের টাকা কত দিনে ফেরত আসে বিকাশে",
-  "railway refund 8 business days bkash nagad card"
+  "গরুর লাম্পি স্কিন রোগ লক্ষণ চিকিৎসা",
+  "lumpy skin disease cattle bangladesh vaccine treatment",
+  "gorur lumpy skin rog lokkhon tika",
+  "গরুর শরীরে গুটি জ্বর লাম্পি",
+  "goru shorire guti jor lumpy skin",
+  "লাম্পি স্কিন টিকা কোথায় পাব উপজেলা প্রাণিসম্পদ",
+  "lsd vaccine upazila livestock office bangladesh",
+  "গরুর শরীরে গুটি আর জ্বর"
  ],
- "text": "- দেশের ভেতরের টিকিট ফেরতের কাটতি (বাংলাদেশ রেলওয়ে ই-টিকিটিং শর্ত অনুযায়ী, যাত্রা শুরুর আগে কত সময় বাকি তার ওপর): ৪৮ ঘণ্টা বা বেশি আগে ৪০ টাকা বা ভাড়ার ১০% (যেটি বেশি), ৪৮-২৪ ঘণ্টায় ৪০ টাকা বা ২৫%, ২৪-১২ ঘণ্টায় ৪০ টাকা বা ৫০%, ১২-৬ ঘণ্টায় ৪০ টাকা বা ৭৫%, ৬ ঘণ্টার কম বাকি থাকলে কোনো রিফান্ড নেই। অনলাইন সার্ভিস চার্জ ফেরত হয় না।\n- সতর্কতা: ঈদের টিকিট অফেরতযোগ্য বলে শর্তে উল্লেখ আছে; আন্তর্জাতিক ট্রেনের (মৈত্রী/বন্ধন/মিতালী) কাটতির নিয়ম আলাদা ও সময়সীমা বেশি।\n- রিফান্ডের টাকা যে মাধ্যমে কিনেছিলেন (বিকাশ/নগদ/রকেট বা ব্যাংক কার্ড) সেখানেই ৮ কর্মদিবসের মধ্যে পাঠানো হয় বলে শর্তে আছে। অনলাইনে কেনা টিকিট অ্যাকাউন্টের Purchase History থেকে বাতিলের সুযোগ থাকতে পারে; কাউন্টারে ছাপানো টিকিটের ক্ষেত্রে যাত্রা শুরুর স্টেশনের রিফান্ড কাউন্টারে যেতে হতে পারে।\n- টাকা কেটেছে কিন্তু টিকিট আসেনি বা রিফান্ড আটকে থাকলে টিকিটের বিবরণসহ support@eticket.railway.gov.bd-তে যোগাযোগ করুন। নিয়ম বদলাতে পারে — CHECK OFFICIAL eticket.railway.gov.bd-র শর্তাবলি।",
- "source": "Bangladesh Railway e-ticketing Terms and Conditions (eticket.railway.gov.bd): domestic deduction slabs Tk40 or 10/25/50/75%, no refund under 6 hours, Eid non-refundable, refund within 8 business days. Verified 2026-12-23; CHECK OFFICIAL current terms."
+ "text": "- সতর্কতা প্রথমে: লাম্পি স্কিন ডিজিজ (LSD) ভাইরাসজনিত রোগ, এর নির্দিষ্ট ওষুধ নেই; নিজে অ্যান্টিবায়োটিক/ওষুধ শুরু না করে আক্রান্ত গরু আলাদা করে উপজেলা প্রাণিসম্পদ অফিস বা নিবন্ধিত পশুচিকিৎসককে জানান।\n- লক্ষণ: উচ্চ জ্বর, মাথা-ঘাড়-পিঠ-পায়ে চামড়ায় শক্ত গুটি (nodule), খাওয়া কমে যাওয়া, চোখ-নাক দিয়ে স্রাব, পা/বুকের নিচে ফোলা, দুধ কমে যাওয়া; গর্ভপাতও হতে পারে। বাংলাদেশে রোগটি ২০১৯-২০২০ সালের দিকে শনাক্ত হয়।\n- ছড়ায় মূলত মশা, মাছি ও টিকের কামড়ে, আক্রান্ত পশুর সংস্পর্শেও ঝুঁকি থাকে। খামারে পোকামাকড় নিয়ন্ত্রণ, পরিষ্কার-শুকনো মেঝে, নতুন পশু আলাদা রাখা ও অসুস্থ পশুকে দ্রুত আলাদা করা জরুরি।\n- প্রতিরোধে টিকা সবচেয়ে গুরুত্বপূর্ণ: দেশে LSD/গোটপক্স টিকা কর্মসূচি চলছে, কোন পশুকে কখন টিকা দেওয়া যাবে তা উপজেলা প্রাণিসম্পদ অফিসে CHECK OFFICIAL করে নিন; অসুস্থ পশুকে নিজে টিকা দেবেন না।\n- যত্ন: পর্যাপ্ত পানি/স্যালাইন ও নরম পুষ্টিকর খাবার, ক্ষত পরিষ্কার রাখা; জ্বর/দ্বিতীয় সংক্রমণের ওষুধ শুধু পশুচিকিৎসকের পরামর্শে। শ্বাসকষ্ট, শুয়ে পড়া বা দুধ হঠাৎ বন্ধ হলে একই দিনে জরুরি সাহায্য নিন।",
+ "source": "Upazila Livestock Office Moheshkhali DLS notice (dls.moheshkhali.coxsbazar.gov.bd): capripoxvirus, mosquito/fly/tick spread, fever/nodules, no specific treatment, vaccination; BLRI/DLS vaccine campaign reports Sep 2026. Verified 2026-12-23; vaccine availability CHECK OFFICIAL upazila livestock office."
 },
 {
  "id": "agriculture-watermelon-cultivation-bd",
