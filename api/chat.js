@@ -539,6 +539,7 @@ function buildSystemText(messages, searchContext) {
       'DATES/PRICES/SCORES/NEWS: for exam routines/results, prices, exchange/gold rates, weather, scores and news, state only what the results actually show, with its date/source when given. ' +
       'SSC/HSC routine or result date: if no board/official result confirms the date, say plainly the date could not be confirmed live, give the official board/results site from the results, and never invent a date. ' +
       'Dollar/gold: give the rate with its update date, note bank/money-changer (dollar) or making charge/VAT and BAJUS-vs-spot difference (gold). ' +
+      'Never copy the internal marker CHECK OFFICIAL into an answer; say naturally in the user language to verify on the official source. ' +
       'Cricket/news headlines are not a live score unless a result states the score — never invent one.\n' +
       '<<<SEARCH_CONTEXT>>>\n' + searchContext + '\n<<<END_SEARCH_CONTEXT>>>';
     system = system ? system + '\n\n' + contextBlock : contextBlock;
@@ -1843,6 +1844,16 @@ function searchContextAnswer(rawText, searchContext) {
 // Knowledge-bank answer when every provider is down: strong verified
 // chunk hits (NID/passport/birth etc.) must answer from the bank itself
 // instead of honest-fail. Relevant segments only, source shown.
+
+// Bank chunks carry the internal marker "CHECK OFFICIAL" for changing
+// fees/dates. Never show that raw caps marker to users (live bKash
+// answer, 2026-12-23): render it naturally in the answer language.
+function cleanOfficialMarker(text, bn) {
+  return String(text || '')
+    .replace(/\(\s*CHECK OFFICIAL[^)]*\)/gi, bn ? '(অফিসিয়াল সূত্রে যাচাই করুন)' : '(please verify on the official source)')
+    .replace(/CHECK OFFICIAL\s*[:—-]\s*/gi, bn ? 'অফিসিয়াল সূত্রে যাচাই করুন: ' : 'Please verify on the official source: ')
+    .replace(/CHECK OFFICIAL/gi, bn ? 'অফিসিয়াল সূত্রে যাচাই করুন' : 'please verify on the official source');
+}
 function kbAnswer(rawText) {
   const text = String(rawText || '');
   let hits = [];
@@ -1885,7 +1896,8 @@ function kbAnswer(rawText) {
     const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '), cut.lastIndexOf('\n- '));
     body = (end > 880 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '')).trim();
   }
-  const src = sourceLabelOf(c);
+  body = cleanOfficialMarker(body, bn);
+  const src = cleanOfficialMarker(sourceLabelOf(c), bn);
   const ver = verifiedDateOf(c);
   return (bn ? 'যাচাই করা তথ্য অনুযায়ী:\n- ' : 'From verified information:\n- ') + body +
     (src ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + src + (ver ? ' | ' + (bn ? 'যাচাই: ' : 'Verified: ') + ver : '') : '');
@@ -2212,6 +2224,10 @@ async function newsAnswer(rawText) {
     const needle = String(intent.place || intent.query).toLowerCase();
     const relevant = pool.filter(it => it.title.toLowerCase().includes(needle));
     if (relevant.length >= 2) pool = relevant;
+    // Freshness: when fresh place headlines exist, old ones (9-17 days)
+    // must not ride along under today's label (live Tangail, 2026-12-23).
+    const freshPlace = pool.filter(it => it.date && Date.now() - it.date < 3 * 86400000);
+    if (freshPlace.length >= 2) pool = freshPlace;
   }
   if (!bn) {
     const enTitles = pool.filter(it => !/[\u0980-\u09FF]/.test(it.title));
@@ -2366,46 +2382,85 @@ async function sportsAnswer(intent) {
   const cached = rtCacheGet(cacheKey, 60 * 1000);
   if (cached) return cached;
   const parts = [];
-  // Cricket (and Bangladesh) via RSS headlines — no invented score.
+  // Cricket (Bangladesh first) via RSS headlines — no invented score.
+  // Polish 2026-12-23: live answer was an English link list with
+  // irrelevant matches. Now: Bangladesh-relevant headlines only,
+  // Bangla titles first for Bangla asks, score/result stated only
+  // when a headline itself carries it, honest no-live-score line.
   if (intent.sport === 'cricket' || intent.sport === 'all' || intent.bd) {
-    const q = intent.bd || intent.sport === 'cricket'
-      ? 'বাংলাদেশ ক্রিকেট স্কোর ম্যাচ' : 'cricket live score';
     const gq = (term, lang) => 'https://news.google.com/rss/search?q=' +
       encodeURIComponent(term) + '&hl=' + lang + '&gl=BD&ceid=BD:' + lang;
-    const feeds = [gq(q, 'bn'), gq('Bangladesh cricket live score match', 'en'),
+    const feeds = [gq('বাংলাদেশ ক্রিকেট লাইভ স্কোর ম্যাচ', 'bn'),
+      gq('বাংলাদেশ ক্রিকেট', 'bn'),
+      gq('Bangladesh cricket live score match result', 'en'),
       'https://www.espncricinfo.com/rss/content/story/feeds/25.xml'];
     const groups = await Promise.all(feeds.map(u =>
       fetchNewsFeed(u, 4500, u.includes('espncricinfo') ? 'ESPNcricinfo' : '')));
+    const bdRe = /(বাংলাদেশ|bangladesh|টাইগার|tigers|বিপিএল|\bbpl\b|ঢাকা ক্যাপিটালস|রংপুর রাইডার্স|খুলনা টাইগার্স|চট্টগ্রাম কিংস|সিলেট স্ট্রাইকার্স|ফরচুন বরিশাল|রাজশাহী)/i;
     const seen = new Set(); const items = [];
     for (const it of groups.flat().sort((a, b) => b.date - a.date)) {
       const key = it.title.toLowerCase().slice(0, 70);
       if (seen.has(key)) continue;
       seen.add(key);
-      if (it.date && Date.now() - it.date < 3 * 86400000) items.push(it);
+      if (!bdRe.test(it.title)) continue; // Bangladesh-relevant only
+      if (it.date && Date.now() - it.date < 7 * 86400000) items.push(it);
     }
+    // Bangla headlines first for Bangla asks; freshest within group.
+    items.sort((a, b) => {
+      const ab = /[\u0980-\u09FF]/.test(a.title) ? 0 : 1;
+      const bb = /[\u0980-\u09FF]/.test(b.title) ? 0 : 1;
+      return (bn ? ab - bb : 0) || (b.date - a.date);
+    });
+    const scoreOf = (t) => {
+      const m = String(t).match(/\b\d{1,3}\/\d{1,2}\b|\b\d{1,3}[-–]\d{1,2}\b|জয়|জিত|হার|won by|beat|defeated|victory/i);
+      return m ? m[0] : '';
+    };
     if (items.length) {
-      parts.push((bn ? '🏏 **ক্রিকেট — সর্বশেষ আপডেট** (LATEST AVAILABLE)\n' : '🏏 **Cricket — latest updates** (LATEST AVAILABLE)\n') +
-        items.slice(0, 5).map(it => '- **' + it.title + '** — ' +
+      const top = items[0];
+      const freshHrs = top.date ? (Date.now() - top.date) / 3600000 : 999;
+      const looksLive = freshHrs < 6 && /(লাইভ|live|স্কোর|score|ইনিংস|innings|রান|wicket|উইকেট)/i.test(top.title);
+      const status = bn
+        ? (looksLive
+            ? 'সর্বশেষ আপডেট অনুযায়ী ম্যাচের খবর চলমান/সদ্য শেষ — হেডলাইনেই স্কোর/ফল যা আছে তাই দিলাম, অনুমান করে স্কোর বানাইনি।'
+            : 'এই মুহূর্তে বাংলাদেশের লাইভ ম্যাচের স্কোর নিশ্চিতভাবে পাইনি — এখন লাইভ ম্যাচ চলছে বলে দাবি করব না। সর্বশেষ বাংলাদেশ ক্রিকেটের খবর:')
+        : (looksLive
+            ? 'Latest update below — score/result only as stated in the headlines, never invented.'
+            : 'I could not confirm a live Bangladesh match right now, so I will not claim one is live. Latest Bangladesh cricket news:');
+      parts.push((bn ? '🏏 **বাংলাদেশ ক্রিকেট — সর্বশেষ আপডেট** (LATEST AVAILABLE)\n' : '🏏 **Bangladesh cricket — latest updates** (LATEST AVAILABLE)\n') +
+        status + '\n' +
+        items.slice(0, 4).map(it => '- **' + it.title + '**' +
+          (scoreOf(it.title) ? '' : '') + ' — ' +
           [it.source, newsWhen(it.date, bn)].filter(Boolean).join(', ') +
           '\n  [' + (bn ? 'সূত্রে পড়ুন' : 'Read at source') + '](' + it.link + ')').join('\n'));
+    } else if (intent.sport === 'cricket' || intent.bd) {
+      parts.push(bn
+        ? '🏏 **বাংলাদেশ ক্রিকেট**\nএই মুহূর্তে বাংলাদেশের লাইভ ম্যাচের স্কোর খুঁজে পাইনি — অনুমান করে স্কোর বানাব না। নিজে দেখুন: ESPNcricinfo (espncricinfo.com), বাংলাদেশ ক্রিকেট বোর্ড (tigercricket.com.bd)।'
+        : '🏏 **Bangladesh cricket**\nI could not find a live Bangladesh score right now — I will not invent one. Check ESPNcricinfo (espncricinfo.com) or BCB (tigercricket.com.bd).');
     }
   }
   // ESPN scoreboards for football/NBA/NFL/tennis.
   const boardKeys = intent.sport === 'all'
     ? ['football', 'nba'] : (ESPN_BOARDS[intent.sport] ? [intent.sport] : []);
   const events = [];
+  const bstDay = (ms) => new Intl.DateTimeFormat('en-CA',
+    { timeZone: 'Asia/Dhaka', year: 'numeric', month: '2-digit', day: '2-digit' })
+    .format(new Date(ms));
+  const todayBst = bstDay(Date.now());
   for (const key of boardKeys) {
-    const bstDate = (offset) => new Intl.DateTimeFormat('en-CA',
-      { timeZone: 'Asia/Dhaka', year: 'numeric', month: '2-digit', day: '2-digit' })
-      .format(new Date(Date.now() + offset * 86400000)).replace(/-/g, '');
+    const bstDate = (offset) => bstDay(Date.now() + offset * 86400000).replace(/-/g, '');
     const boards = await Promise.all(ESPN_BOARDS[key].map(async ([path, league]) => {
       const base = 'https://site.api.espn.com/apis/site/v2/sports/' + path + '/scoreboard';
-      const dated = await Promise.all([0, 1].map(o =>
+      const dated = await Promise.all([0, 1, 2].map(o =>
         fetchJsonFree(base + '?dates=' + bstDate(o), 4500)));
       let evs = dated.flatMap(d => (d && d.events) || []);
-      if (!evs.length) {
+      const seenEv = new Set();
+      evs = evs.filter(ev => { const id = ev && ev.id; if (!id || seenEv.has(id)) return !!ev && !id; seenEv.add(id); return true; });
+      // Latest results live in the undated board when today has none.
+      if (!evs.some(ev => { const c = ev.competitions && ev.competitions[0];
+          return c && c.status && c.status.type && c.status.type.state === 'post'; })) {
         const data = await fetchJsonFree(base, 4500);
-        evs = (data && data.events) || [];
+        for (const ev of (data && data.events) || [])
+          if (!ev.id || !seenEv.has(ev.id)) { seenEv.add(ev.id); evs.push(ev); }
       }
       return { league, events: evs };
     }));
@@ -2416,13 +2471,41 @@ async function sportsAnswer(intent) {
       }
   }
   if (events.length) {
-    const order = { in: 0, pre: 1, post: 2 };
-    events.sort((a, b) => (order[a.state] - order[b.state]) ||
-      (a.state === 'post' ? b.when - a.when : a.when - b.when));
-    const live = events.filter(e => e.state === 'in');
-    const picked = (live.length ? live.concat(events.filter(e => e.state !== 'in')) : events).slice(0, 8);
-    parts.push((bn ? '⚽ **স্কোরবোর্ড** (ESPN)\n' : '⚽ **Scoreboard** (ESPN)\n') +
-      picked.map(e => e.line).join('\n'));
+    const icon = intent.sport === 'nba' ? '🏀' : intent.sport === 'nfl' ? '🏈'
+      : intent.sport === 'tennis' ? '🎾' : '⚽';
+    const name = intent.sport === 'nba' ? 'NBA' : intent.sport === 'nfl' ? 'NFL'
+      : intent.sport === 'tennis' ? (bn ? 'টেনিস' : 'Tennis')
+      : intent.sport === 'all' ? (bn ? 'খেলার স্কোরবোর্ড' : 'Scoreboard')
+      : (bn ? 'ফুটবল স্কোরবোর্ড' : 'Football scoreboard');
+    const live = events.filter(e => e.state === 'in')
+      .sort((a, b) => a.when - b.when);
+    const today = events.filter(e => e.state !== 'in' && bstDay(e.when) === todayBst)
+      .sort((a, b) => a.when - b.when);
+    const upcoming = events.filter(e => e.state === 'pre' && bstDay(e.when) > todayBst)
+      .sort((a, b) => a.when - b.when);
+    const latest = events.filter(e => e.state === 'post' && bstDay(e.when) < todayBst)
+      .sort((a, b) => b.when - a.when);
+    const todayLabel = new Intl.DateTimeFormat(bn ? 'bn-BD' : 'en-GB',
+      { timeZone: 'Asia/Dhaka', day: 'numeric', month: 'long' }).format(new Date());
+    const sec = [];
+    if (live.length) sec.push((bn ? '🔴 **এখন লাইভ চলছে:**' : '🔴 **Live now:**') + '\n' +
+      live.slice(0, 6).map(e => e.line).join('\n'));
+    if (today.length) sec.push((bn ? '📅 **আজকের ম্যাচ (' + todayLabel + '):**'
+        : "📅 **Today's matches (" + todayLabel + '):**') + '\n' +
+      today.slice(0, 8).map(e => e.line).join('\n'));
+    if (!live.length && !today.length) {
+      sec.push(bn
+        ? 'আজ (' + todayLabel + ') এই লিগগুলোতে কোনো ম্যাচ নেই/চলছে না।'
+        : 'No matches in these leagues today (' + todayLabel + ') and none live right now.');
+      if (latest.length) sec.push((bn ? '✅ **সর্বশেষ ফল (তারিখসহ):**' : '✅ **Latest results (dated):**') + '\n' +
+        latest.slice(0, 6).map(e => e.line).join('\n'));
+    } else if (latest.length && !live.length) {
+      sec.push((bn ? '✅ **সর্বশেষ ফল:**' : '✅ **Latest results:**') + '\n' +
+        latest.slice(0, 4).map(e => e.line).join('\n'));
+    }
+    if (upcoming.length) sec.push((bn ? '🕐 **পরের ম্যাচ:**' : '🕐 **Next fixtures:**') + '\n' +
+      upcoming.slice(0, 6).map(e => e.line).join('\n'));
+    parts.push(icon + ' **' + name + '** (ESPN)\n' + sec.join('\n\n'));
   }
   if (!parts.length) {
     return bn
@@ -2563,12 +2646,12 @@ async function realtimeAnswer(rawText) {
 
 function trustMeta(lastUserText, searchContext) {
   if (newsIntent(lastUserText)) {
-    return { confidence: 'web', label: '🌐 From web search',
+    return { confidence: 'web', deterministic: true, label: '🌐 From web search',
       source: 'Google News / BBC Bangla live headlines',
       verified: new Date().toISOString().slice(0, 10), kb: [] };
   }
   if (rtIntent(lastUserText)) {
-    return { confidence: 'web', label: '🌐 From web search',
+    return { confidence: 'web', deterministic: true, label: '🌐 From web search',
       source: 'Live data: ESPN / Google News / wttr.in / ExchangeRate-API',
       verified: new Date().toISOString().slice(0, 10), kb: [] };
   }
@@ -2576,11 +2659,11 @@ function trustMeta(lastUserText, searchContext) {
   let kb = [];
   try { kb = knowledgeMeta(lastUserText, bankChunks()); } catch (e) { kb = []; }
   if (detailCardAnswer(lastUserText) && !/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(String(lastUserText || ''))) {
-    return { confidence: 'verified', label: '✅ Verified',
+    return { confidence: 'verified', deterministic: true, label: '✅ Verified',
       source: 'Milr verified knowledge bank', verified: '2026-12-20', kb: kb.slice(0, 2) };
   }
   if (kb.length && kbExactWins(lastUserText)) {
-    return { confidence: 'verified', label: '✅ Verified',
+    return { confidence: 'verified', deterministic: true, label: '✅ Verified',
       source: kb[0].source, verified: kb[0].verified || '', kb: kb.slice(0, 2) };
   }
   if (searchContext) {
@@ -2596,11 +2679,11 @@ function trustMeta(lastUserText, searchContext) {
       kb: kb.slice(0, 2) };
   }
   if (/(রাজধানী|capital of bangladesh|কয়টি জেলা|how many districts|photosynthesis|সালোকসংশ্লেষণ|টাঙ্গাইল.*(খাবার|মিষ্টি)|পোড়াবাড়ি|চমচম|porabari|tangail.*(famous|bikhyato).*(food|sweet|khabar|misti)|জাতীয় (ফল|ফুল|পাখি|পশু|মাছ|সংগীত)|national (fruit|flower|bird|animal|fish|anthem)|পানির সংকেত|water formula|মাধ্যাকর্ষণ|what is gravity|স্বাধীনতা দিবস|বিজয় দিবস|ভাষা দিবস|independence day|victory day|^(dhaka|ঢাকা|bangladesh|বাংলাদেশ|tangail|টাঙ্গাইল|chattogram|চট্টগ্রাম|khulna|খুলনা|rajshahi|রাজশাহী|sylhet|সিলেট|barishal|বরিশাল|rangpur|রংপুর|mymensingh|ময়মনসিংহ|sundarbans|সুন্দরবন)[?!.।\s]*$|(ঢাকা|বাংলাদেশ|টাঙ্গাইল|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|সুন্দরবন|কুমিল্লা|গাজীপুর|নারায়ণগঞ্জ|কক্সবাজার|বান্দরবান|রাঙামাটি|যশোর|বগুড়া|পাবনা|দিনাজপুর|কিশোরগঞ্জ|জামালপুর|নোয়াখালী|ফরিদপুর|কুষ্টিয়া|ভারত|জাপান|ক্রিকেট|ফুটবল|ইলিশ) (কেমন|কোথায়|কোথায়|কি|কী|সম্পর্কে)|^(how is|where is|what is|tell me about) (dhaka|bangladesh|tangail|chattogram|khulna|rajshahi|sylhet|barishal|rangpur|mymensingh|sundarbans|cumilla|gazipur|bandarban|india|japan|london|cricket|football)\b|জাতীয় খেলা|জাতীয় কবি|বঙ্গবন্ধু|মুক্তিযুদ্ধ|ভাষা আন্দোলন|পদ্মা সেতু|বিভাগ কয়টি|আজ কত তারিখ|এখন কয়টা বাজে)/i.test(String(lastUserText || ''))) {
-    return { confidence: 'verified', label: '✅ Verified',
+    return { confidence: 'verified', deterministic: true, label: '✅ Verified',
       source: 'Milr verified knowledge bank', verified: '2026-12-20', kb: kb.slice(0, 2) };
   }
   if (kb.length) {
-    return { confidence: 'verified', label: '✅ Verified',
+    return { confidence: 'verified', deterministic: true, label: '✅ Verified',
       source: kb[0].source, verified: kb[0].verified || '', kb: kb.slice(0, 2) };
   }
   return { confidence: 'estimate', label: '⚠️ Estimate / not fully sure',
