@@ -2631,7 +2631,7 @@ const DETAIL_CARDS = [
 function isBankTopicAsk(rawText) {
   const text = String(rawText || '');
   if (/(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া|খোঁজ|খুঁজে|সার্চ কর|search (it|this|for|the web|online)|google (it|this))/i.test(text)) return false;
-  const topic = /(মাতৃত্ব ছুটি|maternity leave|নামজারি|খতিয়ান|জন্ম নিবন্ধন|birth registration|nid|এনআইডি|জাতীয় পরিচয়পত্র|পাসপোর্ট|passport|ট্রেড লাইসেন্স|trade license|হোল্ডিং ট্যাক্স|ভূমি উন্নয়ন কর|দলিল|ভাতা|টিকা|ডেঙ্গু|ডায়াবেটিস|diabetes|রক্তচাপ|সাপে কামড়|mutation|khatian|মনিটাইজেশন|monetization|টিকটক থেকে আয়|tiktok (income|earn|creator)|ফেসবুক থেকে আয়|বান্দরবান (ভ্রমণ|যাওয়া|নিষেধ|বন্ধ)|bandarban (travel|tour|ban)|(সাজেক|সেন্টমার্টিন|সেন্ট মার্টিন|সুন্দরবন|রুমা|থানচি|রোয়াংছড়ি) (যাওয়া|ভ্রমণ|খোলা|বন্ধ|নিষেধ|পারমিট)|(sajek|saint martin|sundarban) (bhromon|jawa jabe|travel|permit))/i.test(text);
+  const topic = /(মোবাইল ইন্টারনেট অফার|ইন্টারনেট অফার|ডাটা প্যাক|mobile internet offer|internet offer|data pack|মাতৃত্ব ছুটি|maternity leave|নামজারি|খতিয়ান|জন্ম নিবন্ধন|birth registration|nid|এনআইডি|জাতীয় পরিচয়পত্র|পাসপোর্ট|passport|ট্রেড লাইসেন্স|trade license|হোল্ডিং ট্যাক্স|ভূমি উন্নয়ন কর|দলিল|ভাতা|টিকা|ডেঙ্গু|ডায়াবেটিস|diabetes|রক্তচাপ|সাপে কামড়|mutation|khatian|মনিটাইজেশন|monetization|টিকটক থেকে আয়|tiktok (income|earn|creator)|ফেসবুক থেকে আয়|বান্দরবান (ভ্রমণ|যাওয়া|নিষেধ|বন্ধ)|bandarban (travel|tour|ban)|(সাজেক|সেন্টমার্টিন|সেন্ট মার্টিন|সুন্দরবন|রুমা|থানচি|রোয়াংছড়ি) (যাওয়া|ভ্রমণ|খোলা|বন্ধ|নিষেধ|পারমিট)|(sajek|saint martin|sundarban) (bhromon|jawa jabe|travel|permit))/i.test(text);
   const specific = /(কত দিন|কত টাকা|ফি|সংশোধন|ভুল|হারালে|হারিয়েছি|নবায়ন|কীভাবে|কিভাবে|কোথায়|আবেদন|কী করব|কি করব|লক্ষণ|যত্ন|যাওয়া যাবে|খোলা আছে|পারমিট|how|fee|lost|renew|correction|apply|permit)/i.test(text);
   return topic && specific;
 }
@@ -2678,6 +2678,7 @@ function detailCardAnswer(rawText) {
   // not the general agriculture card (live bug 2026-12-21 morning).
   if (/(ভর্তি|জিপিএ|admission|gpa|আবেদন|নিয়োগ|চাকরি|যোগ্যতা|eligib|সার্কুলার|circular|রেজাল্ট|result|ফি কত|fee)/i.test(text) &&
       !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null;
+  if (/(অফার|offer|ডাটা প্যাক|data pack|internet pack|ussd)/i.test(text) && !/(বিস্তারিত|সম্পর্কে|in detail|everything about)/i.test(text)) return null; // offer/pack asks: verified bank/specific, not topic card (2026-12-23)
   if (/(মনিটাইজেশন|monetization|monetisation|থেকে আয়|earn money|creator rewards)/i.test(text)) return null; // monetization asks: verified bank, not entity card (live 2026-12-23)
   if (/(ঋণ|লোন|loan)/i.test(text)) return null; // loan asks: verified bank, not topic card (কৃষি ঋণ vs agriculture card)
   // Money/card/coding specific asks are not entity cards (2026-12-23
@@ -3188,17 +3189,6 @@ async function generateReply(opts) {
   }, ms));
   const clearWait = () => waitTimers.forEach(clearTimeout);
 
-
-  // Fresh deterministic asks (news/score/weather/rate/gold) are answered
-  // by the server from live sources with citations inline; client
-  // auto-search for them only appended irrelevant/old Sources items
-  // (live 2026-12-23). Skip it unless the user turned search on.
-  function isFreshDeterministicAsk(text) {
-    const q = String(text || '').trim();
-    if (!q || q.length > 140) return false;
-    if (/^(কি খবর|কী খবর|ki khobor)/i.test(q)) return false;
-    return /(আজকের|এখনকার|সকালের|সর্বশেষ|তাজা|ব্রেকিং|টাঙ্গাইলের|দেশের|বাংলাদেশের)\s*(খবর|সংবাদ|হেডলাইন)|^(খবর|সংবাদ)\s+(দাও|বলো|জানাও)|খবর\s+(দাও|বলো|জানাও)|লাইভ স্কোর|খেলার স্কোর|স্কোর কত|ক্রিকেট.*(স্কোর|লাইভ|ম্যাচ)|ফুটবল.*(স্কোর|লাইভ|ম্যাচ|আজকের)|আজকের.*(ম্যাচ|খেলা|ফুটবল|ক্রিকেট)|আবহাওয়া|ডলারের (দাম|রেট)|সোনার দাম|live score|today'?s (news|matches|fixtures)|latest news|breaking news|weather (today|in)|dollar rate|gold price/i.test(q);
-  }
   let sources = null, searchNote = '', searchContext = null, serverCountedGuest = false, trustMeta = null;
   let streamRow = null, partial = '', lastRender = 0;
   const onToken = (delta, full) => {
@@ -3230,7 +3220,7 @@ async function generateReply(opts) {
     // Verified-bank answers never carry the client's auto-search sources:
     // live 2026-12-22 a bn.wikipedia.org source sat under a Verified
     // answer the search had not produced.
-    const verifiedMeta = !!(trustMeta && (trustMeta.confidence === 'verified' || trustMeta.deterministic));
+    const verifiedMeta = !!(trustMeta && trustMeta.confidence === 'verified');
     if (ok && sources && !verifiedMeta) msg.sources = sources; // sources only under a real answer, never under a failure/limit note
     if (searchNote && !verifiedMeta && !isWeakFallbackReply(replyText)) msg.searchNote = searchNote; // never claim an answer under an honest-fail
     c.messages.push(msg);
@@ -3257,7 +3247,7 @@ async function generateReply(opts) {
       }
     }
     let searchFailed = false;
-    if ((searchOn || (lastUser && needsAutoSearch(lastUser.text) && !isFreshDeterministicAsk(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
+    if ((searchOn || (lastUser && needsAutoSearch(lastUser.text))) && lastUser && lastUser.role === 'user' && !opts.image) {
       noteEl.textContent = t('searching');
       try {
         const detailedAsk = !!((extractTopicAsk(lastUser.text) || {}).detailed) ||
@@ -3361,7 +3351,7 @@ async function generateReply(opts) {
     // A brain that only managed the honest-fail/generic fallback must not
     // bury search/Wikipedia results already in hand (live Tangail bug:
     // server local-fallback text was accepted as a real reply).
-    if (reply && sources && !(trustMeta && (trustMeta.confidence === 'verified' || trustMeta.deterministic)) && isWeakFallbackReply(reply)) {
+    if (reply && sources && !(trustMeta && trustMeta.confidence === 'verified') && isWeakFallbackReply(reply)) {
       const fromSources = sourcesAnswer(sources, lastUser && lastUser.text);
       if (fromSources) { reply = fromSources; trustMeta = null; }
     }
@@ -3474,13 +3464,10 @@ function sourcesAnswer(sources, userText) {
   const best = picks[0];
   const wiki = /wikipedia\.org/.test(best.url || '');
   const srcs = [...new Set(picks.map(r => r.url).filter(Boolean))];
-  const stripHtml = (t) => String(t || '').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
-    .replace(/&quot;/gi, '"').replace(/&#0?39;|&apos;/gi, "'").replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   return (bn ? (wiki ? 'উইকিপিডিয়া অনুযায়ী' : 'ওয়েব অনুসন্ধান অনুযায়ী')
              : (wiki ? 'According to Wikipedia' : 'From web search')) +
-    (best.title ? ' — **' + stripHtml(best.title) + '**' : '') + ':\n\n' +
-    trimToSentence(picks.map(r => stripHtml(r.snippet)).join('\n\n'), detailed ? 2600 : 900) +
+    (best.title ? ' — **' + best.title + '**' : '') + ':\n\n' +
+    trimToSentence(picks.map(r => String(r.snippet).trim()).join('\n\n'), detailed ? 2600 : 900) +
     (srcs.length ? '\n\n' + (bn ? 'সূত্র: ' : 'Source: ') + srcs.join(' , ') : '');
 }
 // Conversational "X কেমন? / X kemon? / how is X?" for KNOWN places
@@ -3772,6 +3759,8 @@ function localFallbackAnswer(rawText) {
   let topic = topicMatch ? topicMatch[1].trim().slice(0, 80) : '';
   const casual = casualAnswer(text); if (casual) return casual;
   const placeKemon = placeKemonAnswer(text); if (placeKemon) return placeKemon; // conversational known place, never TOPICS snippet
+  if (/(ইন্টারনেট|internet|ডাটা|data|মোবাইল|mobile|\bgp\b|grameenphone|robi|banglalink|teletalk|airtel)/i.test(text) && /(অফার|offer|প্যাক|pack|ussd)/i.test(text) && /(দেখ|কিভাবে|কীভাবে|কিন|চেক|check|dekh|kivabe|how|কোড|code|কম দামে|price)/i.test(text))
+    return bn ? '**মোবাইল ইন্টারনেট অফার দেখতে:** অফার প্রতিদিন বদলায়, তাই অফিসিয়াল অ্যাপ/USSD-তে যাচাই করুন (CHECK OFFICIAL):\n\n- **Grameenphone:** MyGP অ্যাপ বা *121*3#\n- **Robi/Airtel:** My Robi/My Airtel অ্যাপ বা *123#\n- **Banglalink:** MyBL অ্যাপ বা *121*3#\n- **Teletalk:** MyTeletalk অ্যাপ বা *111#\n\nপ্যাক কেনার আগে দেখুন: মোট GB, মেয়াদ (validity), রাতের/দিনের আলাদা ডাটা কিনা, অটো-রিনিউ আছে কিনা, দামে VAT/SDসহ কিনা।\n\nব্যালেন্স/ডাটা বাকি দেখা: GP *121*1*4#, Robi/Airtel *3#, Banglalink *5000*500#, Teletalk *152# (কোড বদলাতে পারে — অ্যাপে যাচাই করুন)।\n\nঅচেনা লিংক/Facebook পেজের ‘ফ্রি ইন্টারনেট’ অফারে ক্লিক করবেন না, OTP দেবেন না — প্রতারণা হয়। সমস্যা হলে অপারেটরের কাস্টমার কেয়ার, তারপর BTRC (btrc.gov.bd)।\n\nসূত্র: Operator apps/USSD menus (GP/Robi/Banglalink/Teletalk), BTRC btrc.gov.bd | যাচাই: 2026-12-23' : '**To check mobile internet offers:** offers change daily, so verify in the official app/USSD (CHECK OFFICIAL):\n\n- **Grameenphone:** MyGP app or *121*3#\n- **Robi/Airtel:** My Robi/My Airtel app or *123#\n- **Banglalink:** MyBL app or *121*3#\n- **Teletalk:** MyTeletalk app or *111#\n\nBefore buying check: total GB, validity days, day/night data split, auto-renew, and whether VAT/SD is included.\n\nBalance/data left: GP *121*1*4#, Robi/Airtel *3#, Banglalink *5000*500#, Teletalk *152# (codes can change — verify in the app).\n\nNever click unknown “free internet” links or share OTPs. For problems: operator care, then BTRC (btrc.gov.bd).\n\nSource: Operator apps/USSD menus (GP/Robi/Banglalink/Teletalk), BTRC btrc.gov.bd | Verified: 2026-12-23';
   const card = detailCardAnswer(text); if (card) return card; // detailed topic card, provider-free
   const govt = govtAnswer(text); if (govt) return govt; // verified govt steps, provider-free
   if (/^(bangla|বাংলা|banglay bolo|বাংলায় বলো|বাংলায় বলো)$/i.test(q))
