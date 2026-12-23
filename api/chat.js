@@ -1615,6 +1615,116 @@ function factAnswer(rawQ){
   return null;
 }
 
+
+// --- Specific-problem answers (2026-12-23 people-research weak spots) ---
+// A concrete problem must never be hijacked by a generic mood/topic card.
+function specificAnswer(rawText) {
+  const text = String(rawText || '').trim();
+  const q = text.toLowerCase();
+  const bn = /[\u0980-\u09FF]/.test(text);
+  // Phone battery draining / not charging
+  if (/(ফোন|মোবাইল|phone|mobile)/i.test(text) && /(চার্জ থাকে না|চার্জ ধরে না|চার্জ শেষ|ব্যাটারি|charge thake na|charge dhore na|battery|charge hocche na|চার্জ হচ্ছে না|চার্জ হয় না)/i.test(text)) {
+    return bn
+      ? '**ফোনে চার্জ না থাকলে ধাপে ধাপে দেখুন:**\n\n1. **কোন অ্যাপ বেশি ব্যাটারি খাচ্ছে:** Settings → Battery → Battery usage দেখুন; অচেনা/অপ্রয়োজনীয় অ্যাপ বন্ধ বা uninstall করুন।\n2. **স্ক্রিন:** brightness কমান, screen timeout ৩০ সেকেন্ড–১ মিনিট রাখুন।\n3. **নেটওয়ার্ক:** দুর্বল সিগন্যালে ফোন বেশি চার্জ খায়; দরকার না হলে mobile data/Wi-Fi/Bluetooth বন্ধ রাখুন।\n4. **চার্জার-কেবল:** অন্য ভালো চার্জার ও কেবল দিয়ে পরীক্ষা করুন; পোর্টে ময়লা থাকলে সাবধানে পরিষ্কার করুন।\n5. **আপডেট ও restart:** সিস্টেম আপডেট দিন, একবার restart করুন।\n6. **ব্যাটারি ফুলে গেলে বা ফোন অস্বাভাবিক গরম হলে** ব্যবহার বন্ধ করে সার্ভিস সেন্টারে দেখান — ফোলা ব্যাটারি বিপজ্জনক।\n\nচার্জ একদমই না উঠলে বা ব্যাটারি হঠাৎ ১০০% থেকে কমে গেলে ব্যাটারি বদলানো লাগতে পারে; ওয়ারেন্টি থাকলে অফিসিয়াল সার্ভিস সেন্টারে যান।'
+      : '**If your phone battery drains fast:**\n\n1. Settings → Battery → Battery usage: find and stop/uninstall heavy apps.\n2. Lower brightness; set screen timeout to 30s–1min.\n3. Weak signal drains battery; turn off data/Wi-Fi/Bluetooth when unused.\n4. Test another good charger/cable; clean the port carefully.\n5. Update the system and restart once.\n6. If the battery is swollen or the phone overheats, stop using it and visit a service centre — a swollen battery is dangerous.';
+  }
+  // Lost land deed: GD + certified copy, NOT FIR
+  if (/(দলিল|deed)/i.test(text) && /(হারিয়ে|হারাই|হারানো|খুঁজে পাচ্ছি না|lost|hariye|haraise)/i.test(text)) {
+    return bn
+      ? '**জমির দলিল হারিয়ে গেলে:**\n\n1. **থানায় GD (সাধারণ ডায়েরি) করুন** — দলিল হারানো অপরাধ নয়, তাই FIR নয়, GD-ই সঠিক। GD-র কপি রাখুন।\n2. **নকল তুলুন:** যে সাব-রেজিস্ট্রি অফিসে দলিল রেজিস্ট্রি হয়েছিল, সেখানে দলিল নম্বর, সাল, মৌজা/খতিয়ান/দাগ ও পক্ষদের নাম দিয়ে **সার্টিফাইড কপি (নকল)**-এর আবেদন করুন।\n3. তথ্য মনে না থাকলে খতিয়ান/নামজারির কাগজ থেকে দাগ-খতিয়ান মিলিয়ে অফিসে খোঁজ (তল্লাশি) দিন।\n4. নকল পেলে নামজারি ও খাজনার কাগজের সঙ্গে মিলিয়ে নিরাপদে রাখুন, ছবি/স্ক্যান ব্যাকআপ রাখুন।\n\nফি ও সময় অফিসভেদে বদলায় — সাব-রেজিস্ট্রি অফিসে জিজ্ঞেস করে নিশ্চিত হোন। কেউ দলিল পেয়ে টাকা দাবি করলে সতর্ক থাকুন, থানাকে জানান।'
+      : '**If you lost your land deed:**\n\n1. File a **GD (General Diary)** at the police station — losing a deed is not a crime, so GD, not FIR. Keep the GD copy.\n2. Apply for a **certified copy (nokhol)** at the sub-registry office where the deed was registered, with deed number, year, mouza/khatian/dag and party names.\n3. If you do not remember details, search (tallashi) using khatian/mutation papers.\n4. Keep the copy safely with mutation and tax papers; keep a photo/scan backup.\n\nFees and time vary by office — confirm at the sub-registry office.';
+  }
+  // Child fever: Bangla question must get Bangla answer
+  if (bn && /(বাচ্চা|শিশু|ছেলে|মেয়ে)/.test(text) && /(জ্বর|জ্বরে)/.test(text)) {
+    return '**বাচ্চার জ্বরে ঘরে যত্ন:**\n\n- হালকা কাপড় পরান, ঘর বাতাস চলাচলের রাখুন; কুসুম গরম পানিতে গা মুছে দিতে পারেন (ঠান্ডা পানি/বরফ নয়)।\n- বারবার পানি/বুকের দুধ/তরল খাবার দিন, যাতে পানিশূন্যতা না হয়।\n- থার্মোমিটারে তাপমাত্রা মাপুন; ওষুধের ডোজ বয়স-ওজন অনুযায়ী ডাক্তার/ফার্মাসিস্টের পরামর্শ ছাড়া দেবেন না।\n\n**তৎক্ষণাৎ ডাক্তার/হাসপাতালে যান যদি:** বয়স ৩ মাসের কম ও জ্বর থাকে, খিঁচুনি হয়, শ্বাসকষ্ট, বারবার বমি, পানি খেতে না পারে, অস্বাভাবিক ঘুমঘুম/নিস্তেজ ভাব, গায়ে র‍্যাশ, বা জ্বর ৩ দিনের বেশি থাকে। জরুরি: **999**।\n\nএটা সাধারণ তথ্য, ডাক্তারের পরামর্শের বিকল্প নয়।';
+  }
+  return null;
+}
+
+// --- Real-time figures (weather / dollar / gold), deterministic ---
+// "আজকের আবহাওয়া টাঙ্গাইল", "dollar rate today", "আজ সোনার দাম কত"
+// must reach live data in every phrasing, not apology/generic cards.
+function realtimeIntent(rawText) {
+  const text = String(rawText || '').trim();
+  if (!text || text.length > 120) return null;
+  if (/(গল্প|কবিতা|story|poem)/i.test(text)) return null;
+  const bn = /[\u0980-\u09FF]/.test(text);
+  if (/(আবহাওয়া|আবহাওয়া|weather|abohawa)/i.test(text)) {
+    const m = text.match(/(টাঙ্গাইল|ঢাকা|চট্টগ্রাম|খুলনা|রাজশাহী|সিলেট|বরিশাল|রংপুর|ময়মনসিংহ|কুমিল্লা|নারায়ণগঞ্জ|গাজীপুর|tangail|dhaka|chattogram|khulna|rajshahi|sylhet|barishal|rangpur|mymensingh|cumilla)/i);
+    const placeBn = m ? m[1] : '';
+    const placeEn = ({'টাঙ্গাইল':'Tangail','ঢাকা':'Dhaka','চট্টগ্রাম':'Chattogram','খুলনা':'Khulna','রাজশাহী':'Rajshahi','সিলেট':'Sylhet','বরিশাল':'Barishal','রংপুর':'Rangpur','ময়মনসিংহ':'Mymensingh','কুমিল্লা':'Cumilla','নারায়ণগঞ্জ':'Narayanganj','গাজীপুর':'Gazipur'})[placeBn] || placeBn || 'Dhaka';
+    return { kind: 'weather', bn, placeEn, placeBn: placeBn || 'ঢাকা' };
+  }
+  if (/(সোনার দাম|সোনা.*দাম|gold price|gold rate|sonar dam)/i.test(text))
+    return { kind: 'gold', bn };
+  if (/(ডলারের দাম|ডলার.*(দাম|রেট)|dollar rate|dollar price|usd.*(rate|bdt)|exchange rate|dollarer dam)/i.test(text))
+    return { kind: 'dollar', bn };
+  return null;
+}
+async function fetchJson(url, ms) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), ms || 4500);
+  try {
+    const r = await fetch(url, { signal: ctrl.signal, headers: { 'User-Agent': 'MilrSearch/1.0', Accept: 'application/json' } });
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (e) { return null; } finally { clearTimeout(t); }
+}
+async function realtimeAnswer(rawText) {
+  const intent = realtimeIntent(rawText);
+  if (!intent) return null;
+  const bn = intent.bn;
+  if (intent.kind === 'weather') {
+    const data = await fetchJson('https://wttr.in/' + encodeURIComponent(intent.placeEn) + '?format=j1');
+    const cur = data && data.current_condition && data.current_condition[0];
+    if (!cur) return bn
+      ? 'দুঃখিত, এই মুহূর্তে ' + intent.placeBn + 'র আবহাওয়ার সরাসরি তথ্য পাচ্ছি না — অনুমান করে বলব না। একটু পর আবার জিজ্ঞেস করুন।'
+      : 'Sorry, I cannot get live weather for ' + intent.placeEn + ' right now — I will not guess. Please ask again in a moment.';
+    const today = data.weather && data.weather[0];
+    const desc = cur.weatherDesc && cur.weatherDesc[0] && cur.weatherDesc[0].value;
+    return bn
+      ? '**' + intent.placeBn + 'র আবহাওয়া এখন:** ' + cur.temp_C + '°C (অনুভূত ' + cur.FeelsLikeC + '°C), ' + (desc || '') + ', আর্দ্রতা ' + cur.humidity + '%, বাতাস ' + cur.windspeedKmph + ' km/h।' +
+        (today ? ' আজ সর্বোচ্চ ' + today.maxtempC + '°C, সর্বনিম্ন ' + today.mintempC + '°C।' : '') +
+        '\n\nসূত্র: wttr.in (সরাসরি তথ্য)।'
+      : '**' + intent.placeEn + ' weather now:** ' + cur.temp_C + '°C (feels ' + cur.FeelsLikeC + '°C), ' + (desc || '') + ', humidity ' + cur.humidity + '%, wind ' + cur.windspeedKmph + ' km/h.' +
+        (today ? ' Today max ' + today.maxtempC + '°C, min ' + today.mintempC + '°C.' : '') +
+        '\n\nSource: wttr.in (live data).';
+  }
+  if (intent.kind === 'dollar') {
+    const data = await fetchJson('https://open.er-api.com/v6/latest/USD');
+    const rate = data && data.rates && data.rates.BDT;
+    if (!rate) return bn
+      ? 'দুঃখিত, এই মুহূর্তে ডলারের সরাসরি রেট পাচ্ছি না — অনুমান করে সংখ্যা বলব না। একটু পর আবার জিজ্ঞেস করুন, অথবা বাংলাদেশ ব্যাংক (bb.org.bd) দেখুন।'
+      : 'Sorry, I cannot get the live dollar rate right now — I will not invent a figure. Please ask again in a moment, or check Bangladesh Bank (bb.org.bd).';
+    const when = data.time_last_update_utc || '';
+    return bn
+      ? '**আজ ডলারের রেট:** ১ USD = **' + rate + ' টাকা** (রেফারেন্স রেট' + (when ? ', হালনাগাদ: ' + when : '') + ')।\n\nব্যাংক ও মানি-চেঞ্জারে কেনা-বেচার রেট এর চেয়ে কিছুটা আলাদা হতে পারে। সূত্র: ExchangeRate-API; অফিসিয়াল তথ্য বাংলাদেশ ব্যাংক (bb.org.bd)।'
+      : '**Dollar rate today:** 1 USD = **' + rate + ' BDT** (reference rate' + (when ? ', updated ' + when : '') + ').\n\nBank and money-changer buying/selling rates may differ slightly. Source: ExchangeRate-API; official info: Bangladesh Bank (bb.org.bd).';
+  }
+  if (intent.kind === 'gold') {
+    // BAJUS announces shop prices; no free keyless price API. Use dated
+    // Google News headlines and quote figures ONLY if a headline shows
+    // them; otherwise honest pointer, never an invented/stale figure.
+    let items = await fetchNewsFeed('https://news.google.com/rss/search?q=' +
+      encodeURIComponent('সোনার দাম ভরি বাজুস') + '?hl=bn&gl=BD&ceid=BD:bn', 4500, '');
+    if (!items || !items.length) items = await fetchNewsFeed(
+      'https://news.google.com/rss/search?q=' +
+      encodeURIComponent('gold price Bangladesh bhori BAJUS today') +
+      '?hl=en&gl=BD&ceid=BD:en', 4500, '');
+    const withFigure = (items || []).find(it => /[\d০-৯][\d০-৯,]{4,}/.test(it.title));
+    const lines = (items || []).slice(0, 3).map(it =>
+      '- ' + it.title + (it.date ? ' (' + new Date(it.date).toISOString().slice(0, 10) + ')' : ''));
+    if (bn) return '**আজ সোনার দাম:** বাংলাদেশে দোকানের দাম BAJUS ঘোষণা করে (ভরি = ১১.৬৬৪ গ্রাম; ২২/২১/১৮ ক্যারেট), কেনার সময় মজুরি ও VAT যোগ হয়।\n\n' +
+      (lines.length ? 'সর্বশেষ খবরের শিরোনাম:\n' + lines.join('\n') + '\n\n' : '') +
+      (withFigure ? 'শিরোনামে থাকা অঙ্কটাই সর্বশেষ ঘোষিত দাম — কেনার আগে দোকানে/BAJUS (bajus.org) যাচাই করুন।'
+                  : 'শিরোনামে নিশ্চিত অঙ্ক পাইনি, তাই অনুমান করে দাম বলছি না — কেনার আগে BAJUS (bajus.org) বা বিশ্বস্ত দোকানে আজকের ঘোষিত দাম যাচাই করুন।');
+    return '**Gold price today:** Shop prices in Bangladesh are announced by BAJUS (per bhori = 11.664g; 22K/21K/18K), with making charge and VAT added at purchase.\n\n' +
+      (lines.length ? 'Latest headlines:\n' + lines.join('\n') + '\n\n' : '') +
+      'Please verify today\'s announced price at BAJUS (bajus.org) or a reputable shop before buying — I will not invent a figure.';
+  }
+  return null;
+}
+
 function instantAnswer(messages, image, searchContext) {
   if (image) return null;
   // Match the LAST user message, not the only one: real chats carry
@@ -1631,7 +1741,7 @@ function instantAnswer(messages, image, searchContext) {
   // still answers instantly and never needs search.
   if (searchContext && !casualAnswer(lastText) && !placeKemonAnswer(lastText) && !detailCardAnswer(lastText)) return null;
   if (searchContext && /(wikipedia|উইকিপিডিয়া|উইকিপিডিয়া)/i.test(lastText) && !casualAnswer(lastText)) return null;
-  return factAnswer(lastText); // original case
+  return specificAnswer(lastText) || factAnswer(lastText); // original case
 }
 
 // --- Last-resort local answer (2026-12-20: "Write a post" / "bangla" as
@@ -2362,6 +2472,20 @@ module.exports = async function handler(req, res) {
     }
   }
 
+  // Real-time figures: weather/dollar/gold deterministic before cache
+  if (!image && lastUser && realtimeIntent(lastUser.content)) {
+    const rtText = await realtimeAnswer(lastUser.content);
+    if (rtText) {
+      res.statusCode = 200;
+      res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+      res.setHeader('Cache-Control', 'no-cache, no-transform');
+      res.write(sseMeta(trustMeta(lastUser.content, '')));
+      res.write('data: ' + JSON.stringify({ delta: rtText }) + '\n\n');
+      res.write('data: [DONE]\n\n');
+      return res.end();
+    }
+  }
+
   // Real-time news: deterministic live headlines before cache/provider
   // (provider paraphrase dropped headlines and apologised, 2026-12-23).
   if (!image && lastUser && newsIntent(lastUser.content)) {
@@ -2591,6 +2715,7 @@ module.exports = async function handler(req, res) {
     }
   };
   sendTokens(winner.tokens);
+  let streamBroke = false;
   if (winner.streamDone) {
     // Provider already finished ([DONE] or closed): release the socket.
     try {
@@ -2605,6 +2730,7 @@ module.exports = async function handler(req, res) {
         if (done || winner.state.done) break;
       }
     } catch (e) {
+      streamBroke = true;
       // Stream broke or stalled after the first token; the client keeps
       // the partial reply. Abort upstream so it stops consuming quota.
       try { winner.controller.abort(); } catch (ignored) {}
@@ -2614,7 +2740,16 @@ module.exports = async function handler(req, res) {
       } catch (ignored) {}
     }
   }
-  cachePut(cKey, fullText.trim());
+  // Truncated stream: never cache a partial answer, and tell the user
+  // plainly instead of ending mid-sentence as if complete (2026-12-23).
+  if (streamBroke) {
+    const bnQ = /[\u0980-\u09FF]/.test(lastUser ? lastUser.content : '');
+    write('data: ' + JSON.stringify({ delta: bnQ
+      ? '\n\n(উত্তরটা মাঝপথে কেটে গেছে — আবার জিজ্ঞেস করলে বাকিটা বলছি।)'
+      : '\n\n(The answer was cut off mid-way — please ask again and I will complete it.)' }) + '\n\n');
+  } else {
+    cachePut(cKey, fullText.trim());
+  }
   const warn = safetyWarning(lastUser && lastUser.content, fullText);
   if (warn) write('data: ' + JSON.stringify({ delta: warn }) + '\n\n');
   stopHeartbeat();
