@@ -17471,7 +17471,191 @@ const CHUNKS = [
   "source": "General safe job-search guidance; bdjobs.com — verified 2026-12-23",
   "text": "- বিশ্বস্ত জায়গা: প্রতিষ্ঠানের নিজের ওয়েবসাইটের career পেজ, bdjobs.com-এর মতো পরিচিত পোর্টাল; আবেদনের আগে প্রতিষ্ঠানের নাম, ঠিকানা ও ওয়েবসাইট যাচাই করুন। - CV-তে সত্য তথ্য, পরিষ্কার ছবি, মোবাইল নম্বর ও ইমেইল ঠিক রাখুন; পদের চাহিদা অনুযায়ী CV সাজান। - সতর্কতা: আবেদন/ইন্টারভিউ/প্রশিক্ষণের নামে আগাম টাকা, বিকাশে 'সিকিউরিটি মানি', বা ব্যক্তিগত ব্যাংক/OTP চাইলে প্রতারণা — টাকা দেবেন না। - অচেনা WhatsApp/Facebook পেজের বিজ্ঞপ্তিতে প্রতিষ্ঠানের অফিসিয়াল সাইটে মিলিয়ে দেখুন। - ইন্টারভিউতে মূল সনদ সঙ্গে নিন, কিন্তু মূল কপি কারো কাছে জমা দেবেন না।",
   "topic": "চাকরি: বেসরকারি চাকরিতে আবেদন ও প্রতারণা এড়ানো (private job apply)"
- }
+ },
+{
+ "id": "tech-esim-bangladesh",
+ "topic": "প্রযুক্তি: বাংলাদেশে eSIM নেওয়া ও সিম বদল (eSIM Bangladesh)",
+ "keywords": [
+  "বাংলাদেশে ইসিম কীভাবে নেব",
+  "eSIM bangladesh grameenphone price 400 249",
+  "esim kivabe nibo gp sim theke esim",
+  "ফোনে ইসিম আছে কিনা বুঝব কীভাবে",
+  "phone e esim ache kina eid check",
+  "grameenphone esim migration experience center",
+  "ইসিম কিউআর কোড স্ক্যান অ্যাক্টিভেশন",
+  "esim qr code scan activation bangladesh"
+ ],
+ "text": "- প্রথম শর্ত: ফোনে eSIM সুবিধা থাকতে হবে। ডায়ালারে *#06# দিলে IMEI-এর পাশাপাশি EID নম্বর দেখালে ফোন eSIM-সমর্থিত; একই মডেলের সব আঞ্চলিক সংস্করণে eSIM থাকে না, তাই টাকা দেওয়ার আগে যাচাই করুন।\n- গ্রামীণফোনের প্রকাশিত দাম (বদলাতে পারে): নতুন eSIM সংযোগ প্রিপেইড/Prime ৪০০ টাকা, 1 Number Plan ৪৯৭ টাকা; চলতি ফিজিক্যাল সিম থেকে eSIM-এ বদল (migration) ২৪৯ টাকা। GP-র পেজে সেবা ঢাকা মহানগর এলাকায় সীমিত বলা আছে, GP Experience Center বা GP Online Shop থেকে অনুরোধ করা যায়।\n- ধাপ: প্ল্যান/নম্বর বাছুন, NID দিয়ে বায়োমেট্রিক যাচাই, ফোনে ইন্টারনেট (Wi-Fi/মোবাইল ডাটা) চালু করে সিম কিটের QR কোড স্ক্যান করুন (iPhone: Settings > Cellular > Add Data Plan; Android: Settings > Connections/Network > SIM manager > Add eSIM), তারপর পর্দার ধাপ শেষ করুন।\n- সতর্কতা: QR কোড অনন্য, বারবার ব্যবহার করা যায় না; eSIM প্রোফাইল মুছে ফেললে আবার নামাতে সমস্যা হতে পারে, তাই ফোন বদল/মুছার আগে অপারেটরের নিয়ম জেনে নিন। অন্য অপারেটরের (Robi/Banglalink/Teletalk) চলতি eSIM অফার তাদের অফিসিয়াল পেজ/কাস্টমার কেয়ারে CHECK OFFICIAL করে নিন, অন্যের বলা দামে কিনবেন না।",
+ "source": "Grameenphone official eSIM page and FAQ (grameenphone.com/esim, prices Tk400/497 new, Tk249 migration, Dhaka metro, biometric + QR steps); verified 2026-12-23. Other operators CHECK OFFICIAL."
+},
+{
+ "id": "tech-starlink-bangladesh",
+ "topic": "প্রযুক্তি: বাংলাদেশে Starlink স্যাটেলাইট ইন্টারনেট দাম (Starlink Bangladesh)",
+ "keywords": [
+  "বাংলাদেশে স্টারলিংক দাম কত মাসে",
+  "starlink bangladesh price 4200 6000 btrc licence",
+  "starlink bangladeshe ache kina dam koto",
+  "স্টারলিংক কিটের দাম বাংলাদেশ",
+  "starlink kit price bangladesh residential lite",
+  "স্যাটেলাইট ইন্টারনেট বাংলাদেশ স্টারলিংক",
+  "starlink order bangladesh official site"
+ ],
+ "text": "- হ্যাঁ, Starlink বাংলাদেশে বৈধভাবে চালু: BTRC ২০২৫ সালের ২৯ এপ্রিল Starlink Services Bangladesh-কে ১০ বছরের NGSO স্যাটেলাইট অপারেটর ও রেডিও কমিউনিকেশন লাইসেন্স দিয়েছে, সেবা শুরু ২০ মে ২০২৫।\n- মাসিক প্যাকেজ (চালুর সময় থেকে প্রকাশিত, বদলাতে পারে): Residential Lite মাসে ৪,২০০ টাকা (আনলিমিটেড, ব্যস্ত সময়ে গতি কমতে পারে), Residential মাসে ৬,০০০ টাকা (আনলিমিটেড, বেশি গতি); ব্যবসায়িক/Roam প্যাকেজ আলাদা দামে আছে।\n- যন্ত্রের খরচই বড় বাধা: চালুর সময় এককালীন সেটআপ/কিট প্রায় ৪৭,০০০ টাকা ছিল, পরে কিটের তালিকা-দাম ও ছাড় বদলেছে (Mini/Standard আলাদা) — কেনার আগে starlink.com-এর বাংলাদেশ পেজে চলতি কিট দাম, ভাড়া/কিস্তির শর্ত ও শিপিং CHECK OFFICIAL করুন, ফেসবুক পেজের দামে টাকা পাঠাবেন না।\n- কার জন্য উপযোগী: যেখানে ফাইবার/মোবাইল নেটওয়ার্ক দুর্বল (দূরবর্তী এলাকা, চর, অফিসের ব্যাকআপ); সাধারণ বাসার জন্য স্থানীয় ব্রডব্যান্ডের চেয়ে অনেক বেশি খরচ। ডিশের জন্য খোলা আকাশের দিকে বাধাহীন জায়গা ও স্থির বিদ্যুৎ লাগে।",
+ "source": "BTRC licence 29 Apr 2025 and launch 20 May 2025, Residential Tk6,000 / Lite Tk4,200, setup Tk47,000 at launch via Daily Star/Reuters/UNB reports; kit prices changed later. Verified 2026-12-23; CHECK OFFICIAL starlink.com Bangladesh page."
+},
+{
+ "id": "edu-bds-dental-admission-bd",
+ "topic": "শিক্ষা: BDS ডেন্টাল ভর্তি (BDS dental admission)",
+ "keywords": [
+  "বিডিএস ডেন্টাল ভর্তি যোগ্যতা জিপিএ",
+  "দাঁতের ডাক্তার হতে বিডিএস ভর্তি পরীক্ষা",
+  "bds dental admission bangladesh gpa 8.50 seats",
+  "bds vorti kivabe dental college seat koyta",
+  "ঢাকা ডেন্টাল কলেজ আসন কয়টা",
+  "dhaka dental college seats 110 dgme",
+  "mbbs bds একই প্রশ্নে পরীক্ষা",
+  "dgme dental admission apply teletalk fee"
+ ],
+ "text": "- সীমা প্রথমে: BDS (দাঁতের চিকিৎসার স্নাতক) ভর্তি আলাদা পরীক্ষায় নয় — MBBS ও BDS-এর একই দিনে একই প্রশ্নপত্রে সমন্বিত ভর্তি পরীক্ষা হয়, আবেদনে পছন্দক্রমে ডেন্টাল কলেজ/ইউনিট রাখতে হয়।\n- ২০২৬-২৭ সেশনের উদাহরণ (বদলাতে পারে): SSC/O লেভেল ২০২৩-২০২৫ ও HSC/A লেভেল ২০২৫-২০২৬ পাস, SSC+HSC মিলিয়ে কমপক্ষে GPA ৮.৫০ এবং HSC জীববিজ্ঞানে কমপক্ষে ৩.৫০ (পিছিয়ে পড়া জনগোষ্ঠীর ক্ষেত্রে মিলিয়ে ৮.০০-সহ আলাদা শর্ত); আবেদন ফি ১,০০০ টাকা Teletalk প্রিপেইডে, আবেদন DGME পোর্টালে।\n- পরীক্ষা ১০০ MCQ, ১০০ নম্বর, ১ ঘণ্টা ১৫ মিনিট (পদার্থ ১৫, রসায়ন ২৫, জীববিজ্ঞান ৩০, ইংরেজি ১৫, সাধারণ জ্ঞান/মানবিক গুণ ১৫), ভুলে ০.২৫ কাটা, পাস নম্বর ৪০। মেধা মোট ২০০: পরীক্ষা ১০০ + SSC GPA×৮ (সর্বোচ্চ ৪০) + HSC GPA×১২ (সর্বোচ্চ ৬০); আগের বছরের HSC পাসদের মোট থেকে ৩ নম্বর কাটা যায়।\n- সরকারি BDS আসন উদাহরণে ৫৪৫টি: ঢাকা ডেন্টাল কলেজ ১১০, বাকি ৮টি সরকারি মেডিকেল কলেজের ডেন্টাল ইউনিটে বাকিগুলো; বেসরকারি ডেন্টাল কলেজের আসন ও ফি আলাদা, DGME-র তালিকা দেখুন।\n- তারিখ, আসন, GPA শর্ত প্রতি বছর বদলায় — CHECK OFFICIAL dgme.gov.bd / dgme.teletalk.com.bd-র চলতি সার্কুলার। আসনের নামে কাউকে টাকা দেবেন না।",
+ "source": "DGME MBBS/BDS admission circular 2026-27 (25 Nov 2026) via Prothom Alo/Dhaka Tribune reports: combined GPA 8.50, HSC Biology 3.50, 545 govt BDS seats, common 100-mark test, Tk1,000 Teletalk fee. Verified 2026-12-23; CHECK OFFICIAL dgme.gov.bd."
+},
+{
+ "id": "edu-afmc-admission-bd",
+ "topic": "শিক্ষা: AFMC আর্মড ফোর্সেস মেডিকেল কলেজ ভর্তি (AFMC admission)",
+ "keywords": [
+  "এএফএমসি ভর্তি যোগ্যতা বয়স জিপিএ",
+  "আর্মড ফোর্সেস মেডিকেল কলেজ ভর্তি পরীক্ষা",
+  "afmc admission bangladesh age 20 gpa 8.50",
+  "afmc vorti kivabe army medical college",
+  "আর্মি মেডিকেল কলেজ ভর্তি আবেদন ফি",
+  "army medical college admission afmc.teletalk.com.bd",
+  "afmc চোখের দৃষ্টি রঙান্ধতা শর্ত",
+  "afmc eyesight colour blindness disqualify"
+ ],
+ "text": "- সীমা প্রথমে: AFMC (ঢাকা সেনানিবাস) সাধারণ মেডিকেল কলেজের মতো নয় — বয়স ও শারীরিক শর্ত কঠিন। ২০২৬-২৭ সার্কুলারের উদাহরণে বয়স ১ জুলাই ২০২৬-এ সর্বোচ্চ ২০ বছর, চোখের দৃষ্টি ৬/৬ (চশমায় নির্দিষ্ট পাওয়ারের মধ্যে), বর্ণান্ধতা থাকলে অযোগ্য, BMI অনুযায়ী ওজন ও মেডিকেল পরীক্ষায় উত্তীর্ণ হতে হয়।\n- একই সার্কুলারে AFMC, পাঁচটি আর্মি মেডিকেল কলেজ ও চট্টগ্রামের নেভি মেডিকেল কলেজে MBBS ভর্তি হয়; আবেদন afmc.teletalk.com.bd-তে, ফি উদাহরণে ১,০০০ টাকা (অফেরতযোগ্য, Teletalk প্রিপেইডে নির্দিষ্ট সময়ে)।\n- শিক্ষাগত শর্তের উদাহরণ: HSC/A লেভেল ২০২৫ বা ২০২৬, SSC/O লেভেল ২০২৩-এর আগে নয়, বিজ্ঞান বিভাগে HSC-তে জীববিজ্ঞান-পদার্থ-রসায়ন, SSC+HSC মিলিয়ে GPA কমপক্ষে ৮.৫০ ও HSC জীববিজ্ঞানে ৩.৫০ (ক্ষুদ্র নৃগোষ্ঠী/পার্বত্য জেলার ক্ষেত্রে মিলিয়ে ৮.০০, কোনোটিতে ৩.০০-এর নিচে নয়)। O/A লেভেলদের DGME থেকে সমমান সনদ লাগে।\n- বাছাই লিখিত MCQ পরীক্ষা ও পরবর্তী ধাপ (মৌখিক/মেডিকেল) দিয়ে; মেধা সাধারণত পরীক্ষা ও GPA মিলিয়ে হয়।\n- তারিখ, আসন, শর্ত প্রতি বছর বদলায় — CHECK OFFICIAL afmc.edu.bd-র চলতি সার্কুলার ও নির্দেশনা। ভর্তির নামে টাকা চাইলে প্রতারণা।",
+ "source": "AFMC MBBS admission circular 2026-27 (notice 26 Nov 2026, afmc.edu.bd / afmc.teletalk.com.bd) via cross-checked reports: GPA 8.50, Biology 3.50, age max 20 on 1 Jul 2026, Tk1,000 fee, physical/eyesight rules. Verified 2026-12-23; CHECK OFFICIAL afmc.edu.bd."
+},
+{
+ "id": "gov-environment-clearance-ecc-doe",
+ "topic": "সরকারি/ব্যবসা: পরিবেশ ছাড়পত্র ECC (Environment Clearance Certificate)",
+ "keywords": [
+  "পরিবেশ ছাড়পত্র কীভাবে পাব কারখানা",
+  "ecc certificate bangladesh doe apply online",
+  "poribesh charpotro kivabe pabo factory",
+  "ecc.doe.gov.bd আবেদন সবুজ হলুদ কমলা লাল",
+  "environment clearance green yellow orange red category",
+  "কারখানার পরিবেশ অধিদপ্তর ছাড়পত্র কাগজপত্র",
+  "doe ecc documents trade licence land deed eia"
+ ],
+ "text": "- সীমা প্রথমে: পরিবেশ ছাড়পত্র (ECC) ছাড়া শিল্প ইউনিট/প্রকল্প স্থাপন বা পরিচালনা করা যায় না (পরিবেশ সংরক্ষণ আইন ১৯৯৫, ধারা ১২); ট্রেড লাইসেন্স থাকলেই ECC হয়ে যায় না, দুটি আলাদা।\n- পরিবেশ সংরক্ষণ বিধিমালা ২০২৩ অনুযায়ী প্রকল্প চার শ্রেণিতে ভাগ: সবুজ (Green), হলুদ (Yellow), কমলা (Orange), লাল (Red)। সবুজ সরাসরি ECC-র আবেদন করে; হলুদ/কমলা/লালের আগে অবস্থানগত ছাড়পত্র (location clearance) নিতে হয় নির্মাণ ও গ্যাস-বিদ্যুৎ-পানি সংযোগের আগে, তারপর পরীক্ষামূলক উৎপাদনের আগে ECC।\n- আবেদন অনলাইনে ecc.doe.gov.bd-তে (পরিবেশ অধিদপ্তর, DoE)। সাধারণ কাগজ: ট্রেড লাইসেন্স, e-TIN/কোম্পানির কাগজ, জমির দলিল/ভাড়া চুক্তি ও মৌজা ম্যাপ, স্থানীয় কর্তৃপক্ষের অনাপত্তি (NOC), লে-আউট ও প্রক্রিয়া-প্রবাহের নকশা, কাঁচামাল-পণ্যের তালিকা; কমলা/লালে IEE/EIA প্রতিবেদন ও বর্জ্য শোধন (ETP) পরিকল্পনা লাগতে পারে।\n- ফি শ্রেণি ও মোট বিনিয়োগ অনুযায়ী বদলায়, নবায়ন মেয়াদ শেষের আগে করতে হয় — নির্দিষ্ট ফি ও নিজের প্রকল্প কোন শ্রেণিতে পড়ে তা ecc.doe.gov.bd ও জেলা/বিভাগীয় DoE অফিসে CHECK OFFICIAL করুন, দালালের বলা ফি দেবেন না।",
+ "source": "Bangladesh Environment Conservation Act 1995 s.12 and Environment Conservation Rules 2023 (SRO 53-Law/2023): Green/Yellow/Orange/Red, location clearance then ECC, portal ecc.doe.gov.bd; cross-checked Dec 2026 legal guides and Invest Bangladesh FAQ. Verified 2026-12-23; fees CHECK OFFICIAL."
+},
+{
+ "id": "gov-fire-licence-bd",
+ "topic": "সরকারি/ব্যবসা: ফায়ার লাইসেন্স (Fire licence Bangladesh)",
+ "keywords": [
+  "ফায়ার লাইসেন্স কীভাবে পাব গুদাম কারখানা",
+  "fire licence bangladesh apply fire service e-licence",
+  "fire licence kivabe pabo warehouse workshop",
+  "ফায়ার সার্ভিস লাইসেন্স নবায়ন ৩০ জুন",
+  "fire licence renewal 30 june surcharge",
+  "ফায়ার লাইসেন্স ফি কত বর্গফুট",
+  "fire licence fee floor area challan 100 taka"
+ ],
+ "text": "- কাদের লাগে: অগ্নি প্রতিরোধ ও নির্বাপণ আইন ২০০৩-এর ধারা ৪ অনুযায়ী কোনো ভবন/জায়গা গুদাম (warehouse) বা কারখানা/ওয়ার্কশপ হিসেবে ব্যবহার করতে ফায়ার সার্ভিস ও সিভিল ডিফেন্সের মহাপরিচালকের লাইসেন্স লাগে; বহুতল বাণিজ্যিক ভবনের জন্য অগ্নি নিরাপত্তা পরিকল্পনার অনাপত্তি (NOC) আলাদা বিষয়, দুটি গুলিয়ে ফেলবেন না।\n- পদ্ধতির ধারণা (বিধিমালা ২০১৪): নির্ধারিত ফরমে আবেদন, আবেদন ফি ১০০ টাকা চালানে, কর্মকর্তার পরিদর্শন, তারপর মেঝের আয়তন (বর্গফুট) অনুযায়ী ফি নির্ধারণ করে ডিমান্ড নোট — ফি সবার জন্য এক নয়, সঙ্গে VAT থাকতে পারে। ২০২৬ সালের মে থেকে e-fire licence ব্যবস্থায় অনলাইনে আবেদন/নবায়নের খবর আছে, চলতি পদ্ধতি fireservice.gov.bd-তে CHECK OFFICIAL করুন।\n- কাগজের ধারণা: ট্রেড লাইসেন্স, মালিকের NID/TIN বা কোম্পানির কাগজ, ভবনের লে-আউট/সাইট প্ল্যান, জমির দলিল বা ভাড়া চুক্তি, অগ্নি নিরাপত্তা ব্যবস্থার বিবরণ; পরিদর্শনে বহির্গমন পথ, নির্বাপক যন্ত্র, পানির ব্যবস্থা ইত্যাদি দেখা হয়।\n- মেয়াদ ও নবায়ন: লাইসেন্স অর্থবছর শেষে (৩০ জুন) শেষ হয়, প্রতি বছর নবায়ন করতে হয়; দেরিতে মাসিক সারচার্জ ও দীর্ঘ দেরিতে বাতিলের বিধান আছে — তারিখ মিস করবেন না। নির্দিষ্ট ফি ও চলতি অনলাইন ধাপ CHECK OFFICIAL ফায়ার সার্ভিসের অফিসিয়াল সাইট/জেলা অফিস।",
+ "source": "Fire Prevention and Extinction Act 2003 s.4 and Rules 2014 (SRO 230-Law/2014): warehouse/workshop licence, Tk100 application challan, inspection, floor-area fee, renewal by 30 June; e-fire licence from May 2026 reports. Verified 2026-12-23; fees/steps CHECK OFFICIAL fireservice.gov.bd."
+},
+{
+ "id": "law-rti-application-bd",
+ "topic": "আইন/অধিকার: তথ্য অধিকার আইনে আবেদন RTI (Right to Information)",
+ "keywords": [
+  "তথ্য অধিকার আইনে আবেদন কীভাবে করব",
+  "rti application bangladesh designated officer 20 working days",
+  "tottho odhikar aine abedon kivabe korbo",
+  "সরকারি অফিসের তথ্য চাইলে কোথায় আবেদন",
+  "information commission complaint appeal 30 days",
+  "তথ্য না দিলে আপিল কোথায় করব",
+  "rti appeal appellate authority bangladesh"
+ ],
+ "text": "- তথ্য অধিকার আইন ২০০৯ অনুযায়ী প্রতিটি নাগরিক সরকারি কর্তৃপক্ষ (এবং সরকারি/বৈদেশিক অর্থে চলা কিছু বেসরকারি সংস্থা) থেকে তথ্য চাইতে পারেন। আবেদন করতে হয় ওই অফিসের দায়িত্বপ্রাপ্ত কর্মকর্তার (Designated Officer) কাছে, লিখিতভাবে, ইলেকট্রনিক মাধ্যমে বা ইমেইলে; নাম-ঠিকানা, কোন তথ্য চান তার স্পষ্ট বর্ণনা, খুঁজে পেতে সহায়ক বিবরণ ও কীভাবে পেতে চান (কপি/পরিদর্শন) লিখুন।\n- সময়সীমা: সাধারণত ২০ কর্মদিবসের মধ্যে তথ্য দিতে হয়; একাধিক ইউনিট/কর্তৃপক্ষ জড়িত থাকলে ৩০ কর্মদিবস; জীবন-মৃত্যু, গ্রেপ্তার বা জেল থেকে মুক্তির প্রাথমিক তথ্য ২৪ ঘণ্টায়। তথ্য দিতে না পারলে ১০ কর্মদিবসের মধ্যে লিখিতভাবে কারণ জানাতে হয়। কপির খরচ লাগলে কর্মকর্তা পরিমাণ জানাবেন, অফিসিয়াল পদ্ধতিতে দিয়ে রসিদ রাখুন।\n- তথ্য না পেলে বা অসন্তুষ্ট হলে ৩০ দিনের মধ্যে আপিল কর্তৃপক্ষের (সাধারণত ঊর্ধ্বতন অফিসের প্রধান) কাছে আপিল, আপিল নিষ্পত্তির সময় ১৫ দিন। তারপরও না হলে তথ্য কমিশনে অভিযোগ করা যায়; কমিশন সাধারণত ৪৫ দিনে, সর্বোচ্চ ৭৫ দিনে নিষ্পত্তি করে এবং দেরির জন্য দায়িত্বপ্রাপ্ত কর্মকর্তাকে জরিমানা করতে পারে।\n- ব্যবহারিক পরামর্শ: আবেদনের তারিখের প্রমাণ (রসিদ/রেজিস্ট্রি/ইমেইল) রাখুন, কারণ সময় গণনা প্রাপ্তির তারিখ থেকে। জাতীয় নিরাপত্তা, চলমান তদন্ত, ব্যক্তিগত গোপনীয়তাসহ আইনের ৭ ধারার কিছু তথ্য দেওয়া থেকে অব্যাহতি আছে। দায়িত্বপ্রাপ্ত কর্মকর্তার নাম অফিসের ওয়েবসাইট/নোটিশ বোর্ডে থাকে — CHECK OFFICIAL সংশ্লিষ্ট অফিস ও তথ্য কমিশনের সাইট।",
+ "source": "Right to Information Act 2009 (Bangladesh) ss.8-9, appeal and Information Commission complaint timelines via Daily Star/BRAC guide summaries cross-checked Dec 2026. Verified 2026-12-23; designated officer CHECK OFFICIAL office website."
+},
+{
+ "id": "law-village-court-bd",
+ "topic": "আইন: গ্রাম আদালত (Village Court gram adalat)",
+ "keywords": [
+  "গ্রাম আদালতে মামলা কীভাবে করব কত টাকা পর্যন্ত",
+  "village court bangladesh gram adalat 3 lakh limit",
+  "gram adalat e mamla kivabe korbo fee koto",
+  "ইউনিয়ন পরিষদ গ্রাম আদালত কোন মামলা হয়",
+  "village court union parishad chairman five members",
+  "গ্রাম আদালতে উকিল দেওয়া যায় কিনা",
+  "gram adalat lawyer allowed appeal 30 days"
+ ],
+ "text": "- সীমা প্রথমে: গ্রাম আদালত ইউনিয়ন এলাকার ছোট বিরোধের জন্য, সব মামলার জন্য নয়। গ্রাম আদালত আইন ২০০৬ (২০২৪ সালের সংশোধনীসহ) অনুযায়ী তফসিলভুক্ত ছোট ফৌজদারি ও দেওয়ানি বিষয়ে সর্বোচ্চ ৩,০০,০০০ টাকা পর্যন্ত দাবি/ক্ষতিপূরণের বিচার হয়; এর বেশি হলে বা তফসিলের বাইরে হলে নিয়মিত আদালতে যেতে হয়। জমির মালিকানা নির্ধারণ গ্রাম আদালতের কাজ নয়, দখল ফেরতের দাবি দখলচ্যুতির এক বছরের মধ্যে হতে হয়।\n- কোন বিষয়: চুক্তি/রসিদ অনুযায়ী পাওনা টাকা, অস্থাবর সম্পত্তি ফেরত বা ক্ষতি, গবাদিপশুর ক্ষতি, কৃষিশ্রমিকের মজুরি, স্ত্রীর বকেয়া ভরণপোষণসহ তফসিলের দেওয়ানি বিষয় এবং ছোট চুরি, মারধর, প্রতারণার মতো তফসিলের ছোট ফৌজদারি বিষয়। হত্যা, ধর্ষণ, ডাকাতির মতো গুরুতর অপরাধ গ্রাম আদালতে হয় না।\n- পদ্ধতি: যে ইউনিয়নে ঘটনা/কারণ ঘটেছে সেখানকার ইউনিয়ন পরিষদ চেয়ারম্যানের কাছে নির্ধারিত ফরমে আবেদন; ফি খুব কম (ফৌজদারিতে ১০ টাকা, দেওয়ানিতে ২০ টাকা বলে প্রতিবেদনে আছে — অফিসে CHECK OFFICIAL)। সময়সীমা কঠোর: ফৌজদারি আবেদন ঘটনার ৩০ দিনের মধ্যে, দেওয়ানি সাধারণত ৬০ দিনের মধ্যে।\n- বিচার করেন চেয়ারম্যানসহ পাঁচ সদস্যের প্যানেল (দুই পক্ষের মনোনীত দুজন করে); আইনজীবী দিয়ে মামলা পরিচালনা করা যায় না, আগে আপসের চেষ্টা হয়। ৩:২ ভোটের সিদ্ধান্তের বিরুদ্ধে ৩০ দিনের মধ্যে আপিলের সুযোগ আছে (ফৌজদারিতে প্রথম শ্রেণির জুডিশিয়াল ম্যাজিস্ট্রেট, দেওয়ানিতে দেওয়ানি বিচারক)। এটি সাধারণ তথ্য, নিজের মামলায় আইনজীবীর পরামর্শ নিন।",
+ "source": "Village Courts Act 2006 as amended 2013 and 2024 (pecuniary limit Tk3,00,000, Schedule matters, no lawyers, 30/60-day filing, appeal) via bdlaws-based guides and Daily Star/FE reports. Verified 2026-12-23; fee CHECK OFFICIAL union parishad."
+},
+{
+ "id": "money-insurance-claim-complaint-idra",
+ "topic": "টাকা/বীমা: বীমা দাবি ও IDRA-তে অভিযোগ (Insurance claim complaint)",
+ "keywords": [
+  "বীমার টাকা পাচ্ছি না অভিযোগ কোথায় করব",
+  "insurance claim complaint idra bangladesh hotline 16130",
+  "bimar taka pacchi na ovijog kothay korbo",
+  "idra অভিযোগ ফরম অনলাইন পলিসি",
+  "e-service.idra.org.bd complaint form policy number",
+  "বীমা কোম্পানি দাবি দেরি করলে ৯০ দিন",
+  "insurance act section 72 claim 90 days bangladesh"
+ ],
+ "text": "- প্রথম ধাপ বীমা কোম্পানির কাছেই: দাবির সব কাগজ জমা দিয়ে তারিখসহ প্রাপ্তি রসিদ নিন। বীমা আইন ২০১০-এর ৭২ ধারা অনুযায়ী প্রয়োজনীয় সব কাগজ পাওয়ার পর বৈধ দাবি ৯০ দিনের মধ্যে নিষ্পত্তির বিধান আছে বলে IDRA নির্দেশিকায় উল্লেখ থাকে; দেরি বা প্রত্যাখ্যান হলে লিখিত কারণ চান।\n- কোম্পানি সমাধান না করলে নিয়ন্ত্রক সংস্থা বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (IDRA)-তে অভিযোগ করুন: অনলাইন অভিযোগ ফরম idra.org.bd / e-service.idra.org.bd-তে, পলিসি নম্বর, কোম্পানির নাম, যোগাযোগের তথ্য ও ঘটনার বিবরণ দিয়ে; পলিসির কপি, জমার রসিদ, প্রত্যাখ্যানপত্র/চিঠিপত্রের কপি সংযুক্ত করুন। হটলাইন ১৬১৩০ (কল করার আগে idra.org.bd-তে নম্বর CHECK OFFICIAL)।\n- সতর্কতা: পলিসি কেনার আগে কোম্পানি IDRA-র লাইসেন্সপ্রাপ্ত কিনা যাচাই করুন, প্রিমিয়াম কোম্পানির অফিসিয়াল মাধ্যমে দিয়ে রসিদ নিন, এজেন্টের ব্যক্তিগত বিকাশে টাকা দেবেন না। মেয়াদ শেষ (maturity), মৃত্যু, দুর্ঘটনা ও স্বাস্থ্য দাবির কাগজ আলাদা আলাদা হয়, পলিসির শর্ত পড়ুন।\n- IDRA-তেও সমাধান না হলে দেওয়ানি আদালত/ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরের পথ থাকতে পারে; বড় অঙ্কে আইনজীবীর পরামর্শ নিন।",
+ "source": "Insurance Act 2010 s.72 (90-day settlement) and IDRA policyholder complaint route/hotline 16130 via IDRA site summaries cross-checked Dec 2026. Verified 2026-12-23; CHECK OFFICIAL idra.org.bd."
+},
+{
+ "id": "transport-railway-ticket-refund-cancel",
+ "topic": "যাতায়াত: ট্রেনের টিকিট বাতিল ও রিফান্ড (Railway ticket refund)",
+ "keywords": [
+  "ট্রেনের টিকিট বাতিল করলে কত টাকা ফেরত পাব",
+  "bangladesh railway ticket cancellation refund percentage",
+  "train ticket cancel korle koto taka ferot pabo",
+  "eticket railway refund 48 hours 10 percent deduction",
+  "ঈদের টিকিট রিফান্ড হয় কিনা",
+  "eid ticket non refundable bangladesh railway",
+  "টিকিটের টাকা কত দিনে ফেরত আসে বিকাশে",
+  "railway refund 8 business days bkash nagad card"
+ ],
+ "text": "- দেশের ভেতরের টিকিট ফেরতের কাটতি (বাংলাদেশ রেলওয়ে ই-টিকিটিং শর্ত অনুযায়ী, যাত্রা শুরুর আগে কত সময় বাকি তার ওপর): ৪৮ ঘণ্টা বা বেশি আগে ৪০ টাকা বা ভাড়ার ১০% (যেটি বেশি), ৪৮-২৪ ঘণ্টায় ৪০ টাকা বা ২৫%, ২৪-১২ ঘণ্টায় ৪০ টাকা বা ৫০%, ১২-৬ ঘণ্টায় ৪০ টাকা বা ৭৫%, ৬ ঘণ্টার কম বাকি থাকলে কোনো রিফান্ড নেই। অনলাইন সার্ভিস চার্জ ফেরত হয় না।\n- সতর্কতা: ঈদের টিকিট অফেরতযোগ্য বলে শর্তে উল্লেখ আছে; আন্তর্জাতিক ট্রেনের (মৈত্রী/বন্ধন/মিতালী) কাটতির নিয়ম আলাদা ও সময়সীমা বেশি।\n- রিফান্ডের টাকা যে মাধ্যমে কিনেছিলেন (বিকাশ/নগদ/রকেট বা ব্যাংক কার্ড) সেখানেই ৮ কর্মদিবসের মধ্যে পাঠানো হয় বলে শর্তে আছে। অনলাইনে কেনা টিকিট অ্যাকাউন্টের Purchase History থেকে বাতিলের সুযোগ থাকতে পারে; কাউন্টারে ছাপানো টিকিটের ক্ষেত্রে যাত্রা শুরুর স্টেশনের রিফান্ড কাউন্টারে যেতে হতে পারে।\n- টাকা কেটেছে কিন্তু টিকিট আসেনি বা রিফান্ড আটকে থাকলে টিকিটের বিবরণসহ support@eticket.railway.gov.bd-তে যোগাযোগ করুন। নিয়ম বদলাতে পারে — CHECK OFFICIAL eticket.railway.gov.bd-র শর্তাবলি।",
+ "source": "Bangladesh Railway e-ticketing Terms and Conditions (eticket.railway.gov.bd): domestic deduction slabs Tk40 or 10/25/50/75%, no refund under 6 hours, Eid non-refundable, refund within 8 business days. Verified 2026-12-23; CHECK OFFICIAL current terms."
+},
+{
+ "id": "agriculture-watermelon-cultivation-bd",
+ "topic": "কৃষি: তরমুজ চাষ (Watermelon cultivation)",
+ "keywords": [
+  "তরমুজ চাষ কীভাবে করব বপনের সময়",
+  "watermelon cultivation bangladesh sowing time january february",
+  "tormuj chas kivabe korbo bij bopon somoy",
+  "তরমুজের মাদা তৈরি দূরত্ব সার",
+  "watermelon pit spacing 2 metre fertilizer bamis",
+  "তরমুজ চারা রোপণ বয়স কত দিন",
+  "watermelon seedling age 30 35 days transplant"
+ ],
+ "text": "- সময়: বাংলাদেশে তরমুজের বীজ বোনার উপযুক্ত সময় জানুয়ারির শেষ থেকে ফেব্রুয়ারির প্রথম পক্ষ; আগাম জাত নভেম্বর-ডিসেম্বরেও বোনা যায়, তখন ঠান্ডা থেকে চারা রক্ষার ব্যবস্থা (পলি টানেল) লাগতে পারে। দোআঁশ/বেলে দোআঁশ, পানি জমে না এমন জমি ভালো।\n- পদ্ধতি (BAMIS/কৃষি আবহাওয়া তথ্য সেবা অনুযায়ী): সরাসরি মাদায় বীজের চেয়ে পলিথিন ব্যাগে চারা তৈরি করে রোপণ উত্তম। সারিতে ২ মিটার দূরে দূরে, প্রতি সারিতে ২ মিটার অন্তর মাদা; মাদার মাপ প্রায় ২০×২০×২০ ইঞ্চি। ব্যাগে বালু ও পচা গোবর ৫০:৫০ ভরে একটি করে বীজ, ৩০-৩৫ দিন বয়সের ৫-৬ পাতার চারা মাদায় রোপণ; সরাসরি বুনলে মাদায় ৩-৪টি বীজ, গজানোর পর দুটি চারা রেখে বাকি তুলে ফেলুন।\n- সার: বপন/রোপণের ৮-১০ দিন আগে মাদার মাটিতে পচা গোবর/জৈব সার ও TSP মেশান; চারা লম্বা হলে কিস্তিতে ইউরিয়া ও MoP দিন। নির্দিষ্ট মাত্রা মাটি ও জাত অনুযায়ী বদলায়, তাই উপজেলা কৃষি অফিসের পরামর্শ ও মাটি পরীক্ষা ছাড়া অন্যের মাত্রা হুবহু ব্যবহার করবেন না।\n- যত্ন: ফল ধারণের সময় পানির অভাব বা অতিরিক্ত পানি দুটোই ক্ষতি করে; কাণ্ড পচা/ছত্রাক রোগে আক্রান্ত অংশ সরিয়ে কৃষি অফিসের পরামর্শে ছত্রাকনাশক ব্যবহার করুন, লেবেলের মাত্রা ও নিরাপত্তা মেনে। জাতের নাম (ভিক্টর সুপার, ওশেন সুগার, বঙ্গ লিংক ইত্যাদি) বাজারে বদলায়, বীজ কেনার আগে মেয়াদ ও অঙ্কুরোদগমের হার দেখুন।",
+ "source": "Bangladesh Agricultural Meteorological Information Service BAMIS (bamis.gov.bd) watermelon crop page: varieties, 2m x 2m pits, seedling 30-35 days; sowing late Jan-early Feb cross-checked DAE-based guides. Verified 2026-12-23; fertilizer dose check upazila agriculture office."
+},
+{
+ "id": "agriculture-mushroom-cultivation-training-bd",
+ "topic": "কৃষি: মাশরুম চাষ ও সরকারি প্রশিক্ষণ (Mushroom cultivation training)",
+ "keywords": [
+  "মাশরুম চাষ প্রশিক্ষণ কোথায় পাব সরকারি",
+  "mushroom cultivation training bangladesh savar institute",
+  "mashroom chas proshikkhon kothay pabo",
+  "মাশরুম উন্নয়ন ইনস্টিটিউট সাভার স্পন বীজ",
+  "mushroomproject.gov.bd training spawn savar",
+  "ঘরে মাশরুম চাষ শুরু কীভাবে লাভ",
+  "mushroom farming home start spawn packet buyback scam"
+ ],
+ "text": "- সতর্কতা প্রথমে: মাশরুম চাষে লাভের গ্যারান্টি বা 'বাই-ব্যাক' (উৎপাদন কিনে নেওয়ার) প্রতিশ্রুতি দিয়ে আগাম টাকা চাইলে প্রতারণার ঝুঁকি থাকে; আগে সরকারি প্রশিক্ষণ ও ছোট পরিসরে পরীক্ষা করুন, বাজার নিজে যাচাই করুন।\n- সরকারি পথ: সাভারের মাশরুম উন্নয়ন ইনস্টিটিউট ও মাশরুম চাষ প্রকল্প (mushroomproject.gov.bd) প্রশিক্ষণ, পিওর/মাদার কালচার ও স্পন (বীজ) সরবরাহে কাজ করে; জেলা/উপজেলা কৃষি অফিস ও মাশরুম উপকেন্দ্র/হর্টিকালচার সেন্টার থেকেও প্রশিক্ষণ ও পরামর্শ পাওয়া যায়। প্রশিক্ষণের তারিখ, আসন ও ফি বদলায় — যাওয়ার আগে প্রকল্পের নোটিশ দেখে ফোনে CHECK OFFICIAL করে নিন, নিজের উপজেলা কৃষি অফিসে খোঁজ নিন।\n- শুরুর ধারণা: জমি ছাড়াই ছায়াযুক্ত, পরিষ্কার ঘরে র‍্যাকে স্পন প্যাকেট রেখে চাষ শুরু করা যায়; তাপমাত্রা-আর্দ্রতা নিয়ন্ত্রণ, প্যাকেটের পরিচর্যা ও দূষণ (contamination) চেনা সবচেয়ে জরুরি দক্ষতা। নতুনদের জন্য নিজে স্পন না বানিয়ে নির্ভরযোগ্য সরকারি/নিবন্ধিত উৎস থেকে তৈরি স্পন প্যাকেট কিনে ছোট করে শুরু করা নিরাপদ।\n- বিক্রি: তাজা মাশরুম দ্রুত নষ্ট হয়, তাই কাছের বাজার/হোটেল/সুপারশপে চাহিদা আগে জেনে উৎপাদন বাড়ান; শুকনো মাশরুম সংরক্ষণ ও প্যাকেজিং শিখলে ঝুঁকি কমে। খরচ-লাভের হিসাব এলাকা ও বাজারভেদে বদলায়, অন্যের হিসাব ধরে ঋণ নেবেন না।",
+ "source": "Mushroom Cultivation Project official site mushroomproject.gov.bd (Mushroom Development Institute Savar, training, pure/mother culture and spawn supply strategy); training notices via upazila agriculture offices. Verified 2026-12-23; dates/fees CHECK OFFICIAL."
+}
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
  .replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\btechnikal\b/g,'technical')
