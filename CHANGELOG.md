@@ -26,7 +26,10 @@
   (village court / Starlink / existing railway-ticket-refund chunk,
   whose slabs were already correct; duplicate railway chunk merged out
   and replaced by lumpy skin disease), village no-imprisonment and
-  Starlink price-first wording. Staged ~/workspace/milr-research-2026-12-23-pm/.
+  Starlink price-first wording; kbExactWins no longer excludes named-
+  service price asks (দাম কত) from the verified bank — gold/dollar/
+  today/latest still search — after Starlink price still missed live
+  through irrelevant web "price" pages. Staged ~/workspace/milr-research-2026-12-23-pm/.
 
 ## 2026-12-23 — Phase 1 database foundation (staged, DB off by default, 1092 chunks)
 
