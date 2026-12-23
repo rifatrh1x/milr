@@ -224,8 +224,12 @@ function expandWebQuery(query, keywords) {
     return 'Bangladesh land mutation namjari mutation.land.gov.bd';
   if (/সোনা|gold/.test(q))
     return 'Bangladesh gold price today BAJUS bhori 22 carat';
-  if (/খবর|\bnews\b/.test(q))
-    return 'Bangladesh latest news today Prothom Alo Daily Star';
+  if (/খবর|\bnews\b/.test(q)) {
+    // Keep the place/topic ("টাঙ্গাইলের খবর" must search Tangail, not
+    // generic national news — live fail 2026-12-23).
+    const place = bengaliToEnglishQuery(keywords).replace(/\b(news|today|latest)\b/gi, '').trim();
+    return (place ? place + ' ' : 'Bangladesh ') + 'latest news today';
+  }
   if (/ক্রিকেট|cricket/.test(q))
     return 'Bangladesh cricket score latest match result';
   if (/ট্রেন|train|railway/.test(q))
@@ -406,6 +410,9 @@ function officialSources(query) {
   if (/সোনা|gold/.test(q))
     add('BAJUS — Bangladesh Jewellers Association', 'https://www.bajus.org/',
       'Gold shop prices in Bangladesh (per bhori = 11.664g, 22K/21K/18K/traditional) are announced by BAJUS and change with the market; making charge and VAT are added at purchase. Check the latest BAJUS announcement / reputable news for today\u2019s rate — do not rely on an old price.');
+  if (/বিকাশ|bkash/.test(q))
+    add('bKash (official) — charges', 'https://www.bkash.com/',
+      'Official bKash site: send money to 5 Priyo Numbers free up to Tk 25,000/month, then Tk 5-10 per transfer; other numbers Tk 5 (monthly total up to Tk 25,000) then Tk 10; Tk 50 or less free. Cash out per Tk 1,000: agent Tk 18.50, Priyo Agent Tk 13.95 (first Tk 50,000/month), ATM Tk 14.90. Charges can change — check bkash.com / the app before transacting; helpline 16247.');
   if (/ডলার|\bdollar\b|\busd\b/.test(q))
     add('Bangladesh Bank (official)', 'https://www.bb.org.bd/',
       'Bangladesh Bank publishes official exchange-rate information. Bank and money-changer buying/selling rates differ slightly from any reference rate.');
@@ -459,6 +466,8 @@ function rankResults(results, keywords, query) {
     if (wantWeather && host.includes('wttr.in')) score += 10;
     if (wantDollar && host.includes('exchangerate-api')) score += 10;
     if (/খবর|\bnews\b/.test(q) && /(prothomalo\.com|bbc\.com|thedailystar\.net)/.test(host)) score += 12;
+    if (/খবর|\bnews\b/.test(q) && /(news\.google\.com|feeds\.bbci\.co\.uk)/.test(host)) score += 16; // live RSS headline
+    if (/খবর|\bnews\b/.test(q) && host.includes('wikipedia.org')) score -= 20; // never encyclopaedia for news
     if (/খবর|\bnews\b|ক্রিকেট|cricket/.test(q) && /^(mon|tue|wed|thu|fri|sat|sun),/i.test(snippet)) score += 8; // dated RSS headline beats generic news homepage
     if (/খবর|\bnews\b/.test(q) && /(বাংলাদেশের খবর|আজকের খবর|news update|breaking news|english newspaper)/.test(title) && !/^(mon|tue|wed|thu|fri|sat|sun),/i.test(snippet)) score -= 20;
     if (/ক্রিকেট|cricket/.test(q) && /(espncricinfo|cricinfo)\.com/.test(host)) score += 12;
@@ -719,12 +728,20 @@ async function searchRss(url, timeoutMs, max) {
   if (!res.ok) throw new Error('rss-' + res.status);
   return parseRssItems(await res.text(), max);
 }
-async function searchNewsData(timeoutMs) {
-  const feeds = [
-    'https://www.prothomalo.com/feed',
-    'https://feeds.bbci.co.uk/bengali/rss.xml',
-    // Daily Star frontpage RSS is stale (2022 items, checked 2026-12-17) — excluded.
-  ];
+async function searchNewsData(timeoutMs, query) {
+  // Prothom Alo /feed returns empty and Daily Star RSS is stale
+  // (checked 2026-12-23); Google News BD RSS (top + place/topic
+  // search) and BBC Bangla give today's actual headlines, keyless.
+  const q = String(query || '');
+  const placeMatch = q.match(/^(.{2,30}?)(?:ের|র)\s+(?:খবর|সংবাদ)/);
+  const place = placeMatch && !/^(আজকে|আজ|এখন|সকাল|দেশ|বাংলাদেশ)$/.test(placeMatch[1].trim())
+    ? placeMatch[1].trim() : '';
+  const g = (term, lang) => 'https://news.google.com/rss' +
+    (term ? '/search?q=' + encodeURIComponent(term) : '') +
+    '?hl=' + lang + '&gl=BD&ceid=BD:' + lang;
+  const feeds = place
+    ? [g(place, 'bn'), g(place, 'en')]
+    : [g('', 'bn'), 'https://feeds.bbci.co.uk/bengali/rss.xml'];
   const groups = await Promise.all(feeds.map(u =>
     searchRss(u, timeoutMs, 6).then(items => items.sort((a,b)=>
       (Date.parse((b.snippet||'').split(' — ')[0])||0)-(Date.parse((a.snippet||'').split(' — ')[0])||0)).slice(0,3)).catch(() => [])));
@@ -1040,7 +1057,7 @@ module.exports = async function handler(req, res) {
         if (/ডলার|\bdollar\b|\busd\b/i.test(query))
           sources.unshift(searchExchangeData(Math.min(BING_TIMEOUT_MS, left())));
         if (/খবর|\bnews\b/i.test(query))
-          sources.unshift(searchNewsData(Math.min(BING_TIMEOUT_MS, left())));
+          sources.unshift(searchNewsData(Math.min(BING_TIMEOUT_MS, left()), query));
         if (/ক্রিকেট|cricket/i.test(query))
           sources.unshift(searchCricketData(Math.min(BING_TIMEOUT_MS, left())));
         if (/nid|ssc|hsc|admission|ভর্তি|সরকারি|government|polytechnic|পলিটেকনিক|জন্ম|পাসপোর্ট|নামজারি|ট্রেন/i.test(query + ' ' + webQuery))

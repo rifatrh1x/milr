@@ -6784,7 +6784,7 @@ const CHUNKS = [
   "কৃষি ভর্তুকি কার্ড"
  ],
  "source": "Ministry of Agriculture Farmers Card (farmerscard.gov.bd), Department of Agricultural Extension DAE (dae.gov.bd), Social Protection Bangladesh Krishok Card overview; Checked 2026-12-22",
- "text": "The কৃষক কার্ড (Farmers Card, often asked as কৃষি কার্ড) is a new Ministry of Agriculture programme being rolled out in phases — pre-pilot first, then pilot and nationwide expansion — so it is NOT yet in every upazila and there is no open online self-application to trust. Field process: the Sub-Assistant Agriculture Officer (উপসহকারী কৃষি কর্মকর্তা) collects farmer details, the upazila agriculture office checks them, the upazila fertiliser/seed committee approves the list, and DAE/Sonali Bank issue the card. Start at your union Sub-Assistant Agriculture Officer or upazila agriculture office (কৃষি অফিস), never a broker or Facebook page. Documents: NID (compulsory), photo, mobile number and land/cultivation details; tenant/sharecropper status is verified locally. Cardholders are meant to get inputs at fair price, subsidy/incentive, easier agricultural loan access, training and weather/market information; reported annual support for landless, marginal and small farmers and current phase areas: CHECK OFFICIAL farmerscard.gov.bd / dae.gov.bd. The card itself is reported free — never pay anyone to be listed.",
+ "text": "- কৃষক কার্ড (অনেকে কৃষি কার্ড বলে জিজ্ঞেস করেন) কৃষি মন্ত্রণালয়ের নতুন কর্মসূচি, ধাপে ধাপে চালু হচ্ছে — প্রাক-পাইলট, তারপর পাইলট ও সারাদেশে সম্প্রসারণ। তাই এখনো সব উপজেলায় পৌঁছায়নি, আর অনলাইনে নিজে আবেদন করার বিশ্বাসযোগ্য পথ নেই। - মাঠপর্যায়ের প্রক্রিয়া: উপসহকারী কৃষি কর্মকর্তা কৃষকের তথ্য সংগ্রহ করেন, উপজেলা কৃষি অফিস যাচাই করে, উপজেলা সার/বীজ কমিটি তালিকা অনুমোদন করে, তারপর কৃষি সম্প্রসারণ অধিদপ্তর (DAE)/সোনালী ব্যাংক কার্ড দেয়। শুরু করুন নিজের ইউনিয়নের উপসহকারী কৃষি কর্মকর্তা বা উপজেলা কৃষি অফিস থেকে — দালাল বা ফেসবুক পেজ থেকে নয়। - কাগজপত্র: NID (বাধ্যতামূলক), ছবি, মোবাইল নম্বর ও জমি/চাষের তথ্য; বর্গাচাষী/ভাগচাষী হলে তা স্থানীয়ভাবে যাচাই হয়। - কার্ডে ন্যায্যমূল্যে উপকরণ, ভর্তুকি/প্রণোদনা, সহজ কৃষিঋণ, প্রশিক্ষণ ও আবহাওয়া/বাজারের তথ্য পাওয়ার কথা; ভূমিহীন, প্রান্তিক ও ক্ষুদ্র কৃষকের বার্ষিক সহায়তার পরিমাণ ও বর্তমান পর্যায়ের এলাকা বদলাতে পারে — CHECK OFFICIAL farmerscard.gov.bd / dae.gov.bd। কার্ডটি ফ্রি বলে জানা গেছে — তালিকায় নাম তোলার জন্য কাউকে টাকা দেবেন না।",
  "topic": "gov: কৃষি কার্ড / কৃষক কার্ড (Farmers Card)"
 },
 {
@@ -11802,10 +11802,16 @@ const CHUNKS = [
   "bkash e taka pathabo",
   "বিকাশে টাকা পাঠালে চার্জ",
   "বিকাশ সেন্ড মানি চার্জ কত",
-  "bkash send money charge koto"
+  "bkash send money charge koto",
+  "বিকাশ চার্জ কত",
+  "বিকাশে চার্জ কত",
+  "বিকাশ ক্যাশ আউট চার্জ",
+  "বিকাশ ক্যাশ আউট চার্জ কত",
+  "bkash cash out charge",
+  "bkash charge koto"
  ],
- "text": "- বিকাশ (bKash Limited) বাংলাদেশের সবচেয়ে বহুল ব্যবহৃত মোবাইল ফাইন্যান্সিয়াল সার্ভিস (MFS); সেন্ড মানি, ক্যাশ আউট, বিল পেমেন্ট, মার্চেন্ট পেমেন্ট ও রেমিট্যান্স গ্রহণ করা যায়। অফিসিয়াল ওয়েবসাইট bkash.com, হেল্পলাইন 16247, USSD কোড *247#। হিসাব খুলতে নিজের NID ও নিজের নামে নিবন্ধিত সচল সিম ব্যবহার করুন। ক্যাশ আউট, সেন্ড মানি ও অন্যান্য চার্জ এবং লিমিট বদলায়—লেনদেনের আগে অ্যাপ বা অফিসিয়াল সাইটে বর্তমান চার্জ দেখুন। PIN ও OTP কখনো কাউকে দেবেন না; 'ভুল করে টাকা গেছে' বলে কেউ PIN/OTP চাইলে প্রতারণা ধরে নিন, নিজে অফিসিয়াল হেল্পলাইনে কল করুন, প্রয়োজনে 999।",
- "source": "bKash official site bkash.com; verified 2026-12-22"
+ "text": "- বিকাশ (bKash Limited) বাংলাদেশের সবচেয়ে বহুল ব্যবহৃত মোবাইল ফাইন্যান্সিয়াল সার্ভিস (MFS); সেন্ড মানি, ক্যাশ আউট, বিল পেমেন্ট, মার্চেন্ট পেমেন্ট ও রেমিট্যান্স গ্রহণ করা যায়। অফিসিয়াল ওয়েবসাইট bkash.com, হেল্পলাইন 16247, USSD কোড *247#। হিসাব খুলতে নিজের NID ও নিজের নামে নিবন্ধিত সচল সিম ব্যবহার করুন। - সেন্ড মানি চার্জ (চার্জ বদলাতে পারে, লেনদেনের আগে অ্যাপে দেখুন — CHECK OFFICIAL bkash.com): নিজের ৫টি প্রিয় নম্বরে মাসে মোট ২৫,০০০ টাকা পর্যন্ত ফ্রি; প্রিয় নম্বরে মাসের মোট ২৫,০০০-৫০,০০০ টাকা হলে প্রতি লেনদেনে ৫ টাকা, ৫০,০০০ টাকার বেশি হলে ১০ টাকা। অন্য নম্বরে মাসের মোট ২৫,০০০ টাকা পর্যন্ত প্রতি লেনদেনে ৫ টাকা, তার বেশি হলে ১০ টাকা। ৫০ টাকা বা তার কম পাঠানো যেকোনো নম্বরে ফ্রি। বিকাশ থেকে বিকাশে পাঠানো সবার জন্য সবসময় ফ্রি নয় — প্রিয় নম্বরের সীমার বাইরে চার্জ লাগে। - ক্যাশ আউট চার্জ প্রতি ১,০০০ টাকায় (CHECK OFFICIAL bkash.com): সাধারণ এজেন্ট থেকে ১৮.৫০ টাকা (অ্যাপ ও *247# দুটোতেই একই); নিজের ২টি প্রিয় এজেন্ট থেকে মাসে প্রথম ৫০,০০০ টাকা পর্যন্ত ১৩.৯৫ টাকা; BRAC Bank/City Bank/Q-Cash ATM থেকে ১৪.৯০ টাকা, রেমিট্যান্সের টাকা ATM থেকে তুললে ৭ টাকা। এজেন্টে ক্যাশ ইন ফ্রি। PIN দেওয়ার আগে অ্যাপে দেখানো চার্জটাই চূড়ান্ত। - PIN ও OTP কখনো কাউকে দেবেন না; 'ভুল করে টাকা গেছে' বলে কেউ PIN/OTP চাইলে প্রতারণা ধরে নিন, নিজে অফিসিয়াল হেল্পলাইনে কল করুন, প্রয়োজনে 999।",
+ "source": "bKash official service pages bkash.com (send money / cash out charges); checked 2026-12-23"
 },
 {
  "id": "mfs-nagad",
@@ -17081,10 +17087,10 @@ function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,''
  .replace(/\btangai\b/g,'tangail').replace(/\btecnical\b/g,'technical').replace(/\btechnikal\b/g,'technical')
  .replace(/\bscholl\b/g,'school').replace(/\bscool\b/g,'school').replace(/\bcollage\b/g,'college')
  .replace(/\bpoliteknik\b/g,'polytechnic').replace(/\bpolitecnic\b/g,'polytechnic');}
-function retrieveKnowledge(query, maxChunks){
+function retrieveKnowledge(query, maxChunks, chunkList){
   const q=norm(query); if(!q.trim()) return [];
   const scored=[];
-  for(const c of CHUNKS){
+  for(const c of (chunkList||CHUNKS)){
     let score=0;
     for(const k of c.keywords||[]){
       const kk=norm(k).trim(); if(!kk) continue;
@@ -17134,15 +17140,15 @@ function sourceLabelOf(chunk){
   if(label.length>110) label=label.slice(0,107).trim()+'…';
   return label;
 }
-function knowledgeMeta(query){
+function knowledgeMeta(query, chunkList){
   // Only strong keyword matches may carry the Verified label: weak partial
   // word overlap (score < 4) pulled unrelated chunks (capital -> rice).
-  return retrieveKnowledge(query,3).filter(c=>(c._score||0)>=4).map(c=>({
+  return retrieveKnowledge(query,3,chunkList).filter(c=>(c._score||0)>=4).map(c=>({
     id:c.id, topic:c.topic||'', source:sourceLabelOf(c), verified:verifiedDateOf(c)
   })).filter(x=>x.source);
 }
-function knowledgeContext(query){
-  const hits=retrieveKnowledge(query,3);
+function knowledgeContext(query, chunkList){
+  const hits=retrieveKnowledge(query,3,chunkList);
   if(!hits.length) return '';
   return '\nVERIFIED KNOWLEDGE (use these facts first; if marked CHECK, tell user to confirm on official site; cite official site/helpline where given; do not invent beyond this). The UI shows source + verified date under the answer, so do not repeat a source line unless it helps:\n'+
     hits.map(c=>{
@@ -17157,10 +17163,10 @@ function knowledgeContext(query){
 // in the provider prompt and in the extractive fallback. Callers use
 // this to let an exact verified phrase win over web/Wikipedia, while
 // explicit search/Wikipedia and fresh-info asks still search.
-function exactPhraseHit(query){
+function exactPhraseHit(query, chunkList){
   const q=norm(query); if(!q.trim()) return null;
   let best=null;
-  for(const c of CHUNKS){
+  for(const c of (chunkList||CHUNKS)){
     for(const kw of c.keywords||[]){
       const kk=norm(kw).trim();
       // Phrase (has a space) or a long single term only: short generic
