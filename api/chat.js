@@ -1624,6 +1624,15 @@ function specificAnswer(rawText) {
   const text = String(rawText || '').trim();
   const q = text.toLowerCase();
   const bn = /[\u0980-\u09FF]/.test(text);
+  // Remittance: deterministic route before semantic/RAG retrieval
+  // (live fail 2026-12-23 after RAG enable: "বিদেশ থেকে টাকা পাঠালে
+  // কত পাব" garbled, wrong source, 2.5% incentive missing).
+  if (/(রেমিট্যান্স|প্রবাসী(র|দের)?\s*(টাকা|আয়)|বিদেশ\s*থেকে\s*(টাকা|ডলার)|বিদেশ\s*থেকে.*পাঠা|হুন্ডি|remittance|probashi\s*taka|bidesh\s*theke\s*(taka|dollar)|hundi|money\s+from\s+abroad|send\s+money.*bangladesh)/i.test(text)) {
+    const banglish = /(probashi|bidesh|theke|taka|pathale|koto|pabo|hundi)/i.test(text);
+    return (bn || banglish)
+      ? '**বিদেশ থেকে টাকা পাঠালে কত পাবেন:** নির্দিষ্ট অঙ্ক রেটের ওপর নির্ভর করে — রেট প্রতিদিন ও প্রতিষ্ঠানভেদে বদলায়, তাই অনুমানে সংখ্যা বলা ঠিক নয়।\n\n- **হিসাব:** পাঠানো পরিমাণ × ওই দিনের রেট − ফি = প্রাপক যা পাবেন। পাঠানোর আগে ব্যাংক/এক্সচেঞ্জ হাউস/অ্যাপের (Wise, Remitly, Western Union বা ব্যাংক) চূড়ান্ত স্ক্রিনে রেট ও ফি দেখে তুলনা করুন (CHECK OFFICIAL); বাংলাদেশ ব্যাংকের রেফারেন্স রেট bb.org.bd-তে পাওয়া যায়।\n- **২.৫% সরকারি প্রণোদনা:** বৈধ পথে (ব্যাংক/অনুমোদিত এক্সচেঞ্জ হাউস/MFS) প্রবাসী আয় এলে প্রাপকের হিসাবে **২.৫% নগদ প্রণোদনা** যোগ হয় (প্রতি ১০০ টাকায় ২.৫০ টাকা; ১ জানুয়ারি ২০২২ থেকে চালু)। প্রণোদনা রসিদ/SMS-এ আলাদা দেখানোর কথা; না এলে রেফারেন্স নম্বর দিয়ে প্রাপক ব্যাংক/MFS-এ খোঁজ নিন।\n- **তুলনা:** শুধু রেট নয়, ফি বাদে প্রাপক মোট কত টাকা পাবেন এবং কত দ্রুত পাবেন — ব্যাংক বনাম MFS (বিকাশ/নগদ) দুটোই দেখুন।\n- **হুন্ডি সতর্কতা:** হুন্ডি অবৈধ ও ঝুঁকিপূর্ণ — টাকা হারালে আইনি সাহায্য পাওয়া কঠিন, ২.৫% প্রণোদনাও মেলে না।\n\nসূত্র: বাংলাদেশ ব্যাংক (bb.org.bd) FE সার্কুলার — যাচাই: 2026-12-23; আজকের রেট CHECK OFFICIAL ব্যাংক/অ্যাপে।'
+      : '**How much you receive from abroad:** it depends on the exchange rate, which changes daily and varies by provider — I will not invent a figure.\n\n- **Calculation:** amount sent × that day\'s rate − fees = what the receiver gets. Before sending, compare the final rate and fee on the bank/exchange-house/app screen (Wise, Remitly, Western Union or a bank) (CHECK OFFICIAL); Bangladesh Bank reference rate: bb.org.bd.\n- **2.5% government incentive:** money sent through official channels (bank/licensed exchange house/MFS) earns a **2.5% cash incentive** for the receiver (Tk 2.50 per Tk 100; since 1 Jan 2022). It should appear separately on the receipt/SMS; if missing, ask the receiving bank/MFS with the reference number.\n- **Compare:** not just the rate — total taka received after fees and speed, bank vs MFS (bKash/Nagad).\n- **Hundi warning:** hundi is illegal and risky — if money is lost, legal help is hard and no 2.5% incentive is paid.\n\nSource: Bangladesh Bank (bb.org.bd) FE circulars — Verified: 2026-12-23; today\'s rate CHECK OFFICIAL bank/app.';
+  }
   // Mobile internet offer: specific service ask, never the generic
   // internet topic card (live fail 2026-12-23: exact phrase answered
   // with the internet card via detailCardAnswer attribute branch,
