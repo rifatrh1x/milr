@@ -6,6 +6,13 @@
 //     as before Phase 1.
 //   * Env vars set     -> chunks are loaded from Supabase (PostgREST) into
 //     an in-memory cache, refreshed every 10 minutes in the background.
+//     The cache is MERGED with the local bank (2026-12-23 fix): the
+//     deployed local bank is the newest verified copy, so on the same
+//     chunk id the local text/topic/source win and keywords are unioned;
+//     DB-only chunks are kept. Previously the DB cache replaced the
+//     local bank wholesale, so chunks/keywords added locally after the
+//     last DB seed (e.g. the 12 people-demand chunks, local 1116 vs
+//     DB 1104) silently vanished live and exact phrases missed.
 //     Requests always answer from cache or local bank synchronously, so
 //     a slow/paused database can never slow down or break a reply.
 //   * Any DB error     -> log once, keep serving the local bank.
@@ -90,15 +97,37 @@ async function loadChunksFromDb() {
   }));
 }
 
+// Merge DB chunks with the local verified bank. Local wins per id
+// (it ships with the deploy, so it is never older than the last seed);
+// keywords are unioned so DB-side keyword additions are not lost;
+// DB-only chunks are included so the database is still fully used.
+function mergeChunks(dbChunks, localChunks) {
+  const byId = new Map();
+  for (const c of dbChunks || []) {
+    if (c && c.id) byId.set(c.id, c);
+  }
+  for (const c of localChunks || []) {
+    if (!c || !c.id) continue;
+    const db = byId.get(c.id);
+    if (!db) { byId.set(c.id, c); continue; }
+    const keywords = Array.from(new Set([
+      ...(Array.isArray(c.keywords) ? c.keywords : []),
+      ...(Array.isArray(db.keywords) ? db.keywords : []),
+    ]));
+    byId.set(c.id, Object.assign({}, db, c, { keywords }));
+  }
+  return Array.from(byId.values());
+}
+
 async function refreshCache() {
   if (!isConfigured()) return null;
   if (refreshing) return refreshing;
   refreshing = (async () => {
     try {
       const chunks = await loadChunksFromDb();
-      cache = { chunks, loadedAt: Date.now(), source: 'db' };
+      cache = { chunks: mergeChunks(chunks, LOCAL_CHUNKS), loadedAt: Date.now(), source: 'db+local' };
       lastError = '';
-      console.log('[milr-db] loaded ' + chunks.length + ' chunks from database');
+      console.log('[milr-db] loaded ' + chunks.length + ' chunks from database, merged bank ' + cache.chunks.length);
       return cache;
     } catch (err) {
       lastError = String((err && err.message) || err);
@@ -127,7 +156,7 @@ function status() {
   return {
     configured: isConfigured(),
     canWrite: canWrite(),
-    cacheSource: cache ? 'db' : 'local',
+    cacheSource: cache ? cache.source : 'local',
     cacheChunks: cache ? cache.chunks.length : LOCAL_CHUNKS.length,
     cacheAgeMs: cache ? Date.now() - cache.loadedAt : null,
     lastError: lastError || undefined,
@@ -203,5 +232,6 @@ if (isConfigured()) refreshCache().catch(() => {});
 module.exports = {
   isConfigured, canWrite, currentChunks, refreshCache,
   loadChunksFromDb, logFeedback, bumpUsage, status,
-  _setCacheForTest(chunks) { cache = chunks ? { chunks, loadedAt: Date.now(), source: 'db' } : null; },
+  _setCacheForTest(chunks) { cache = chunks ? { chunks: mergeChunks(chunks, LOCAL_CHUNKS), loadedAt: Date.now(), source: 'db+local' } : null; },
+  _mergeChunksForTest: mergeChunks,
 };
