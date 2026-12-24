@@ -1,3 +1,25 @@
+## 2026-12-24 — Afternoon research batch (1152 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1140 -> 1152):
+  Saint Martin island rules (season 1 Nov-15 Mar, daily cap 3,500,
+  Tk100 conservation fee, travel pass QR, plastic ban, CHECK OFFICIAL),
+  Kuakata sea beach (18 km, sunrise Gangamati / sunset Lebur Char,
+  best Nov-Mar), Sajek Valley (Baghaichhari Rangamati 1,800 ft, via
+  Khagrachhari army escort, Oct 2026 tourist suspension CHECK OFFICIAL),
+  Sonargaon Panam City and Folk Art Museum (52 houses, museum closed
+  Thursday, Tk50, Zainul Abedin 1975), Paharpur Somapura Mahavihara
+  (177 cells, Dharmapala, UNESCO 1985, Tk30, closed Sunday), Shat
+  Gombuj Mosque Bagerhat (77 domes, 60 pillars, Khan Jahan Ali,
+  UNESCO 1985, prayer free), Lalbagh Fort (1678, Pari Bibi, closed
+  Sunday, ticket conflict CHECK OFFICIAL), prize bond (Tk100, four
+  draws, 46 numbers, prizes to Tk6 lakh, 60-day rule, tax CHECK),
+  SUST Sylhet admission 2026-27 (1,686 seats, apply by 2 Jan 2027),
+  Jagannath University admission 2026-27 (five units, Jan 2027 tests),
+  flood forecast FFWC (ffwc.gov.bd, danger level, 1090), Bangladesh
+  National Museum Shahbagh (closed Thursday, Tk40).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-24-pm/.
+
 ## 2026-12-24 — Morning research batch (1140 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1128 -> 1140): factory
