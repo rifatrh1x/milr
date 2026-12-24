@@ -1,3 +1,24 @@
+## 2026-12-24 — Morning research batch (1140 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1128 -> 1140): factory
+  licence DIFE/LIMA (layout approval, Labour Act, five-year renewal after
+  2026 amendment, fee CHECK OFFICIAL), drug licence DGDA (trade licence +
+  DGDA licence + registered pharmacist, Grade A/C, fee CHECK OFFICIAL),
+  5G Bangladesh (Robi/Grameenphone limited launch 1 Sep 2025, coverage
+  CHECK OFFICIAL), Rooppur nuclear power (2x1200 MW, Unit 1 trial grid
+  supply Nov 2026, commercial expected 2027, tariff not finalised),
+  Benapole land port (largest, BLPA vs customs, Petrapole), turmeric
+  cultivation (Apr-May planting, Dec-Jan harvest, BARI Holud), ginger
+  cultivation (BAMIS Apr-May, 30-40g setts, sand-pit storage),
+  cauliflower/cabbage winter cultivation (BAMIS seedling age/spacing),
+  cyclone shelter and CPP volunteers (about 76,000, BMD signals first),
+  Seed Certification Agency SCA (1974 Gazipur, four-phase certification),
+  potato cold storage (rent changes by season, CHECK OFFICIAL, 50kg sack),
+  microcredit MRA licence (Act 2006, new applications stopped Feb 2025
+  report, CHECK OFFICIAL mra.gov.bd).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-24-am/.
+
 ## 2026-12-23 — Afternoon research batch (1128 chunks)
 
 - Daily research (afternoon; local bank first synced to the live 1116-chunk
