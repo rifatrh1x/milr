@@ -1,3 +1,23 @@
+## 2026-12-25 — Afternoon research batch (1176 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1164 -> 1176):
+  Bisnakandi Sylhet (Gowainghat, Hadarpar boat, monsoon best, quarry
+  rules CHECK OFFICIAL), Boro rice (irrigated dry season, BRRI
+  dhan28/29, cold seedbed), Aman rice (monsoon, transplant Jul-Aug,
+  short-duration dhan75), Aus rice (pre-monsoon, BRRI dhan48/98),
+  Jaflong Sylhet (Piyain river, Zero Point border warning, ECA 2015),
+  Madhabkunda waterfall (Barlekha, height 162 vs 200 ft dispute kept),
+  National Botanical Garden Mirpur (adult Tk30, child Tk15, myGov
+  e-ticket, hours CHECK OFFICIAL), Hatirjheel Dhaka (elephant-lake
+  name, 302 acres, opened 2 Jan 2013), Curzon Hall (foundation 1904,
+  science faculty since 1921, Jinnah 24 Mar 1948), sericulture and
+  Rajshahi silk (BSDB Rajshahi, GI 2017), rubber plantations and
+  BFIDC (Chattogram/Sylhet/Tangail estates), betel leaf paan boroj
+  (BARI Pan-1/2/3, planting May-Sep). A tuberculosis draft was
+  dropped as near-duplicate of the existing TB chunk.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-25-pm/.
+
 ## 2026-12-25 — Morning research batch (1164 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1152 -> 1164):
