@@ -18268,6 +18268,7 @@ const CHUNKS = [
  "id": "tourism-bisnakandi-sylhet-bd",
  "topic": "ভ্রমণ: বিছনাকান্দি সিলেট",
  "keywords": [
+  "বিছনাকান্দি কোথায়","bisnakandi kothay",
   "বিছনাকান্দি কোথায় সিলেট থেকে হাদারপার নৌকা",
   "bisnakandi kothay sylhet theke hadarpar nouka",
   "bisnakandi bichanakandi sylhet gowainghat piyain river",
@@ -18283,6 +18284,7 @@ const CHUNKS = [
  "id": "agriculture-boro-rice-season-bd",
  "topic": "কৃষি: বোরো ধান মৌসুম ও জাত",
  "keywords": [
+  "বোরো ধান কাটা হয় কোন মাসে","boro dhan kata hoy kon mashe",
   "বোরো ধান কখন বীজতলা রোপণ কাটা হয় সেচ",
   "boro dhan kokhon bijtola ropon kata hoy sech",
   "boro rice season seedbed transplant harvest bangladesh",
@@ -18298,6 +18300,7 @@ const CHUNKS = [
  "id": "agriculture-aman-rice-season-bd",
  "topic": "কৃষি: আমন ধান মৌসুম ও জাত",
  "keywords": [
+  "আমন ধান রোপণ কখন করে","aman dhan ropon kokhon kore",
   "আমন ধান কখন রোপণ কাটা হয় বর্ষা",
   "aman dhan kokhon ropon kata hoy borsha",
   "aman rice monsoon season transplant harvest bangladesh",
@@ -18313,6 +18316,7 @@ const CHUNKS = [
  "id": "agriculture-aus-rice-season-bd",
  "topic": "কৃষি: আউশ ধান মৌসুম ও জাত",
  "keywords": [
+  "আউশ ধান কি গ্রীষ্মে হয়","aus dhan ki grishshe hoy",
   "আউশ ধান কখন বোনা কাটা হয় গ্রীষ্ম",
   "aus dhan kokhon bona kata hoy grishsho",
   "aus rice pre monsoon season sowing harvest bangladesh",
@@ -18328,6 +18332,7 @@ const CHUNKS = [
  "id": "tourism-jaflong-sylhet-bd",
  "topic": "ভ্রমণ: জাফলং সিলেট",
  "keywords": [
+  "জাফলং কোথায়","jaflong kothay",
   "জাফলং কোথায় সিলেট থেকে কত দূর পিয়াইন নদী",
   "jaflong kothay sylhet theke koto dur piyain nodi",
   "jaflong sylhet distance piyain river zero point",
@@ -18343,6 +18348,7 @@ const CHUNKS = [
  "id": "nature-madhabkunda-waterfall-moulvibazar-bd",
  "topic": "প্রকৃতি: মাধবকুণ্ড জলপ্রপাত মৌলভীবাজার",
  "keywords": [
+  "মাধবকুণ্ড জলপ্রপাত কত ফুট","madhabkunda jolopropat koto foot",
   "মাধবকুণ্ড জলপ্রপাত কোথায় কত ফুট উঁচু বড়লেখা",
   "madhabkunda jolopropat kothay koto foot unchu borlekha",
   "madhabkunda waterfall moulvibazar height gangamara",
@@ -18358,6 +18364,7 @@ const CHUNKS = [
  "id": "life-national-botanical-garden-mirpur-dhaka-bd",
  "topic": "দৈনন্দিন জীবন: জাতীয় উদ্ভিদ উদ্যান মিরপুর",
  "keywords": [
+  "বোটানিক্যাল গার্ডেন টিকিট কত","botanical garden ticket koto",
   "জাতীয় উদ্ভিদ উদ্যান মিরপুর টিকিট কত খোলার সময়",
   "jatiyo udbhid udyan mirpur ticket koto kholar somoy",
   "national botanical garden mirpur dhaka ticket hours",
@@ -18373,6 +18380,7 @@ const CHUNKS = [
  "id": "life-hatirjheel-dhaka-bd",
  "topic": "দৈনন্দিন জীবন: হাতিরঝিল ঢাকা",
  "keywords": [
+  "হাতিরঝিল কবে তৈরি হয়েছে","hatirjheel kobe toiri hoyeche",
   "হাতিরঝিল নাম কেন হাতি গোসল ইতিহাস",
   "hatirjheel nam keno hati gosol itihas",
   "hatirjheel dhaka name elephant lake history opened 2013",
@@ -18388,6 +18396,7 @@ const CHUNKS = [
  "id": "heritage-curzon-hall-dhaka-university-bd",
  "topic": "ঐতিহ্য: কার্জন হল ঢাকা বিশ্ববিদ্যালয়",
  "keywords": [
+  "কার্জন হলে জিন্নাহ কী বলেছিলেন","curzon hall e jinnah ki bolechilen",
   "কার্জন হল কোথায় ইতিহাস ১৯০৪ লর্ড কার্জন",
   "curzon hall kothay itihas 1904 lord curzon",
   "curzon hall dhaka university history foundation 1904",
@@ -18403,6 +18412,7 @@ const CHUNKS = [
  "id": "craft-sericulture-silk-rajshahi-bd",
  "topic": "শিল্প: রেশম চাষ ও রাজশাহী সিল্ক",
  "keywords": [
+  "রাজশাহী সিল্ক কেন বিখ্যাত","rajshahi silk keno bikhyato",
   "রেশম চাষ তুঁত গাছ রেশম পোকা রাজশাহী সিল্ক",
   "reshom chash tut gach reshom poka rajshahi silk",
   "sericulture mulberry silkworm rajshahi silk bangladesh",
@@ -18418,6 +18428,7 @@ const CHUNKS = [
  "id": "industry-rubber-plantation-bfidc-bd",
  "topic": "শিল্প: রাবার বাগান ও BFIDC",
  "keywords": [
+  "টাঙ্গাইলে রাবার বাগান আছে কিনা","tangail e rubber bagan ache kina",
   "রাবার বাগান বাংলাদেশ কোথায় চট্টগ্রাম সিলেট টাঙ্গাইল",
   "rubber bagan bangladesh kothay chottogram sylhet tangail",
   "rubber plantation bangladesh bfidc estates chattogram sylhet tangail",
@@ -18433,6 +18444,7 @@ const CHUNKS = [
  "id": "agriculture-betel-leaf-paan-boroj-bd",
  "topic": "কৃষি: পান চাষ ও বরজ",
  "keywords": [
+  "পান বরজ করতে কত দিন লাগে","pan boroj korte koto din lage",
   "পান চাষ বরজ কীভাবে কখন লাগাতে হয়",
   "pan chash boroj kivabe kokhon lagate hoy",
   "betel leaf paan cultivation boroj planting bangladesh",
