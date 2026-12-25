@@ -1425,6 +1425,10 @@ function govtAnswer(rawText) {
 function detailCardAnswer(rawText) {
   const text = String(rawText || '').trim();
   if (!text) return null;
+  // Exact verified-bank phrase beats a generic topic card (2026-12-25
+  // live: "জাফলং কোথায় ... পিয়াইন নদী" answered with the general
+  // rivers card because the attribute branch matched the alias "নদী").
+  try { if (kbExactWins(text)) return null; } catch (e) {}
   // Specific service/admission/job asks are NOT topic cards: "কৃষি গুচ্ছ
   // ভর্তি জিপিএ কত" must reach the verified knowledge bank / provider,
   // not the general agriculture card (live bug 2026-12-21 morning).
