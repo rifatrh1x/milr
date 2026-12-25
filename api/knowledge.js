@@ -18083,6 +18083,186 @@ const CHUNKS = [
   ],
  "text": "- বাংলাদেশ জাতীয় জাদুঘর ঢাকার শাহবাগে, দেশের সবচেয়ে বড় জাদুঘর; ১৯১৩ সালে ঢাকা জাদুঘর হিসেবে শুরু, স্বাধীনতার পর জাতীয় জাদুঘর। গ্যালারিতে প্রত্নতত্ত্ব, ইতিহাস, শিল্পকলা, মুদ্রা, বস্ত্র ও প্রাকৃতিক ইতিহাস আছে; ভালো করে দেখতে ২-৩ ঘণ্টা লাগে। কাছেই শাহবাগ মেট্রো স্টেশন।\n- বন্ধের দিন: প্রতি বৃহস্পতিবার সাপ্তাহিক বন্ধ — ওই দিন যাবেন না; সরকারি ছুটির দিনেও সাধারণত বন্ধ থাকে, তবে ২১ ফেব্রুয়ারি, ২৬ মার্চ, পহেলা বৈশাখ, ১৬ ডিসেম্বরের মতো জাতীয় দিবসে খোলা থাকে বলে প্রতিবেদনে আছে।\n- সময় নিয়ে সূত্রে কিছুটা মতভেদ আছে: সাধারণত শনিবার-বুধবার সকাল ১০:৩০ থেকে বিকেল ৪:৩০ (গ্রীষ্মে আরও পরে পর্যন্ত বলা হয়) এবং শুক্রবার বিকেল ৩টা থেকে সন্ধ্যা পর্যন্ত খোলা থাকে — যাওয়ার আগে অফিসিয়াল টিকিট সাইট nationalmuseumticket.gov.bd-তে চলতি সময় CHECK OFFICIAL করুন।\n- টিকিট: বাংলাদেশি প্রাপ্তবয়স্ক ৪০ টাকা, ৩-১২ বছরের শিশু ২০ টাকা, সার্কভুক্ত দেশের দর্শনার্থী ৩০০ টাকা, অন্য বিদেশি ৫০০ টাকা; অনলাইনে কিনলে সার্ভিস চার্জ যোগ হয়। পুরনো ওয়েবসাইটে ২০ টাকার পুরনো হার দেখা যায়, ওটা ধরে যাবেন না।",
  "source": "Cross-checked Dec 2026 guides against official ticketing nationalmuseumticket.gov.bd: Shahbagh, founded 1913 as Dhaka Museum, closed Thursday, Sat-Wed 10:30-16:30 and Friday afternoon (seasonal variation), tickets Tk40 adult / Tk20 child / Tk300 SAARC / Tk500 foreign. Verified 2026-12-24; hours CHECK OFFICIAL."
+},
+{
+ "id": "heritage-ahsan-manzil-dhaka-bd",
+ "topic": "ঐতিহ্য: আহসান মঞ্জিল ঢাকা (Ahsan Manzil Pink Palace)",
+ "keywords": [
+  "আহসান মঞ্জিল টিকিট কত বন্ধ কোন দিন",
+  "ahsan manzil ticket price closed thursday pink palace",
+  "ahsan manzil ticket koto bondho kon din",
+  "আহসান মঞ্জিল কোথায় পুরান ঢাকা বুড়িগঙ্গা",
+  "ahsan manzil kumartoli buriganga nawab palace museum",
+  "আহসান মঞ্জিল শুক্রবার কয়টায় খোলে",
+  "ahsan manzil friday afternoon opening hours"
+ ],
+ "text": "- আহসান মঞ্জিল পুরান ঢাকার কুমারটুলিতে বুড়িগঙ্গা নদীর তীরে ঢাকার নবাবদের গোলাপি প্রাসাদ (Pink Palace); ঊনবিংশ শতাব্দীর শেষভাগে নির্মিত, ১৯৯২ সাল থেকে বাংলাদেশ জাতীয় জাদুঘরের শাখা জাদুঘর হিসেবে নবাবদের কক্ষ, আসবাব ও ছবি সাজানো আছে।\n- বন্ধের দিন আগে জানুন: প্রতি বৃহস্পতিবার সাপ্তাহিক বন্ধ এবং সরকারি ছুটিতেও সাধারণত বন্ধ; শুক্রবার শুধু বিকেলে খোলে। শনিবার-বুধবার সকাল সাড়ে ১০টা থেকে খোলার কথা বলা হয়, তবে বন্ধের সময় নিয়ে সূত্রে মতভেদ আছে — যাওয়ার আগে অফিসিয়াল টিকিট সাইট ahsanmanzilticket.gov.bd-তে চলতি সময় CHECK OFFICIAL করুন।\n- টিকিট (ডিসেম্বর ২০২৬-এর প্রতিবেদন অনুযায়ী, বদলাতে পারে): বাংলাদেশি প্রাপ্তবয়স্ক ৪০ টাকা, ৩-১২ বছরের শিশু ২০ টাকা, সার্কভুক্ত দেশের দর্শনার্থী ৩০০ টাকা, অন্য বিদেশি ৫০০ টাকা; অনলাইনে কিনলে সার্ভিস চার্জ যোগ হতে পারে। জাতীয় জাদুঘরের সঙ্গে গুলাবেন না — সেটি শাহবাগে, এটিও বৃহস্পতিবার বন্ধ থাকে।",
+ "source": "Bangladesh National Museum / Ahsan Manzil official ticket site rates via cross-checked Dec 2026 guides: Kumartoli Buriganga, Nawab palace, museum since 1992, closed Thursday, Friday afternoon only, Bangladeshi adult Tk40 child Tk20 SAARC Tk300 foreign Tk500. Verified 2026-12-25; hours/fees CHECK OFFICIAL ahsanmanzilticket.gov.bd."
+},
+{
+ "id": "nature-ratargul-swamp-forest-sylhet-bd",
+ "topic": "প্রকৃতি: রাতারগুল জলাবন সিলেট (Ratargul swamp forest)",
+ "keywords": [
+  "রাতারগুল জলাবন কোথায় কখন যাওয়া যায়",
+  "ratargul swamp forest sylhet gowainghat best time boat",
+  "ratargul jolabon kothay kokhon jawa jay",
+  "রাতারগুল টিকিট নৌকা ভাড়া কত",
+  "ratargul entry ticket boat fare koroch tree",
+  "রাতারগুল বর্ষায় পানি কত ফুট থাকে",
+  "ratargul monsoon water depth 504 acre sanctuary"
+ ],
+ "text": "- রাতারগুল সিলেট জেলার গোয়াইনঘাট উপজেলার ফতেহপুর ইউনিয়নে গোয়াইন নদীর তীরে, সিলেট শহর থেকে প্রায় ২৬ কিলোমিটার; মিঠাপানির জলাবন যেখানে করচসহ পানিসহনশীল গাছ মাসের পর মাস পানিতে দাঁড়িয়ে থাকে। বন বিভাগের বৃহত্তর জলাভূমি প্রায় ৩,৩২৫.৬১ একর, এর ভেতরে প্রায় ৫০৪ একর ২০১৫ সালে বন্যপ্রাণী অভয়ারণ্য/বিশেষ জীববৈচিত্র্য সংরক্ষণ এলাকা ঘোষিত — দুটি সংখ্যা দুই সীমানার, গুলাবেন না।\n- বর্ষায় (মোটামুটি মে-অক্টোবর শুরু) পানি অনেক গভীর হয়, তখন নৌকায় গাছের ভেতর দিয়ে ঘোরা যায়; শুষ্ক মৌসুমে পানি কমে গেলে সেই রূপ থাকে না। নৌকা ও প্রবেশ টিকিটের দাম বদলায় — নভেম্বর ২০২৫-এর প্রতিবেদনে প্রাপ্তবয়স্ক টিকিট ভ্যাটসহ ৫৭.৫০ টাকা ও নৌকা ঘাটভেদে ৭৫০-৮৫০ টাকা বলা হয়েছে, যাওয়ার আগে CHECK OFFICIAL করুন।\n- সংরক্ষিত বনে প্লাস্টিক ফেলা, নিষিদ্ধ জাল দিয়ে মাছ ধরা ও গাছের ক্ষতি করা যাবে না; বন বিভাগ/সহ-ব্যবস্থাপনা কমিটির টিকিট ছাড়া ঢুকবেন না।",
+ "source": "Beautiful Bangladesh (Bangladesh Tourism Board) and Forest Department figures via Prothom Alo/Financial Express: Gowainghat Sylhet 26 km, 3,325.61 acres wider wetland, 504 acres sanctuary 2015, koroch dominant, monsoon deep water, Nov 2025 ticket/boat reports. Verified 2026-12-25; fees CHECK OFFICIAL."
+},
+{
+ "id": "nature-tanguar-haor-ramsar-sunamganj-bd",
+ "topic": "প্রকৃতি: টাঙ্গুয়ার হাওর সুনামগঞ্জ (Tanguar Haor Ramsar site)",
+ "keywords": [
+  "টাঙ্গুয়ার হাওর কোথায় রামসার সাইট কেন বিখ্যাত",
+  "tanguar haor sunamganj ramsar site mother fishery",
+  "tanguar haor kothay ramsar site keno bikhyato",
+  "টাঙ্গুয়ার হাওর কখন যাওয়া যায় বর্ষা শীত",
+  "tanguar haor best time monsoon winter migratory birds",
+  "টাঙ্গুয়ার হাওরে মাছ পাখি শিকার নিষেধ কিনা",
+  "tanguar haor ecologically critical area 1999 fishing hunting"
+ ],
+ "text": "- টাঙ্গুয়ার হাওর সুনামগঞ্জ জেলার ধর্মপাশা ও তাহিরপুর উপজেলায়, মেঘালয় পাহাড়ের পাদদেশে সুরমা নদীর প্লাবনভূমিতে। সরকার ১৯৯৯ সালে এটিকে পরিবেশগতভাবে সংকটাপন্ন এলাকা (ECA) ঘোষণা করে এবং ২০০০ সালে এটি আন্তর্জাতিক গুরুত্বের জলাভূমি হিসেবে রামসার সাইট (নং ১০৩১, রামসার তালিকায় ৯,৫০০ হেক্টর) হয়; এলাকার হিসাব সীমানা অনুযায়ী ভিন্ন ভিন্ন প্রতিবেদনে আসে।\n- এটিকে মাছের মা/মাদার ফিশারি বলা হয় — রামসার তথ্যে অন্তত ১৩৫ প্রজাতির মাছ ও ২০৮ প্রজাতির পাখির কথা আছে। বর্ষায় পুরো হাওর পানিতে ডুবে নৌকায় ঘোরা যায়, শীতে পরিযায়ী পাখি বেশি আসে; কোন রূপ দেখতে চান সেই অনুযায়ী সময় বাছুন, নৌকা-থাকার খরচ আগে ঠিক করে CHECK করুন।\n- সংরক্ষিত এলাকায় পাখি শিকার ও নিষিদ্ধ পদ্ধতিতে মাছ ধরা যাবে না; স্থানীয় নিয়ম ও প্রশাসনের নির্দেশনা মেনে চলুন, প্লাস্টিক ফেলবেন না।",
+ "source": "Ramsar Sites Information Service site 1031 (designated 2000, 9,500 ha, Sunamganj, 135 fish/208 bird species) and IUCN Bangladesh Tanguar Haor volumes: Dharmapasha-Tahirpur, ECA 1999, mother fishery. Verified 2026-12-25; local boat/rules CHECK OFFICIAL."
+},
+{
+ "id": "tourism-nijhum-dwip-noakhali-bd",
+ "topic": "ভ্রমণ: নিঝুম দ্বীপ নোয়াখালী (Nijhum Dwip national park)",
+ "keywords": [
+  "নিঝুম দ্বীপ কোথায় হরিণ দেখা যায় কখন",
+  "nijhum dwip noakhali hatiya spotted deer national park",
+  "nijhum dwip kothay horin dekha jay kokhon",
+  "নিঝুম দ্বীপ জাতীয় উদ্যান কবে ঘোষণা হয়",
+  "nijhum dwip national park declared 2001 marine protected area",
+  "নিঝুম দ্বীপ যাওয়ার সেরা সময় লঞ্চ নৌকা",
+  "nijhum dwip best time november february launch boat"
+ ],
+ "text": "- নিঝুম দ্বীপ নোয়াখালী জেলার হাতিয়া উপজেলায় মেঘনার মোহনায় কয়েকটি চরের সমষ্টি, ১৯৫০-এর দশকের শুরুতে জেগে ওঠা। ১৯৭৪ সাল থেকে বন বিভাগ কেওড়াসহ উপকূলীয় বন লাগায়; ৮ এপ্রিল ২০০১ জাহাজমারা রেঞ্জের বন (নিঝুম দ্বীপের অংশসহ মোট প্রায় ১৬,৩৫২ হেক্টর) জাতীয় উদ্যান ঘোষিত হয় এবং ২০১৯ সালে আশপাশের পানি সামুদ্রিক সংরক্ষিত এলাকা হয়।\n- চিত্রা হরিণ এখানে পরে ছাড়া হয়েছিল (১৯৭৮ সালে চার জোড়া বলে প্রতিবেদনে আছে) এবং সংখ্যা নিয়ে প্রতিবেদনভেদে বড় মতভেদ আছে — পুরনো পোস্টের হাজার হাজার হরিণের সংখ্যা বর্তমান বলে ধরে নেবেন না। শীতে (নভেম্বর-ফেব্রুয়ারি) সাগর তুলনামূলক শান্ত থাকে ও পরিযায়ী পাখি আসে; ভোরে/বিকেলে বনের ধারে হরিণ দেখার সম্ভাবনা বেশি।\n- যাতায়াত লঞ্চ-নৌকানির্ভর ও আবহাওয়ায় বদলায়; যাওয়ার আগে লঞ্চের সময়, সাগরের অবস্থা ও থাকার ব্যবস্থা CHECK করুন, ঝড়ের সতর্কবার্তা থাকলে যাবেন না। জরুরি সেবা ৯৯৯।",
+ "source": "Beautiful Bangladesh/Bangladesh Tourism Board and Forest Department listing via cross-checked reports: Hatiya Noakhali chars emerged 1950s, afforestation from 1974, national park 8 Apr 2001 about 16,352 ha, marine protected area 2019, deer introduced 1978 and counts disputed. Verified 2026-12-25; transport/weather CHECK OFFICIAL."
+},
+{
+ "id": "energy-kaptai-lake-dam-rangamati-bd",
+ "topic": "জ্বালানি: কাপ্তাই হ্রদ ও বাঁধ রাঙ্গামাটি (Kaptai Lake and dam)",
+ "keywords": [
+  "কাপ্তাই হ্রদ কীভাবে তৈরি হয় বাঁধ কবে হয়",
+  "kaptai lake dam karnaphuli river rangamati 1962",
+  "kaptai hrod kivabe toiri hoy badh kobe hoy",
+  "কাপ্তাই জলবিদ্যুৎ কেন্দ্র ক্ষমতা কত মেগাওয়াট",
+  "karnafuli hydroelectric power station 230 mw only bangladesh",
+  "কাপ্তাই বাঁধে কত মানুষ বাস্তুচ্যুত হয়েছিল",
+  "kaptai dam displaced people submerged rangamati town"
+ ],
+ "text": "- কাপ্তাই বাঁধ রাঙ্গামাটি জেলার কাপ্তাইয়ে কর্ণফুলী নদীর ওপর মাটির বাঁধ; নির্মাণ ১৯৫৭ সালে শুরু হয়ে ১৯৬২ সালে চালু হয়। বাঁধের পেছনের জলাধারই কাপ্তাই হ্রদ — বাংলাদেশের সবচেয়ে বড় মানবসৃষ্ট হ্রদ, পৃষ্ঠের ক্ষেত্রফল পানির স্তর অনুযায়ী প্রায় ৬৮৮ বর্গকিলোমিটার বলা হয় (কিছু হিসাবে বেশি আসে)।\n- কর্ণফুলী জলবিদ্যুৎ কেন্দ্র দেশের একমাত্র জলবিদ্যুৎ কেন্দ্র; পাঁচটি ইউনিটে (১৯৬২-১৯৮৮ সালে চালু) মোট স্থাপিত ক্ষমতা ২৩০ মেগাওয়াট, তবে প্রকৃত উৎপাদন হ্রদের পানির ওপর নির্ভর করে কমবেশি হয়।\n- বাঁধের পানিতে পুরনো রাঙ্গামাটি শহর, চাকমা রাজার প্রাসাদ ও বিস্তীর্ণ চাষের জমি ডুবে যায় এবং প্রায় ১৮ হাজার পরিবার/এক লাখ মানুষ বাস্তুচ্যুত হন, যাদের বেশিরভাগই পাহাড়ি জনগোষ্ঠীর — এই ইতিহাস না জেনে শুধু পর্যটনস্থান হিসেবে দেখবেন না। বাঁধ এলাকা সংরক্ষিত, অনুমতি ছাড়া ঢোকা যায় না; হ্রদে নৌভ্রমণের ভাড়া আগে ঠিক করে CHECK করুন।",
+ "source": "Banglapedia Karnafuli Hydropower Station and cross-checked reports: earth-fill dam 1957-1962 on Karnaphuli at Kaptai Rangamati, only hydroelectric station 230 MW five units 1962-1988, lake about 688 sq km, about 18,000 families/100,000 people displaced. Verified 2026-12-25."
+},
+{
+ "id": "nature-lawachara-national-park-sreemangal-bd",
+ "topic": "প্রকৃতি: লাউয়াছড়া জাতীয় উদ্যান শ্রীমঙ্গল (Lawachara National Park)",
+ "keywords": [
+  "লাউয়াছড়া জাতীয় উদ্যান কোথায় শ্রীমঙ্গল থেকে কত দূর",
+  "lawachara national park sreemangal moulvibazar gibbon",
+  "lawachara jatiyo udyan kothay sreemangal theke koto dur",
+  "লাউয়াছড়া টিকিট কত উল্লুক দেখা যায় কিনা",
+  "lawachara entry ticket hoolock gibbon best time morning",
+  "লাউয়াছড়া কবে জাতীয় উদ্যান ঘোষণা হয় আয়তন",
+  "lawachara declared national park 1996 area 1250 hectare"
+ ],
+ "text": "- লাউয়াছড়া জাতীয় উদ্যান মৌলভীবাজার জেলার কমলগঞ্জ উপজেলায়, শ্রীমঙ্গল শহর থেকে প্রায় ৮ কিলোমিটার; আয়তন প্রায় ১,২৫০ হেক্টর, যা বড় পশ্চিম ভানুগাছ সংরক্ষিত বনের (প্রায় ২,৭৪০ হেক্টর) অংশ। ৭ জুলাই ১৯৯৬ সালে জাতীয় উদ্যান ঘোষিত হয়।\n- এটি বাংলাদেশের একমাত্র বানরজাতীয় প্রাণী (ape) পশ্চিমা উল্লুকের পরিচিত আবাস; ভোরে তাদের ডাক শোনা যায়। বনে বহু প্রজাতির পাখি, বানর ও অন্যান্য বন্যপ্রাণী আছে, তবে দেখা পাওয়া নিশ্চিত নয় — চুপচাপ হাঁটলে ও স্থানীয় গাইড নিলে সম্ভাবনা বাড়ে।\n- প্রবেশ টিকিট বদলায়: ২০২৪ সালের প্রতিবেদনে ভ্যাটসহ ১১৫ টাকা বলা হয়েছে, যাওয়ার আগে বন বিভাগের কাউন্টারে CHECK OFFICIAL করুন। বনের ভেতর দিয়ে সড়ক ও রেললাইন গেছে — লাইনে হাঁটা/ছবি তোলা বিপজ্জনক, প্রাণীকে খাবার দেবেন না, প্লাস্টিক ফেলবেন না।",
+ "source": "Bangladesh Tourism Board/Forest Department figures via cross-checked reports: Kamalganj Moulvibazar about 8 km from Sreemangal, 1,250 ha within 2,740 ha West Bhanugach, declared 7 July 1996, western hoolock gibbon habitat, 2024 ticket Tk115 incl VAT report. Verified 2026-12-25; fee CHECK OFFICIAL."
+},
+{
+ "id": "culture-central-shaheed-minar-dhaka-bd",
+ "topic": "সংস্কৃতি: কেন্দ্রীয় শহীদ মিনার ঢাকা (Central Shaheed Minar)",
+ "keywords": [
+  "কেন্দ্রীয় শহীদ মিনার কোথায় ইতিহাস ১৯৫২",
+  "central shaheed minar dhaka history 1952 language movement",
+  "kendriyo shohid minar kothay itihas 1952",
+  "শহীদ মিনার নকশা কে করেন উচ্চতা কত",
+  "shaheed minar design hamidur rahman novera ahmed height 14 metre",
+  "শহীদ মিনার কবে উদ্বোধন হয় ১৯৬৩ বরকতের মা",
+  "shaheed minar inaugurated 21 february 1963 hasina begum"
+ ],
+ "text": "- কেন্দ্রীয় শহীদ মিনার ঢাকা মেডিকেল কলেজ হাসপাতাল ও ঢাকা বিশ্ববিদ্যালয় এলাকায়, ১৯৫২ সালের ২১-২২ ফেব্রুয়ারি বাংলা ভাষার দাবিতে নিহত ভাষাশহীদদের স্মরণে। প্রথম অস্থায়ী মিনার ছাত্ররা ২৩ ফেব্রুয়ারি ১৯৫২ গড়েন, পুলিশ ২৬ ফেব্রুয়ারি তা ভেঙে দেয়।\n- স্থায়ী মিনারের নকশা শিল্পী হামিদুর রহমান ও ভাস্কর নভেরা আহমেদের; নির্মাণ বাধাগ্রস্ত হয়ে শেষ পর্যন্ত ২১ ফেব্রুয়ারি ১৯৬৩ শহীদ বরকতের মা হাসিনা বেগম উদ্বোধন করেন। ১৯৭১ সালে পাকিস্তানি বাহিনী এটি ধ্বংস করে; স্বাধীনতার পর পুনর্নির্মাণ ও ১৯৮৩ সালে সম্প্রসারণ হয়। বর্তমান মিনার প্রায় ১৪ মিটার উঁচু, মার্বেল পাথরে মোড়া; বড় স্তম্ভ মা ও পাশের স্তম্ভগুলো শহীদ সন্তানদের প্রতীক বলে ব্যাখ্যা করা হয়।\n- ২১ ফেব্রুয়ারি ভোরে প্রভাতফেরিতে এখানে ফুল দেওয়া হয়, তখন প্রচণ্ড ভিড় থাকে। শহীদ মিনারে জুতা পায়ে ওঠা উচিত নয় — এটি শ্রদ্ধার রীতি।",
+ "source": "Bangladesh Tourism Board/Dhaka District Administration via Wikipedia cross-check: near Dhaka Medical College and Dhaka University, 21-22 Feb 1952 killings, first minar 23 Feb demolished 26 Feb, design Hamidur Rahman and Novera Ahmed, inaugurated 21 Feb 1963 by Hasina Begum, demolished 1971, rebuilt and expanded 1983, height 14 m marble. Verified 2026-12-25."
+},
+{
+ "id": "culture-liberation-war-museum-dhaka-bd",
+ "topic": "সংস্কৃতি: মুক্তিযুদ্ধ জাদুঘর আগারগাঁও (Liberation War Museum)",
+ "keywords": [
+  "মুক্তিযুদ্ধ জাদুঘর টিকিট কত বন্ধ কোন দিন",
+  "liberation war museum dhaka ticket closed sunday agargaon",
+  "muktijuddho jadughor ticket koto bondho kon din",
+  "মুক্তিযুদ্ধ জাদুঘর কোথায় আগারগাঁও খোলার সময়",
+  "liberation war museum opening hours ramadan 10 to 5",
+  "মুক্তিযুদ্ধ জাদুঘরে কী কী আছে গ্যালারি",
+  "liberation war museum galleries 1971 collection trustees"
+ ],
+ "text": "- মুক্তিযুদ্ধ জাদুঘর ঢাকার আগারগাঁওয়ে (প্লট এফ-১১/এ ও এফ-১১/বি, শেরেবাংলা নগর সিভিক সেন্টার); নাগরিক উদ্যোগে ট্রাস্টিদের পরিচালনায় চলে এবং ২০১৭ সালে বর্তমান ভবনে আসে। গ্যালারিতে ১৯৭১ সালের মুক্তিযুদ্ধের পটভূমি, যুদ্ধ ও পরবর্তী সময়ের ছবি, দলিল ও ব্যক্তিগত জিনিস আছে; ভালো করে দেখতে অন্তত দুই ঘণ্টা রাখুন, কিছু প্রদর্শনী মানসিকভাবে কষ্টদায়ক হতে পারে।\n- বন্ধের দিন: প্রতি রবিবার সাপ্তাহিক বন্ধ — জাতীয় জাদুঘর/আহসান মঞ্জিলের বৃহস্পতিবারের সঙ্গে গুলাবেন না। সাধারণত সোম-শনিবার সকাল ১০টা-বিকেল ৫টা, রমজানে বিকেল ৪টা পর্যন্ত বলা হয়; কিছু গাইডে গ্রীষ্মে সন্ধ্যা ৬টা পর্যন্ত বলা আছে, তাই যাওয়ার আগে liberationwarmuseumbd.org-তে CHECK OFFICIAL করুন।\n- টিকিট (২০২৬ সালের প্রতিবেদন): বাংলাদেশি প্রাপ্তবয়স্ক ৫০ টাকা, শিশু ২০ টাকা, সার্কভুক্ত ৫০ টাকা, অন্য বিদেশি ৫০০ টাকা; অনলাইনে সার্ভিস চার্জ যোগ হতে পারে।",
+ "source": "Liberation War Museum official site/e-ticket rates via cross-checked Sep-Dec 2026 guides: Agargaon plot F11/A and F11/B, moved 2017, closed Sunday, Mon-Sat 10-5 and Ramadan to 4, Bangladeshi adult Tk50 child Tk20 SAARC Tk50 foreign Tk500. Verified 2026-12-25; hours/fees CHECK OFFICIAL liberationwarmuseumbd.org."
+},
+{
+ "id": "gov-waqf-administration-bd",
+ "topic": "সরকারি সেবা: ওয়াকফ প্রশাসন বাংলাদেশ (Waqf Administration)",
+ "keywords": [
+  "ওয়াকফ সম্পত্তি তালিকাভুক্ত কোথায় করতে হয়",
+  "waqf property enrolment administrator bangladesh waqf gov bd",
+  "waqf sompotti talikabhukto kothay korte hoy",
+  "মোতাওয়াল্লি ওয়াকফ জমি বিক্রি করতে পারে কিনা",
+  "mutawalli sell waqf land sanction administrator section 56",
+  "ওয়াকফ প্রশাসকের কাজ কী অভিযোগ কোথায়",
+  "waqf administrator functions complaint mutawalli removal"
+ ],
+ "text": "- বাংলাদেশে ওয়াকফ পরিচালিত হয় ওয়াকফ অধ্যাদেশ, ১৯৬২ অনুযায়ী; তদারকির দায়িত্ব ওয়াকফ প্রশাসকের দপ্তরের (waqf.gov.bd)। দৈনন্দিন ব্যবস্থাপনা করেন ওয়াকফ দলিল অনুযায়ী নিযুক্ত মোতাওয়াল্লি, প্রশাসক নন — দুজনকে গুলাবেন না; ইসলামিক ফাউন্ডেশনও আলাদা প্রতিষ্ঠান।\n- সব ওয়াকফ প্রশাসকের দপ্তরে তালিকাভুক্ত (enrolment) করতে হয় (ধারা ৪৭) এবং রেজিস্টারে লেখা থাকে। প্রশাসক হিসাব-তথ্য চাইতে, সঠিক পরিচালনার নির্দেশ দিতে এবং নির্দিষ্ট ক্ষেত্রে মোতাওয়াল্লি অপসারণ করতে পারেন (ধারা ২৭ ও ৩২)।\n- গুরুত্বপূর্ণ সীমা: প্রশাসকের আগাম অনুমোদন ছাড়া মোতাওয়াল্লি ওয়াকফের স্থাবর সম্পত্তি বিক্রি, দান, বন্ধক বা বিনিময় করতে পারেন না, পাঁচ বছরের বেশি মেয়াদে ইজারাও দিতে পারেন না (ধারা ৫৬); অনুমোদন ছাড়া হস্তান্তর বাতিল হতে পারে। নির্দিষ্ট সম্পত্তি নিয়ে সিদ্ধান্তের আগে দলিল-খতিয়ানসহ ওয়াকফ দপ্তর ও আইনজীবীর পরামর্শ নিন — এটি সাধারণ তথ্য, আইনি পরামর্শ নয়।",
+ "source": "Waqfs Ordinance 1962, bdlaws.minlaw.gov.bd section 27 and ordinance contents: Administrator functions, enrolment section 47/register, mutawalli removal section 32, transfer bar without sanction section 56 (sale/gift/mortgage/exchange/lease over five years). Verified 2026-12-25; specific cases CHECK OFFICIAL waqf.gov.bd."
+},
+{
+ "id": "health-organ-donation-transplant-law-bd",
+ "topic": "স্বাস্থ্য: অঙ্গদান ও প্রতিস্থাপন আইন বাংলাদেশ (organ donation law)",
+ "keywords": [
+  "বাংলাদেশে অঙ্গদান আইন জীবিত দাতা কে হতে পারে",
+  "bangladesh organ donation law living donor close relative",
+  "bangladeshe ongodan ain jibito data ke hote pare",
+  "কিডনি কেনাবেচা বাংলাদেশে বৈধ কিনা",
+  "buying selling kidney organ illegal bangladesh section 9",
+  "ব্রেন ডেড অঙ্গদান বাংলাদেশে হয় কিনা",
+  "brain dead organ donation bangladesh first 2023"
+ ],
+ "text": "- সীমা প্রথমে: বাংলাদেশে অঙ্গ কেনাবেচা বা অঙ্গের বিনিময়ে আর্থিক সুবিধা নেওয়া নিষিদ্ধ (মানবদেহে অঙ্গ-প্রত্যঙ্গ সংযোজন আইন, ধারা ৯) — টাকার বিনিময়ে কিডনি দেওয়া/নেওয়ার প্রস্তাব প্রতারণা ও অপরাধ, এমন প্রস্তাবে সাড়া দেবেন না।\n- আইনটি ১৩ এপ্রিল ১৯৯৯ থেকে কার্যকর, ২০১৮ সালের জানুয়ারিতে সংশোধিত। জীবিত দাতা হতে পারেন শুধু নির্দিষ্ট নিকটাত্মীয় — বাবা-মা, প্রাপ্তবয়স্ক ছেলে-মেয়ে ও ভাই-বোন, স্বামী-স্ত্রী, চাচা-মামা-খালা-ফুফুসহ এবং সংশোধনীর পর দাদা-দাদি/নানা-নানি, নাতি-নাতনি ও চাচাতো-মামাতো ভাই-বোন পর্যন্ত; অপরিচিত ব্যক্তি জীবিত অবস্থায় অঙ্গ দিতে পারেন না।\n- ব্রেন-ডেড (মস্তিষ্কের মৃত্যু) ঘোষিত ব্যক্তির অঙ্গদানও আইনে অনুমোদিত; বাংলাদেশে প্রথম ব্রেন-ডেড দাতার অঙ্গ প্রতিস্থাপন হয় ১৯ জানুয়ারি ২০২৩। দান করতে চাইলে পরিবারকে আগেই জানিয়ে রাখুন এবং প্রতিস্থাপনকারী হাসপাতালের দলের সঙ্গে কথা বলুন; উপযুক্ততা চিকিৎসা পরীক্ষায় ঠিক হয়, CHECK OFFICIAL করুন।",
+ "source": "Human Organ Transplantation Act 1999 (in force 13 Apr 1999, amended Jan 2018) via peer-reviewed reviews PMC8035595/PMC9250557: living donors only specified close relatives expanded 2018, brain-dead donation allowed, sale/financial benefit prohibited section 9, first brain-dead donation 19 Jan 2023. Verified 2026-12-25."
+},
+{
+ "id": "craft-tangail-saree-gi-bd",
+ "topic": "কারুশিল্প: টাঙ্গাইল শাড়ি জিআই পণ্য (Tangail saree GI)",
+ "keywords": [
+  "টাঙ্গাইল শাড়ি জিআই পণ্য কবে স্বীকৃতি পায়",
+  "tangail saree gi product bangladesh dpdt february 2024",
+  "tangail shari gi ponno kobe shikriti pay",
+  "টাঙ্গাইল শাড়ি ভারত জিআই বিতর্ক কী",
+  "tangail sarees of bengal india gi dispute madras high court",
+  "টাঙ্গাইল তাঁতের শাড়ি হাতে বোনা বৈশিষ্ট্য",
+  "tangail handloom saree fine yarn weaving basak"
+ ],
+ "text": "- টাঙ্গাইল শাড়ি টাঙ্গাইলের তাঁতিদের হাতে বোনা সূক্ষ্ম সুতার শাড়ি, দীর্ঘদিনের কুটিরশিল্প। বাংলাদেশের পেটেন্ট, ডিজাইন ও ট্রেডমার্ক অধিদপ্তর (DPDT) ২০২৪ সালের ফেব্রুয়ারিতে এটিকে বাংলাদেশের ভৌগোলিক নির্দেশক (GI) পণ্য হিসেবে স্বীকৃতি দেয়; প্রতিবেদন অনুযায়ী নিবন্ধন সম্পন্ন হয় ২৫ এপ্রিল ২০২৪।\n- বিতর্কটি সঠিকভাবে জানুন: ভারত ২০২৪ সালের জানুয়ারিতে পশ্চিমবঙ্গের নামে 'Tangail Sarees of Bengal' জিআই নিবন্ধন দেয়, বাংলাদেশ এর বিরুদ্ধে আইনি চ্যালেঞ্জ করে। ২০ নভেম্বর ২০২৬ মাদ্রাজ হাইকোর্ট চ্যালেঞ্জটি প্রাথমিক পর্যায়ে খারিজ না করে শুনানি এগিয়ে নেওয়ার সিদ্ধান্ত দেয় — অর্থাৎ ভারতীয় নিবন্ধন এখনো বাতিল হয়নি, মামলা চলমান; 'বাতিল হয়ে গেছে' বলা ভুল হবে।\n- জিআই স্বীকৃতি মানেই প্রতিটি দোকানের শাড়ি আসল হাতে বোনা নয়; কেনার সময় বুনন, সুতা ও বিক্রেতার তথ্য যাচাই করুন, দাম CHECK করে কিনুন।",
+ "source": "TBS News 7 Feb 2024 (DPDT recognised Tangail Saree as Bangladesh GI), CPD/Daily Star analyses (registration completed 25 Apr 2024, India registered Tangail Sarees of Bengal Jan 2024) and Daily Star 1 Dec 2026 (Madras High Court 20 Nov 2026 refused summary dismissal, challenge continues). Verified 2026-12-25."
+},
+{
+ "id": "life-national-zoo-mirpur-dhaka-bd",
+ "topic": "দৈনন্দিন জীবন: জাতীয় চিড়িয়াখানা মিরপুর (Bangladesh National Zoo)",
+ "keywords": [
+  "জাতীয় চিড়িয়াখানা টিকিট কত বন্ধ কোন দিন মিরপুর",
+  "bangladesh national zoo mirpur ticket 50 closed sunday",
+  "jatiyo chiriyakhana ticket koto bondho kon din mirpur",
+  "চিড়িয়াখানা খোলার সময় শীত গ্রীষ্ম কয়টা",
+  "national zoo opening hours summer winter student ticket",
+  "মিরপুর চিড়িয়াখানায় ছাত্র টিকিট শিশু ফ্রি কিনা",
+  "mirpur zoo student discount child under two free museum"
+ ],
+ "text": "- বাংলাদেশ জাতীয় চিড়িয়াখানা ঢাকার মিরপুর-১-এ, প্রাণিসম্পদ অধিদপ্তর/মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীনে; দেশের সবচেয়ে বড় চিড়িয়াখানা, ভালো করে ঘুরতে তিন-চার ঘণ্টা লাগে।\n- বন্ধের দিন: প্রতি রবিবার সাপ্তাহিক বন্ধ, তবে রবিবার সরকারি ছুটি পড়লে খোলা থাকতে পারে — যাওয়ার আগে CHECK OFFICIAL করুন। সময় মৌসুমভেদে বদলায়: এপ্রিল-সেপ্টেম্বর সকাল ৯টা-সন্ধ্যা ৬টা এবং অক্টোবর-মার্চ বিকেল ৫টা পর্যন্ত বলা হয়, শীতে খোলার সময় সকাল ৮টা না ৯টা তা নিয়ে সূত্রে মতভেদ আছে। সূর্যাস্তের আগে বেরিয়ে যেতে হয়।\n- টিকিট (২০২৬ সালের প্রতিবেদন): সাধারণ প্রবেশ ৫০ টাকা, ছবিসহ শিক্ষার্থী পরিচয়পত্র দেখালে ছাত্রছাত্রী ২৫ টাকা, দুই বছরের নিচের শিশু ও প্রতিবন্ধী দর্শনার্থী ফ্রি; ভেতরের জাদুঘরের আলাদা টিকিট ১০ টাকা। প্রাণীকে খাবার দেওয়া, খাঁচায় ঢিল ছোড়া বা উত্ত্যক্ত করা যাবে না।",
+ "source": "Bangladesh National Zoo official visitor information via cross-checked Dec 2026 guides: Mirpur-1, Department of Livestock Services, closed Sunday unless government holiday, seasonal hours, general Tk50 student Tk25 with photo ID, under-two/disability free, zoo museum Tk10, leave before sunset. Verified 2026-12-25; hours/fees CHECK OFFICIAL."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
