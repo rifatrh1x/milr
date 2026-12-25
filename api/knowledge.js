@@ -18263,6 +18263,186 @@ const CHUNKS = [
  ],
  "text": "- বাংলাদেশ জাতীয় চিড়িয়াখানা ঢাকার মিরপুর-১-এ, প্রাণিসম্পদ অধিদপ্তর/মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীনে; দেশের সবচেয়ে বড় চিড়িয়াখানা, ভালো করে ঘুরতে তিন-চার ঘণ্টা লাগে।\n- বন্ধের দিন: প্রতি রবিবার সাপ্তাহিক বন্ধ, তবে রবিবার সরকারি ছুটি পড়লে খোলা থাকতে পারে — যাওয়ার আগে CHECK OFFICIAL করুন। সময় মৌসুমভেদে বদলায়: এপ্রিল-সেপ্টেম্বর সকাল ৯টা-সন্ধ্যা ৬টা এবং অক্টোবর-মার্চ বিকেল ৫টা পর্যন্ত বলা হয়, শীতে খোলার সময় সকাল ৮টা না ৯টা তা নিয়ে সূত্রে মতভেদ আছে। সূর্যাস্তের আগে বেরিয়ে যেতে হয়।\n- টিকিট (২০২৬ সালের প্রতিবেদন): সাধারণ প্রবেশ ৫০ টাকা, ছবিসহ শিক্ষার্থী পরিচয়পত্র দেখালে ছাত্রছাত্রী ২৫ টাকা, দুই বছরের নিচের শিশু ও প্রতিবন্ধী দর্শনার্থী ফ্রি; ভেতরের জাদুঘরের আলাদা টিকিট ১০ টাকা। প্রাণীকে খাবার দেওয়া, খাঁচায় ঢিল ছোড়া বা উত্ত্যক্ত করা যাবে না।",
  "source": "Bangladesh National Zoo official visitor information via cross-checked Dec 2026 guides: Mirpur-1, Department of Livestock Services, closed Sunday unless government holiday, seasonal hours, general Tk50 student Tk25 with photo ID, under-two/disability free, zoo museum Tk10, leave before sunset. Verified 2026-12-25; hours/fees CHECK OFFICIAL."
+},
+{
+ "id": "tourism-bisnakandi-sylhet-bd",
+ "topic": "ভ্রমণ: বিছনাকান্দি সিলেট",
+ "keywords": [
+  "বিছনাকান্দি কোথায় সিলেট থেকে হাদারপার নৌকা",
+  "bisnakandi kothay sylhet theke hadarpar nouka",
+  "bisnakandi bichanakandi sylhet gowainghat piyain river",
+  "বিছনাকান্দি কখন যাওয়া ভালো বর্ষা শীত",
+  "bisnakandi kokhon jawa bhalo borsha shit",
+  "বিছনাকান্দি পাথর কোয়ারি সীমান্ত সতর্কতা",
+  "bisnakandi pathor quarry shimanto sotorkota"
+ ],
+ "text": "- সীমান্ত ও স্রোতের সতর্কতা সবার আগে: বিছনাকান্দি ভারত-বাংলাদেশ সীমান্তে, বাংলাদেশের দিকেই থাকুন; পাথর পিচ্ছিল ও বর্ষায় স্রোত দেখতে যতটা মনে হয় তার চেয়ে বেশি, গভীর পানিতে নামবেন না।\n- বিছনাকান্দি (বিসনাকান্দি) সিলেট জেলার গোয়াইনঘাট উপজেলার রুস্তমপুর ইউনিয়নের গ্রাম; পর্যটন বোর্ডের হিসাবে সিলেট শহর থেকে প্রায় ২৫ কিলোমিটার উত্তরে (পথের হিসাবে দূরত্ব বেশি মনে হতে পারে)। মেঘালয়ের খাসিয়া পাহাড়ের ধারা পিয়াইন নদীর শাখায় এসে বড় বড় পাথর জমা করে — সেই পাথরের বিছানাই মূল আকর্ষণ।\n- যাওয়ার পথ: সিলেট থেকে হাদারপার পর্যন্ত গাড়ি/CNG, তারপর স্থানীয় নৌকায় বিছনাকান্দি। বর্ষায় পানি ও সৌন্দর্য বেশি; শীতে পানি কমে যায় এবং পাথর তোলার কাজে এলাকা ব্যস্ত থাকে বলে পর্যটন বোর্ড শীতকে উপযুক্ত সময় বলে না। পাথর তোলা নিয়ে বিতর্ক/নিয়ম বদলাচ্ছে — যাওয়ার আগে CHECK OFFICIAL করুন।",
+ "source": "Beautiful Bangladesh (Bangladesh Tourism Board) Bisanakandi page beautifulbangladesh.gov.bd (Rustompur Union Gowainghat, 25 km north of Sylhet, Piyain branch, Hadarpar boat, rainy season best) cross-checked Dec 2026 guides on current/slippery stones and Dec 2026 quarry dispute. Verified 2026-12-25; rules CHECK OFFICIAL."
+},
+{
+ "id": "agriculture-boro-rice-season-bd",
+ "topic": "কৃষি: বোরো ধান মৌসুম ও জাত",
+ "keywords": [
+  "বোরো ধান কখন বীজতলা রোপণ কাটা হয় সেচ",
+  "boro dhan kokhon bijtola ropon kata hoy sech",
+  "boro rice season seedbed transplant harvest bangladesh",
+  "ব্রি ধান ২৮ ২৯ বোরো জাত কয় দিনে পাকে",
+  "bri dhan 28 29 boro jat koy dine pake",
+  "বোরো ধানে শীতে চারা হলুদ হলে কী করব",
+  "boro dhane shite chara holud hole ki korbo"
+ ],
+ "text": "- বোরো বাংলাদেশের শুষ্ক মৌসুমের সেচনির্ভর ধান, দেশের সবচেয়ে বড় ধান ফসল (২০২৪-২৫-এ মোট চালের অর্ধেকের বেশি, BBS)। বীজতলা সাধারণত নভেম্বর-ডিসেম্বরে, রোপণ ডিসেম্বর-জানুয়ারি (দেরিতে ফেব্রুয়ারি পর্যন্ত), কাটা এপ্রিল-মে মাসে; এলাকা ও জাতভেদে সময় বদলায়।\n- পরিচিত জাত: ব্রি ধান২৮ (প্রায় ১৪০ দিন) ও ব্রি ধান২৯ (প্রায় ১৫০-১৬০ দিন, বেশি ফলন); হাওরের জন্য আগাম জাত যেমন ব্রি ধান৮৮/১১৮ নিয়ে কাজ চলছে। নিজের জমির পানি, লবণাক্ততা ও বন্যার ঝুঁকি দেখে উপজেলা কৃষি অফিসের পরামর্শে জাত বাছুন।\n- শীতের ঠান্ডায় বীজতলার চারা হলুদ হতে পারে; DAE/BRRI স্বচ্ছ পলিথিনে ঢাকা ও হালকা সেচের পরামর্শ দেয়। সেচে পানি বাঁচাতে অল্টারনেট ওয়েটিং অ্যান্ড ড্রাইং (AWD) পদ্ধতি প্রচলিত। সার-কীটনাশকের মাত্রা জমি অনুযায়ী — কৃষি অফিসে CHECK করুন, অনুমানে দেবেন না।",
+ "source": "BBS Yearbook of Agricultural Statistics 2025 via Dec 2026 reports (Boro 21.32 million tonnes 2024-25, over half of rice); BRRI variety factsheets (dhan28 about 140 days, dhan29 about 160 days) and DAE/BRRI cold-seedbed and AWD guidance. Verified 2026-12-25."
+},
+{
+ "id": "agriculture-aman-rice-season-bd",
+ "topic": "কৃষি: আমন ধান মৌসুম ও জাত",
+ "keywords": [
+  "আমন ধান কখন রোপণ কাটা হয় বর্ষা",
+  "aman dhan kokhon ropon kata hoy borsha",
+  "aman rice monsoon season transplant harvest bangladesh",
+  "রোপা আমন বোনা আমন পার্থক্য কী",
+  "ropa aman bona aman parthokko ki",
+  "আমন ধানের জাত ব্রি ধান ৪৯ ৭৫ কয় দিন",
+  "aman dhaner jat bri dhan 49 75 koy din"
+ ],
+ "text": "- আমন বর্ষা মৌসুমের ধান, মূলত বৃষ্টিনির্ভর। রোপা আমন সাধারণত জুলাই-আগস্টে রোপণ করে নভেম্বর-ডিসেম্বরে কাটা হয় (কখনো জানুয়ারি পর্যন্ত); বোনা আমন গভীর পানির জমিতে আগেভাগে বুনে পরে কাটা হয় — দুটি এক নয়।\n- প্রচলিত জাতের মধ্যে ব্রি ধান৪৯ ও স্বল্পমেয়াদি ব্রি ধান৭৫ (প্রায় ১১০-১২০ দিন) উল্লেখযোগ্য; স্বল্পমেয়াদি জাত আগেভাগে কাটা যায় বলে পরে সরিষা/আলুর মতো রবি ফসলের সুযোগ বাড়ে। লম্বা মেয়াদের জাত ১৩০-১৫০ দিন নিতে পারে।\n- বন্যা, খরা ও লবণাক্ত এলাকার জন্য আলাদা সহনশীল জাত আছে; জমির ধরন অনুযায়ী উপজেলা কৃষি অফিস থেকে জাত ও বীজের তথ্য CHECK করুন।",
+ "source": "IRRI Bangladesh aman research (wet season June-Sep/Oct, long-duration 130-150 days, short-duration BRRI dhan75 110-120 days) and USDA/BBS season calendars via Dec 2026 cross-check (transplant Jul-Aug, harvest Nov-Dec). Verified 2026-12-25."
+},
+{
+ "id": "agriculture-aus-rice-season-bd",
+ "topic": "কৃষি: আউশ ধান মৌসুম ও জাত",
+ "keywords": [
+  "আউশ ধান কখন বোনা কাটা হয় গ্রীষ্ম",
+  "aus dhan kokhon bona kata hoy grishsho",
+  "aus rice pre monsoon season sowing harvest bangladesh",
+  "আউশ ধানের জাত ব্রি ধান ৪৮ ৯৮",
+  "aus dhaner jat bri dhan 48 98",
+  "বোনা আউশ রোপা আউশ কোনটা ভালো",
+  "bona aus ropa aus konta bhalo"
+ ],
+ "text": "- আউশ বর্ষার আগের গ্রীষ্মকালীন ধান, তিন মৌসুমের মধ্যে সবচেয়ে ছোট। সাধারণত মার্চ-এপ্রিলে বোনা/রোপণ করে জুলাই-আগস্টে কাটা হয়; শুরুর দিকে সেচ লাগতে পারে, পরে বৃষ্টির পানিতে চলে।\n- বোনা আউশ সরাসরি জমিতে বীজ ছিটিয়ে হয়, রোপা আউশ বীজতলা থেকে চারা রোপণ করে হয় — জমি ও পানির অবস্থা অনুযায়ী বাছতে হয়। পরিচিত জাত: ব্রি ধান৪৮, খরা-সহনশীল ব্রি ধান৪২/৪৩/৮৩ এবং ব্রি ধান৯৮ (২০২০-এ অনুমোদিত)।\n- আউশ আগেভাগে কাটা গেলে একই জমিতে আমন ধরানো যায়; জাত ও বীজের জন্য উপজেলা কৃষি অফিসে CHECK করুন।",
+ "source": "BRRI/PMC aus variety dataset (planted April, harvested July-August, BRRI dhan98 released 2020) and New Age BRRI report (drought-tolerant aus BRRI 42/43/83/98) via Dec 2026 cross-check. Verified 2026-12-25."
+},
+{
+ "id": "tourism-jaflong-sylhet-bd",
+ "topic": "ভ্রমণ: জাফলং সিলেট",
+ "keywords": [
+  "জাফলং কোথায় সিলেট থেকে কত দূর পিয়াইন নদী",
+  "jaflong kothay sylhet theke koto dur piyain nodi",
+  "jaflong sylhet distance piyain river zero point",
+  "জাফলং কখন যাওয়া ভালো শীত বর্ষা সাঁতার নিষেধ",
+  "jaflong kokhon jawa bhalo shit borsha santar nishedh",
+  "জাফলং জিরো পয়েন্ট সীমান্ত পেরোনো যাবে কিনা",
+  "jaflong zero point shimanto perono jabe kina"
+ ],
+ "text": "- সীমান্ত সতর্কতা সবার আগে: জাফলংয়ের জিরো পয়েন্ট ভারত-বাংলাদেশ সীমান্ত; বাংলাদেশের দিকেই থাকুন, BGB-র নির্দেশ মানুন, সীমান্ত পেরোনো যাবে না। পিয়াইন নদীতে সাঁতার ঝুঁকিপূর্ণ/নিষেধের খবর আছে, গভীর পানিতে নামবেন না।\n- জাফলং সিলেট জেলার গোয়াইনঘাট উপজেলায়, সিলেট শহর থেকে প্রায় ৫৬-৬২ কিলোমিটার (সূত্রভেদে), গাড়িতে প্রায় দেড়-দুই ঘণ্টা। মেঘালয়ের খাসিয়া পাহাড় থেকে নেমে আসা পিয়াইন নদী (ভারতে উমঙট/ডাউকি), পাথরের বিছানা, ডাউকি ঝুলন্ত সেতু ও খাসিয়া পুঞ্জি এর আকর্ষণ।\n- শীতে (অক্টোবর-মার্চ) পানি পরিষ্কার ও সবুজ থাকে; বর্ষায় ঝরনা বাড়লেও পানি ঘোলা ও স্রোত বেশি, আকস্মিক বন্যায় এলাকা বন্ধ হতে পারে — যাওয়ার আগে CHECK OFFICIAL করুন। ২০১৫-এ প্রায় ১৪.৯৩ বর্গকিলোমিটার এলাকা পরিবেশগত সংকটাপন্ন এলাকা (ECA) ঘোষিত।",
+ "source": "Bangladesh Tourism Board and Sylhet district administration Jaflong information via Dec 2026 guides (Gowainghat, Piyain river, about 56-62 km, Khasi community) and ECA 2015 / swimming-risk reports. Verified 2026-12-25; closures CHECK OFFICIAL."
+},
+{
+ "id": "nature-madhabkunda-waterfall-moulvibazar-bd",
+ "topic": "প্রকৃতি: মাধবকুণ্ড জলপ্রপাত মৌলভীবাজার",
+ "keywords": [
+  "মাধবকুণ্ড জলপ্রপাত কোথায় কত ফুট উঁচু বড়লেখা",
+  "madhabkunda jolopropat kothay koto foot unchu borlekha",
+  "madhabkunda waterfall moulvibazar height gangamara",
+  "মাধবকুণ্ড কখন যাওয়া ভালো বর্ষা পুকুরে নামা নিরাপদ কিনা",
+  "madhabkunda kokhon jawa bhalo borsha pukure nama nirapod kina",
+  "মাধবকুণ্ড ইকোপার্ক টিকিট কত",
+  "madhabkunda ecopark ticket koto"
+ ],
+ "text": "- নিরাপত্তা সবার আগে: জলপ্রপাতের নিচের কুণ্ড গভীর ও পিচ্ছিল; গভীর পানিতে নামা/ঝাঁপ দেওয়া বিপজ্জনক, বর্ষায় স্রোত আরও বাড়ে।\n- মাধবকুণ্ড মৌলভীবাজার জেলার বড়লেখা উপজেলায়, দেশের সবচেয়ে পরিচিত জলপ্রপাতগুলোর একটি। পাথারিয়া পাহাড় থেকে গঙ্গামারা ছড়া নিচে পড়ে মাধবছড়া নামে এগিয়ে যায়। উচ্চতা নিয়ে সূত্রে মতভেদ: সাধারণত প্রায় ১৬২ ফুট (৪৯ মিটার) বলা হয়, পর্যটন বোর্ড/কিছু সূত্রে প্রায় ২০০ ফুট — নির্দিষ্ট একটি সংখ্যা নিশ্চিত বলে দাবি করা ঠিক নয়।\n- চারপাশে মাধবকুণ্ড ইকোপার্ক (প্রায় ৫০০ একর বলা হয়)। বর্ষায় পানি বেশি ও সৌন্দর্য বাড়ে, শীতে পানি কম থাকে। প্রবেশ ফি বদলাতে পারে — যাওয়ার আগে CHECK OFFICIAL করুন।",
+ "source": "Bangladesh Tourism Board Madhabkunda information (about 200 feet, one of highest) cross-checked with Daily Star/UNB (162 feet, Gangamara stream, Patharia Hill, Barlekha) Dec 2026; height dispute kept in chunk. Verified 2026-12-25; fee CHECK OFFICIAL."
+},
+{
+ "id": "life-national-botanical-garden-mirpur-dhaka-bd",
+ "topic": "দৈনন্দিন জীবন: জাতীয় উদ্ভিদ উদ্যান মিরপুর",
+ "keywords": [
+  "জাতীয় উদ্ভিদ উদ্যান মিরপুর টিকিট কত খোলার সময়",
+  "jatiyo udbhid udyan mirpur ticket koto kholar somoy",
+  "national botanical garden mirpur dhaka ticket hours",
+  "বোটানিক্যাল গার্ডেন চিড়িয়াখানার পাশে শিশু টিকিট",
+  "botanical garden chiriyakhanar pashe shishu ticket",
+  "বোটানিক্যাল গার্ডেন সকালের হাঁটার বার্ষিক কার্ড",
+  "botanical garden sokaler hatar barshik card"
+ ],
+ "text": "- জাতীয় উদ্ভিদ উদ্যান ঢাকার মিরপুরে, জাতীয় চিড়িয়াখানার পাশে; ১৯৬১ সালে প্রতিষ্ঠিত, বন অধিদপ্তরের অধীনে। চিড়িয়াখানা আর উদ্ভিদ উদ্যান আলাদা জায়গা, টিকিটও আলাদা।\n- টিকিট (পরিবেশ মন্ত্রণালয়ের সংশোধিত হার, ২০২৪-এর পর থেকে প্রতিবেদনে): ১২ বছরের বেশি ৩০ টাকা, ৬-১২ বছর ১৫ টাকা, ৫ বছর ও তার নিচে ফ্রি, বিদেশি ৫০০ টাকা; শিক্ষাপ্রতিষ্ঠানের দলগত হারও আছে। সকালের হাঁটার বার্ষিক কার্ড ৫০০ টাকা বলা হয়।\n- অনলাইন টিকিট myGov ই-টিকিটিংয়ে (eticketing.mygov.bd) পাওয়া যায়। খোলার সময় মৌসুমভেদে বদলায় এবং সূত্রে মতভেদ আছে — যাওয়ার আগে CHECK OFFICIAL করুন।",
+ "source": "Ministry of Environment Forest and Climate Change revised fees via Daily Star/Observer (adult Tk30, child 6-12 Tk15, under-5 free, foreign Tk500, morning-walker annual card Tk500) and New Age myGov e-ticketing launch, cross-checked Dec 2026. Verified 2026-12-25; hours CHECK OFFICIAL."
+},
+{
+ "id": "life-hatirjheel-dhaka-bd",
+ "topic": "দৈনন্দিন জীবন: হাতিরঝিল ঢাকা",
+ "keywords": [
+  "হাতিরঝিল নাম কেন হাতি গোসল ইতিহাস",
+  "hatirjheel nam keno hati gosol itihas",
+  "hatirjheel dhaka name elephant lake history opened 2013",
+  "হাতিরঝিল কত একর কবে চালু হয় রাজউক",
+  "hatirjheel koto ekor kobe chalu hoy rajuk",
+  "হাতিরঝিল পানি দূষণ কেন",
+  "hatirjheel pani dushon keno"
+ ],
+ "text": "- হাতিরঝিল ঢাকার মাঝখানের বড় জলাশয় ও লেকপাড়ের সড়ক-সেতু এলাকা। নামের ইতিহাস: ঔপনিবেশিক আমলে পিলখানার হাতিদের গোসলের জন্য এই ঝিল ব্যবহৃত হতো বলে 'হাতির ঝিল' নাম; হাতি যাওয়ার পথ থেকে এলিফ্যান্ট রোড/হাতিরপুল নামের কথাও বলা হয়।\n- দখল ও বর্জ্যে ভরে যাওয়া এলাকা উদ্ধারে হাতিরঝিল-বেগুনবাড়ি খাল সমন্বিত উন্নয়ন প্রকল্প (ECNEC অনুমোদন ২০০৭, রাজউক প্রধান সংস্থা) নেওয়া হয়; প্রায় ৩০২ একর প্রকল্প এলাকা জনসাধারণের জন্য খুলে দেওয়া হয় ২ জানুয়ারি ২০১৩।\n- বৃষ্টির পানি ধারণ ও যানজট কমানো ছিল উদ্দেশ্য, তবে পয়ঃবর্জ্যের কারণে পানি দূষণ এখনো বড় সমস্যা — লেকের পানিতে নামা/ব্যবহার নিরাপদ নয়।",
+ "source": "Daily Star Hatirjheel project history 1 Jan 2013 (RAJUK lead, ECNEC 28 Aug 2007) cross-checked with Dec 2026 guides (302 acres, opened 2 Jan 2013, elephant-bathing name origin, sewage pollution). Verified 2026-12-25."
+},
+{
+ "id": "heritage-curzon-hall-dhaka-university-bd",
+ "topic": "ঐতিহ্য: কার্জন হল ঢাকা বিশ্ববিদ্যালয়",
+ "keywords": [
+  "কার্জন হল কোথায় ইতিহাস ১৯০৪ লর্ড কার্জন",
+  "curzon hall kothay itihas 1904 lord curzon",
+  "curzon hall dhaka university history foundation 1904",
+  "কার্জন হল বিজ্ঞান অনুষদ জিন্নাহ ১৯৪৮ ভাষা আন্দোলন",
+  "curzon hall biggan onushod jinnah 1948 bhasha andolon",
+  "কার্জন হল লাল ইট ভবন ঢাকা বিশ্ববিদ্যালয় শাহবাগ",
+  "curzon hall lal it bhobon dhaka bishwabidyaloy shahbag"
+ ],
+ "text": "- কার্জন হল ঢাকার শাহবাগে ঢাকা বিশ্ববিদ্যালয়ের লাল ইটের ঐতিহাসিক ভবন, এখন বিজ্ঞান অনুষদের কেন্দ্র; এটি জাদুঘর নয়, এখানে নিয়মিত ক্লাস হয়।\n- ভাইসরয় লর্ড কার্জন ১৯০৪ সালের ফেব্রুয়ারিতে ভিত্তিপ্রস্তর দেন (তারিখ ১৪ না ১৯ ফেব্রুয়ারি তা নিয়ে সূত্রে মতভেদ), নির্মাণ শেষ হয় ১৯০৮-এ; ভবনটি টাউন হল না ঢাকা কলেজের লাইব্রেরি হিসেবে তৈরি তা নিয়েও ঐতিহাসিকদের মতভেদ আছে। ১৯১১-তে বঙ্গভঙ্গ রদ হলে ঢাকা কলেজ, ১৯২১-এ ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার পর বিজ্ঞান বিভাগ এখানে আসে।\n- ২৪ মার্চ ১৯৪৮ এখানে সমাবর্তনে জিন্নাহ উর্দুকে একমাত্র রাষ্ট্রভাষা বললে ছাত্ররা প্রতিবাদ করেন — ভাষা আন্দোলনের সূচনা পর্বের গুরুত্বপূর্ণ ঘটনা। স্থাপত্যে ইউরোপীয় ও মুঘল ধাঁচের মিশ্রণ (ইন্দো-সারাসেনিক) দেখা যায়।",
+ "source": "Banglapedia Curzon Hall (town hall origin, foundation 1904, Dhaka College 1911, university science section 1921, 1948 language refusal) cross-checked with Daily Star history (completed 1908, Jinnah 24 Mar 1948) Dec 2026; foundation-date dispute kept. Verified 2026-12-25."
+},
+{
+ "id": "craft-sericulture-silk-rajshahi-bd",
+ "topic": "শিল্প: রেশম চাষ ও রাজশাহী সিল্ক",
+ "keywords": [
+  "রেশম চাষ তুঁত গাছ রেশম পোকা রাজশাহী সিল্ক",
+  "reshom chash tut gach reshom poka rajshahi silk",
+  "sericulture mulberry silkworm rajshahi silk bangladesh",
+  "বাংলাদেশ রেশম উন্নয়ন বোর্ড কোথায় কাজ কী",
+  "bangladesh reshom unnoyon board kothay kaj ki",
+  "রাজশাহী সিল্ক জিআই পণ্য কবে",
+  "rajshahi silk gi ponno kobe"
+ ],
+ "text": "- রেশম চাষ মানে তুঁত গাছের পাতা খাইয়ে রেশম পোকা পালন করে গুটি থেকে রেশম সুতা তৈরি। রাজশাহী ঐতিহাসিকভাবে 'সিল্ক সিটি' নামে পরিচিত; রাজশাহী সিল্ক ২০১৭ সালে ভৌগোলিক নির্দেশক (GI) মর্যাদা পায় বলে প্রতিবেদনে বলা হয়।\n- বাংলাদেশ রেশম উন্নয়ন বোর্ড (BSDB) বস্ত্র ও পাট মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় রাজশাহীতে। ১৯৭৭-এর অধ্যাদেশে রেশম বোর্ড গঠিত হয়ে ১৯৭৮-এ কাজ শুরু করে; ২০১৩-এর আইনে গবেষণা ইনস্টিটিউট ও সিল্ক ফাউন্ডেশন মিলিয়ে বর্তমান বোর্ড হয়।\n- বোর্ডের কাজ: তুঁত চাষ ও রেশম পোকার জাত উন্নয়ন, রোগমুক্ত ডিম বিতরণ, প্রশিক্ষণ, গুটি থেকে সুতা ও বিপণনে সহায়তা। চাষ শুরু করতে চাইলে নিকটস্থ রেশম কেন্দ্র/বোর্ডে CHECK করুন — লাভের নিশ্চয়তা কেউ দিতে পারে না।",
+ "source": "Banglapedia Bangladesh Sericulture Board (Rajshahi, established 1978 under 1977 ordinance) and bdlaws ordinance text (repealed by BSDB Act 2013) cross-checked with Financial Express Sep 2025 (Rajshahi silk GI 2017, BSDB revival work). Verified 2026-12-25."
+},
+{
+ "id": "industry-rubber-plantation-bfidc-bd",
+ "topic": "শিল্প: রাবার বাগান ও BFIDC",
+ "keywords": [
+  "রাবার বাগান বাংলাদেশ কোথায় চট্টগ্রাম সিলেট টাঙ্গাইল",
+  "rubber bagan bangladesh kothay chottogram sylhet tangail",
+  "rubber plantation bangladesh bfidc estates chattogram sylhet tangail",
+  "রাবার গাছ থেকে ল্যাটেক্স কীভাবে সংগ্রহ হয়",
+  "rubber gach theke latex kivabe songroho hoy",
+  "বিএফআইডিসি কী কাজ বনশিল্প উন্নয়ন করপোরেশন",
+  "bfidc ki kaj bonoshilpo unnoyon corporation"
+ ],
+ "text": "- বাংলাদেশ বনশিল্প উন্নয়ন করপোরেশন (BFIDC) পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকায়; ১৯৫৯-এর অধ্যাদেশে শুরু, ১৯৭২-এ বর্তমান নাম। কাঠ ও বনজ পণ্যের পাশাপাশি সরকারি রাবার বাগান পরিচালনা এর বড় কাজ।\n- সরকারি রাবার বাগান মূলত চট্টগ্রাম, সিলেট ও টাঙ্গাইল-শেরপুর অঞ্চলের পাহাড়ি/অর্ধপাহাড়ি জমিতে; প্রতিবেদনে ১৮টি সরকারি বাগানের কথা বলা হয় (চট্টগ্রাম ৯, সিলেট ৪, টাঙ্গাইল ৫)। দেশে মোট রাবার বাগান ও উৎপাদনের হিসাব বছরভেদে বদলায় — সংখ্যা বলার আগে CHECK OFFICIAL করুন।\n- রাবার গাছের বাকলে নিয়ন্ত্রিত কাটা (ট্যাপিং) দিয়ে ল্যাটেক্স সংগ্রহ করে শিট রাবার তৈরি হয়; গাছ বড় হতে কয়েক বছর লাগে, তাই এটি দীর্ঘমেয়াদি বিনিয়োগ। বেসরকারি বাগানে কারিগরি সহায়তার জন্য BFIDC/রাবার বোর্ডে খোঁজ নিন।",
+ "source": "Banglapedia BFIDC (Ordinance 67 of 1959, renamed 1972, rubber plantations Chattogram/Sylhet/Mymensingh) cross-checked with Financial Express Oct 2026 (18 government plantations: Chattogram 9, Sylhet 4, Tangail 5; zones Chattogram, Sylhet, Tangail-Sherpur). Verified 2026-12-25; area/production figures CHECK OFFICIAL."
+},
+{
+ "id": "agriculture-betel-leaf-paan-boroj-bd",
+ "topic": "কৃষি: পান চাষ ও বরজ",
+ "keywords": [
+  "পান চাষ বরজ কীভাবে কখন লাগাতে হয়",
+  "pan chash boroj kivabe kokhon lagate hoy",
+  "betel leaf paan cultivation boroj planting bangladesh",
+  "বারি পান ১ ২ ৩ জাত মিঠা পান সাঁচি পান",
+  "bari pan 1 2 3 jat mitha pan sanchi pan",
+  "পান পাতা কতদিনে তোলা যায় বরজ কত বছর থাকে",
+  "pan pata kotodine tola jay boroj koto bochor thake"
+ ],
+ "text": "- পান (Piper betle) লতানো গাছের পাতা; বাংলাদেশে ছায়াঢাকা ঘেরা জায়গায় চাষ হয়, যাকে বরজ/বারইজ বলে — সাধারণত ১২-২০ শতক আকারের হয় বলে বাংলাপিডিয়ায় বলা আছে। সুপারি (গাছের ফল) আর পান (পাতা) আলাদা জিনিস।\n- DAE/BAMIS অনুযায়ী কাটিং লাগানোর সময় মে-সেপ্টেম্বর (খাসিয়া পান জুন-আগস্ট), বাঁশের খুঁটিতে লতা বেঁধে তোলা হয়। জাত: বারি পান-১, ২, ৩ এবং স্থানীয় মিঠা পান, সাঁচি পান, খাসিয়া পান ইত্যাদি।\n- লাগানোর প্রায় এক বছর পর পাতা তোলা শুরু হয় এবং বরজ কয়েক বছর ফলন দেয় — এটি মৌসুমি ফসল নয়, দীর্ঘমেয়াদি বিনিয়োগ। রোগ-পোকা ও সারের জন্য উপজেলা কৃষি অফিসে CHECK করুন; পান খাওয়া স্বাস্থ্যের জন্য ক্ষতিকর হতে পারে, বিশেষ করে জর্দা/সুপারিসহ।",
+ "source": "DAE BAMIS betel leaf crop page via Dec 2026 reports (planting May-Sep, Khasi pan Jun-Aug, BARI Pan-1/2/3) and Banglapedia betel garden (boroj 12-20 decimals, plucking after about one year, produces several years). Verified 2026-12-25."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
