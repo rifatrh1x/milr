@@ -1,3 +1,28 @@
+## 2026-12-25 — Morning research batch (1164 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1152 -> 1164):
+  Ahsan Manzil Pink Palace (Kumartoli, museum since 1992, closed
+  Thursday, Bangladeshi adult Tk40, CHECK OFFICIAL), Ratargul swamp
+  forest Sylhet (3,325.61 acres wider wetland, 504-acre sanctuary
+  2015, koroch, monsoon boat), Tanguar Haor Sunamganj (ECA 1999,
+  Ramsar site 1031 in 2000, mother fishery), Nijhum Dwip Noakhali
+  (national park 8 Apr 2001, marine protected area 2019, deer counts
+  disputed), Kaptai Lake and dam Rangamati (1957-1962, only
+  hydroelectric station 230 MW, about 100,000 displaced), Lawachara
+  National Park Sreemangal (1,250 ha, declared 7 July 1996, hoolock
+  gibbon), Central Shaheed Minar Dhaka (1952, Hamidur Rahman and
+  Novera Ahmed, inaugurated 21 Feb 1963, 14 m), Liberation War Museum
+  Agargaon (closed Sunday, Bangladeshi adult Tk50, CHECK OFFICIAL),
+  Waqf Administration (Ordinance 1962, enrolment section 47, transfer
+  bar section 56), organ donation law (Act 1999 amended 2018, living
+  donors only close relatives, sale prohibited, first brain-dead
+  donation 19 Jan 2023), Tangail saree GI (DPDT recognition Feb 2024,
+  India GI challenge continuing after Madras High Court 20 Nov 2026),
+  Bangladesh National Zoo Mirpur (closed Sunday, general Tk50,
+  student Tk25, CHECK OFFICIAL).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-25-am/.
+
 ## 2026-12-24 — Afternoon research batch (1152 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1140 -> 1152):
