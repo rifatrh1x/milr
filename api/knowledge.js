@@ -18238,6 +18238,7 @@ const CHUNKS = [
  "id": "craft-tangail-saree-gi-bd",
  "topic": "কারুশিল্প: টাঙ্গাইল শাড়ি জিআই পণ্য (Tangail saree GI)",
  "keywords": [
+  "টাঙ্গাইল শাড়ি জিআই",
   "টাঙ্গাইল শাড়ি জিআই পণ্য কবে স্বীকৃতি পায়",
   "tangail saree gi product bangladesh dpdt february 2024",
   "tangail shari gi ponno kobe shikriti pay",
@@ -18253,6 +18254,7 @@ const CHUNKS = [
  "id": "life-national-zoo-mirpur-dhaka-bd",
  "topic": "দৈনন্দিন জীবন: জাতীয় চিড়িয়াখানা মিরপুর (Bangladesh National Zoo)",
  "keywords": [
+  "জাতীয় চিড়িয়াখানা কোথায়",
   "জাতীয় চিড়িয়াখানা টিকিট কত বন্ধ কোন দিন মিরপুর",
   "bangladesh national zoo mirpur ticket 50 closed sunday",
   "jatiyo chiriyakhana ticket koto bondho kon din mirpur",
@@ -18706,6 +18708,258 @@ const CHUNKS = [
  ],
  "text": "- অভ্র কিবোর্ড (Avro Keyboard) OmicronLab-এর ফ্রি বাংলা টাইপিং সফটওয়্যার, প্রথম প্রকাশ ২৬ মার্চ ২০০৩, তৈরি করেন মেহদী হাসান খান। অভ্র ফনেটিকে ইংরেজি অক্ষরে উচ্চারণ অনুযায়ী লিখলেই বাংলা হয় (যেমন ami = আমি), মুখস্থ লেআউট লাগে না।\n- মূল পার্থক্য এনকোডিংয়ে: অভ্র ইউনিকোড বাংলা তৈরি করে, যা ফোন-ওয়েবসাইট-সব আধুনিক সফটওয়্যারে চলে। ঐতিহ্যবাহী বিজয় লেখা ASCII-ভিত্তিক, সুতন্বীএমজে (SutonnyMJ) জাতীয় বিজয় ফন্ট ছাড়া ইংরেজি অক্ষরের মতো দেখায়; বিজয় নির্দিষ্ট লেআউটে টাইপ করতে হয় এবং এটি বাণিজ্যিক সফটওয়্যার।\n- ওয়েব/ফেসবুক/সাধারণ কাজে ইউনিকোড (অভ্র/Gboard) ব্যবহার করুন; অফিস/ছাপাখানা বিজয় চাইলে ইউনিকোড থেকে বিজয়ে রূপান্তর করে নিতে হয়। অভ্র শুধু অফিসিয়াল omicronlab.com থেকে নামান, অজানা সাইটের কপি নয়।",
  "source": "Avro Keyboard history cross-checked Dec 2026 (OmicronLab, Mehdi Hasan Khan, first released 26 Mar 2003, free phonetic Unicode) and Bijoy comparison (Ananda Computers fixed layout, ASCII SutonnyMJ fonts, commercial). Verified 2026-12-26."
+},
+{
+ "id": "culture-bangla-academy-dhaka-bd",
+ "topic": "সংস্কৃতি: বাংলা একাডেমি ঢাকা",
+ "keywords": [
+  "বাংলা একাডেমি কি কোথায় বর্ধমান হাউস শাহবাগ",
+  "bangla academy ki kothay burdwan house shahbagh",
+  "bangla academy established 1955 language regulator burdwan house",
+  "বাংলা একাডেমি কবে প্রতিষ্ঠিত ভাষা আন্দোলন",
+  "bangla academy kobe protisthito bhasha andolon",
+  "বাংলা একাডেমি সাহিত্য পুরস্কার কবে চালু",
+  "bangla academy sahitya puroskar kobe chalu",
+  "বাংলা একাডেমি আর শিল্পকলা একাডেমি পার্থক্য",
+  "bangla academy ar shilpakala academy parthokko",
+  "বাংলা একাডেমি কি",
+  "bangla academy ki",
+  "বাংলা একাডেমি কোথায়",
+  "bangla academy kothay"
+ ],
+ "text": "- বাংলা একাডেমি বাংলাদেশের বাংলা ভাষার জাতীয় প্রতিষ্ঠান/ভাষা নিয়ন্ত্রক, ঢাকার শাহবাগে বর্ধমান হাউসে (ঢাকা বিশ্ববিদ্যালয় ও সোহরাওয়ার্দী উদ্যানের পাশে)। ওয়েবসাইট banglaacademy.gov.bd। শিল্পকলা একাডেমির সঙ্গে গুলাবেন না — বাংলা একাডেমি ভাষা-সাহিত্য নিয়ে, শিল্পকলা চারু ও পরিবেশন শিল্প নিয়ে।\n- ১৯৫২-র ভাষা আন্দোলনের ফল হিসেবে ৩ ডিসেম্বর ১৯৫৫ তৎকালীন মুখ্যমন্ত্রী আবু হোসেন সরকার এটি উদ্বোধন করেন; প্রথম পরিচালক ড. মুহম্মদ এনামুল হক (১ ডিসেম্বর ১৯৫৬)। ১৯৫৭-র আইনে স্বায়ত্তশাসিত হয়।\n- কাজ: বাংলা ভাষা-সাহিত্য-সংস্কৃতি গবেষণা, অভিধান/বই প্রকাশ, অনুবাদ, গ্রন্থাগার, অমর একুশে গ্রন্থমেলা আয়োজন। বাংলা একাডেমি সাহিত্য পুরস্কার চালু ১৯৬০ সালে। বর্তমান মহাপরিচালক/কার্যক্রম বদলাতে পারে — CHECK OFFICIAL banglaacademy.gov.bd।",
+ "source": "Banglapedia Bangla Academy (founded 3 Dec 1955 Burdwan House, first director Enamul Haq 1 Dec 1956, Act 1957) and Dec 2026 cross-checks (language regulator, Shahbagh, literary award 1960). Verified 2026-12-26."
+},
+{
+ "id": "culture-ekushey-book-fair-dhaka-bd",
+ "topic": "সংস্কৃতি: অমর একুশে গ্রন্থমেলা বইমেলা",
+ "keywords": [
+  "একুশে বইমেলা কবে কোথায় বাংলা একাডেমি সোহরাওয়ার্দী উদ্যান",
+  "ekushey boimela kobe kothay bangla academy suhrawardy udyan",
+  "amar ekushey book fair february bangla academy free entry",
+  "বইমেলা কে শুরু করেন চিত্তরঞ্জন সাহা মুক্তধারা ১৯৭২",
+  "boimela ke shuru koren chittaranjan saha muktadhara 1972",
+  "একুশে বইমেলায় ঢুকতে টিকিট লাগে কিনা",
+  "ekushey boimelay dhukte ticket lage kina",
+  "বইমেলা ২০২৭ কবে হবে জানুয়ারি",
+  "boimela 2027 kobe hobe january",
+  "একুশে বইমেলা কি",
+  "ekushey boimela ki",
+  "বইমেলা কবে",
+  "boimela kobe"
+ ],
+ "text": "- অমর একুশে গ্রন্থমেলা (একুশে বইমেলা) বাংলাদেশের সবচেয়ে বড় বইমেলা, সাধারণত ফেব্রুয়ারি মাসজুড়ে বাংলা একাডেমি প্রাঙ্গণ ও সোহরাওয়ার্দী উদ্যানে হয়, প্রবেশ ফ্রি। ২১ ফেব্রুয়ারি ১৯৫২-র ভাষা শহীদদের স্মরণে নাম।\n- শুরু: ২১ ফেব্রুয়ারি ১৯৭২ প্রকাশক চিত্তরঞ্জন সাহা (মুক্তধারা) বাংলা একাডেমিতে মাদুর পেতে প্রায় ৩২-৩৩টি বই সাজান; বাংলা একাডেমি আনুষ্ঠানিক দায়িত্ব নেয় ১৯৭৮-এ, প্রথম আনুষ্ঠানিক 'অমর একুশে গ্রন্থমেলা' ১৯৮৪-তে।\n- তারিখ প্রতি বছর বদলাতে পারে (নির্বাচন/রমজান ইত্যাদি) — যাওয়ার আগে CHECK OFFICIAL banglaacademy.gov.bd। ডিসেম্বর ২০২৬-এর খবরে ২০২৭-র মেলা জানুয়ারিতে শুরুর ঘোষণা এসেছে, সেটিও অফিসিয়াল নোটিশে নিশ্চিত করুন।",
+ "source": "Ekushey Book Fair history cross-checked Dec 2026 (Chittaranjan Saha mat 21 Feb 1972 about 32-33 books, Academy charge 1978, first official Amar Ekushey Grantha Mela 1984, February, free entry; 2027 January shift reported). Verified 2026-12-26."
+},
+{
+ "id": "culture-shilpakala-academy-dhaka-bd",
+ "topic": "সংস্কৃতি: বাংলাদেশ শিল্পকলা একাডেমি",
+ "keywords": [
+  "শিল্পকলা একাডেমি কি কোথায় সেগুনবাগিচা ঢাকা",
+  "shilpakala academy ki kothay segunbagicha dhaka",
+  "bangladesh shilpakala academy established 1974 fine performing arts",
+  "শিল্পকলা একাডেমি কবে প্রতিষ্ঠিত ১৯৭৪",
+  "shilpakala academy kobe protisthito 1974",
+  "শিল্পকলা একাডেমিতে নাটক গান নাচ শেখা যায় কিনা",
+  "shilpakala academy te natok gan nach shekha jay kina",
+  "শিল্পকলা একাডেমি আর বাংলা একাডেমি এক কিনা",
+  "shilpakala academy ar bangla academy ek kina",
+  "শিল্পকলা একাডেমি কি",
+  "shilpakala academy ki",
+  "শিল্পকলা একাডেমি কোথায়",
+  "shilpakala academy kothay"
+ ],
+ "text": "- বাংলাদেশ শিল্পকলা একাডেমি দেশের জাতীয় চারুকলা ও পরিবেশন শিল্পের প্রতিষ্ঠান, প্রধান কার্যালয় ঢাকার সেগুনবাগিচায়, সংস্কৃতি বিষয়ক মন্ত্রণালয়ের অধীনে। ওয়েবসাইট shilpakala.gov.bd। বাংলা একাডেমি (ভাষা-সাহিত্য) থেকে আলাদা।\n- প্রতিষ্ঠা ১৯ ফেব্রুয়ারি ১৯৭৪, সংসদের আইনে; প্রথম মহাপরিচালক ড. মস্তফা নূরউল ইসলাম। পরে আইন সংশোধিত হয়েছে (১৯৮৯ ইত্যাদি)।\n- কাজ: নাটক, সংগীত, নৃত্য, চারুকলা, লোকসংস্কৃতি নিয়ে প্রশিক্ষণ, প্রদর্শনী, উৎসব ও জেলা শাখার মাধ্যমে সারা দেশে সাংস্কৃতিক কার্যক্রম। কোর্স/ভর্তি/অনুষ্ঠানের সময় বদলায় — CHECK OFFICIAL shilpakala.gov.bd।",
+ "source": "Banglapedia Bangladesh Shilpakala Academy (Segunbagicha, set up 1974 by Act of Parliament, Ministry of Cultural Affairs) and Dec 2026 cross-checks (19 Feb 1974, first DG Mustafa Noor-Ul Islam). Verified 2026-12-26."
+},
+{
+ "id": "media-bangladesh-betar-radio-bd",
+ "topic": "গণমাধ্যম: বাংলাদেশ বেতার রেডিও",
+ "keywords": [
+  "বাংলাদেশ বেতার কি সরকারি রেডিও আগারগাঁও",
+  "bangladesh betar ki sorkari radio agargaon",
+  "bangladesh betar history 1939 all india radio dhaka",
+  "বাংলাদেশ বেতার কবে শুরু ১৯৩৯ নাজিমুদ্দিন রোড",
+  "bangladesh betar kobe shuru 1939 nazimuddin road",
+  "স্বাধীন বাংলা বেতার কেন্দ্র কালুরঘাট ১৯৭১ কি",
+  "swadhin bangla betar kendra kalurghat 1971 ki",
+  "বাংলাদেশ বেতার আর বিটিভি পার্থক্য",
+  "bangladesh betar ar btv parthokko",
+  "বাংলাদেশ বেতার কি",
+  "bangladesh betar ki",
+  "বেতার কবে শুরু",
+  "betar kobe shuru"
+ ],
+ "text": "- বাংলাদেশ বেতার রাষ্ট্রীয় রেডিও সম্প্রচার সংস্থা, সদর দপ্তর ঢাকার আগারগাঁও জাতীয় সম্প্রচার ভবনে (১৯৮৩ থেকে)। বিটিভি টেলিভিশন, বেতার রেডিও — দুটি আলাদা সরকারি সংস্থা।\n- শুরু ১৬ ডিসেম্বর ১৯৩৯, পুরান ঢাকার নাজিমুদ্দিন রোডের ভাড়া বাড়িতে অল ইন্ডিয়া রেডিওর ঢাকা কেন্দ্র হিসেবে (ঢাকা ধ্বনি বিস্তার কেন্দ্র, ৫ কিলোওয়াট ট্রান্সমিটার কল্যাণপুরে)। ১৯৪৭-এর পর রেডিও পাকিস্তান, ১৯৬০-এ শাহবাগ ভবনে যায়।\n- ১৯৭১-এ চট্টগ্রাম কালুরঘাট থেকে স্বাধীন বাংলা বিপ্লবী বেতার কেন্দ্র/স্বাধীন বাংলা বেতার কেন্দ্র স্বাধীনতার ঘোষণা ও মুক্তিযুদ্ধের খবর প্রচার করে; ৬ ডিসেম্বর ১৯৭১ নাম হয় বাংলাদেশ বেতার (১৯৭৫-৯৬ রেডিও বাংলাদেশ)। অনুষ্ঠান/ফ্রিকোয়েন্সি CHECK OFFICIAL betar.gov.bd।",
+ "source": "Banglapedia Radio (Dhaka station on air 16 Dec 1939 Nazimuddin Road, 5kW Kallyanpur, Shahbagh house 8 Feb 1960, Kalurghat Swadhin Bangla Biplobi Betar Kendra) and Dec 2026 cross-checks (renamed Bangladesh Betar 6 Dec 1971, Agargaon 1983). Verified 2026-12-26."
+},
+{
+ "id": "media-bangladesh-television-btv-bd",
+ "topic": "গণমাধ্যম: বাংলাদেশ টেলিভিশন বিটিভি",
+ "keywords": [
+  "বিটিভি কি বাংলাদেশ টেলিভিশন সরকারি চ্যানেল রামপুরা",
+  "btv ki bangladesh television sorkari channel rampura",
+  "bangladesh television btv first broadcast 25 december 1964",
+  "বিটিভি কবে শুরু ১৯৬৪ পাইলট টেলিভিশন ঢাকা",
+  "btv kobe shuru 1964 pilot television dhaka",
+  "বিটিভি রঙিন সম্প্রচার কবে শুরু ১৯৮০",
+  "btv rongin somprochar kobe shuru 1980",
+  "বিটিভি আর বাংলাদেশ বেতার এক কিনা",
+  "btv ar bangladesh betar ek kina",
+  "বিটিভি কি",
+  "btv ki",
+  "বিটিভি কবে শুরু",
+  "btv kobe shuru"
+ ],
+ "text": "- বাংলাদেশ টেলিভিশন (বিটিভি) রাষ্ট্রীয় টেলিভিশন নেটওয়ার্ক, সদর দপ্তর ঢাকার রামপুরায় (৬ মার্চ ১৯৭৫ থেকে), ওয়েবসাইট btv.gov.bd। বাংলাদেশ বেতার রেডিও, বিটিভি টিভি — আলাদা।\n- প্রথম সম্প্রচার ২৫ ডিসেম্বর ১৯৬৪, তৎকালীন পূর্ব পাকিস্তানে ডিআইটি ভবন (বর্তমান রাজউক ভবন) থেকে 'পাইলট টেলিভিশন ঢাকা' নামে, ৩০০ ওয়াট ট্রান্সমিটারে প্রায় ১৬ কিমি এলাকায়। স্বাধীনতার পর নাম বাংলাদেশ টেলিভিশন।\n- রঙিন সম্প্রচার শুরু ডিসেম্বর ১৯৮০-তে; স্যাটেলাইট চ্যানেল বিটিভি ওয়ার্ল্ড ২০০৪-এ। অনুষ্ঠানসূচি/লাইভ দেখা CHECK OFFICIAL btv.gov.bd।",
+ "source": "Banglapedia Television (first transmission 25 Dec 1964 DIT building 300W about 16km, Rampura 6 Mar 1975, colour 1980) and Dec 2026 cross-checks (BTV World 2004, btv.gov.bd). Verified 2026-12-26."
+},
+{
+ "id": "media-bfdc-film-development-bd",
+ "topic": "গণমাধ্যম: বিএফডিসি চলচ্চিত্র উন্নয়ন করপোরেশন",
+ "keywords": [
+  "বিএফডিসি কি এফডিসি তেজগাঁও চলচ্চিত্র",
+  "bfdc ki fdc tejgaon cholochitro",
+  "bangladesh film development corporation bfdc established 1957 tejgaon",
+  "এফডিসি কবে প্রতিষ্ঠিত ১৯৫৭ শেখ মুজিবুর রহমান বিল",
+  "fdc kobe protisthito 1957 sheikh mujibur rahman bill",
+  "বাংলাদেশের প্রথম সবাক চলচ্চিত্র মুখ ও মুখোশ কবে",
+  "bangladesher prothom sobak cholochitro mukh o mukhosh kobe",
+  "বিএফডিসি আর চলচ্চিত্র সার্টিফিকেশন বোর্ড পার্থক্য",
+  "bfdc ar cholochitro certification board parthokko",
+  "বিএফডিসি কি",
+  "bfdc ki",
+  "এফডিসি কোথায়",
+  "fdc kothay"
+ ],
+ "text": "- বাংলাদেশ চলচ্চিত্র উন্নয়ন করপোরেশন (বিএফডিসি/এফডিসি) রাষ্ট্রীয় চলচ্চিত্র প্রতিষ্ঠান, ঢাকার তেজগাঁওয়ে স্টুডিও/শুটিং ফ্লোরসহ। এটি সিনেমা বানানোর সুযোগ-সুবিধা দেয়; ছবির সেন্সর/সার্টিফিকেট দেওয়া আলাদা বোর্ডের কাজ, দুটো গুলাবেন না।\n- পূর্ব পাকিস্তান চলচ্চিত্র উন্নয়ন করপোরেশন হিসেবে প্রতিষ্ঠা ১৯৫৭ সালে (৩ এপ্রিল ১৯৫৭ বিল/আইন প্রসঙ্গ, তৎকালীন শিল্পমন্ত্রী শেখ মুজিবুর রহমান বিলটি তোলেন); স্বাধীনতার পর নাম বিএফডিসি।\n- এই অঞ্চলের প্রথম বাংলা সবাক চলচ্চিত্র 'মুখ ও মুখোশ' মুক্তি পায় ১৯৫৬ সালে, এফডিসি প্রতিষ্ঠার আগের বছর। বর্তমান ভাড়া/সুবিধা/আধুনিকায়ন প্রকল্পের অবস্থা বদলায় — CHECK OFFICIAL bfdc.gov.bd।",
+ "source": "Film Development Corporation Act 1957 (bdcode) and Dec 2026 cross-checks (EPFDC 3 Apr 1957 bill by Sheikh Mujibur Rahman, Tejgaon, renamed BFDC after independence; Mukh o Mukhosh 1956 first Bengali sound film). Verified 2026-12-26."
+},
+{
+ "id": "sports-sher-e-bangla-stadium-mirpur-bd",
+ "topic": "খেলা: শের-ই-বাংলা জাতীয় ক্রিকেট স্টেডিয়াম মিরপুর",
+ "keywords": [
+  "মিরপুর স্টেডিয়াম শের-ই-বাংলা জাতীয় ক্রিকেট স্টেডিয়াম ধারণক্ষমতা",
+  "mirpur stadium sher e bangla jatiya cricket stadium dharonkhomota",
+  "sher e bangla national cricket stadium mirpur capacity 25416",
+  "মিরপুরে প্রথম ওয়ানডে টেস্ট টি-টোয়েন্টি কবে",
+  "mirpur e prothom odi test t20 kobe",
+  "মিরপুর স্টেডিয়াম কার নামে একে ফজলুল হক",
+  "mirpur stadium kar name ak fazlul huq",
+  "মিরপুর স্টেডিয়াম আর জাতীয় স্টেডিয়াম পার্থক্য",
+  "mirpur stadium ar jatiya stadium parthokko",
+  "মিরপুর স্টেডিয়াম কোথায়",
+  "mirpur stadium kothay",
+  "শের-ই-বাংলা স্টেডিয়াম ধারণক্ষমতা কত",
+  "sher e bangla stadium dharonkhomota koto"
+ ],
+ "text": "- শের-ই-বাংলা জাতীয় ক্রিকেট স্টেডিয়াম (মিরপুর স্টেডিয়াম) ঢাকার মিরপুরে বাংলাদেশ ক্রিকেট দলের প্রধান হোম ভেন্যু, পরিচালনায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি), ধারণক্ষমতা প্রায় ২৫,৪১৬ (তালিকাভুক্ত হিসাব)। নাম শের-ই-বাংলা এ কে ফজলুল হকের নামে। মতিঝিল/গুলিস্তানের জাতীয় স্টেডিয়াম (ফুটবল) থেকে আলাদা।\n- মাঠটি আগে ফুটবলের জন্য তৈরি (১৯৮০-র দশকের শেষে), বিসিবি ২০০৪-এ নিয়ে ক্রিকেটের জন্য সাজায়। প্রথম ওয়ানডে ৮ ডিসেম্বর ২০০৬ (বাংলাদেশ-জিম্বাবুয়ে), প্রথম টেস্ট ২৫ মে ২০০৭ (ভারত), প্রথম টি-টোয়েন্টি আন্তর্জাতিক ১১ অক্টোবর ২০১১ (ওয়েস্ট ইন্ডিজ)।\n- ২০১১ বিশ্বকাপ, এশিয়া কাপ ও বেশিরভাগ বিপিএল ম্যাচ এখানে হয়েছে। টিকিট/ম্যাচের তারিখ CHECK OFFICIAL tigercricket.com.bd (বিসিবি)।",
+ "source": "Sher-e-Bangla National Cricket Stadium records cross-checked Dec 2026 (Mirpur, capacity 25,416, BCB operator, named for A K Fazlul Huq, first ODI 8 Dec 2006, first Test 25 May 2007, first T20I 11 Oct 2011). Verified 2026-12-26."
+},
+{
+ "id": "sports-national-stadium-dhaka-bd",
+ "topic": "খেলা: জাতীয় স্টেডিয়াম ঢাকা বঙ্গবন্ধু স্টেডিয়াম",
+ "keywords": [
+  "জাতীয় স্টেডিয়াম ঢাকা বঙ্গবন্ধু জাতীয় স্টেডিয়াম নাম বদল",
+  "jatiya stadium dhaka bangabandhu jatiya stadium nam bodol",
+  "national stadium dhaka formerly bangabandhu national stadium renamed 2025",
+  "বঙ্গবন্ধু স্টেডিয়ামের ধারণক্ষমতা কত ফুটবল",
+  "bangabandhu stadium er dharonkhomota koto football",
+  "ঢাকা স্টেডিয়াম কবে তৈরি ১৯৫৪ মতিঝিল",
+  "dhaka stadium kobe toiri 1954 motijheel",
+  "জাতীয় স্টেডিয়াম আর মিরপুর স্টেডিয়াম এক কিনা",
+  "jatiya stadium ar mirpur stadium ek kina",
+  "বঙ্গবন্ধু স্টেডিয়াম এখন কি নাম",
+  "bangabandhu stadium ekhon ki nam",
+  "জাতীয় স্টেডিয়াম কোথায়",
+  "jatiya stadium kothay"
+ ],
+ "text": "- ঢাকার জাতীয় স্টেডিয়াম মতিঝিল/গুলিস্তান এলাকায়, বাংলাদেশ জাতীয় ফুটবল দলের হোম ভেন্যু। মিরপুরের শের-ই-বাংলা ক্রিকেট স্টেডিয়াম থেকে আলাদা — এখানে এখন মূলত ফুটবল হয়।\n- তৈরি ১৯৫৪ সালে ঢাকা স্টেডিয়াম নামে (আগে ক্রিকেটও হতো), ১৯৯৮-২০২৪ নাম ছিল বঙ্গবন্ধু জাতীয় স্টেডিয়াম। ১৫ ফেব্রুয়ারি ২০২৫ জাতীয় ক্রীড়া পরিষদ নাম বদলে 'জাতীয় স্টেডিয়াম, ঢাকা' করে।\n- ২০২১-২৫ সংস্কারের পর ধারণক্ষমতা তালিকায় প্রায় ২২,৪০০ (কিছু খবরে প্রায় ২২,০০০ বলা হয়), আগে ছিল প্রায় ৫৫,০০০ পর্যন্ত। ম্যাচ/টিকিট CHECK OFFICIAL বাংলাদেশ ফুটবল ফেডারেশন/জাতীয় ক্রীড়া পরিষদ।",
+ "source": "National Stadium Dhaka records and Feb-Apr 2025 reports cross-checked Dec 2026 (built 1954 Dhaka Stadium, Bangabandhu National Stadium 1998-2024, renamed National Stadium Dhaka 15 Feb 2025 by NSC, capacity about 22,400 listing vs 22,000 reports). Verified 2026-12-26."
+},
+{
+ "id": "sports-bpl-cricket-league-bd",
+ "topic": "খেলা: বিপিএল বাংলাদেশ প্রিমিয়ার লিগ ক্রিকেট",
+ "keywords": [
+  "বিপিএল কি বাংলাদেশ প্রিমিয়ার লিগ ক্রিকেট টি-টোয়েন্টি",
+  "bpl ki bangladesh premier league cricket t20",
+  "bangladesh premier league bpl first edition 2012 dhaka gladiators",
+  "বিপিএল প্রথম আসর কবে চ্যাম্পিয়ন কে",
+  "bpl prothom asor kobe champion ke",
+  "বিপিএল সবচেয়ে বেশি শিরোপা কুমিল্লা ভিক্টোরিয়ান্স",
+  "bpl sobcheye beshi shiropa comilla victorians",
+  "বিপিএল আর ফুটবল লিগ পার্থক্য",
+  "bpl ar football league parthokko",
+  "বিপিএল কি",
+  "bpl ki",
+  "বিপিএল কবে শুরু",
+  "bpl kobe shuru"
+ ],
+ "text": "- বিপিএল (বাংলাদেশ প্রিমিয়ার লিগ) বাংলাদেশ ক্রিকেট বোর্ডের (বিসিবি) ফ্র্যাঞ্চাইজি টি-টোয়েন্টি ক্রিকেট লিগ — ফুটবল লিগ নয়, নাম মিললেও আলাদা।\n- বিসিবি ২০১১-তে গঠন করে, প্রথম আসর ফেব্রুয়ারি ২০১২-তে ছয় দল নিয়ে; প্রথম চ্যাম্পিয়ন ঢাকা গ্ল্যাডিয়েটর্স (ফাইনালে বরিশাল বার্নার্সকে হারায়)। সবচেয়ে বেশি শিরোপা কুমিল্লা ভিক্টোরিয়ান্সের, ৪টি (ডিসেম্বর ২০২৬ পর্যন্ত হিসাব)।\n- দল/মালিক/নাম আসরভেদে বদলায়, কোনো আসর বন্ধ থাকতেও পারে — পরের আসর, দল ও সূচি CHECK OFFICIAL বিসিবি tigercricket.com.bd। ডিসেম্বর ২০২৬-এর খবরে ২০২৬-২৭ আসর না হওয়ার ঘোষণা এসেছে, অফিসিয়াল নোটিশে নিশ্চিত করুন।",
+ "source": "Bangladesh Premier League records cross-checked Dec 2026 (BCB formed 2011, first edition Feb 2012 six teams, Dhaka Gladiators first champions, Comilla Victorians 4 titles; 2026-27 pause reported Aug 2026). Verified 2026-12-26."
+},
+{
+ "id": "people-shakib-al-hasan-cricketer-bd",
+ "topic": "বিখ্যাত ব্যক্তি: সাকিব আল হাসান ক্রিকেটার",
+ "keywords": [
+  "সাকিব আল হাসান কে জন্ম মাগুরা অলরাউন্ডার",
+  "shakib al hasan ke jonmo magura all rounder",
+  "shakib al hasan born 24 march 1987 magura bangladesh",
+  "সাকিব আল হাসান মোট রান উইকেট আন্তর্জাতিক",
+  "shakib al hasan mot run wicket antorjatik",
+  "সাকিব ২০১৯ বিশ্বকাপ ৬০৬ রান ১১ উইকেট",
+  "shakib 2019 bishwacup 606 run 11 wicket",
+  "সাকিব আইসিসি এক নম্বর অলরাউন্ডার তিন ফরম্যাট",
+  "shakib icc ek nombor all rounder tin format",
+  "সাকিব আল হাসান কে",
+  "shakib al hasan ke",
+  "সাকিবের বাড়ি কোথায়",
+  "shakiber bari kothay"
+ ],
+ "text": "- সাকিব আল হাসান বাংলাদেশের ক্রিকেটার ও সাবেক অধিনায়ক, বাঁহাতি ব্যাটার ও ধীর বাঁহাতি অর্থোডক্স স্পিনার (অলরাউন্ডার)। জন্ম ২৪ মার্চ ১৯৮৭, মাগুরায়।\n- আন্তর্জাতিক অভিষেক: ওয়ানডে ৬ আগস্ট ২০০৬ (জিম্বাবুয়ে), টেস্ট ১৮ মে ২০০৭ (ভারত)। ডিসেম্বর ২০২৬ পর্যন্ত তালিকাভুক্ত হিসাব: ৪৪৭ আন্তর্জাতিক ম্যাচে ১৪,৭৩০ রান ও ৭১২ উইকেট; শেষ আন্তর্জাতিক ম্যাচ অক্টোবর ২০২৪-এ — বর্তমান অবস্থা বদলালে CHECK OFFICIAL বিসিবি/আইসিসি।\n- তিন ফরম্যাটেই একসঙ্গে আইসিসি র‍্যাঙ্কিংয়ে এক নম্বর অলরাউন্ডার হওয়া একমাত্র ক্রিকেটার (জানুয়ারি ২০১৫)। ২০১৯ বিশ্বকাপে ৬০৬ রান ও ১১ উইকেট নেন।",
+ "source": "Shakib Al Hasan career records cross-checked Dec 2026 (born 24 Mar 1987 Magura, ODI debut 6 Aug 2006, Test debut 18 May 2007, 447 internationals 14,730 runs 712 wickets, ICC No.1 all-rounder all formats Jan 2015, 2019 World Cup 606 runs 11 wickets). Verified 2026-12-26."
+},
+{
+ "id": "tech-bangladesh-satellite-1-bs1-bd",
+ "topic": "প্রযুক্তি: বাংলাদেশ স্যাটেলাইট-১ বঙ্গবন্ধু স্যাটেলাইট",
+ "keywords": [
+  "বাংলাদেশ স্যাটেলাইট-১ বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ ২০১৮",
+  "bangladesh satellite 1 bangabandhu satellite 1 utkhepon 2018",
+  "bangladesh satellite-1 bs-1 launched 12 may 2018 spacex falcon 9",
+  "বাংলাদেশের প্রথম স্যাটেলাইট কবে কোথা থেকে উৎক্ষেপণ",
+  "bangladesher prothom satellite kobe kotha theke utkhepon",
+  "বঙ্গবন্ধু স্যাটেলাইটের নাম বদলে বাংলাদেশ স্যাটেলাইট কেন",
+  "bangabandhu satellite er nam bodle bangladesh satellite keno",
+  "স্যাটেলাইট কে পরিচালনা করে বিএসসিএল",
+  "satellite ke porichalona kore bscl",
+  "বাংলাদেশের স্যাটেলাইট আছে কিনা",
+  "bangladesher satellite ache kina",
+  "বঙ্গবন্ধু স্যাটেলাইট কি",
+  "bangabandhu satellite ki"
+ ],
+ "text": "- হ্যাঁ, বাংলাদেশের নিজের যোগাযোগ স্যাটেলাইট আছে: বাংলাদেশ স্যাটেলাইট-১ (BS-1), উৎক্ষেপণের সময় নাম ছিল বঙ্গবন্ধু স্যাটেলাইট-১। ২৩ ফেব্রুয়ারি ২০২৫ থেকে সরকারি নাম বাংলাদেশ স্যাটেলাইট-১ (খবর অনুযায়ী)।\n- উৎক্ষেপণ ১২ মে ২০১৮ বাংলাদেশ সময় রাত ২:১৪-এ (১১ মে যুক্তরাষ্ট্রের স্থানীয় সময়), ফ্লোরিডার কেনেডি স্পেস সেন্টার থেকে স্পেসএক্স ফ্যালকন ৯ রকেটে। তৈরি করেছে থ্যালেস অ্যালেনিয়া স্পেস, কক্ষপথ ১১৯.১ ডিগ্রি পূর্ব, ভূস্থির কক্ষপথে প্রায় ৩৬,০০০ কিমি ওপরে।\n- পরিচালনা করে রাষ্ট্রীয় বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (BSCL); কাজ টিভি সম্প্রচার, VSAT/ব্রডব্যান্ড ও জরুরি যোগাযোগে ধারণক্ষমতা দেওয়া। নকশা-আয়ু প্রায় ১৫ বছর বলা হয়, এটি গ্যারান্টি নয় — বর্তমান সেবা CHECK OFFICIAL BSCL।",
+ "source": "Banglapedia Bangabandhu Satellite-1 and Dec 2026 cross-checks (launched 12 May 2018 Bangladesh time Kennedy Space Center SpaceX Falcon 9, Thales Alenia Space, 119.1E, operated by BSCL, renamed Bangladesh Satellite-1 effective 23 Feb 2025 reported). Verified 2026-12-26."
+},
+{
+ "id": "culture-taka-museum-bangladesh-bank-bd",
+ "topic": "সংস্কৃতি: টাকা জাদুঘর বাংলাদেশ ব্যাংক মিরপুর",
+ "keywords": [
+  "টাকা জাদুঘর কোথায় মিরপুর বাংলাদেশ ব্যাংক প্রশিক্ষণ একাডেমি",
+  "taka jadughor kothay mirpur bangladesh bank proshikkhon academy",
+  "bangladesh bank taka museum mirpur-2 free entry currency museum",
+  "টাকা জাদুঘরে ঢুকতে টিকিট লাগে কিনা ফ্রি",
+  "taka jadughore dhukte ticket lage kina free",
+  "টাকা জাদুঘর কবে বন্ধ বৃহস্পতিবার খোলার সময়",
+  "taka jadughor kobe bondho brihospotibar kholar somoy",
+  "টাকা জাদুঘরে কি কি আছে পুরনো নোট মুদ্রা",
+  "taka jadughore ki ki ache purono note mudra",
+  "টাকা জাদুঘর কোথায়",
+  "taka jadughor kothay",
+  "টাকা জাদুঘর কি ফ্রি",
+  "taka jadughor ki free"
+ ],
+ "text": "- বাংলাদেশ ব্যাংক টাকা জাদুঘর দেশের একমাত্র মুদ্রা-বিষয়ক (নিউমিসম্যাটিক) জাদুঘর, ঢাকার মিরপুর-২-এ বাংলাদেশ ব্যাংক প্রশিক্ষণ একাডেমির ১ম ও ২য় তলায়। প্রবেশ ফ্রি (টিকিট লাগে না)।\n- এখানে প্রাচীন যুগ থেকে বর্তমান পর্যন্ত বাংলাদেশের মুদ্রা/নোটের ইতিহাস ও বিশ্বের নানা দেশের মুদ্রা দেখানো হয়। আনুষ্ঠানিক যাত্রা ২০১৩ সালে (২৭ এপ্রিল ২০১৩ উদ্বোধনের খবর আছে; কোনো কোনো গাইডে ৫ অক্টোবর ২০১৩ বলা হয়)।\n- খোলার সময় নিয়ে গাইডগুলোতে ভিন্ন ভিন্ন তথ্য আছে; বেশিরভাগে শনিবার-বুধবার সকাল ১১টা-বিকেল ৪/৫টা ও বৃহস্পতিবার বন্ধ বলা হয় — যাওয়ার আগে অবশ্যই CHECK OFFICIAL bb.org.bd (বাংলাদেশ ব্যাংক) বা ফোনে নিশ্চিত করুন।",
+ "source": "Bangladesh Bank Taka Museum guides cross-checked Dec 2026 (Mirpur-2 Training Academy 1st-2nd floor, only numismatic museum, free entry, launched 2013 with date reports differing, hours conflict across guides, Thursday closed in most). Verified 2026-12-26."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
