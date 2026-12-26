@@ -1,3 +1,28 @@
+## 2026-12-26 — Afternoon research batch (1200 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1188 -> 1200):
+  Bangla Academy Dhaka (Burdwan House Shahbagh, founded 3 Dec 1955,
+  language regulator, Shilpakala guard), Amar Ekushey Book Fair
+  (Chittaranjan Saha mat 21 Feb 1972, Academy charge 1978, first
+  official fair 1984, dates CHECK OFFICIAL), Bangladesh Shilpakala
+  Academy (Segunbagicha, 19 Feb 1974, fine/performing arts),
+  Bangladesh Betar (16 Dec 1939 Nazimuddin Road, Kalurghat 1971,
+  Agargaon HQ), Bangladesh Television BTV (25 Dec 1964 Pilot
+  Television Dacca, Rampura 1975, colour Dec 1980), BFDC film
+  (1957 Tejgaon, Mukh o Mukhosh 1956 guard), Sher-e-Bangla National
+  Cricket Stadium Mirpur (capacity about 25,416, first ODI 2006),
+  National Stadium Dhaka (1954, Bangabandhu name 1998-2024, renamed
+  15 Feb 2025, capacity about 22,400), BPL cricket (first edition
+  Feb 2012, Dhaka Gladiators, Comilla 4 titles, next season CHECK
+  OFFICIAL), Shakib Al Hasan (born 24 Mar 1987 Magura, 14,730 runs
+  712 wickets listed Dec 2026), Bangladesh Satellite-1 (launched
+  12 May 2018 BD time, renamed from Bangabandhu Satellite-1 in
+  2025, BSCL), Taka Museum Mirpur-2 (only currency museum, free
+  entry, hours conflict CHECK OFFICIAL). Short natural-question
+  keys also added to the National Zoo and Tangail saree GI chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-26-pm/.
+
 ## 2026-12-26 — Morning research batch (1188 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1176 -> 1188):
