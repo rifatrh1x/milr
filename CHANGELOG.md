@@ -1,3 +1,25 @@
+## 2026-12-26 — Morning research batch (1188 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1176 -> 1188):
+  Inani/Himchari Cox's Bazar (Marine Drive, coral boulders at low
+  tide, safety first), Nilachal Bandarban (Tigerpara, height dispute
+  1,600-2,200 ft kept, Nilgiri guard, fee/restrictions CHECK
+  OFFICIAL), Shalban Vihara Mainamati Cumilla (Bhavadeva, 115 cells,
+  167.7 m square), Kantajew Temple Dinajpur (terracotta navaratna,
+  date dispute 1704-1722 vs 1722-1752 kept, nine spires lost 1897),
+  Bhimruli floating guava market Jhalokathi (season July-Sep,
+  mornings only, Atghar-Kuriana guard), Ramna Park Dhaka (68.5
+  acres, lake 8.76 acres, inaugurated 1949, Suhrawardy guard),
+  dragon fruit cultivation (BARI/BAU varieties, cuttings, season),
+  groundnut chinabadam (char land, BARI Chinabadam-9/12, tikka/rust),
+  lead poisoning in children (no safe level, battery recycling and
+  turmeric lead chromate, UNICEF), myGov portal (mygov.bd, apply/
+  track/pay, 333), agent banking (Bangladesh Bank 2013, not bKash/
+  Nagad, agent limits), Bangla typing Avro vs Bijoy Unicode
+  (OmicronLab 2003, SutonnyMJ guard).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-26-am/.
+
 ## 2026-12-25 — Afternoon research batch (1176 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1164 -> 1176):
