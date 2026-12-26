@@ -18468,7 +18468,11 @@ const CHUNKS = [
   "ইনানী প্রবাল পাথর ভাটায় দেখা যায় কিনা",
   "inani probal pathor bhatay dekha jay kina",
   "ইনানী হিমছড়ি একদিনে ঘোরা যাবে কিনা",
-  "inani himchari ekdine ghora jabe kina"
+  "inani himchari ekdine ghora jabe kina",
+  "হিমছড়ি কোথায় কক্সবাজার",
+  "himchari kothay coxs bazar",
+  "ইনানী সৈকত কোথায়",
+  "inani soikot kothay"
  ],
  "text": "- নিরাপত্তা সবার আগে: ইনানীর পাথর পিচ্ছিল, ঢেউয়ে পাথরের ওপর দাঁড়ানো/গভীর পানিতে নামা বিপজ্জনক; লাইফগার্ড/স্থানীয় সতর্কতা মানুন, বর্ষায় মেরিন ড্রাইভে পানি উঠতে পারে — যাওয়ার আগে CHECK OFFICIAL করুন।\n- ইনানী সৈকত কক্সবাজার জেলার উখিয়া উপজেলায়, কক্সবাজার শহর/কলাতলী থেকে মেরিন ড্রাইভ ধরে দক্ষিণে প্রায় ২৫-৩০ কিলোমিটার (শুরুর জায়গা অনুযায়ী দূরত্ব বদলায়)। এখানে বালির পাশাপাশি প্রবাল/পাথরের বোল্ডার আছে, ভাটায় বেশি দেখা যায়।\n- হিমছড়ি ইনানীর পথেই আগে পড়ে, কক্সবাজার থেকে প্রায় ১২ কিলোমিটার দক্ষিণে; পাহাড়ের ওপর থেকে সাগর ও মেরিন ড্রাইভ দেখা যায়, ছোট ঝরনা মূলত বর্ষায় পানি পায়। মেরিন ড্রাইভ কলাতলী থেকে টেকনাফ পর্যন্ত প্রায় ৮০ কিলোমিটার উপকূলীয় সড়ক, ২০১৭ সালে চালু হয়। হিমছড়ি+ইনানী একদিনে/অর্ধদিনে ঘোরা যায়।",
  "source": "Dec 2026 cross-checked Cox's Bazar guides (Inani Ukhia about 25-30 km south on Marine Drive, coral boulders at low tide; Himchari about 12 km, hill viewpoint, monsoon waterfall; Marine Drive about 80 km Kolatoli-Teknaf opened 2017). Verified 2026-12-26; road/weather warnings CHECK OFFICIAL."
@@ -18485,7 +18489,11 @@ const CHUNKS = [
   "নীলাচল টিকিট কত প্রবেশ ফি",
   "nilachal ticket koto probesh fee",
   "নীলগিরি আর নীলাচল একই জায়গা কিনা",
-  "nilgiri ar nilachal eki jayga kina"
+  "nilgiri ar nilachal eki jayga kina",
+  "নীলাচল কোথায় বান্দরবান",
+  "nilachal kothay bandarban",
+  "নীলাচল টিকিট কত",
+  "nilachal ticket koto"
  ],
  "text": "- নীলাচল আর নীলগিরি এক জায়গা নয়: নীলাচল বান্দরবান শহরের কাছের পাহাড়চূড়া, নীলগিরি আরও দূরের আলাদা জায়গা। পাহাড়ি এলাকার ভ্রমণ নিষেধাজ্ঞা বদলাতে পারে — যাওয়ার আগে জেলা প্রশাসন/পর্যটন পুলিশে CHECK OFFICIAL করুন।\n- নীলাচল (টাইগার হিল) বান্দরবান শহর থেকে প্রায় ৫-৬ কিলোমিটার দূরে টাইগারপাড়ায়, জেলা প্রশাসনের পরিচালিত পর্যটন কেন্দ্র। উচ্চতা নিয়ে সূত্রে মতভেদ: পর্যটন বোর্ড প্রায় ২,০০০ ফুট বলে, কিছু সূত্রে ১,৬০০-২,২০০ ফুট — নির্দিষ্ট একটি সংখ্যা নিশ্চিত নয়।\n- ওপর থেকে বান্দরবান শহর, সাঙ্গু উপত্যকা ও সারি সারি পাহাড় দেখা যায়; বিকেল/সূর্যাস্তের সময় সবচেয়ে জনপ্রিয়, বর্ষায় মেঘ ছুঁয়ে যাওয়ার অভিজ্ঞতা হয়। প্রবেশ ফি প্রতিবেদনে জনপ্রতি ৫০ টাকা বলা হয়েছে — ফি বদলাতে পারে, CHECK OFFICIAL করুন।",
  "source": "Beautiful Bangladesh (Bangladesh Tourism Board) Nilachal page (Tigerpara, about 2000 feet, 5 km from Bandarban town) cross-checked with TBS News Dec 2026 (about 6 km, entrance fee Tk50, travel restrictions noted) and guides giving 1,600-2,200 ft. Verified 2026-12-26; fee/restrictions CHECK OFFICIAL."
@@ -18502,7 +18510,10 @@ const CHUNKS = [
   "ময়নামতি জাদুঘর শালবন বিহারের পাশে কিনা",
   "moynamoti jadughor shalban biharer pashe kina",
   "শালবন বিহার পাহাড়পুরের আগে না পরে তৈরি",
-  "shalban bihar paharpurer age na pore toiri"
+  "shalban bihar paharpurer age na pore toiri",
+  "শালবন বিহারে কয়টি কক্ষ ছিল",
+  "শালবন বিহার কয়টি কক্ষ",
+  "shalban bihare koyti kokkho chilo"
  ],
  "text": "- শালবন বিহার কুমিল্লা শহরের প্রায় ৮ কিলোমিটার পশ্চিমে লালমাই-ময়নামতি পাহাড়শ্রেণির কোটবাড়িতে অবস্থিত প্রাচীন বৌদ্ধ বিহারের ধ্বংসাবশেষ। লালমাই-ময়নামতি এলাকায় ৫০টির বেশি প্রাচীন বৌদ্ধ স্থাপনার নিদর্শন আছে।\n- সপ্তম শতাব্দীর শেষ/অষ্টম শতাব্দীর শুরুতে দেব বংশের রাজা ভবদেব এটি প্রতিষ্ঠা করেন বলে মনে করা হয় (ভবদেব মহাবিহার); পাহাড়পুরের সোমপুর মহাবিহারের আগের এই বিহার দ্বাদশ শতাব্দী পর্যন্ত সক্রিয় ছিল।\n- চারদিকে প্রায় ১৬৭.৭ মিটার বর্গাকার এই বিহারে মাঝখানের ক্রুশাকার মন্দির ঘিরে ভিক্ষুদের ১১৫টি কক্ষ ছিল। পাশেই ১৯৬৫ সালে প্রতিষ্ঠিত ময়নামতি জাদুঘরে এখানকার পোড়ামাটির ফলক, মুদ্রা ও মূর্তি রাখা আছে। টিকিট/সময় বদলাতে পারে — CHECK OFFICIAL করুন।",
  "source": "UNB/Financial Express Nov 2025 Shalban Bihar report (Kotbari Cumilla Sadar, late 7th-early 8th century Bhavadeva, 167.7 m square, 115 cells, Mainamati Museum 1965) cross-checked with Banglapedia/Wikipedia (8 km west of Cumilla, operated to 12th century). Verified 2026-12-26; ticket/hours CHECK OFFICIAL."
@@ -18519,7 +18530,11 @@ const CHUNKS = [
   "কান্তজিউ মন্দিরের নয়টি চূড়া ভূমিকম্পে ভাঙে কবে",
   "kantajew mondirer noyti chura bhumikompe bhange kobe",
   "কুড়ি টাকার নোটে কান্তজিউ মন্দির আছে কিনা",
-  "kuri takar note kantajew mondir ache kina"
+  "kuri takar note kantajew mondir ache kina",
+  "কান্তজিউ মন্দির কোথায়",
+  "kantajew mondir kothay",
+  "কান্তজিউ মন্দির কবে তৈরি",
+  "kantajew mondir kobe toiri"
  ],
  "text": "- কান্তজিউ (কান্তনগর/কান্তজী) মন্দির দিনাজপুর শহরের উত্তরে কাহারোল উপজেলার কান্তনগর গ্রামে, ঢেপা নদীর কাছে অবস্থিত কৃষ্ণ-রুক্মিণীর মন্দির; এটি শুধু ধ্বংসাবশেষ নয়, এখনো পূজা হয়।\n- দিনাজপুরের মহারাজা প্রাণনাথ অষ্টাদশ শতাব্দীর শুরুতে নির্মাণ শুরু করেন এবং ছেলে রাজা রামনাথ শেষ করেন। তারিখ নিয়ে সূত্রে মতভেদ: পর্যটন বোর্ড ১৭০৪-১৭২২ বলে, বাংলাপিডিয়ার শিলালিপি পাঠে শুরু প্রায় ১৭২২ ও শেষ ১৭৫২ — একটি তারিখই নিশ্চিত বলে দাবি করা ঠিক নয়।\n- নবরত্ন (নয় চূড়া) শৈলীর এই মন্দিরের গায়ে রামায়ণ-মহাভারত ও তৎকালীন জীবনের পোড়ামাটির (টেরাকোটা) ফলক বিখ্যাত। ১৮৯৭ সালের ভূমিকম্পে নয়টি চূড়াই ভেঙে যায়, পরে আর তোলা হয়নি। প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত স্থাপনা; ২০২৫-এর নতুন ২০ টাকার নোটে মন্দিরটির ছবি এসেছে বলে প্রতিবেদনে বলা হয়।",
  "source": "Beautiful Bangladesh Kantajew Temple page (Kantanagar Dinajpur, Pran Nath/Ramnath, terracotta, nine spires destroyed 1897) cross-checked with Banglapedia-based reports (inscription reading start about 1722, completed 1752, protected monument, 20-taka note 2025). Verified 2026-12-26; date dispute kept."
@@ -18536,7 +18551,9 @@ const CHUNKS = [
   "আটঘর কুড়িয়ানা পেয়ারা বাজার পিরোজপুর স্বরূপকাঠি",
   "atghar kuriana peyara bazar pirojpur swarupkathi",
   "ভীমরুলি শীতে গেলে পেয়ারা বাজার পাব কিনা",
-  "bhimruli shite gele peyara bazar pabo kina"
+  "bhimruli shite gele peyara bazar pabo kina",
+  "ভীমরুলি পেয়ারা বাজার কখন বসে",
+  "bhimruli peyara bazar kokhon boshe"
  ],
  "text": "- মৌসুম ছাড়া ভাসমান পেয়ারা বাজার পাবেন না: বাজার বসে মূলত পেয়ারার মৌসুমে, আষাঢ়-ভাদ্র/জুলাই-সেপ্টেম্বর, ভোর-সকালে (প্রায় সকাল ৭টা-দুপুর, সেরা সময় সকাল ১০টার আগে)। শীতে খাল ও বাগান দেখা যাবে, বড় বাজার নয়।\n- ভীমরুলি ঝালকাঠি জেলার কীর্তিপাশা ইউনিয়নে, ঝালকাঠি শহর থেকে প্রায় ১১-১৫ কিলোমিটার (পথ অনুযায়ী) দূরে; তিন খালের মোহনায় নৌকায় নৌকায় পেয়ারা কেনাবেচা হয়, এটিকে দক্ষিণের সবচেয়ে বড় ভাসমান পেয়ারা বাজার বলা হয়।\n- কাছেই পিরোজপুরের নেছারাবাদ (স্বরূপকাঠি) উপজেলায় আটঘর-কুড়িয়ানা ভাসমান বাজারও বসে। ঝালকাঠি-পিরোজপুর-বরিশালের এই খালপাড়ের এলাকা দেশের প্রধান পেয়ারা অঞ্চল। বাগানে ঢুকতে অনুমতি নিন, গাছ থেকে নিজে পেয়ারা ছিঁড়বেন না; নৌকা ভাড়া বদলায় — আগে দর ঠিক করুন।",
  "source": "Daily Sun Aug 2025 Bhimruli report (Kirtipasha Jhalokathi, daily 7am-12pm, Ashar-Bhadra season, largest floating guava market in south) cross-checked with Dec 2026 guides (July-Sep, Atghar-Kuriana Nesarabad Pirojpur). Verified 2026-12-26; boat fare CHECK locally."
@@ -18553,7 +18570,11 @@ const CHUNKS = [
   "রমনা পার্কে পহেলা বৈশাখ ছায়ানট বটমূল অনুষ্ঠান",
   "ramna parke pohela boishakh chhayanat botmul onushthan",
   "রমনা উদ্যান সোহরাওয়ার্দী উদ্যান একই কিনা",
-  "ramna udyan suhrawardy udyan eki kina"
+  "ramna udyan suhrawardy udyan eki kina",
+  "রমনা পার্ক কোথায় ঢাকা",
+  "ramna park kothay dhaka",
+  "রমনা পার্ক কত একর",
+  "ramna park koto ekor"
  ],
  "text": "- রমনা পার্ক (রমনা উদ্যান) আর সোহরাওয়ার্দী উদ্যান এক জায়গা নয়: দুটি শাহবাগ এলাকায় কাছাকাছি হলেও আলাদা উদ্যান।\n- ঢাকার কেন্দ্রে অবস্থিত রমনা পার্কের বর্তমান আয়তন প্রায় ৬৮.৫ একর, এর মধ্যে লেক প্রায় ৮.৭৬ একর। ১৯০৮ সালে লন্ডনের কিউ উদ্যানের আর. এল. প্রাউডলক রমনা এলাকার বাগান পরিকল্পনা করেন; পার্ক আনুষ্ঠানিকভাবে উদ্বোধন হয় ১৯৪৯ সালে তখন প্রায় ৮৮.৫ একর নিয়ে, বর্তমান নকশা মূলত ১৯৫২ সালের গণপূর্ত বিভাগের।\n- সকালের হাঁটা, লেকপাড় ও গাছপালার জন্য পরিচিত এই পার্কে পহেলা বৈশাখে ছায়ানটের বটমূল অনুষ্ঠানসহ সাংস্কৃতিক আয়োজন হয়। খোলার সময়/নিয়ম বদলাতে পারে — CHECK OFFICIAL করুন।",
  "source": "Wikipedia/Banglapedia Ramna Park history cross-checked Dec 2026 (68.50 acres, lake 8.76 acres, Proudlock 1908, inaugurated 1949 at 88.5 acres, present layout 1952 PWD, Pohela Boishakh events). Verified 2026-12-26; hours/rules CHECK OFFICIAL."
@@ -18570,7 +18591,11 @@ const CHUNKS = [
   "বারি ড্রাগন ফল ১ বাউ ড্রাগন ফল জাত",
   "bari dragon fol 1 bau dragon fol jat",
   "ড্রাগন ফল গাছ কত বছর ফল দেয়",
-  "dragon fol gach koto bochor fol dey"
+  "dragon fol gach koto bochor fol dey",
+  "ড্রাগন ফল চাষ কিভাবে করব",
+  "dragon fol chash kivabe korbo",
+  "ড্রাগন ফল কয় মাসে ধরে",
+  "dragon fol koy mashe dhore"
  ],
  "text": "- ড্রাগন ফল ক্যাকটাস পরিবারের লতানো গাছ, দক্ষিণ আমেরিকা থেকে আসা; বাংলাদেশে বাণিজ্যিক চাষ বাড়ছে। জাতের মধ্যে বারি ড্রাগন ফল-১ এবং বাউ ড্রাগন ফল-১ (সাদা শাঁস), বাউ ড্রাগন ফল-২/৩ (লাল শাঁস) উল্লেখযোগ্য।\n- সাধারণত ডালের কাটিং দিয়ে চারা করা হয়, কংক্রিটের খুঁটির চারদিকে চারটি করে গাছ লাগিয়ে ওপরে গোল ফ্রেমে ডাল ছড়ানো হয়। যত্ন ও জাতভেদে লাগানোর প্রায় ১-১.৫ বছরের মধ্যে ফল আসতে পারে এবং গাছ বহু বছর (প্রতিবেদনে ২৫ বছর পর্যন্ত) ফল দিতে পারে — লাভের নিশ্চয়তা কেউ দিতে পারে না।\n- স্বাভাবিক মৌসুম লম্বা দিনের সময়, মোটামুটি এপ্রিল-অক্টোবর/মে-নভেম্বর; শীতে দিন ছোট বলে ফুল কম হয়। বারি কৃত্রিম আলো দিয়ে অমৌসুমে ফলনের পরীক্ষা করেছে, তবে খরচ হিসাব করে সিদ্ধান্ত নিন। সার-রোগের জন্য উপজেলা কৃষি অফিসে CHECK করুন।",
  "source": "Dhaka Tribune BARI dragon fruit report (season Apr-Oct, daylight, BARI-1, fruit within about a year, up to 25 years, concrete columns) and Observer Mar 2026 DAE report (BARI/BAU varieties, cuttings fruit within 18 months, four saplings per pole) cross-checked Dec 2026. Verified 2026-12-26; prices CHECK locally."
@@ -18587,9 +18612,13 @@ const CHUNKS = [
   "চিনাবাদাম বালু মাটিতে ভালো হয় কেন",
   "chinabadam balu matite bhalo hoy keno",
   "চিনাবাদাম টিক্কা রোগ পাতায় দাগ হলে কী করব",
-  "chinabadam tikka rog patay dag hole ki korbo"
+  "chinabadam tikka rog patay dag hole ki korbo",
+  "চিনাবাদাম চাষ কখন করতে হয়",
+  "chinabadam chash kokhon korte hoy",
+  "চিনাবাদাম কয় দিনে পাকে",
+  "chinabadam koy dine pake"
  ],
- "text": "- চিনাবাদাম (groundnut/peanut) তেলবীজ ফসল, বালু/বেলে দোআঁশ মাটিতে ভালো হয় বলে যমুনা-ব্রহ্মপুত্র-মেঘনার চর ও উপকূলীয় বালু জমিতে বেশি চাষ হয়; ফুলের গাইনোফোর মাটির নিচে ঢুকে বাদাম তৈরি করে, তাই ঝুরঝুরে মাটি দরকার।\n- রবি মৌসুমে সাধারণত মধ্য-অক্টোবর থেকে নভেম্বর/ডিসেম্বরে বোনা হয় (জাতভেদে দেরিতেও হয়), খরিফ মৌসুমেও চাষ হয়। জাতের মধ্যে বারি চিনাবাদাম-৯ ও বারি চিনাবাদাম-১২ (২০২৩-এ অনুমোদিত, চরের জন্য উপযোগী) এবং বিনা চিনাবাদাম জাত আছে; মেয়াদ জাতভেদে প্রায় ১৩৫-১৫৫ দিন।\n- পাতায় টিক্কা (দাগ) ও মরিচা (রাস্ট) রোগ বড় সমস্যা। বীজের হার, সার ও ওষুধ জমি অনুযায়ী — উপজেলা কৃষি অফিসে CHECK করুন, অনুমানে ছত্রাকনাশক দেবেন না। দাম বছরভেদে অনেক বদলায়, লাভের নিশ্চয়তা নেই।",
+ "text": "- চিনাবাদাম (groundnut/peanut) তেলবীজ ফসল, বালু/বেলে দোআঁশ মাটিতে ভালো হয় বলে যমুনা-ব্রহ্মপুত্র-মেঘনার চর ও উপকূলীয় বালু জমিতে বেশি চাষ হয়; ফুলের গাইনোফোর মাটির নিচে ঢুকে বাদাম তৈরি করে, তাই ঝুরঝুরে মাটি দরকার।\n- রবি মৌসুমে সাধারণত মধ্য-অক্টোবর থেকে নভেম্বর/ডিসেম্বরে বোনা হয় (জাতভেদে দেরিতেও হয়), খরিফ মৌসুমেও চাষ হয়। জাতের মধ্যে বারি চিনাবাদাম-৯ ও বারি চিনাবাদাম-১২ (২০২৩-এ অনুমোদিত, চরের জন্য উপযোগী) এবং বিনা চিনাবাদাম জাত আছে; মেয়াদ জাতভেদে প্রায় ১৩৫-১৫৫ দিন।\n- পাতায় টিক্কা (দাগ) ও মরিচা (রাস্ট) রোগ বড় সমস্যা। বীজের হার, সার ও ওষুধ জমি অনুযায়ী — উপজেলা কৃষি অফিসে CHECK করুন, অনুমানে ছত্রাকনাশক দেবেন না। দাম বছরভেদে অনেক বদলায়, লাভের নিশ্চয়তা নেই। তোলার পর বাদাম ভালোভাবে শুকিয়ে রাখুন; ভেজা/ছাতা-পড়া বাদামে আফলাটক্সিন বিষের ঝুঁকি থাকে, এমন বাদাম খাবেন/বেচবেন না।",
  "source": "ICRISAT/BARI Jul 2023 BARI Chinabadam-12 release (char/sandy-loam, 2.0-2.2 t/ha, disease resistance) and BBS/DAE season reports via Dec 2026 cross-check (rabi sowing mid-Oct-Nov/Dec, tikka and rust diseases, char cultivation). Verified 2026-12-26; dose/price CHECK locally."
 },
 {
@@ -18604,7 +18633,13 @@ const CHUNKS = [
   "পুরনো ব্যাটারি ভাঙা কারখানার পাশে থাকলে ঝুঁকি",
   "purono battery bhanga karkhanar pashe thakle jhunki",
   "হলুদে সীসা ক্রোমেট রং মেশানো হয় কিনা",
-  "holude shisha chromate rong meshano hoy kina"
+  "holude shisha chromate rong meshano hoy kina",
+  "শিশুদের রক্তে সীসা কোথা থেকে আসে",
+  "shishuder rokte shisha kotha theke ashe",
+  "রক্তে সীসা কোথা থেকে আসে",
+  "rokte shisha kotha theke ashe",
+  "শিশুদের সীসা বিষক্রিয়া কেন হয়",
+  "shishuder shisha bishokriya keno hoy"
  ],
  "text": "- সতর্কতা সবার আগে: শিশুদের জন্য সীসার কোনো নিরাপদ মাত্রা জানা নেই (WHO); সীসা শিশুর মস্তিষ্কের বিকাশ, বুদ্ধি ও শেখার ক্ষমতার স্থায়ী ক্ষতি করতে পারে। লক্ষণ অনেক সময় বোঝা যায় না — সন্দেহ হলে চিকিৎসকের পরামর্শে রক্ত পরীক্ষা করুন, নিজে ওষুধ দেবেন না।\n- বাংলাদেশে বড় উৎস: অনানুষ্ঠানিকভাবে পুরনো সীসা-অ্যাসিড ব্যাটারি ভাঙা/গলানো (বাড়ির কাছের কারখানার ধুলা-মাটি), হলুদ উজ্জ্বল করতে মেশানো সীসা ক্রোমেট রং, সীসাযুক্ত রং, নিম্নমানের বাসন-খেলনা-প্রসাধনী ও ঘরের ধুলা। UNICEF/Pure Earth ২০২০-এর হিসাবে বাংলাদেশে প্রায় ৩.৫ কোটি শিশুর রক্তে সীসা ৫ মাইক্রোগ্রাম/ডেসিলিটার বা বেশি বলে অনুমান করা হয়েছিল।\n- করণীয়: ব্যাটারি ভাঙার জায়গা থেকে শিশুকে দূরে রাখুন, খেলার পর ও খাওয়ার আগে হাত ধোয়ান, ঘরের ধুলা ভেজা কাপড়ে মুছুন, বিশ্বস্ত উৎসের হলুদ/মসলা কিনুন, পুরনো ব্যাটারি খোলা জায়গায় ভাঙতে দেবেন না — পরিবেশ অধিদপ্তর/স্থানীয় প্রশাসনে জানান।",
  "source": "UNICEF Bangladesh/Pure Earth 30 Jul 2020 lead report (35.5 million children above 5 ug/dL estimated, informal battery recycling and lead chromate in turmeric as major sources) and WHO no-safe-level guidance, cross-checked Dec 2026. Verified 2026-12-26."
@@ -18621,7 +18656,11 @@ const CHUNKS = [
   "mygov আবেদনের অবস্থা ট্র্যাক ফি পরিশোধ",
   "mygov abedoner obostha track fee porishodh",
   "সরকারি সেবার হেল্পলাইন ৩৩৩ মাইগভ",
-  "sorkari sebar helpline 333 mygov"
+  "sorkari sebar helpline 333 mygov",
+  "mygov কি কাজে লাগে",
+  "mygov ki kaje lage",
+  "মাইগভ পোর্টাল কি",
+  "mygov portal ki"
  ],
  "text": "- myGov (mygov.bd) সরকারের একক অনলাইন সেবা পোর্টাল, a2i পরিচালিত; বিভিন্ন মন্ত্রণালয়/দপ্তরের সেবা এক জায়গা থেকে আবেদন, ফি পরিশোধ ও আবেদনের অবস্থা ট্র্যাক করা যায়। সেবার সংখ্যা বাড়ছে — কোন সেবা এখন পাওয়া যাচ্ছে তা পোর্টালেই CHECK OFFICIAL করুন, পুরনো তালিকা ধরে নেবেন না।\n- উদাহরণ: সনদ/প্রত্যায়ন, জমি-সংক্রান্ত আবেদন, ভাতা-অনুদান, লাইসেন্স-অনুমতি, শিক্ষা ও কৃষি সেবা, সরকারি পর্যটন জায়গার ই-টিকিট। কিছু সেবা এখনো সংশ্লিষ্ট দপ্তরের নিজস্ব সাইটে (যেমন NID services.nidw.gov.bd, জন্ম নিবন্ধন bdris.gov.bd) — myGov সব সেবার বিকল্প নয়।\n- নিরাপত্তা: শুধু mygov.bd ব্যবহার করুন, একই রকম দেখতে ভুয়া সাইটে NID/OTP/পাসওয়ার্ড দেবেন না। সরকারি তথ্য ও সেবার জন্য জাতীয় হেল্পলাইন ৩৩৩।",
  "source": "Daily Star Oct 2026 myGov report (a2i-run one-stop portal, apply/track/pay, certificates land allowances licences) and a2i/myGov service categories via Dec 2026 cross-check; helpline 333. Verified 2026-12-26; service list CHECK OFFICIAL at mygov.bd."
@@ -18638,7 +18677,11 @@ const CHUNKS = [
   "এজেন্ট ব্যাংকিং আর বিকাশ নগদ একই কিনা",
   "agent banking ar bkash nagad eki kina",
   "এজেন্ট আউটলেটে চেক ভাঙানো বৈদেশিক মুদ্রা হয় কিনা",
-  "agent outlet e cheque bhangano boideshik mudra hoy kina"
+  "agent outlet e cheque bhangano boideshik mudra hoy kina",
+  "এজেন্ট ব্যাংকিং আর বিকাশ কি একই",
+  "agent banking ar bkash ki eki",
+  "এজেন্ট ব্যাংকিং বিকাশ একই কিনা",
+  "agent banking bkash eki kina"
  ],
  "text": "- এজেন্ট ব্যাংকিং আর বিকাশ/নগদ এক নয়: এজেন্ট ব্যাংকিংয়ে একটি ব্যাংকের নিয়োগ করা এজেন্ট আউটলেটে ব্যাংক অ্যাকাউন্টের সেবা মেলে, মোবাইল ব্যাংকিং (MFS) আলাদা ব্যবস্থা। বাংলাদেশ ব্যাংক ২০১৩ সালে এজেন্ট ব্যাংকিং চালু করে, মূলত শাখা পৌঁছায়নি এমন এলাকার জন্য।\n- আউটলেটে সাধারণত করা যায়: অ্যাকাউন্ট খোলার ফরম জমা, নগদ জমা ও তোলা, বিদেশি রেমিট্যান্স গ্রহণ, দেশের ভিতরে টাকা পাঠানো, বিল পরিশোধ, সরকারি ভাতা গ্রহণ, ব্যালান্স জানা। এজেন্ট নিজে অ্যাকাউন্ট/ঋণ চূড়ান্ত অনুমোদন, চেক ভাঙানো বা বৈদেশিক মুদ্রা লেনদেন করতে পারে না।\n- নিরাপত্তা: নিজের PIN নিজে টিপুন, এজেন্টকে PIN/OTP বলবেন না, প্রতিটি লেনদেনে ছাপা/SMS রসিদ নিন ও অঙ্ক মিলিয়ে দেখুন। সীমা ও ফি ব্যাংকভেদে বদলায় — CHECK OFFICIAL করুন নিজের ব্যাংকে।",
  "source": "Bangladesh Bank Guidelines on Agent Banking (PSD Circular 05, 9 Dec 2013: services list, agents cannot approve accounts/encash cheques/deal in foreign currency) and BB quarterly agent banking report via Dec 2026 cross-check. Verified 2026-12-26; limits/fees CHECK OFFICIAL with own bank."
@@ -18655,7 +18698,11 @@ const CHUNKS = [
   "বিজয় লেখা সুতন্বী ফন্ট ছাড়া পড়া যায় না কেন",
   "bijoy lekha sutonny font chara pora jay na keno",
   "ইউনিকোড বাংলা বিজয়ে রূপান্তর করা যায় কিনা",
-  "unicode bangla bijoy e rupantor kora jay kina"
+  "unicode bangla bijoy e rupantor kora jay kina",
+  "অভ্র কিবোর্ড কি ফ্রি কিনা",
+  "ovro keyboard ki free kina",
+  "অভ্র বিজয় পার্থক্য কি",
+  "ovro bijoy parthokko ki"
  ],
  "text": "- অভ্র কিবোর্ড (Avro Keyboard) OmicronLab-এর ফ্রি বাংলা টাইপিং সফটওয়্যার, প্রথম প্রকাশ ২৬ মার্চ ২০০৩, তৈরি করেন মেহদী হাসান খান। অভ্র ফনেটিকে ইংরেজি অক্ষরে উচ্চারণ অনুযায়ী লিখলেই বাংলা হয় (যেমন ami = আমি), মুখস্থ লেআউট লাগে না।\n- মূল পার্থক্য এনকোডিংয়ে: অভ্র ইউনিকোড বাংলা তৈরি করে, যা ফোন-ওয়েবসাইট-সব আধুনিক সফটওয়্যারে চলে। ঐতিহ্যবাহী বিজয় লেখা ASCII-ভিত্তিক, সুতন্বীএমজে (SutonnyMJ) জাতীয় বিজয় ফন্ট ছাড়া ইংরেজি অক্ষরের মতো দেখায়; বিজয় নির্দিষ্ট লেআউটে টাইপ করতে হয় এবং এটি বাণিজ্যিক সফটওয়্যার।\n- ওয়েব/ফেসবুক/সাধারণ কাজে ইউনিকোড (অভ্র/Gboard) ব্যবহার করুন; অফিস/ছাপাখানা বিজয় চাইলে ইউনিকোড থেকে বিজয়ে রূপান্তর করে নিতে হয়। অভ্র শুধু অফিসিয়াল omicronlab.com থেকে নামান, অজানা সাইটের কপি নয়।",
  "source": "Avro Keyboard history cross-checked Dec 2026 (OmicronLab, Mehdi Hasan Khan, first released 26 Mar 2003, free phonetic Unicode) and Bijoy comparison (Ananda Computers fixed layout, ASCII SutonnyMJ fonts, commercial). Verified 2026-12-26."
