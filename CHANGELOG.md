@@ -1,3 +1,32 @@
+## 2026-12-27 — Afternoon research batch (1224 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1212 -> 1224):
+  University of Barishal (Karnakathi, functioning 1 Jul 2011,
+  classes 24 Jan 2012, 25 departments, GST admission), Jatiya Kabi
+  Kazi Nazrul Islam University Trishal (Namapara-Battala, Act 18
+  of 2006, classes 3 Jun 2007, 6 faculties 25 departments, GST),
+  Pabna University of Science and Technology PUST (Rajapur,
+  established 2008, 5 faculties 21 departments, GST), Bangladesh
+  Medical University Shahbagh (IPGMR 1965, BSMMU 1998, renamed
+  Ordinance 12 of 2025, postgraduate only, maritime BMU guard),
+  Bangladesh University of Professionals BUP (Mirpur Cantonment,
+  5 Jun 2008, armed-forces run civilians admitted, own admission),
+  Chattogram Veterinary CVASU (Khulshi/Hathazari, college 1995,
+  university 7 Aug 2006, DVM, agriculture cluster), Sylhet
+  Agricultural University (Tilagarh, Act 2006, 7 faculties 47
+  departments, Sher-e-Bangla SAU guard), Khulna Agricultural
+  University (temporary campus Khalishpur, Act 2015, classes
+  2019), Gazipur Agricultural University GAU (Salna, university
+  22 Nov 1998, ex-BSMRAU renamed 12 Feb 2025), Bangladesh
+  Maritime University (temporary Pallabi Mirpur, Act 26 Oct 2013,
+  permanent Hamidchar Chattogram, medical BMU guard), Aviation
+  and Aerospace University AAUB (Lalmonirhat, Act 28 Feb 2019,
+  classes there 3 Jul 2022, ex-BSMRAAU), Habiganj Agricultural
+  University (Vadoi temporary campus, Act effective 17 Dec 2020,
+  4 faculties). Admission dates/fees CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-27-pm/.
+
 ## 2026-12-27 — Morning research batch (1212 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1200 -> 1212):
