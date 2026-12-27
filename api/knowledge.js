@@ -19212,6 +19212,258 @@ const CHUNKS = [
  ],
  "text": "- ঢাকা স্টক এক্সচেঞ্জ (DSE/ডিএসই) বাংলাদেশের প্রধান শেয়ার বাজার (দুটি স্টক এক্সচেঞ্জের একটি, অন্যটি চট্টগ্রাম স্টক এক্সচেঞ্জ CSE)। প্রধান কার্যালয় ঢাকার নিকুঞ্জ-২-এ ডিএসই টাওয়ারে (আগে ছিল মতিঝিলে), নিয়ন্ত্রক বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (BSEC)। ওয়েবসাইট dse.com.bd / dsebd.org।\n- প্রতিষ্ঠা ২৮ এপ্রিল ১৯৫৪ (ইস্ট পাকিস্তান স্টক এক্সচেঞ্জ অ্যাসোসিয়েশন লিমিটেড), আনুষ্ঠানিক লেনদেন শুরু ১৯৫৬ সালে নারায়ণগঞ্জে; স্বাধীনতার পর লেনদেন আবার শুরু ১৬ আগস্ট ১৯৭৬, স্বয়ংক্রিয় (কম্পিউটার) লেনদেন ১৯৯৮ থেকে।\n- প্রধান সূচক DSEX, এছাড়া DS30 ও শরিয়াহ সূচক DSES আছে। লেনদেন সাধারণত রবি-বৃহস্পতিবার সকাল ১০টা থেকে দুপুর পর্যন্ত হয়, সময় বদলাতে পারে — শেয়ার কেনা ঝুঁকিপূর্ণ, লাভের গ্যারান্টি নেই; সময়/তালিকা CHECK OFFICIAL dse.com.bd।",
  "source": "Dhaka Stock Exchange official history (incorporated 28 Apr 1954 East Pakistan Stock Exchange Association Ltd, formal trading 1956 Narayanganj, restarted 16 Aug 1976, automated trading 10 Aug 1998, DSE Tower Nikunja-2, BSEC regulator, DSEX/DS30/DSES) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "edu-university-of-barishal-bd",
+ "topic": "শিক্ষা: বরিশাল বিশ্ববিদ্যালয় কর্ণকাঠি",
+ "keywords": [
+  "বরিশাল বিশ্ববিদ্যালয় কোথায় কর্ণকাঠি বরিশাল সদর",
+  "barishal bishwabidyaloy kothay karnakathi barishal sadar",
+  "university of barishal established 2011 classes 2012 bu.ac.bd",
+  "বরিশাল বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০১১ ক্লাস শুরু ২০১২",
+  "barishal bishwabidyaloy kobe protisthito 2011 class shuru 2012",
+  "বরিশাল বিশ্ববিদ্যালয়ে ভর্তি জিএসটি গুচ্ছ কিভাবে",
+  "barishal bishwabidyaloye vorti gst guccho kivabe",
+  "বরিশাল বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ ২৫",
+  "barishal bishwabidyaloye koyti onushod bibhag 25",
+  "বরিশাল বিশ্ববিদ্যালয় কোথায়",
+  "barishal bishwabidyaloy kothay",
+  "বরিশাল বিশ্ববিদ্যালয় কি সরকারি",
+  "barishal bishwabidyaloy ki sorkari"
+ ],
+ "text": "- বরিশাল বিশ্ববিদ্যালয় (University of Barishal, BU) সরকারি/পাবলিক সাধারণ বিশ্ববিদ্যালয়, ক্যাম্পাস বরিশাল সদরের কর্ণকাঠিতে। ওয়েবসাইট bu.ac.bd।\n- কার্যক্রম শুরু ১ জুলাই ২০১১, প্রথম স্নাতক ক্লাস ২৪ জানুয়ারি ২০১২ (২০১১-১২ শিক্ষাবর্ষ, শুরুতে ৪ অনুষদে ৬ বিভাগ)।\n- ডিসেম্বর ২০২৬ পর্যন্ত তালিকায় ২৫টি বিভাগ; অনুষদের সংখ্যা সূত্রভেদে ৬ বা ৭ বলা হয় (বিজ্ঞান ও প্রকৌশল আলাদা ধরা হলে ৭) — CSE, আইন, ব্যবসায়, সামাজিক বিজ্ঞান, কলা, জীববিজ্ঞানসহ। ভর্তি GST (গুচ্ছ) ক্লাস্টার পরীক্ষায় gstadmission.ac.bd দিয়ে; ২০২৬-২৭ আবেদন ১৫ ডিসেম্বর ২০২৬–১৫ জানুয়ারি ২০২৭ বলা হয়েছে — তারিখ/আসন CHECK OFFICIAL gstadmission.ac.bd ও bu.ac.bd।",
+ "source": "University of Barishal bu.ac.bd faculty/department list and Dec 2026 GST reports (Karnakathi Barishal Sadar, functioning 1 Jul 2011, first classes 24 Jan 2012, 25 departments, faculty count 6 vs 7 by split, GST 2026-27 apply 15 Dec 2026-15 Jan 2027 gstadmission.ac.bd). Verified 2026-12-27."
+},
+{
+ "id": "edu-jatiya-kabi-kazi-nazrul-university-trishal-bd",
+ "topic": "শিক্ষা: জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয় ত্রিশাল",
+ "keywords": [
+  "জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয় কোথায় ত্রিশাল নামাপাড়া বটতলা",
+  "jatiya kabi kazi nazrul islam bishwabidyaloy kothay trishal namapara battala",
+  "jatiya kabi kazi nazrul islam university jkkniu established 2006 act 18",
+  "নজরুল বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০০৬ ক্লাস শুরু ২০০৭",
+  "nazrul bishwabidyaloy kobe protisthito 2006 class shuru 2007",
+  "নজরুল বিশ্ববিদ্যালয়ে ভর্তি জিএসটি গুচ্ছ কিভাবে",
+  "nazrul bishwabidyaloye vorti gst guccho kivabe",
+  "নজরুল বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ ২৫",
+  "nazrul bishwabidyaloye koyti onushod bibhag 25",
+  "নজরুল বিশ্ববিদ্যালয় কোথায়",
+  "nazrul bishwabidyaloy kothay",
+  "জেকেকেএনআইইউ কোথায়",
+  "jkkniu kothay"
+ ],
+ "text": "- জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয় (JKKNIU) সরকারি বিশ্ববিদ্যালয়, ময়মনসিংহের ত্রিশাল উপজেলার নামাপাড়া-বটতলায়, ময়মনসিংহ শহর থেকে প্রায় ২২ কিমি দূরে। জাতীয় কবি কাজী নজরুল ইসলামের স্মরণে প্রতিষ্ঠিত একমাত্র সরকারি বিশ্ববিদ্যালয় বলা হয়। ওয়েবসাইট jkkniu.edu.bd।\n- ভিত্তিপ্রস্তর ১ মার্চ ২০০৫, আইন ২০০৬ (Act 18 of 2006), শিক্ষা কার্যক্রম শুরু ৩ জুন ২০০৭ (প্রথমে বাংলা, ইংরেজি, সংগীত ও CSE)।\n- বর্তমান তালিকায় ৬টি অনুষদে ২৫টি বিভাগ (কলা, বিজ্ঞান ও প্রকৌশল, ব্যবসায় প্রশাসন, সামাজিক বিজ্ঞান, চারুকলা, আইন)। স্নাতক ভর্তি GST গুচ্ছ পরীক্ষায় gstadmission.ac.bd দিয়ে — তারিখ/আসন CHECK OFFICIAL।",
+ "source": "JKKNIU official jkkniu.edu.bd vision/history and Banglapedia (Namapara-Battala Trishal about 22km from Mymensingh, foundation 1 Mar 2005, Act 18 of 2006, classes 3 Jun 2007, 6 faculties 25 departments) plus Dec 2026 GST list. Verified 2026-12-27."
+},
+{
+ "id": "edu-pabna-university-science-technology-pust-bd",
+ "topic": "শিক্ষা: পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় পাবিপ্রবি",
+ "keywords": [
+  "পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় রাজাপুর পাবিপ্রবি",
+  "pabna biggan o projukti bishwabidyaloy kothay rajapur pabiprovi",
+  "pabna university of science and technology pust established 2008",
+  "পাবিপ্রবি কবে প্রতিষ্ঠিত ২০০৮ ক্লাস শুরু ২০০৯",
+  "pabiprovi kobe protisthito 2008 class shuru 2009",
+  "পাবিপ্রবিতে ভর্তি জিএসটি গুচ্ছ কিভাবে",
+  "pabiprobite vorti gst guccho kivabe",
+  "পাবিপ্রবিতে কয়টি অনুষদ বিভাগ ২১",
+  "pabiprobite koyti onushod bibhag 21",
+  "পাবিপ্রবি কোথায়",
+  "pabiprovi kothay",
+  "পাবনা বিশ্ববিদ্যালয় কি সরকারি",
+  "pabna bishwabidyaloy ki sorkari"
+ ],
+ "text": "- পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (PUST/পাবিপ্রবি) সরকারি বিশ্ববিদ্যালয়, ক্যাম্পাস পাবনা সদরের রাজাপুরে, শহর থেকে প্রায় ৫ কিমি দূরে। ওয়েবসাইট pust.ac.bd।\n- আইন পাস ১৫ জুলাই ২০০১, বিশ্ববিদ্যালয় হিসেবে প্রতিষ্ঠা ২০০৮, চার বছর মেয়াদি স্নাতক শুরু ২০০৯ (প্রথমে EEE, CSE, গণিত, ব্যবসায় প্রশাসন)।\n- বর্তমান তালিকায় ৫টি অনুষদে ২১টি বিভাগ (প্রকৌশল ও প্রযুক্তিতে CSE/EEE/সিভিল/আর্কিটেকচারসহ ৭টি, বিজ্ঞান, ব্যবসায়, মানবিক-সামাজিক বিজ্ঞান, জীবন ও ভূবিজ্ঞান)। স্নাতক ভর্তি GST গুচ্ছ পরীক্ষায় gstadmission.ac.bd দিয়ে — বিষয়ভিত্তিক শর্ত/আসন CHECK OFFICIAL pust.ac.bd।",
+ "source": "PUST pust.ac.bd at-a-glance and Dec 2026 GST reports (Rajapur Pabna about 5km, act 15 Jul 2001, established 2008, undergraduate 2009, 5 faculties 21 departments, GST admission). Verified 2026-12-27."
+},
+{
+ "id": "edu-bangladesh-medical-university-bmu-shahbagh-bd",
+ "topic": "শিক্ষা স্বাস্থ্য: বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় বিএমইউ শাহবাগ পিজি হাসপাতাল",
+ "keywords": [
+  "বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় কোথায় শাহবাগ পিজি হাসপাতাল বিএসএমএমইউ",
+  "bangladesh medical bishwabidyaloy kothay shahbagh pg hospital bsmmu",
+  "bangladesh medical university bmu formerly bsmmu renamed april 2025",
+  "বিএসএমএমইউ নাম বদলে বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় কবে ২০২৫",
+  "bsmmu nam bodle bangladesh medical bishwabidyaloy kobe 2025",
+  "বিএমইউতে এমবিবিএস ভর্তি হয় কিনা স্নাতকোত্তর রেসিডেন্সি",
+  "bmute mbbs vorti hoy kina snatokottor residency",
+  "বিএমইউ মেডিক্যাল আর মেরিটাইম বিশ্ববিদ্যালয় পার্থক্য",
+  "bmu medical ar maritime bishwabidyaloy parthokko",
+  "বিএসএমএমইউ এখন কি নাম",
+  "bsmmu ekhon ki nam",
+  "পিজি হাসপাতাল শাহবাগ কোন বিশ্ববিদ্যালয়",
+  "pg hospital shahbagh kon bishwabidyaloy"
+ ],
+ "text": "- সবার আগে: বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় (BMU) ঢাকার শাহবাগে, এটি স্নাতকোত্তর (পোস্টগ্র্যাজুয়েট) মেডিক্যাল বিশ্ববিদ্যালয় — HSC পাস করে সরাসরি MBBS ভর্তি এখানে হয় না; MBBS/BDS ভর্তি DGME-র জাতীয় পরীক্ষায় মেডিক্যাল কলেজে হয়, BMU-তে ডাক্তারদের MD/MS/রেসিডেন্সি/ডিপ্লোমা হয়। ওয়েবসাইট bmu.ac.bd। বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয়ও BMU সংক্ষেপে লেখা হয় — দুটি সম্পূর্ণ আলাদা প্রতিষ্ঠান।\n- শুরু ডিসেম্বর ১৯৬৫-তে ইনস্টিটিউট অব পোস্টগ্র্যাজুয়েট মেডিসিন অ্যান্ড রিসার্চ (IPGMR/পিজি হাসপাতাল) হিসেবে; ১৯৯৮-এর আইনে (Act 1 of 1998) বঙ্গবন্ধু শেখ মুজিব মেডিক্যাল বিশ্ববিদ্যালয় (BSMMU) হয়।\n- অধ্যাদেশ নং ১২, ২০২৫ (১৩ এপ্রিল ২০২৫) দিয়ে নাম বদলে বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় হয়েছে — একই প্রতিষ্ঠান, একই কোর্স। ভর্তি/চিকিৎসার নিয়ম CHECK OFFICIAL bmu.ac.bd।",
+ "source": "BMU bmu.ac.bd history pages and TBS/bdnews24 Apr 2025 (IPGMR Dec 1965 Shahbagh, BSMMU Act 1 of 1998, renamed Bangladesh Medical University Ordinance 12 of 2025 dated 13 Apr 2025, postgraduate residency, maritime BMU guard). Verified 2026-12-27."
+},
+{
+ "id": "edu-bangladesh-university-of-professionals-bup-bd",
+ "topic": "শিক্ষা: বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস বিইউপি মিরপুর ক্যান্টনমেন্ট",
+ "keywords": [
+  "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস কোথায় মিরপুর ক্যান্টনমেন্ট বিইউপি",
+  "bangladesh university of professionals kothay mirpur cantonment bup",
+  "bangladesh university of professionals bup established 5 june 2008",
+  "বিইউপি কবে প্রতিষ্ঠিত ২০০৮ সশস্ত্র বাহিনী পরিচালিত",
+  "bup kobe protisthito 2008 soshosro bahini porichalito",
+  "বিইউপিতে বেসামরিক ছাত্র ভর্তি হতে পারে কিনা",
+  "bupte beshamorik chhatro vorti hote pare kina",
+  "বিইউপিতে ভর্তি পরীক্ষা কিভাবে আলাদা",
+  "bupte vorti porikkha kivabe alada",
+  "বিইউপি কোথায়",
+  "bup kothay",
+  "বিইউপি কি সরকারি বিশ্ববিদ্যালয়",
+  "bup ki sorkari bishwabidyaloy"
+ ],
+ "text": "- বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস (BUP) সরকারি বিশ্ববিদ্যালয়, ঢাকার মিরপুর ক্যান্টনমেন্টে (ঢাকা-১২১৬)। বাংলাদেশ সশস্ত্র বাহিনী পরিচালনা করে, তবে বেসামরিক (সিভিলিয়ান) ছাত্ররাও নিজ খরচে পড়তে পারে — শুধু সেনাবাহিনীর সদস্যদের জন্য নয়। ওয়েবসাইট bup.edu.bd, ভর্তি admission.bup.edu.bd।\n- প্রতিষ্ঠা ৫ জুন ২০০৮ (৩১তম সরকারি বিশ্ববিদ্যালয় বলা হয়), আইন ২০০৯। MIST, AFMC-সহ সশস্ত্র বাহিনীর শিক্ষাপ্রতিষ্ঠানগুলো এর অধিভুক্ত।\n- কলা-সামাজিক বিজ্ঞান, ব্যবসায়, নিরাপত্তা ও কৌশলগত অধ্যয়ন, বিজ্ঞান-প্রযুক্তি, চিকিৎসা অধ্যয়নসহ অনুষদ আছে (নতুন প্রকৌশল অনুষদের খবরও এসেছে — CHECK OFFICIAL)। ভর্তি GST গুচ্ছে নয়, BUP-র নিজস্ব পরীক্ষায়; ২০২৬-২৭ আবেদন ১ ডিসেম্বর ২০২৬–৫ জানুয়ারি ২০২৭ বলা হয়েছে — তারিখ/যোগ্যতা CHECK OFFICIAL bup.edu.bd।",
+ "source": "BUP official bup.edu.bd prospectus pages and UGC profile (established 5 Jun 2008 Mirpur Cantonment Dhaka-1216, Act 2009, armed-forces operated civilians admitted, five faculties, 56 affiliated institutes) plus Dec 2026 admission reports. Verified 2026-12-27."
+},
+{
+ "id": "edu-chattogram-veterinary-animal-sciences-cvasu-bd",
+ "topic": "শিক্ষা: চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয় সিভাসু",
+ "keywords": [
+  "চট্টগ্রাম ভেটেরিনারি বিশ্ববিদ্যালয় কোথায় খুলশী সিভাসু হাটহাজারী",
+  "chattogram veterinary bishwabidyaloy kothay khulshi cvasu hathazari",
+  "chattogram veterinary and animal sciences university cvasu established 2006",
+  "সিভাসু কবে প্রতিষ্ঠিত ২০০৬ ভেটেরিনারি কলেজ ১৯৯৫",
+  "cvasu kobe protisthito 2006 veterinary college 1995",
+  "সিভাসুতে ডিভিএম ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "cvasute dvm vorti krishi guccho kivabe",
+  "সিভাসুতে কয়টি অনুষদ ফুড সায়েন্স ফিশারিজ",
+  "cvasute koyti onushod food science fisheries",
+  "সিভাসু কোথায়",
+  "cvasu kothay",
+  "ভেটেরিনারি বিশ্ববিদ্যালয় চট্টগ্রাম কি সরকারি",
+  "veterinary bishwabidyaloy chattogram ki sorkari"
+ ],
+ "text": "- চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয় (CVASU/সিভাসু) সরকারি বিশেষায়িত বিশ্ববিদ্যালয়, প্রধান ক্যাম্পাস চট্টগ্রাম শহরের খুলশীতে, গবেষণা-খামার ক্যাম্পাস হাটহাজারীতে। দেশের একমাত্র বিশেষায়িত ভেটেরিনারি বিশ্ববিদ্যালয় বলা হয়। ওয়েবসাইট cvasu.ac.bd।\n- চট্টগ্রাম সরকারি ভেটেরিনারি কলেজ হিসেবে শুরু ১৯৯৫/১৯৯৬, CVASU আইন ২০০৬-এ ৭ আগস্ট ২০০৬ বিশ্ববিদ্যালয় হয়।\n- চালু অনুষদ: ভেটেরিনারি মেডিসিন (DVM), ফুড সায়েন্স অ্যান্ড টেকনোলজি, ফিশারিজ (বায়োটেকনোলজিসহ নতুন অনুষদ অনুমোদিত/আসছে বলা হয়েছে — CHECK OFFICIAL)। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে; ২০২৬-২৭ পরীক্ষা ২ জানুয়ারি ২০২৭ বলা হয়েছে — CHECK OFFICIAL acas.edu.bd।",
+ "source": "CVASU official cvasu.ac.bd registrar/why-cvasu pages (Khulshi main campus, Hathazari farm campus, CGVC 1995/1996, university 7 Aug 2006 Act 2006, DVM/Food Science/Fisheries) plus ACAS Dec 2026 reports. Verified 2026-12-27."
+},
+{
+ "id": "edu-sylhet-agricultural-university-bd",
+ "topic": "শিক্ষা: সিলেট কৃষি বিশ্ববিদ্যালয় টিলাগড়",
+ "keywords": [
+  "সিলেট কৃষি বিশ্ববিদ্যালয় কোথায় টিলাগড় সিলেট",
+  "sylhet krishi bishwabidyaloy kothay tilagarh sylhet",
+  "sylhet agricultural university established 2006 sau.ac.bd",
+  "সিলেট কৃষি বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০০৬ ভেটেরিনারি কলেজ",
+  "sylhet krishi bishwabidyaloy kobe protisthito 2006 veterinary college",
+  "সিলেট কৃষি বিশ্ববিদ্যালয়ে ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "sylhet krishi bishwabidyaloye vorti krishi guccho kivabe",
+  "সিলেট কৃষি বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ ৪৭",
+  "sylhet krishi bishwabidyaloye koyti onushod bibhag 47",
+  "সিলেট কৃষি বিশ্ববিদ্যালয় কোথায়",
+  "sylhet krishi bishwabidyaloy kothay",
+  "শেরেবাংলা কৃষি বিশ্ববিদ্যালয় আর সিলেট কৃষি পার্থক্য",
+  "sherebangla krishi bishwabidyaloy ar sylhet krishi parthokko"
+ ],
+ "text": "- সিলেট কৃষি বিশ্ববিদ্যালয় সরকারি কৃষি বিশ্ববিদ্যালয়, সিলেটের টিলাগড়ে। ওয়েবসাইট sau.ac.bd। ঢাকার শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ও SAU সংক্ষেপে লেখা হয় — দুটি আলাদা বিশ্ববিদ্যালয়, গুলিয়ে ফেলবেন না।\n- সিলেট সরকারি ভেটেরিনারি কলেজ (১৯৯৫) উন্নীত করে সিলেট কৃষি বিশ্ববিদ্যালয় আইন ২০০৬ (৩ অক্টোবর ২০০৬), আনুষ্ঠানিক কার্যক্রম শুরু ২ নভেম্বর ২০০৬।\n- বিশ্ববিদ্যালয়ের হিসাব অনুযায়ী ৭টি অনুষদে ৪৭টি বিভাগ (ভেটেরিনারি, কৃষি, ফিশারিজ, কৃষি অর্থনীতি, কৃষি প্রকৌশল, বায়োটেকনোলজি, স্নাতকোত্তর)। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে — তারিখ/আসন CHECK OFFICIAL।",
+ "source": "Sylhet Agricultural University official sau.ac.bd about/faculties and Banglapedia (Tilagarh Sylhet, SGVC 1995 upgraded, Act 3 Oct 2006, functioning 2 Nov 2006, 7 faculties 47 departments, Sher-e-Bangla SAU guard). Verified 2026-12-27."
+},
+{
+ "id": "edu-khulna-agricultural-university-bd",
+ "topic": "শিক্ষা: খুলনা কৃষি বিশ্ববিদ্যালয় অস্থায়ী ক্যাম্পাস খালিশপুর",
+ "keywords": [
+  "খুলনা কৃষি বিশ্ববিদ্যালয় কোথায় অস্থায়ী ক্যাম্পাস খালিশপুর যশোর রোড",
+  "khulna krishi bishwabidyaloy kothay osthayi campus khalishpur jashore road",
+  "khulna agricultural university established 2015 kau.ac.bd",
+  "খুলনা কৃষি বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০১৫ ক্লাস শুরু ২০১৯",
+  "khulna krishi bishwabidyaloy kobe protisthito 2015 class shuru 2019",
+  "খুলনা কৃষি বিশ্ববিদ্যালয়ে ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "khulna krishi bishwabidyaloye vorti krishi guccho kivabe",
+  "খুলনা কৃষি বিশ্ববিদ্যালয়ে কয়টি অনুষদ",
+  "khulna krishi bishwabidyaloye koyti onushod",
+  "খুলনা কৃষি বিশ্ববিদ্যালয় কোথায়",
+  "khulna krishi bishwabidyaloy kothay",
+  "খুলনা বিশ্ববিদ্যালয় আর খুলনা কৃষি বিশ্ববিদ্যালয় পার্থক্য",
+  "khulna bishwabidyaloy ar khulna krishi bishwabidyaloy parthokko"
+ ],
+ "text": "- খুলনা কৃষি বিশ্ববিদ্যালয় (KAU) সরকারি কৃষি বিশ্ববিদ্যালয়; এখনো অস্থায়ী ক্যাম্পাসে চলছে (৩২৭ যশোর রোড, উত্তর মুজগুন্নি, খালিশপুর, খুলনা-৯০০০)। ওয়েবসাইট kau.ac.bd। খুলনা বিশ্ববিদ্যালয় (সাধারণ বিশ্ববিদ্যালয়) থেকে এটি আলাদা।\n- খুলনা কৃষি বিশ্ববিদ্যালয় আইন জুলাই ২০১৫-তে পাস, শিক্ষা কার্যক্রম শুরু ২০১৯ সালে (প্রথমে অল্প ছাত্র নিয়ে)।\n- চালু অনুষদ পাঁচটি বলা হয় (কৃষি, ভেটেরিনারি, ফিশারিজ ও ওশান সায়েন্স, কৃষি অর্থনীতি ও অ্যাগ্রিবিজনেস, কৃষি প্রকৌশল); মোট অনুমোদিত ৭ অনুষদ/৫১ বিভাগের হিসাবও আছে, সব চালু নয় — CHECK OFFICIAL kau.ac.bd। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে।",
+ "source": "Khulna Agricultural University official kau.ac.bd (established 2015, temporary campus 327 Jashore Road Khalishpur Khulna-9000, five faculties running, postgraduate expanding) and UNB 2019 start reports (51 departments 7 faculties approved, began 150 students 3 faculties). Verified 2026-12-27."
+},
+{
+ "id": "edu-gazipur-agricultural-university-gau-bd",
+ "topic": "শিক্ষা: গাজীপুর কৃষি বিশ্ববিদ্যালয় সালনা সাবেক বিএসএমআরএইউ",
+ "keywords": [
+  "গাজীপুর কৃষি বিশ্ববিদ্যালয় কোথায় সালনা গাজীপুর",
+  "gazipur krishi bishwabidyaloy kothay salna gazipur",
+  "gazipur agricultural university gau formerly bsmrau renamed 2025",
+  "বিএসএমআরএইউ নাম বদলে গাজীপুর কৃষি বিশ্ববিদ্যালয় কবে ২০২৫",
+  "bsmrau nam bodle gazipur krishi bishwabidyaloy kobe 2025",
+  "গাজীপুর কৃষি বিশ্ববিদ্যালয়ে ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "gazipur krishi bishwabidyaloye vorti krishi guccho kivabe",
+  "গাজীপুর কৃষি বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ",
+  "gazipur krishi bishwabidyaloye koyti onushod bibhag",
+  "গাজীপুর কৃষি বিশ্ববিদ্যালয় কোথায়",
+  "gazipur krishi bishwabidyaloy kothay",
+  "বিএসএমআরএইউ আর বিএসএমআরএএইউ পার্থক্য",
+  "bsmrau ar bsmraau parthokko"
+ ],
+ "text": "- গাজীপুর কৃষি বিশ্ববিদ্যালয় (GAU) সরকারি কৃষি বিশ্ববিদ্যালয়, গাজীপুরের সালনায় (ঢাকা থেকে প্রায় ৪০ কিমি), প্রায় ১৮৭ একর ক্যাম্পাস। ওয়েবসাইট gau.edu.bd। লালমনিরহাটের এভিয়েশন বিশ্ববিদ্যালয়ের পুরনো সংক্ষেপ BSMRAAU থেকে এটি আলাদা (এটি ছিল BSMRAU)।\n- যাত্রা বাংলাদেশ কৃষি বিজ্ঞান কলেজ (১৯৭৯/৮০) ও IPSA হয়ে ২২ নভেম্বর ১৯৯৮ বিশ্ববিদ্যালয় হয় বঙ্গবন্ধু শেখ মুজিবুর রহমান কৃষি বিশ্ববিদ্যালয় নামে; অধ্যাদেশ নং ০৫, ১২ ফেব্রুয়ারি ২০২৫ দিয়ে নাম বদলে গাজীপুর কৃষি বিশ্ববিদ্যালয় — একই প্রতিষ্ঠান।\n- বিশ্ববিদ্যালয়ের হিসাব অনুযায়ী ৭টি অনুষদ (কৃষি, ফিশারিজ, ভেটেরিনারি/DVM, কৃষি অর্থনীতি, বন ও পরিবেশ, কৃষি প্রকৌশল, স্নাতকোত্তর), বিভাগের সংখ্যা সূত্রভেদে ৪৩-৪৬। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে — CHECK OFFICIAL।",
+ "source": "GAU official gau.edu.bd registrar/VC pages (Salna Gazipur 187 acres, BCAS 1979 IPSA, university 22 Nov 1998, renamed Gazipur Agricultural University Ordinance 05 dated 12 Feb 2025, 7 faculties, departments 43-46 by source) plus ACAS reports. Verified 2026-12-27."
+},
+{
+ "id": "edu-bangladesh-maritime-university-bd",
+ "topic": "শিক্ষা: বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয় মিরপুর পল্লবী অস্থায়ী ক্যাম্পাস",
+ "keywords": [
+  "বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয় কোথায় মিরপুর পল্লবী অস্থায়ী ক্যাম্পাস",
+  "bangladesh maritime bishwabidyaloy kothay mirpur pallabi osthayi campus",
+  "bangladesh maritime university established 2013 first maritime university",
+  "মেরিটাইম বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০১৩ স্থায়ী ক্যাম্পাস হামিদচর চট্টগ্রাম",
+  "maritime bishwabidyaloy kobe protisthito 2013 sthayi campus hamidchar chattogram",
+  "মেরিটাইম বিশ্ববিদ্যালয়ে ভর্তি কিভাবে আলাদা পরীক্ষা",
+  "maritime bishwabidyaloye vorti kivabe alada porikkha",
+  "মেরিটাইম বিশ্ববিদ্যালয়ে কি কি বিষয় ওশানোগ্রাফি নেভাল আর্কিটেকচার",
+  "maritime bishwabidyaloye ki ki bishoy oceanography naval architecture",
+  "মেরিটাইম বিশ্ববিদ্যালয় কোথায়",
+  "maritime bishwabidyaloy kothay",
+  "বিএমইউ মেরিটাইম আর মেডিক্যাল বিশ্ববিদ্যালয় পার্থক্য",
+  "bmu maritime ar medical bishwabidyaloy parthokko"
+ ],
+ "text": "- বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয় দেশের প্রথম ও একমাত্র মেরিটাইম (সমুদ্র/জাহাজ) বিশেষায়িত সরকারি বিশ্ববিদ্যালয়। এখন অস্থায়ী ক্যাম্পাস ঢাকার মিরপুর-১২ পল্লবীতে; স্থায়ী ক্যাম্পাস চট্টগ্রামের হামিদচরে (কর্ণফুলী তীরে প্রায় ১০৬.৬ একর) নির্মাণাধীন। ওয়েবসাইট bmu.edu.bd। শাহবাগের বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয়ও BMU — সম্পূর্ণ আলাদা প্রতিষ্ঠান।\n- সংসদ আইনে প্রতিষ্ঠা ২৬ অক্টোবর ২০১৩ (আগের নাম বঙ্গবন্ধু শেখ মুজিবুর রহমান মেরিটাইম বিশ্ববিদ্যালয়, ফেব্রুয়ারি ২০২৫-এ বর্তমান নাম)।\n- ৭টি অনুষদের কাঠামো থাকলেও স্নাতকে চালু বিষয় সীমিত (ওশানোগ্রাফি, ফিশারিজ, নেভাল আর্কিটেকচার অ্যান্ড অফশোর ইঞ্জিনিয়ারিং, মেরিটাইম আইনে LLB, পোর্ট ম্যানেজমেন্টে BBA ইত্যাদি)। ভর্তি নিজস্ব পরীক্ষায়, GST/কৃষি গুচ্ছে নয় — তারিখ/ফি CHECK OFFICIAL bmu.edu.bd।",
+ "source": "Bangladesh Maritime University bmu.edu.bd/bsmrmu.edu.bd faculty list and Dec 2026 admission reports (Act 26 Oct 2013 first maritime university, temporary Pallabi Mirpur-12 Dhaka, permanent Hamidchar Chattogram 106.6 acres, renamed Feb 2025, limited undergraduate programmes, own admission, medical BMU guard). Verified 2026-12-27."
+},
+{
+ "id": "edu-aviation-aerospace-university-aaub-bd",
+ "topic": "শিক্ষা: এভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয় লালমনিরহাট",
+ "keywords": [
+  "এভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয় কোথায় লালমনিরহাট বিমানবন্দর",
+  "aviation and aerospace bishwabidyaloy kothay lalmonirhat bimanbondor",
+  "aviation and aerospace university bangladesh aaub established 2019",
+  "এএইউবি কবে প্রতিষ্ঠিত ২০১৯ ক্লাস শুরু লালমনিরহাট ২০২২",
+  "aaub kobe protisthito 2019 class shuru lalmonirhat 2022",
+  "এভিয়েশন বিশ্ববিদ্যালয়ে ভর্তি কিভাবে আলাদা পরীক্ষা",
+  "aviation bishwabidyaloye vorti kivabe alada porikkha",
+  "এভিয়েশন বিশ্ববিদ্যালয়ে কি কি বিষয় অ্যারোনটিক্যাল ইঞ্জিনিয়ারিং",
+  "aviation bishwabidyaloye ki ki bishoy aeronautical engineering",
+  "এভিয়েশন বিশ্ববিদ্যালয় কোথায়",
+  "aviation bishwabidyaloy kothay",
+  "বিএসএমআরএএইউ এখন কি নাম এএইউবি",
+  "bsmraau ekhon ki nam aaub"
+ ],
+ "text": "- এভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয়, বাংলাদেশ (AAUB) সরকারি বিশেষায়িত বিশ্ববিদ্যালয়, দেশের একমাত্র এভিয়েশন/অ্যারোস্পেস বিশ্ববিদ্যালয়। ক্যাম্পাস লালমনিরহাট বিমানবন্দরের পাশে, ঢাকার তেজগাঁও পুরনো বিমানবন্দরে অফিস/কার্যক্রমও আছে। ওয়েবসাইট aaub.edu.bd, ভর্তি admission.aaub.edu.bd। আগের নাম বঙ্গবন্ধু শেখ মুজিবুর রহমান এভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয় (BSMRAAU)।\n- আইন পাস ২৮ ফেব্রুয়ারি ২০১৯, যাত্রা শুরু ২০১৯-এ তেজগাঁওয়ে, লালমনিরহাট ক্যাম্পাসে স্নাতক শিক্ষা কার্যক্রম শুরু ৩ জুলাই ২০২২।\n- মে ২০২৬ পর্যন্ত ৪টি অনুষদে ৪টি স্নাতক ও ৫টি স্নাতকোত্তর কোর্স চলছে বলা হয়েছে (অ্যারোনটিক্যাল ইঞ্জিনিয়ারিংসহ)। ভর্তি নিজস্ব পরীক্ষায় — তারিখ/যোগ্যতা CHECK OFFICIAL aaub.edu.bd।",
+ "source": "AAUB records and UNB/TBS/BSS May 2026 (Act passed 28 Feb 2019, began Tejgaon old airport 2019, undergraduate at Lalmonirhat campus 3 Jul 2022, 4 undergraduate + 5 postgraduate programmes under 4 faculties, renamed from BSMRAAU, aaub.edu.bd). Verified 2026-12-27."
+},
+{
+ "id": "edu-habiganj-agricultural-university-bd",
+ "topic": "শিক্ষা: হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় ভাদৈ অস্থায়ী ক্যাম্পাস",
+ "keywords": [
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় কোথায় ভাদৈ হবিগঞ্জ সদর",
+  "habiganj krishi bishwabidyaloy kothay vadoi habiganj sadar",
+  "habiganj agricultural university established 17 december 2020 hau.ac.bd",
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০২০ আইন",
+  "habiganj krishi bishwabidyaloy kobe protisthito 2020 ain",
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়ে ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "habiganj krishi bishwabidyaloye vorti krishi guccho kivabe",
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয়ে কয়টি অনুষদ",
+  "habiganj krishi bishwabidyaloye koyti onushod",
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় কোথায়",
+  "habiganj krishi bishwabidyaloy kothay",
+  "হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় কি সরকারি",
+  "habiganj krishi bishwabidyaloy ki sorkari"
+ ],
+ "text": "- হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় (HAU) সরকারি কৃষি বিশ্ববিদ্যালয়, হবিগঞ্জ সদরের ভাদৈতে, এখন অস্থায়ী ক্যাম্পাসে চলছে। ওয়েবসাইট hau.ac.bd।\n- হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় আইন ২০২০ কার্যকর ১৭ ডিসেম্বর ২০২০, এটিই প্রতিষ্ঠার তারিখ ধরা হয়; শিক্ষা কার্যক্রম শুরু ২০২১-২২ শিক্ষাবর্ষ থেকে।\n- বিশ্ববিদ্যালয়ের হিসাব অনুযায়ী ৪টি অনুষদ (কৃষি, ফিশারিজ, ভেটেরিনারি মেডিসিন ও এনিম্যাল সায়েন্স, বিজ্ঞান ও প্রযুক্তি), স্নাতক ছাত্র প্রায় ২৯৯ জন (ডিসেম্বর ২০২৬ পর্যন্ত তালিকা)। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে — আসন/তারিখ CHECK OFFICIAL।",
+ "source": "Habiganj Agricultural University official hau.ac.bd about/at-a-glance (Vadoi Habiganj Sadar temporary campus, Act 2020 effective 17 Dec 2020, four faculties, 299 undergraduates listed) and Observer Dec 2025 anniversary report. Verified 2026-12-27."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
