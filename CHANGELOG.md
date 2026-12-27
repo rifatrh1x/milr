@@ -1,3 +1,29 @@
+## 2026-12-27 — Morning research batch (1212 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1200 -> 1212):
+  Islamic University Kushtia (Shantidanga-Dulalpur, foundation
+  22 Nov 1979, Act 1980, classes 1986, 9 faculties), Jashore
+  University of Science and Technology JUST (established 25 Jan
+  2007, classes 2009-10, Churamonkathi), Matarbari deep-sea port
+  (not yet operational, construction under CPA/JICA, Dec 2029
+  target, 8,200 TEU), Payra Port Patuakhali (third seaport,
+  Act 2013, operations 13 Aug 2016, navigability CHECK OFFICIAL),
+  Dohazari-Cox's Bazar railway (102 km, inaugurated 11 Nov 2023,
+  Dhaka train about 8 hours, fare CHECK OFFICIAL), HSIA Terminal 3
+  Dhaka (partial opening 16 Dec 2026, full target Feb-Mar 2028,
+  check your flight terminal), Jatiya Smriti Soudho Savar
+  (Nabinagar, Syed Mainul Hossain, 150 feet, inaugurated
+  16 Dec 1982), Supreme Court of Bangladesh (Article 94, Appellate
+  + High Court divisions, CJ Zubayer Rahman Chowdhury since
+  28 Dec 2025 CHECK OFFICIAL), Election Commission (Articles
+  118-126, Agargaon, CEC A M M Nasir Uddin CHECK OFFICIAL),
+  icddr,b Mohakhali (1960 cholera laboratory, Act 1979, ORS role),
+  BCSIR Dhanmondi (1955 roots, formed 16 Nov 1973, BSTI guard),
+  Dhaka Stock Exchange DSE (incorporated 28 Apr 1954, trading
+  1956, Nikunja-2, DSEX, risk warning).
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-27-am/.
+
 ## 2026-12-26 — Afternoon research batch (1200 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1188 -> 1200):
