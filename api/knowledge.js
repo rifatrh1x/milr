@@ -18960,6 +18960,258 @@ const CHUNKS = [
  ],
  "text": "- বাংলাদেশ ব্যাংক টাকা জাদুঘর দেশের একমাত্র মুদ্রা-বিষয়ক (নিউমিসম্যাটিক) জাদুঘর, ঢাকার মিরপুর-২-এ বাংলাদেশ ব্যাংক প্রশিক্ষণ একাডেমির ১ম ও ২য় তলায়। প্রবেশ ফ্রি (টিকিট লাগে না)।\n- এখানে প্রাচীন যুগ থেকে বর্তমান পর্যন্ত বাংলাদেশের মুদ্রা/নোটের ইতিহাস ও বিশ্বের নানা দেশের মুদ্রা দেখানো হয়। আনুষ্ঠানিক যাত্রা ২০১৩ সালে (২৭ এপ্রিল ২০১৩ উদ্বোধনের খবর আছে; কোনো কোনো গাইডে ৫ অক্টোবর ২০১৩ বলা হয়)।\n- খোলার সময় নিয়ে গাইডগুলোতে ভিন্ন ভিন্ন তথ্য আছে; বেশিরভাগে শনিবার-বুধবার সকাল ১১টা-বিকেল ৪/৫টা ও বৃহস্পতিবার বন্ধ বলা হয় — যাওয়ার আগে অবশ্যই CHECK OFFICIAL bb.org.bd (বাংলাদেশ ব্যাংক) বা ফোনে নিশ্চিত করুন।",
  "source": "Bangladesh Bank Taka Museum guides cross-checked Dec 2026 (Mirpur-2 Training Academy 1st-2nd floor, only numismatic museum, free entry, launched 2013 with date reports differing, hours conflict across guides, Thursday closed in most). Verified 2026-12-26."
+},
+{
+ "id": "edu-islamic-university-kushtia-bd",
+ "topic": "শিক্ষা: ইসলামী বিশ্ববিদ্যালয় কুষ্টিয়া",
+ "keywords": [
+  "ইসলামী বিশ্ববিদ্যালয় কোথায় শান্তিডাঙ্গা দুলালপুর কুষ্টিয়া ঝিনাইদহ",
+  "islami bishwabidyaloy kothay shantidanga dulalpur kushtia jhenaidah",
+  "islamic university kushtia established 1979 iu.ac.bd",
+  "ইসলামী বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ১৯৭৯",
+  "islami bishwabidyaloy kobe protisthito 1979",
+  "ইসলামী বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ",
+  "islami bishwabidyaloye koyti onushod bibhag",
+  "ইসলামী বিশ্ববিদ্যালয় আর ইসলামী আরবি বিশ্ববিদ্যালয় পার্থক্য",
+  "islami bishwabidyaloy ar islami arabi bishwabidyaloy parthokko",
+  "ইসলামী বিশ্ববিদ্যালয় কোথায়",
+  "islami bishwabidyaloy kothay",
+  "ইসলামী বিশ্ববিদ্যালয় কুষ্টিয়া কি সরকারি",
+  "islami bishwabidyaloy kushtia ki sorkari"
+ ],
+ "text": "- ইসলামী বিশ্ববিদ্যালয় (IU) সরকারি/পাবলিক বিশ্ববিদ্যালয়, ক্যাম্পাস কুষ্টিয়া-ঝিনাইদহের শান্তিডাঙ্গা-দুলালপুরে (কুষ্টিয়া-ঝিনাইদহ মহাসড়কের পাশে)। ওয়েবসাইট iu.ac.bd। ঢাকার ইসলামী আরবি বিশ্ববিদ্যালয় (মাদ্রাসা শিক্ষার জন্য) থেকে এটি আলাদা।\n- ভিত্তিপ্রস্তর ২২ নভেম্বর ১৯৭৯, ইসলামী বিশ্ববিদ্যালয় আইন ১৯৮০; শিক্ষা কার্যক্রম শুরু ১৯৮৬ সালে (প্রথমে গাজীপুর বোর্ডবাজারে, পরে ১৯৯২-এ স্থায়ী ক্যাম্পাসে ফেরে)।\n- বিশ্ববিদ্যালয়ের নিজের হিসাব অনুযায়ী ৯টি অনুষদ ও ৩৬টি বিভাগ চালু (আরও বিভাগ আসছে বলা হয়েছে; অন্য তালিকায় সংখ্যা ভিন্ন) — ধর্মতত্ত্বের পাশাপাশি আইন, ব্যবসায়, বিজ্ঞান, প্রকৌশলসহ সাধারণ বিষয়ও পড়ানো হয়, শুধু ধর্মীয় বিষয় নয়। ভর্তি/আসন CHECK OFFICIAL iu.ac.bd।",
+ "source": "Islamic University official iu.ac.bd (Shantidanga-Dulalpur Kushtia-Jhenaidah, established 1979 foundation 22 Nov 1979, Act 27 Dec 1980, inaugurated 1986, 9 faculties 36 departments) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "edu-jashore-university-science-technology-just-bd",
+ "topic": "শিক্ষা: যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় যবিপ্রবি",
+ "keywords": [
+  "যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় যবিপ্রবি চুরামনকাঠি",
+  "jashore biggan o projukti bishwabidyaloy kothay yabiprobi churamonkathi",
+  "jashore university of science and technology just established 2007",
+  "যবিপ্রবি কবে প্রতিষ্ঠিত ২০০৭ ক্লাস শুরু ২০০৯",
+  "yabiprobi kobe protisthito 2007 class shuru 2009",
+  "যশোর বিশ্ববিদ্যালয়ে সিএসই ফার্মেসি বিভাগ আছে কিনা",
+  "jashore bishwabidyaloye cse pharmacy bibhag ache kina",
+  "যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কি সরকারি",
+  "jashore biggan o projukti bishwabidyaloy ki sorkari",
+  "যবিপ্রবি কোথায়",
+  "yabiprobi kothay",
+  "just বিশ্ববিদ্যালয় যশোর ভর্তি",
+  "just bishwabidyaloy jashore vorti"
+ ],
+ "text": "- যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (JUST/যবিপ্রবি) সরকারি বিশ্ববিদ্যালয়, যশোর শহর থেকে প্রায় ১২ কিমি পশ্চিমে যশোর-চৌগাছা সড়কের পাশে চুরামনকাঠিতে (পোস্টকোড ৭৪০৮)। যশোর জেলার প্রথম সরকারি বিশ্ববিদ্যালয়। ওয়েবসাইট just.edu.bd, ভর্তি admission.just.edu.bd।\n- প্রতিষ্ঠা ২৫ জানুয়ারি ২০০৭, চার বছর মেয়াদি স্নাতক কোর্স শুরু ২০০৯-১০ শিক্ষাবর্ষ থেকে। আগের নাম ছিল Jessore University of Science and Technology (২০১৮ পর্যন্ত)।\n- প্রকৌশল (CSE, EEE, কেমিক্যাল, IPE), জীববিজ্ঞান (মাইক্রোবায়োলজি, ফার্মেসি, GEBT), ফলিত বিজ্ঞান, স্বাস্থ্য, বিজ্ঞান, ব্যবসায় ও কলা-সামাজিক বিজ্ঞানসহ একাধিক অনুষদ আছে; ঝিনাইদহ ভেটেরিনারি ক্যাম্পাসও এর অনুষদ। অনুষদ/বিভাগ/আসনের সংখ্যা বদলায় — CHECK OFFICIAL just.edu.bd।",
+ "source": "Jashore University of Science and Technology official just.edu.bd (established 25 Jan 2007, undergraduate from 2009-10, 12km west of Jashore city Jashore-Chowgacha Road 7408, faculty list) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "transport-matarbari-deep-sea-port-bd",
+ "topic": "পরিবহন: মাতারবাড়ী গভীর সমুদ্রবন্দর কক্সবাজার",
+ "keywords": [
+  "মাতারবাড়ী গভীর সমুদ্রবন্দর কোথায় মহেশখালী কক্সবাজার",
+  "matarbari govir somudrobondor kothay moheshkhali coxs bazar",
+  "matarbari deep sea port bangladesh first deep sea port 2029",
+  "মাতারবাড়ী বন্দর কবে চালু হবে ২০২৯ ২০৩০",
+  "matarbari bondor kobe chalu hobe 2029 2030",
+  "মাতারবাড়ী বন্দরে কত বড় জাহাজ ভিড়তে পারবে",
+  "matarbari bondore koto boro jahaj bhirte parbe",
+  "মাতারবাড়ী বন্দর আর চট্টগ্রাম বন্দর পার্থক্য",
+  "matarbari bondor ar chattogram bondor parthokko",
+  "মাতারবাড়ী বন্দর কি চালু হয়েছে",
+  "matarbari bondor ki chalu hoyeche",
+  "মাতারবাড়ী কোথায়",
+  "matarbari kothay"
+ ],
+ "text": "- সবার আগে: মাতারবাড়ী গভীর সমুদ্রবন্দর এখনো পুরোপুরি চালু হয়নি, নির্মাণ চলছে। এটি বাংলাদেশের প্রথম গভীর সমুদ্রবন্দর, কক্সবাজারের মহেশখালী উপজেলার মাতারবাড়ীতে, বাস্তবায়নে চট্টগ্রাম বন্দর কর্তৃপক্ষ (CPA), জাপানের JICA-র সহায়তায়। পাশের কয়লা বিদ্যুৎকেন্দ্রের জেটি দিয়ে সীমিত জাহাজ চললেও সেটি মূল বন্দর নয়।\n- ডিসেম্বর ২০২৬ পর্যন্ত খবর: প্রথম ধাপের সিভিল কাজ চলছে (৪৬০ মিটার কনটেইনার জেটি, ৩০০ মিটার বহুমুখী জেটি), প্রকল্পের মেয়াদ ডিসেম্বর ২০২৯, পূর্ণ বাণিজ্যিক কার্যক্রম ২০৩০-এ আশা করা হচ্ছে — তারিখ বদলাতে পারে, CHECK OFFICIAL CPA/নৌপরিবহন মন্ত্রণালয়।\n- পরিকল্পনা অনুযায়ী প্রায় ৮,০০০-৮,২০০ TEU ধারণক্ষমতার বড় কনটেইনার জাহাজ সরাসরি ভিড়তে পারবে, যা চট্টগ্রাম বন্দরে পারে না; এতে চট্টগ্রামের চাপ কমা ও সরাসরি আমদানি-রপ্তানির আশা করা হয়।",
+ "source": "Matarbari Port Development Project reports Oct-Nov 2026 (first deep-sea port Moheshkhali Cox's Bazar, CPA+JICA, about 30% physical work Oct 2026, 460m container + 300m multipurpose jetty, 8,200 TEU, completion Dec 2029 operation 2030 target) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "transport-payra-port-patuakhali-bd",
+ "topic": "পরিবহন: পায়রা সমুদ্রবন্দর পটুয়াখালী কলাপাড়া",
+ "keywords": [
+  "পায়রা বন্দর কোথায় কলাপাড়া পটুয়াখালী রাবনাবাদ চ্যানেল",
+  "payra bondor kothay kalapara patuakhali rabnabad channel",
+  "payra port third seaport bangladesh patuakhali 2013 2016",
+  "পায়রা বন্দর কবে প্রতিষ্ঠিত চালু ২০১৩ ২০১৬",
+  "payra bondor kobe protisthito chalu 2013 2016",
+  "পায়রা বন্দর বাংলাদেশের কত নম্বর সমুদ্রবন্দর তৃতীয়",
+  "payra bondor bangladesher koto nombor somudrobondor tritiyo",
+  "পায়রা বন্দর আর মোংলা বন্দর পার্থক্য",
+  "payra bondor ar mongla bondor parthokko",
+  "পায়রা বন্দর কোথায়",
+  "payra bondor kothay",
+  "পায়রা সমুদ্রবন্দর কি চালু",
+  "payra somudrobondor ki chalu"
+ ],
+ "text": "- পায়রা বন্দর বাংলাদেশের তৃতীয় সমুদ্রবন্দর (চট্টগ্রাম ও মোংলার পর), পটুয়াখালীর কলাপাড়া উপজেলায় রাবনাবাদ চ্যানেলের পশ্চিম তীরে। পরিচালনায় পায়রা বন্দর কর্তৃপক্ষ (PPA), ওয়েবসাইট ppa.gov.bd। মোংলা বন্দর বাগেরহাটে, পায়রা পটুয়াখালীতে — আলাদা।\n- পায়রা সমুদ্রবন্দর আইন ২০১৩-তে প্রতিষ্ঠা, উদ্বোধন ১৯ নভেম্বর ২০১৩; কার্যক্রম শুরু ১৩ আগস্ট ২০১৬ (প্রথম বিদেশি জাহাজ MV Fortune Bird পদ্মা সেতুর পাথর নিয়ে আসে)।\n- বন্দরটি এখনো উন্নয়ন/সম্প্রসারণ পর্যায়ে আছে, চ্যানেলের নাব্যতা (গভীরতা) নিয়ে সমস্যার খবর এসেছে; পূর্ণ কার্যক্রমের তারিখ নিয়ে ২০২৭-এর শুরুর কথা বলা হয়েছে — বর্তমান অবস্থা CHECK OFFICIAL ppa.gov.bd।",
+ "source": "Banglapedia Paira Sea Port and Daily Star Dec 2025/2026 reports (third seaport, Kalapara Patuakhali Rabnabad Channel, Act 2013 inaugurated 19 Nov 2013, operations 13 Aug 2016, navigability crisis, full operation early 2027 reported). Verified 2026-12-27."
+},
+{
+ "id": "transport-dohazari-coxs-bazar-railway-bd",
+ "topic": "পরিবহন: দোহাজারী কক্সবাজার রেললাইন ট্রেন",
+ "keywords": [
+  "দোহাজারী কক্সবাজার রেললাইন কবে চালু ২০২৩ ১০২ কিলোমিটার",
+  "dohazari coxs bazar railline kobe chalu 2023 102 kilometre",
+  "dohazari coxs bazar railway opened 11 november 2023 102 km",
+  "ঢাকা থেকে কক্সবাজার ট্রেন কতক্ষণ লাগে কক্সবাজার এক্সপ্রেস",
+  "dhaka theke coxs bazar train kotokkhon lage coxs bazar express",
+  "কক্সবাজার রেলস্টেশন কোথায় ঝিনুক আকৃতির হাজীপাড়া",
+  "coxs bazar rail station kothay jhinuk akritir hajipara",
+  "কক্সবাজার ট্রেনের ভাড়া শোভন চেয়ার কত",
+  "coxs bazar trainer bhara shovon chair koto",
+  "কক্সবাজার ট্রেন আছে কিনা",
+  "coxs bazar train ache kina",
+  "ঢাকা কক্সবাজার ট্রেন",
+  "dhaka coxs bazar train"
+ ],
+ "text": "- হ্যাঁ, কক্সবাজারে ট্রেন যায়। দোহাজারী (চট্টগ্রাম) থেকে কক্সবাজার পর্যন্ত ১০২ কিমি নতুন ডুয়াল গেজ একক রেললাইন উদ্বোধন ১১ নভেম্বর ২০২৩, বাণিজ্যিক ট্রেন চলাচল শুরু ১ ডিসেম্বর ২০২৩। এটি ট্রান্স-এশিয়ান রেল নেটওয়ার্কের অংশ, ADB-র অর্থায়নে তৈরি।\n- ঢাকা-কক্সবাজার সরাসরি আন্তঃনগর ট্রেনে (যেমন কক্সবাজার এক্সপ্রেস, পর্যটক এক্সপ্রেস) প্রায় ৮-৮.৫ ঘণ্টা লাগে; শুরুর ভাড়া ছিল শোভন চেয়ার ৩৪৫ টাকা, এসি চেয়ার ৬৫৬ টাকা — ভাড়া/সময়সূচি বদলায়, CHECK OFFICIAL eticket.railway.gov.bd / বাংলাদেশ রেলওয়ে।\n- কক্সবাজার স্টেশন ঝিনুক-আকৃতির, শহরের হাজীপাড়া এলাকায় প্রায় ২৯ একর জমিতে, ছয়তলা ভবন। পথে সাতকানিয়া, লোহাগাড়া, হারবাং, চকরিয়া, ডুলাহাজারা, ঈদগাঁও (ইসলামাবাদ), রামু স্টেশন আছে।",
+ "source": "Prothom Alo/Daily Star/Financial Express 11 Nov 2023 (102km Dohazari-Cox's Bazar dual gauge inaugurated 11 Nov 2023, commercial service 1 Dec 2023, Dhaka about 8h10, initial fares Shovan 345 AC 656, oyster-shaped station 29 acres Hajipara, ADB funded) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "transport-hsia-third-terminal-dhaka-bd",
+ "topic": "পরিবহন: হযরত শাহজালাল বিমানবন্দর তৃতীয় টার্মিনাল ঢাকা",
+ "keywords": [
+  "শাহজালাল বিমানবন্দর তৃতীয় টার্মিনাল কবে চালু ডিসেম্বর ২০২৬",
+  "shahjalal bimanbondor tritiyo terminal kobe chalu december 2026",
+  "hazrat shahjalal airport third terminal opened 16 december 2026 partial",
+  "তৃতীয় টার্মিনাল পুরোপুরি চালু কবে ২০২৮ ফেব্রুয়ারি মার্চ",
+  "tritiyo terminal puropuri chalu kobe 2028 february march",
+  "তৃতীয় টার্মিনালে সব আন্তর্জাতিক ফ্লাইট যাবে কিনা",
+  "tritiyo terminal e sob antorjatik flight jabe kina",
+  "শাহজালাল বিমানবন্দর তৃতীয় টার্মিনাল ধারণক্ষমতা ২৪ মিলিয়ন",
+  "shahjalal bimanbondor tritiyo terminal dharonkhomota 24 million",
+  "তৃতীয় টার্মিনাল কি চালু হয়েছে",
+  "tritiyo terminal ki chalu hoyeche",
+  "ঢাকা বিমানবন্দর টার্মিনাল ৩",
+  "dhaka bimanbondor terminal 3"
+ ],
+ "text": "- হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের (ঢাকা) তৃতীয় টার্মিনাল আংশিকভাবে চালু হয়েছে ১৬ ডিসেম্বর ২০২৬ (বিজয় দিবসে উদ্বোধন, প্রথম ফ্লাইট বিমান বাংলাদেশের ঢাকা-কুয়ালালামপুর)। সবার আগে মনে রাখুন: সব ফ্লাইট এখনো এখানে যায় না, ধাপে ধাপে স্থানান্তর চলছে — নিজের ফ্লাইট কোন টার্মিনাল থেকে তা টিকিট/এয়ারলাইনে নিশ্চিত করুন।\n- প্রায় ২,৩০,০০০ বর্গমিটার আয়তনের টার্মিনালটি জাপানি ঋণে তৈরি, জাপানি কনসোর্টিয়াম ১৫ বছর পরিচালনা করবে (চুক্তি ৩০ নভেম্বর ২০২৬), রানওয়ে/এয়ার ট্রাফিক/নিরাপত্তা CAAB-র হাতে।\n- লক্ষ্য ফেব্রুয়ারি-মার্চ ২০২৮-এ পূর্ণ চালু, তখন সব আন্তর্জাতিক ফ্লাইট টার্মিনাল ৩-তে যাবে এবং বার্ষিক ধারণক্ষমতা হবে প্রায় ২৪ মিলিয়ন যাত্রী; টার্মিনাল ১-২ অভ্যন্তরীণ ফ্লাইটে ব্যবহারের পরিকল্পনা। তারিখ/ফ্লাইটের তালিকা CHECK OFFICIAL CAAB/এয়ারলাইন।",
+ "source": "Prothom Alo/Daily Star 16-17 Dec 2026 and Sumitomo Corporation 18 Dec 2026 (Terminal 3 partial opening 16 Dec 2026, first Biman Kuala Lumpur flight, 230,000 sqm, 15-year Japanese consortium concession signed 30 Nov 2026, full operation target Feb-Mar 2028, 24 million capacity). Verified 2026-12-27."
+},
+{
+ "id": "culture-jatiya-smriti-soudho-savar-bd",
+ "topic": "সংস্কৃতি: জাতীয় স্মৃতিসৌধ সাভার নবীনগর",
+ "keywords": [
+  "জাতীয় স্মৃতিসৌধ কোথায় সাভার নবীনগর ঢাকা আরিচা মহাসড়ক",
+  "jatiya smriti soudho kothay savar nabinagar dhaka aricha mohasorok",
+  "national martyrs memorial savar height 150 feet architect mainul hossain",
+  "জাতীয় স্মৃতিসৌধের উচ্চতা কত ১৫০ ফুট সাত জোড়া দেয়াল",
+  "jatiya smriti soudher ucchota koto 150 foot sat jora deyal",
+  "জাতীয় স্মৃতিসৌধ কবে উদ্বোধন ১৬ ডিসেম্বর ১৯৮২",
+  "jatiya smriti soudho kobe udbodhon 16 december 1982",
+  "জাতীয় স্মৃতিসৌধ আর কেন্দ্রীয় শহীদ মিনার পার্থক্য",
+  "jatiya smriti soudho ar kendriyo shohid minar parthokko",
+  "জাতীয় স্মৃতিসৌধ কোথায়",
+  "jatiya smriti soudho kothay",
+  "স্মৃতিসৌধের স্থপতি কে",
+  "smriti soudher sthopoti ke"
+ ],
+ "text": "- জাতীয় স্মৃতিসৌধ বাংলাদেশের জাতীয় স্মৃতিস্তম্ভ, ১৯৭১-এর মুক্তিযুদ্ধের শহীদদের স্মরণে; সাভারের নবীনগরে ঢাকা-আরিচা মহাসড়কের পাশে, ঢাকা থেকে প্রায় ৩৫ কিমি উত্তর-পশ্চিমে। ঢাকার কেন্দ্রীয় শহীদ মিনার (ভাষা আন্দোলন ১৯৫২) থেকে আলাদা।\n- নকশা স্থপতি সৈয়দ মাইনুল হোসেনের (৫৭টি নকশা থেকে বেছে নেওয়া), সাত জোড়া ত্রিভুজাকার কংক্রিট দেয়াল ধাপে ধাপে উঠে সর্বোচ্চ ১৫০ ফুট (প্রায় ৪৬ মিটার) উঁচু।\n- মূল কাঠামো ও কৃত্রিম হ্রদসহ কাজ শেষ হয় ১৯৮২ সালে, উদ্বোধন ১৬ ডিসেম্বর ১৯৮২ (একাদশ বিজয় দিবস)। বিজয় দিবস ও স্বাধীনতা দিবসে রাষ্ট্রীয় শ্রদ্ধা এখান থেকে শুরু হয়। খোলা/বন্ধের বিশেষ সময় CHECK OFFICIAL।",
+ "source": "National Martyrs' Memorial records cross-checked Dec 2026 (Nabinagar Savar about 35km NW of Dhaka Dhaka-Aricha highway, architect Syed Mainul Hossain from 57 submissions, seven pairs triangular walls 150 feet/46m, inaugurated 16 Dec 1982). Verified 2026-12-27."
+},
+{
+ "id": "law-supreme-court-bangladesh-bd",
+ "topic": "আইন: বাংলাদেশ সুপ্রিম কোর্ট আপিল বিভাগ হাইকোর্ট বিভাগ",
+ "keywords": [
+  "সুপ্রিম কোর্ট কি আপিল বিভাগ হাইকোর্ট বিভাগ দুই বিভাগ",
+  "supreme court ki appellate division high court division dui bibhag",
+  "supreme court of bangladesh article 94 appellate high court division",
+  "বাংলাদেশের প্রধান বিচারপতি কে জুবায়ের রহমান চৌধুরী",
+  "bangladesher prodhan bicharpoti ke zubayer rahman chowdhury",
+  "হাইকোর্টে রিট করা যায় সংবিধানের ১০২ অনুচ্ছেদ",
+  "high court e writ kora jay songbidhaner 102 onucched",
+  "সুপ্রিম কোর্ট আর হাইকোর্ট এক কিনা",
+  "supreme court ar high court ek kina",
+  "সুপ্রিম কোর্ট কোথায় শাহবাগ রমনা",
+  "supreme court kothay shahbagh ramna",
+  "প্রধান বিচারপতি কে",
+  "prodhan bicharpoti ke"
+ ],
+ "text": "- বাংলাদেশ সুপ্রিম কোর্ট দেশের সর্বোচ্চ আদালত, সংবিধানের ৯৪ অনুচ্ছেদে প্রতিষ্ঠিত (সংবিধান কার্যকর ১৬ ডিসেম্বর ১৯৭২)। এটি একটি আদালতের দুটি বিভাগ: আপিল বিভাগ ও হাইকোর্ট বিভাগ — হাইকোর্ট আলাদা আদালত নয়, সুপ্রিম কোর্টেরই অংশ। ভবন ঢাকার শাহবাগ/রমনা এলাকায়, ওয়েবসাইট supremecourt.gov.bd।\n- হাইকোর্ট বিভাগ নিম্ন আদালতের আপিল শোনে এবং ১০২ অনুচ্ছেদে রিট (মৌলিক অধিকার/সরকারি কাজের বৈধতা) শোনে; আপিল বিভাগ হাইকোর্ট বিভাগের রায়ের বিরুদ্ধে চূড়ান্ত আপিল শোনে (১০৩ অনুচ্ছেদ)।\n- প্রধান বিচারপতি নিয়োগ দেন রাষ্ট্রপতি। ২৮ ডিসেম্বর ২০২৫ থেকে প্রধান বিচারপতি বিচারপতি জুবায়ের রহমান চৌধুরী (২৬তম) — পদ বদলাতে পারে, বর্তমান নাম CHECK OFFICIAL supremecourt.gov.bd। প্রথম প্রধান বিচারপতি ছিলেন আবু সাদাত মোহাম্মদ সায়েম।",
+ "source": "Constitution of Bangladesh Articles 94/102/103 and Supreme Court records cross-checked Dec 2026 (one court two divisions, Shahbagh/Ramna, supremecourt.gov.bd, Chief Justice Zubayer Rahman Chowdhury since 28 Dec 2025, first CJ Abu Sadat Mohammad Sayem 16 Dec 1972). Verified 2026-12-27."
+},
+{
+ "id": "gov-election-commission-bangladesh-bd",
+ "topic": "সরকারি সেবা: বাংলাদেশ নির্বাচন কমিশন ইসি আগারগাঁও",
+ "keywords": [
+  "নির্বাচন কমিশন কি সাংবিধানিক প্রতিষ্ঠান ১১৮ অনুচ্ছেদ",
+  "nirbachon commission ki sangbidhanik protisthan 118 onucched",
+  "bangladesh election commission constitutional body article 118 ecs.gov.bd",
+  "প্রধান নির্বাচন কমিশনার কে এএমএম নাসির উদ্দিন",
+  "prodhan nirbachon commissioner ke amm nasir uddin",
+  "নির্বাচন কমিশন ভোটার তালিকা জাতীয় নির্বাচন পরিচালনা করে",
+  "nirbachon commission bhotar talika jatiya nirbachon porichalona kore",
+  "নির্বাচন কমিশন আর এনআইডি উইং পার্থক্য",
+  "nirbachon commission ar nid wing parthokko",
+  "নির্বাচন কমিশন কোথায় আগারগাঁও নির্বাচন ভবন",
+  "nirbachon commission kothay agargaon nirbachon bhaban",
+  "প্রধান নির্বাচন কমিশনার কে",
+  "prodhan nirbachon commissioner ke"
+ ],
+ "text": "- বাংলাদেশ নির্বাচন কমিশন (ইসি) স্বাধীন সাংবিধানিক প্রতিষ্ঠান, সংবিধানের ১১৮-১২৬ অনুচ্ছেদ অনুযায়ী গঠিত; প্রধান কার্যালয় ঢাকার আগারগাঁও নির্বাচন ভবনে, ওয়েবসাইট ecs.gov.bd। জাতীয় পরিচয় নিবন্ধন অনুবিভাগ (NID Wing) এর অধীনেই এনআইডি সেবা দেয়, কিন্তু নির্বাচন পরিচালনা আর এনআইডি সেবা দুটি আলাদা কাজ।\n- গঠন: প্রধান নির্বাচন কমিশনার ও সর্বোচ্চ চারজন নির্বাচন কমিশনার, নিয়োগ দেন রাষ্ট্রপতি, মেয়াদ পাঁচ বছর। কাজ: রাষ্ট্রপতি ও সংসদ নির্বাচন পরিচালনা, ভোটার তালিকা তৈরি/হালনাগাদ, স্থানীয় সরকার নির্বাচন তদারকি।\n- ২১ নভেম্বর ২০২৪ নিয়োগ পাওয়া প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন (ডিসেম্বর ২০২৬ পর্যন্ত) — পদ বদলাতে পারে, CHECK OFFICIAL ecs.gov.bd।",
+ "source": "Election Commission official ecs.gov.bd and Constitution Articles 118-126 (independent constitutional body, CEC + max four commissioners appointed by President five-year term, Agargaon Nirbachan Bhaban, CEC A M M Nasir Uddin appointed 21 Nov 2024) cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "health-icddrb-dhaka-bd",
+ "topic": "স্বাস্থ্য: আইসিডিডিআরবি ঢাকা মহাখালী কলেরা হাসপাতাল",
+ "keywords": [
+  "আইসিডিডিআরবি কি মহাখালী কলেরা হাসপাতাল গবেষণা প্রতিষ্ঠান",
+  "icddrb ki mohakhali cholera hospital gobeshona protisthan",
+  "icddr,b dhaka founded 1960 cholera research laboratory ors",
+  "খাবার স্যালাইন ওআরএস আবিষ্কারে আইসিডিডিআরবির ভূমিকা",
+  "khabar saline ors abishkare icddrb er bhumika",
+  "আইসিডিডিআরবি কবে প্রতিষ্ঠিত ১৯৬০ ১৯৭৯ আইন",
+  "icddrb kobe protisthito 1960 1979 ain",
+  "আইসিডিডিআরবি কি সরকারি হাসপাতাল নাকি আন্তর্জাতিক সংস্থা",
+  "icddrb ki sorkari hospital naki antorjatik songstha",
+  "আইসিডিডিআরবি কোথায়",
+  "icddrb kothay",
+  "কলেরা হাসপাতাল মহাখালী",
+  "cholera hospital mohakhali"
+ ],
+ "text": "- icddr,b (আইসিডিডিআর,বি) ঢাকার মহাখালীতে (৬৮ শহীদ তাজউদ্দীন আহমদ সরণি) অবস্থিত আন্তর্জাতিক স্বাস্থ্য গবেষণা প্রতিষ্ঠান — সরকারি হাসপাতাল নয়, অলাভজনক আন্তর্জাতিক সংস্থা, তবে এর ঢাকা হাসপাতালে ডায়রিয়া/কলেরা রোগীর চিকিৎসা হয়। ওয়েবসাইট icddrb.org।\n- শুরু ১৯৬০ সালে পাকিস্তান-SEATO কলেরা রিসার্চ ল্যাবরেটরি হিসেবে; ১৯৭৮-এর অধ্যাদেশ ও ২৬ জুন ১৯৭৯-এর সংসদ আইনে বর্তমান আন্তর্জাতিক রূপ পায়।\n- সবচেয়ে বড় অবদান: খাবার স্যালাইন (ওরাল রিহাইড্রেশন থেরাপি/ORS) উন্নয়ন ও ছড়িয়ে দেওয়ায় প্রধান ভূমিকা — ১৯৬৮ সালের পরীক্ষায় দেখা যায় মুখে খাওয়ার লবণ-গ্লুকোজ দ্রবণ কলেরা রোগীর শিরায় স্যালাইনের প্রয়োজন প্রায় ৮০% কমায়। চিকিৎসা/ভর্তির নিয়ম CHECK OFFICIAL icddrb.org।",
+ "source": "Banglapedia ICDDR,B and icddr,b records cross-checked Dec 2026 (Mohakhali Dhaka, Pakistan-SEATO Cholera Research Laboratory 1960, ordinance 1978 Act 26 June 1979, ORS development 1968 trials IV need cut about 80%). Verified 2026-12-27."
+},
+{
+ "id": "science-bcsir-bangladesh-bd",
+ "topic": "বিজ্ঞান: বিসিএসআইআর বিজ্ঞান ও শিল্প গবেষণা পরিষদ",
+ "keywords": [
+  "বিসিএসআইআর কি বিজ্ঞান ও শিল্প গবেষণা পরিষদ ধানমন্ডি",
+  "bcsir ki biggan o shilpo gobeshona porishod dhanmondi",
+  "bcsir bangladesh council scientific industrial research established 1973",
+  "বিসিএসআইআর কবে প্রতিষ্ঠিত ১৯৭৩ সায়েন্স ল্যাবরেটরি",
+  "bcsir kobe protisthito 1973 science laboratory",
+  "বিসিএসআইআর আর বিএসটিআই পার্থক্য",
+  "bcsir ar bsti parthokko",
+  "বিসিএসআইআর কি কাজ করে খাদ্য জ্বালানি গবেষণা",
+  "bcsir ki kaj kore khaddo jalani gobeshona",
+  "বিসিএসআইআর কোথায়",
+  "bcsir kothay",
+  "সায়েন্স ল্যাবরেটরি ধানমন্ডি কি",
+  "science laboratory dhanmondi ki"
+ ],
+ "text": "- বিসিএসআইআর (বাংলাদেশ বিজ্ঞান ও শিল্প গবেষণা পরিষদ) দেশের প্রধান বহুমুখী সরকারি গবেষণা প্রতিষ্ঠান, সদর দপ্তর ঢাকার ধানমন্ডিতে ড. কুদরাত-ই-খুদা রোডে (সায়েন্স ল্যাবরেটরি এলাকা), বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়ের অধীনে স্বায়ত্তশাসিত সংস্থা। ওয়েবসাইট bcsir.gov.bd। পণ্যের মান সার্টিফিকেট দেওয়া বিএসটিআই-র কাজ, গবেষণা করা বিসিএসআইআরের — দুটো আলাদা।\n- যাত্রা শুরু জানুয়ারি ১৯৫৫-তে পূর্বাঞ্চলীয় গবেষণাগার হিসেবে; স্বাধীনতার পর ১৬ নভেম্বর ১৯৭৩ সরকারি সিদ্ধান্তে বিসিএসআইআর গঠিত, পরে ১৯৭৮-এর অধ্যাদেশ ও ২০১৩-এর আইনে চলে। প্রথম চেয়ারম্যান অধ্যাপক ড. মফিজউদ্দিন আহমেদ।\n- খাদ্য, জ্বালানি, কাচ-সিরামিক, চামড়া, খনিজসহ নানা ইনস্টিটিউটে শিল্প-উপযোগী গবেষণা ও পরীক্ষা-নিরীক্ষার সেবা দেয়; সেবা/ফি CHECK OFFICIAL bcsir.gov.bd।",
+ "source": "Banglapedia BCSIR (East Regional Laboratories Jan 1955, Dhanmondi campus 1960, BCSIR 16 Nov 1973 cabinet resolution, Ordinance V 1978, first chairman Mofizuddin Ahmed) and bdlaws cross-checked Dec 2026. Verified 2026-12-27."
+},
+{
+ "id": "money-dhaka-stock-exchange-dse-bd",
+ "topic": "অর্থ: ঢাকা স্টক এক্সচেঞ্জ ডিএসই শেয়ার বাজার",
+ "keywords": [
+  "ঢাকা স্টক এক্সচেঞ্জ কি ডিএসই শেয়ার বাজার নিকুঞ্জ",
+  "dhaka stock exchange ki dse share bazar nikunja",
+  "dhaka stock exchange dse founded 1954 trading 1956 nikunja",
+  "ডিএসই কবে প্রতিষ্ঠিত ১৯৫৪ লেনদেন শুরু ১৯৫৬",
+  "dse kobe protisthito 1954 lenden shuru 1956",
+  "ডিএসইএক্স সূচক কি ডিএস৩০ ডিএসইএস",
+  "dsex suchok ki ds30 dses",
+  "ঢাকা স্টক এক্সচেঞ্জ আর চট্টগ্রাম স্টক এক্সচেঞ্জ পার্থক্য",
+  "dhaka stock exchange ar chattogram stock exchange parthokko",
+  "ঢাকা স্টক এক্সচেঞ্জ কোথায়",
+  "dhaka stock exchange kothay",
+  "ডিএসই কি",
+  "dse ki"
+ ],
+ "text": "- ঢাকা স্টক এক্সচেঞ্জ (DSE/ডিএসই) বাংলাদেশের প্রধান শেয়ার বাজার (দুটি স্টক এক্সচেঞ্জের একটি, অন্যটি চট্টগ্রাম স্টক এক্সচেঞ্জ CSE)। প্রধান কার্যালয় ঢাকার নিকুঞ্জ-২-এ ডিএসই টাওয়ারে (আগে ছিল মতিঝিলে), নিয়ন্ত্রক বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (BSEC)। ওয়েবসাইট dse.com.bd / dsebd.org।\n- প্রতিষ্ঠা ২৮ এপ্রিল ১৯৫৪ (ইস্ট পাকিস্তান স্টক এক্সচেঞ্জ অ্যাসোসিয়েশন লিমিটেড), আনুষ্ঠানিক লেনদেন শুরু ১৯৫৬ সালে নারায়ণগঞ্জে; স্বাধীনতার পর লেনদেন আবার শুরু ১৬ আগস্ট ১৯৭৬, স্বয়ংক্রিয় (কম্পিউটার) লেনদেন ১৯৯৮ থেকে।\n- প্রধান সূচক DSEX, এছাড়া DS30 ও শরিয়াহ সূচক DSES আছে। লেনদেন সাধারণত রবি-বৃহস্পতিবার সকাল ১০টা থেকে দুপুর পর্যন্ত হয়, সময় বদলাতে পারে — শেয়ার কেনা ঝুঁকিপূর্ণ, লাভের গ্যারান্টি নেই; সময়/তালিকা CHECK OFFICIAL dse.com.bd।",
+ "source": "Dhaka Stock Exchange official history (incorporated 28 Apr 1954 East Pakistan Stock Exchange Association Ltd, formal trading 1956 Narayanganj, restarted 16 Aug 1976, automated trading 10 Aug 1998, DSE Tower Nikunja-2, BSEC regulator, DSEX/DS30/DSES) cross-checked Dec 2026. Verified 2026-12-27."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
