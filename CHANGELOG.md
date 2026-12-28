@@ -1,3 +1,32 @@
+## 2026-12-28 — Morning research batch (1236 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1224 -> 1236):
+  Noakhali Science and Technology University NSTU (Sonapur, Act
+  15 Jul 2001, classes 22 Jun 2006, 31 departments, GST),
+  Patuakhali Science and Technology University PSTU (Dumki and
+  Babuganj, agricultural college 1972, gazette 2000 / Act 2001 /
+  functioning 2002 dates kept), Rangamati Science and Technology
+  University RMSTU (Jhagrabil, Act 2001, classes 9 Nov 2015,
+  5 departments), Sunamganj University of Science and Technology
+  (Act 18 Nov 2020, classes 3 Nov 2024 temporary Shantiganj,
+  Dekhar Haor permanent site disputed), ready-made garment
+  industry RMG (FY2025-26 exports USD 38.70bn 80.62%, BGMEA vs
+  BKMEA guard, wage Tk12,500 with Tk17,000 draft CHECK OFFICIAL),
+  ship breaking Sitakunda (safety first, 31 yards 23 green Aug
+  2026, Ship Recycling Act 2018, Hong Kong Convention 26 Jun
+  2025), leather industry (FY2025-26 USD 1.23bn, Hazaribagh to
+  Savar Hemayetpur Apr 2017, CETP/LWG gaps), pharmaceutical
+  industry (98% domestic demand, 150+ export countries, API
+  imports over 85%), Chalan Beel (largest beel, about 368 sq km
+  monsoon, Banglapedia), Hakaluki Haor (largest haor, about
+  181 sq km, 238 beels, NOT a Ramsar site guard), Satchari
+  National Park Habiganj (243 ha, 2005, hoolock gibbon, ticket
+  Tk115 CHECK OFFICIAL), Boga Lake Ruma Bandarban (permission
+  and guide first, about 1,246 ft, Bawm Boga Para, swimming
+  prohibited). Changing fees/dates CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-28-am/.
+
 ## 2026-12-27 — Afternoon research batch (1224 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1212 -> 1224):
