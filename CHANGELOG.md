@@ -1,3 +1,38 @@
+## 2026-12-28 — Afternoon research batch (1248 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1236 -> 1248):
+  Rabindra University Shahjadpur Sirajganj (Act 26 Jul 2016,
+  classes 2018, temporary campuses in three local colleges,
+  ECNEC permanent campus conditional on environmental clearance),
+  Jamalpur Science and Technology University Melandaha (formerly
+  Bangamata, renamed Jan-Feb 2025, established 28 Nov 2017,
+  7 departments), Netrokona University (formerly Sheikh Hasina
+  University, renamed Feb 2025, established Feb 2018, temporary
+  campus, 9 departments), Chandpur Science and Technology
+  University (bill passed 9 Sep 2020, temporary Wapda Gate campus,
+  only CSE/ICT/BBA active, permanent-site land dispute),
+  Gopalganj Science and Technology University Gobra (formerly
+  BSMRSTU, renamed Jan-Feb 2025, Act 2001 teaching from 2011,
+  8 faculties 31 departments), Kurigram Agricultural University
+  (bill Sep 2021, classes 2024 rented buildings, Agriculture and
+  Fisheries, charland research), Rema-Kalenga Wildlife Sanctuary
+  Habiganj (about 1,795 ha, 1982 expanded 1996, not a national
+  park guard vs Satchari), Nafakhum waterfall Thanchi
+  (permission first, 10 Dec 2026 district notice discouraging
+  Thanchi visits, Remakri stream 25-30 ft, guide mandatory),
+  Keokradong Ruma (NOT highest peak guard, about 967-986 m,
+  Saka Haphong about 1,052-1,064 m, Tazing Dong dispute, GNSS
+  survey unpublished), Bangladesh Atomic Energy Commission
+  (27 Feb 1973, AERE Savar 1975, 3 MWth TRIGA research reactor
+  1986, not a power plant guard), SPARRSO (1980, Act 29 of 1991,
+  Ministry of Defence Agargaon, remote sensing/GIS, satellite-1
+  BSCL guard), Bangladesh Forest Research Institute BFRI
+  Sholashahar Chattogram (1955, 17 divisions, separate from
+  Forest Department guard). Changing fees/dates CHECK OFFICIAL
+  in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-28-pm/.
+
 ## 2026-12-28 — Morning research batch (1236 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1224 -> 1236):
