@@ -19488,6 +19488,258 @@ const CHUNKS = [
   ],
  "text": "- হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় (HAU) সরকারি কৃষি বিশ্ববিদ্যালয়, হবিগঞ্জ সদরের ভাদৈতে, এখন অস্থায়ী ক্যাম্পাসে চলছে। ওয়েবসাইট hau.ac.bd।\n- হবিগঞ্জ কৃষি বিশ্ববিদ্যালয় আইন ২০২০ কার্যকর ১৭ ডিসেম্বর ২০২০, এটিই প্রতিষ্ঠার তারিখ ধরা হয়; শিক্ষা কার্যক্রম শুরু ২০২১-২২ শিক্ষাবর্ষ থেকে।\n- বিশ্ববিদ্যালয়ের হিসাব অনুযায়ী ৪টি অনুষদ (কৃষি, ফিশারিজ, ভেটেরিনারি মেডিসিন ও এনিম্যাল সায়েন্স, বিজ্ঞান ও প্রযুক্তি), স্নাতক ছাত্র প্রায় ২৯৯ জন (ডিসেম্বর ২০২৬ পর্যন্ত তালিকা)। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায় acas.edu.bd দিয়ে — আসন/তারিখ CHECK OFFICIAL।",
  "source": "Habiganj Agricultural University official hau.ac.bd about/at-a-glance (Vadoi Habiganj Sadar temporary campus, Act 2020 effective 17 Dec 2020, four faculties, 299 undergraduates listed) and Observer Dec 2025 anniversary report. Verified 2026-12-27."
+},
+{
+ "id": "edu-noakhali-science-technology-nstu-bd",
+ "topic": "শিক্ষা: নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় নোবিপ্রবি সোনাপুর",
+ "keywords": [
+  "নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় সোনাপুর মাইজদী নোবিপ্রবি",
+  "noakhali biggan o projukti bishwabidyaloy kothay sonapur maijdee nobiprobi",
+  "noakhali science and technology university nstu established act 2001 classes 2006",
+  "নোবিপ্রবি কবে প্রতিষ্ঠিত আইন ২০০১ ক্লাস শুরু ২০০৬",
+  "nobiprobi kobe protisthito ain 2001 class shuru 2006",
+  "নোবিপ্রবিতে ভর্তি জিএসটি গুচ্ছ কিভাবে",
+  "nobiprobite vorti gst guccho kivabe",
+  "নোবিপ্রবিতে কয়টি অনুষদ বিভাগ ৩১",
+  "nobiprobite koyti onushod bibhag 31",
+  "নোবিপ্রবি কোথায়",
+  "nobiprobi kothay",
+  "নোয়াখালী বিশ্ববিদ্যালয় কি সরকারি",
+  "noakhali bishwabidyaloy ki sorkari"
+ ],
+ "text": "- নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (NSTU/নোবিপ্রবি) সরকারি বিশ্ববিদ্যালয়, ক্যাম্পাস নোয়াখালীর সোনাপুরে, জেলা শহর মাইজদী থেকে প্রায় ৮ কিমি দক্ষিণ-পশ্চিমে, প্রায় ১০১ একর। ওয়েবসাইট nstu.edu.bd।\n- আইন ১৫ জুলাই ২০০১ (NSTU Act 2001), ভিত্তিপ্রস্তর ১১ অক্টোবর ২০০৩, শিক্ষা কার্যক্রম শুরু ২২ জুন ২০০৬।\n- বর্তমান তালিকায় ৩১টি বিভাগ ও ২টি ইনস্টিটিউট; অনুষদের সংখ্যা বিশ্ববিদ্যালয়ের পাতায় ৬, নতুন তালিকায় জীববিজ্ঞান অনুষদ আলাদা ধরে ৭ বলা হয়। স্নাতক ভর্তি GST গুচ্ছ পরীক্ষায় gstadmission.ac.bd দিয়ে; ২০২৬-২৭ আবেদন ১৫ ডিসেম্বর ২০২৬–১৫ জানুয়ারি ২০২৭ বলা হয়েছে — তারিখ/আসন CHECK OFFICIAL।",
+ "source": "NSTU official nstu.edu.bd overview (Act 15 Jul 2001, academic activities 22 Jun 2006, 31 departments, 2 institutes, faculty count 6 on official page vs 7 in Dec 2026 lists) and campus records (Sonapur about 8km southwest of Maijdee, 101 acres, GST apply 15 Dec 2026-15 Jan 2027). Verified 2026-12-28."
+},
+{
+ "id": "edu-patuakhali-science-technology-pstu-dumki-bd",
+ "topic": "শিক্ষা: পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় পবিপ্রবি দুমকি",
+ "keywords": [
+  "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় দুমকি বাবুগঞ্জ পবিপ্রবি",
+  "patuakhali biggan o projukti bishwabidyaloy kothay dumki babuganj pobiprobi",
+  "patuakhali science and technology university pstu established 2000 2002",
+  "পবিপ্রবি কবে প্রতিষ্ঠিত কৃষি কলেজ ১৯৭২ বিশ্ববিদ্যালয় ২০০০",
+  "pobiprobi kobe protisthito krishi college 1972 bishwabidyaloy 2000",
+  "পবিপ্রবিতে ভর্তি কিভাবে কৃষি গুচ্ছ",
+  "pobiprobite vorti kivabe krishi guccho",
+  "পবিপ্রবিতে কয়টি অনুষদ",
+  "pobiprobite koyti onushod",
+  "পবিপ্রবি কোথায়",
+  "pobiprobi kothay",
+  "পটুয়াখালী বিশ্ববিদ্যালয় কি সরকারি",
+  "patuakhali bishwabidyaloy ki sorkari"
+ ],
+ "text": "- পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (PSTU/পবিপ্রবি) সরকারি বিশ্ববিদ্যালয়, প্রধান ক্যাম্পাস পটুয়াখালীর দুমকিতে (পটুয়াখালী শহর থেকে প্রায় ১৫-২০ কিমি উত্তরে), বরিশালের বাবুগঞ্জে বহিঃক্যাম্পাস আছে। ওয়েবসাইট pstu.ac.bd। বরিশাল বিশ্ববিদ্যালয় থেকে আলাদা প্রতিষ্ঠান।\n- যাত্রা ১৯৭২-এ বেসরকারি কলেজ, ১৯৭৯-এ পটুয়াখালী কৃষি কলেজ (বাকৃবি অধিভুক্ত), ১ ফেব্রুয়ারি ১৯৮৫ সরকারিকরণ। বিশ্ববিদ্যালয়ের তারিখ সূত্রভেদে: গেজেট ৮ জুলাই ২০০০, আইন ১২ জুলাই ২০০১, আনুষ্ঠানিক কার্যক্রম ২৬ ফেব্রুয়ারি ২০০২ — তিনটি তারিখই প্রচলিত, গুলিয়ে ফেলবেন না।\n- অনুষদে কৃষি, CSE, ব্যবসায় প্রশাসন, পশুপালন ও ভেটেরিনারি, ফিশারিজ, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা, পুষ্টি ও খাদ্যসহ (নতুন তালিকায় আইনসহ ৮টি বলা হয় — CHECK OFFICIAL pstu.ac.bd)। ভর্তির পদ্ধতি/তারিখ CHECK OFFICIAL।",
+ "source": "PSTU pstu.ac.bd at-a-glance Dec 2026 (Dumki main campus, Babuganj outer campus, 1972 private college, 1979 agricultural college, nationalised 1 Feb 1985, established 26 Feb 2002) with Banglapedia/Wikipedia gazette 8 Jul 2000 and Act 12 Jul 2001, faculty lists 7-8 by source. Verified 2026-12-28."
+},
+{
+ "id": "edu-rangamati-science-technology-rmstu-bd",
+ "topic": "শিক্ষা: রাঙ্গামাটি বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় রাবিপ্রবি ঝগড়াবিল",
+ "keywords": [
+  "রাঙ্গামাটি বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় ঝগড়াবিল রাবিপ্রবি",
+  "rangamati biggan o projukti bishwabidyaloy kothay jhagrabil rabiprobi",
+  "rangamati science and technology university rmstu established act 2001 classes 2015",
+  "রাবিপ্রবি কবে প্রতিষ্ঠিত আইন ২০০১ ক্লাস শুরু ২০১৫",
+  "rabiprobi kobe protisthito ain 2001 class shuru 2015",
+  "রাবিপ্রবিতে কি কি বিষয় সিএসই ফরেস্ট্রি ফিশারিজ ট্যুরিজম",
+  "rabiprobite ki ki bishoy cse forestry fisheries tourism",
+  "রাবিপ্রবিতে ভর্তি কিভাবে",
+  "rabiprobite vorti kivabe",
+  "রাবিপ্রবি কোথায়",
+  "rabiprobi kothay",
+  "পার্বত্য চট্টগ্রামে সরকারি বিশ্ববিদ্যালয় কোনটি রাঙ্গামাটি",
+  "parbotto chattograme sorkari bishwabidyaloy konti rangamati"
+ ],
+ "text": "- রাঙ্গামাটি বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (RMSTU/রাবিপ্রবি) সরকারি বিশ্ববিদ্যালয়, পার্বত্য চট্টগ্রামের প্রথম সরকারি বিশ্ববিদ্যালয় বলা হয়। স্থায়ী ক্যাম্পাস রাঙ্গামাটি সদরের ঝগড়াবিলে, শহর থেকে প্রায় ৮-৯ কিমি দক্ষিণে। ওয়েবসাইট rmstu.ac.bd।\n- আইন ১৫ জুলাই ২০০১, প্রকল্প অনুমোদন ১৯ ফেব্রুয়ারি ২০১৩, উদ্বোধন ২৩ ফেব্রুয়ারি ২০১৩; প্রতিষ্ঠার বছর অনেক তালিকায় ২০১৪ লেখা হয়, প্রথম ক্লাস (২০১৪-১৫ শিক্ষাবর্ষ) শুরু ৯ নভেম্বর ২০১৫ অস্থায়ী ক্যাম্পাসে।\n- ৩টি অনুষদে ৫টি বিভাগ: CSE, ফরেস্ট্রি ও পরিবেশ বিজ্ঞান, ফিশারিজ ও মেরিন রিসোর্সেস টেকনোলজি, ম্যানেজমেন্ট, ট্যুরিজম ও হসপিটালিটি ম্যানেজমেন্ট। ভর্তির তারিখ/আসন CHECK OFFICIAL rmstu.ac.bd।",
+ "source": "RMSTU official-site history via Dec 2026 records (Act 15 Jul 2001, ECNEC 19 Feb 2013, inaugurated 23 Feb 2013, classes 9 Nov 2015, Jhagrabil 8-9km south of Rangamati town, 5 departments in 3 faculties) and Prothom Alo 2017 temporary-campus report. Verified 2026-12-28."
+},
+{
+ "id": "edu-sunamganj-science-technology-university-bd",
+ "topic": "শিক্ষা: সুনামগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় সুবিপ্রবি শান্তিগঞ্জ অস্থায়ী ক্যাম্পাস",
+ "keywords": [
+  "সুনামগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় শান্তিগঞ্জ অস্থায়ী ক্যাম্পাস সুবিপ্রবি",
+  "sunamganj biggan o projukti bishwabidyaloy kothay shantiganj osthayi campus subiprobi",
+  "sunamganj university of science and technology established act 2020 classes 2024",
+  "সুবিপ্রবি কবে প্রতিষ্ঠিত আইন ২০২০ ক্লাস শুরু ২০২৪",
+  "subiprobi kobe protisthito ain 2020 class shuru 2024",
+  "সুবিপ্রবিতে কি কি বিষয় সিএসই পদার্থ রসায়ন গণিত",
+  "subiprobite ki ki bishoy cse podartho roshayon gonit",
+  "সুনামগঞ্জ বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস কোথায় ডেখার হাওর বিতর্ক",
+  "sunamganj bishwabidyaloyer sthayi campus kothay dekhar haor bitorko",
+  "সুবিপ্রবি কোথায়",
+  "subiprobi kothay",
+  "সুনামগঞ্জ বিশ্ববিদ্যালয় কি সরকারি",
+  "sunamganj bishwabidyaloy ki sorkari"
+ ],
+ "text": "- সবার আগে: সুনামগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (সুবিপ্রবি) সরকারি বিশ্ববিদ্যালয় হলেও এখনো স্থায়ী ক্যাম্পাস হয়নি — ক্লাস চলছে শান্তিগঞ্জ উপজেলায় ভাড়া/অস্থায়ী ভবনে (টেক্সটাইল ইনস্টিটিউট ভবনসহ)। স্থায়ী ক্যাম্পাসের প্রস্তাবিত জায়গা ডেখার হাওর এলাকায় (সুনামগঞ্জ সদর-শান্তিগঞ্জ সীমানা, প্রায় ১২৫ একর) নিয়ে পরিবেশবাদীদের আপত্তি ও সরকারি সিদ্ধান্ত ঝুলে আছে — CHECK OFFICIAL।\n- আইন পাস ১৮ নভেম্বর ২০২০ (কোনো সূত্রে ২৬ নভেম্বর), UGC অনুমোদন আগস্ট ২০২৩, প্রথম ক্লাস ৩ নভেম্বর ২০২৪ (২০২৩-২৪ শিক্ষাবর্ষ, ১২৮ ছাত্র)।\n- শুরুতে ৪টি বিভাগ: CSE, পদার্থবিজ্ঞান, রসায়ন, গণিত। ভর্তির তারিখ/আসন CHECK OFFICIAL বিশ্ববিদ্যালয়ের বিজ্ঞপ্তিতে।",
+ "source": "Prothom Alo and Daily Sun reports 2024-2025 (Act passed 18 Nov 2020, UGC approval Aug 2023, classes from 3 Nov 2024 at temporary Shantiganj buildings, four departments CSE/Physics/Chemistry/Mathematics, proposed 125-acre Dekhar Haor site disputed) and Financial Express UGC approval report. Verified 2026-12-28."
+},
+{
+ "id": "industry-ready-made-garment-rmg-bgmea-bkmea-bd",
+ "topic": "শিল্প অর্থনীতি: তৈরি পোশাক শিল্প আরএমজি বিজিএমইএ বিকেএমইএ রপ্তানি",
+ "keywords": [
+  "বাংলাদেশের তৈরি পোশাক শিল্প রপ্তানি কত বিজিএমইএ বিকেএমইএ",
+  "bangladesher toiri poshak shilpo roptani koto bgmea bkmea",
+  "bangladesh ready made garment rmg exports bgmea bkmea factories workers",
+  "গার্মেন্টস শিল্পে কত শ্রমিক কারখানা কয়টি",
+  "garments shilpe koto shromik karkhana koyti",
+  "বিজিএমইএ আর বিকেএমইএ পার্থক্য নিট ওভেন",
+  "bgmea ar bkmea parthokko knit woven",
+  "গার্মেন্টস শ্রমিকের ন্যূনতম মজুরি কত ১২৫০০",
+  "garments shromiker nunnatamo mojuri koto 12500",
+  "বাংলাদেশ পোশাক রপ্তানিতে বিশ্বে কততম দ্বিতীয়",
+  "bangladesh poshak roptanite bishwe kototomo dwitiyo",
+  "গার্মেন্টস শিল্প কোথায় গাজীপুর নারায়ণগঞ্জ চট্টগ্রাম",
+  "garments shilpo kothay gazipur narayanganj chattogram"
+ ],
+ "text": "- তৈরি পোশাক (RMG) বাংলাদেশের সবচেয়ে বড় রপ্তানি শিল্প: ২০২৫-২৬ অর্থবছরে রপ্তানি ৩৮.৭০ বিলিয়ন ডলার, মোট পণ্য রপ্তানির ৮০.৬২% (EPB তথ্য, BGMEA প্রকাশিত)। WTO হিসেবে চীনের পর বিশ্বের দ্বিতীয় বৃহত্তম পোশাক রপ্তানিকারক (২০২৫-এ বিশ্ব বাজারের প্রায় ৬.৮%)। নিট পোশাক রপ্তানির প্রায় ৫৩%, বাকি ওভেন।\n- কারখানা/শ্রমিকের সংখ্যা গণনাভেদে আলাদা: Mapped in Bangladesh জুন ২০২৫-এ রপ্তানিমুখী কারখানা ৩,৩১৫টি, শ্রমিক প্রায় ৩০ লাখ; IFC/ILO ২০২৫ হিসেবে wider খাতে প্রায় ৪২ লাখ। কারখানা মূলত ঢাকা, গাজীপুর, নারায়ণগঞ্জ ও চট্টগ্রামে।\n- সংগঠন দুটি: BGMEA (ওভেনসহ সাধারণ গার্মেন্টস মালিকদের) ও BKMEA (নিটওয়্যার মালিকদের, প্রধান কার্যালয় নারায়ণগঞ্জ, প্রতিষ্ঠা ১৯৯৬)। প্রবেশ-গ্রেডের ন্যূনতম মজুরি ১ ডিসেম্বর ২০২৩ থেকে মাসে ১২,৫০০ টাকা; নভেম্বর ২০২৬-এ মজুরি বোর্ড ১৭,০০০ টাকার সিদ্ধান্ত/খসড়া গেজেটের খবর এসেছে, চূড়ান্ত প্রজ্ঞাপন CHECK OFFICIAL।",
+ "source": "EPB data via BGMEA Dec 2026 (FY2025-26 RMG exports USD 38.70bn, 80.62% of goods exports, knit 53.3%), WTO 2025 second after China about 6.8%, Mapped in Bangladesh Jun 2025 (3,315 export factories, about 3m workers) vs IFC/ILO 2025 about 4.2m, BKMEA 1996 Narayanganj, entry wage Tk12,500 from 1 Dec 2023 with Nov 2026 wage-board Tk17,000 draft reported CHECK OFFICIAL. Verified 2026-12-28."
+},
+{
+ "id": "industry-ship-breaking-recycling-sitakunda-bd",
+ "topic": "শিল্প: জাহাজ ভাঙা শিপ ব্রেকিং সীতাকুণ্ড চট্টগ্রাম হংকং কনভেনশন",
+ "keywords": [
+  "সীতাকুণ্ড জাহাজ ভাঙা শিল্প কোথায় কিভাবে কাজ করে",
+  "sitakunda jahaj bhanga shilpo kothay kivabe kaj kore",
+  "bangladesh ship breaking recycling sitakunda yards hong kong convention 2025",
+  "জাহাজ ভাঙার লোহা কোথায় যায় স্টিল মিল রড",
+  "jahaj bhangar loha kothay jay steel mill rod",
+  "শিপ ব্রেকিং আইন ২০১৮ শিপ রিসাইক্লিং বোর্ড",
+  "ship breaking ain 2018 ship recycling board",
+  "জাহাজ ভাঙা ইয়ার্ড কয়টি গ্রিন ইয়ার্ড সীতাকুণ্ড",
+  "jahaj bhanga yard koyti green yard sitakunda",
+  "শিপ ব্রেকিং শ্রমিক দুর্ঘটনা মৃত্যু নিরাপত্তা",
+  "ship breaking shromik durghotona mrittu nirapotta",
+  "সীতাকুণ্ড জাহাজ ভাঙা কবে শুরু ১৯৬৪",
+  "sitakunda jahaj bhanga kobe shuru 1964"
+ ],
+ "text": "- সবার আগে নিরাপত্তা: জাহাজ ভাঙা বিশ্বের অন্যতম বিপজ্জনক কাজ — ভারী প্লেট পড়া, ট্যাংকে গ্যাস বিস্ফোরণ ও বিষাক্ত গ্যাসে শ্রমিক মৃত্যু এখনো ঘটছে (BILS হিসেবে ২০১৫-২০২৫-এ ১৩৭ মৃত্যু; জুন ২০২৫–আগস্ট ২০২৬-এ ৮৪ দুর্ঘটনায় ১৫ মৃত্যু)। গ্রিন সার্টিফিকেট মানেই ঝুঁকি শেষ নয়।\n- শিল্পটি চট্টগ্রামের সীতাকুণ্ড উপকূলে (ফৌজদারহাট-কুমিরা, প্রায় ১৫ কিমি): পুরনো জাহাজ জোয়ারে তীরে তুলে (বিচিং) কেটে ফেলা হয়; স্ক্র্যাপ স্টিল যায় রি-রোলিং/স্টিল মিলে রড তৈরিতে, যন্ত্রাংশ-আসবাবও বিক্রি হয়। শুরু ১৯৬৪-এ আটকে পড়া গ্রিক জাহাজ ভাঙা দিয়ে, ১৯৮০-এর দশকে বড় শিল্প হয়। আগস্ট ২০২৬-এ চালু ইয়ার্ড ৩১টি, এর ২৩টি গ্রিন বলা হয়েছে।\n- আইন: বাংলাদেশ শিপ রিসাইক্লিং আইন ২০১৮ (শিপ রিসাইক্লিং বোর্ড অনুমোদন দেয়), শ্রম আইন ২০০৬-এর বিপজ্জনক কাজের ধারা, আর আন্তর্জাতিক হংকং কনভেনশন কার্যকর ২৬ জুন ২০২৫ থেকে (বাংলাদেশ পক্ষ)।",
+ "source": "Daily Star Aug 2026 shipbreaking reports (31 functioning yards 23 green, BILS 84 accidents 15 deaths Jun 2025-Aug 2026, Labour Act 2006 ss.61/77/85, Ship Recycling Act 2018 board, Hong Kong Convention in force 26 Jun 2025), Banglapedia 1964 Greek ship Sitakunda and steel-to-mills chain, BILS 137 deaths 2015-2025. Verified 2026-12-28."
+},
+{
+ "id": "industry-leather-tannery-savar-hazaribagh-bd",
+ "topic": "শিল্প: চামড়া শিল্প ট্যানারি হাজারীবাগ সাভার হেমায়েতপুর রপ্তানি",
+ "keywords": [
+  "বাংলাদেশের চামড়া শিল্প রপ্তানি কত ট্যানারি সাভার হাজারীবাগ",
+  "bangladesher chamra shilpo roptani koto tannery savar hazaribagh",
+  "bangladesh leather industry tannery estate savar hemayetpur hazaribagh relocation 2017",
+  "হাজারীবাগ থেকে ট্যানারি সাভারে গেল কবে ২০১৭",
+  "hazaribagh theke tannery savare gelo kobe 2017",
+  "চামড়ার জুতা রপ্তানি কত লেদার গুডস",
+  "chamrar juta roptani koto leather goods",
+  "সাভার ট্যানারি শিল্পনগরী বর্জ্য শোধনাগার সিইটিপি ধলেশ্বরী",
+  "savar tannery shilponogori borjo shodhonagar cetp dhaleshwari",
+  "কোরবানির চামড়া কোথায় যায় ট্যানারি",
+  "korbanir chamra kothay jay tannery",
+  "এলডব্লিউজি সার্টিফিকেট চামড়া রপ্তানি কেন দরকার",
+  "lwg certificate chamra roptani keno dorkar"
+ ],
+ "text": "- চামড়া ও চামড়াজাত পণ্য রপ্তানি ২০২৫-২৬ অর্থবছরে ১.২৩ বিলিয়ন ডলার (EPB তথ্য): এর বড় অংশ চামড়ার জুতা ৬৯১.৭ মিলিয়ন, লেদার গুডস ৪০০.৪ মিলিয়ন ডলার। কাঁচা/ওয়েট-ব্লু চামড়া রপ্তানি নিষেধ, যাতে দেশেই ফিনিশড চামড়া ও পণ্য তৈরি হয়।\n- ট্যানারিগুলো আগে ঢাকার হাজারীবাগে ছিল (প্রায় ২২০টির মধ্যে ১৯০টি, বুড়িগঙ্গায় অপরিশোধিত বর্জ্য যেত)। আদালতের নির্দেশে এপ্রিল ২০১৭-এ হাজারীবাগে গ্যাস-পানি-বিদ্যুৎ বন্ধ করে সাভারের হেমায়েতপুর ট্যানারি শিল্পনগরীতে (প্রায় ২০০ একর) সরানো হয়; প্রকল্প আনুষ্ঠানিকভাবে শেষ জুন ২০২১।\n- সমস্যা এখনো আছে: কেন্দ্রীয় বর্জ্য শোধনাগার (CETP) ধারণক্ষমতার বেশি বর্জ্য (কোরবানির পর মৌসুমে) সামলাতে পারে না, ধলেশ্বরী দূষণের অভিযোগ আছে, আর আন্তর্জাতিক ক্রেতাদের চাওয়া LWG (Leather Working Group) সনদ সাভারের বেশিরভাগ ট্যানারির নেই — তাই রপ্তানি আটকে আছে।",
+ "source": "EPB via bdnews24 Dec 2026 (FY2025-26 leather exports USD 1.23bn, footwear 691.7m, goods 400.4m, wet-blue export banned), Banglapedia Hazaribagh 190 of about 220 tanneries, Apr 2017 utility cut and move to Hemayetpur Savar about 200 acres, project completed Jun 2021, CETP overload and LWG certification gap reports. Verified 2026-12-28."
+},
+{
+ "id": "industry-pharmaceutical-medicine-export-bd",
+ "topic": "শিল্প স্বাস্থ্য: ওষুধ শিল্প ফার্মাসিউটিক্যাল রপ্তানি ডিজিডিএ দেশের চাহিদা ৯৮ শতাংশ",
+ "keywords": [
+  "বাংলাদেশের ওষুধ শিল্প দেশের চাহিদার কত শতাংশ মেটায় রপ্তানি কয় দেশে",
+  "bangladesher oshudh shilpo desher chahidar koto shotangsho metay roptani koy deshe",
+  "bangladesh pharmaceutical industry 98 percent domestic demand export countries dgda",
+  "ওষুধ রপ্তানি আয় কত ডিজিডিএ",
+  "oshudh roptani aay koto dgda",
+  "ওষুধের কাঁচামাল এপিআই আমদানি কত শতাংশ",
+  "oshudher kanchamal api amdani koto shotangsho",
+  "বাংলাদেশের বড় ওষুধ কোম্পানি স্কয়ার ইনসেপ্টা রেনাটা",
+  "bangladesher boro oshudh company square incepta renata",
+  "ট্রিপস ছাড় ওষুধ শিল্প ২০৩৩ এলডিসি",
+  "trips chhar oshudh shilpo 2033 ldc",
+  "ওষুধ শিল্প রপ্তানি শুরু কবে ১৯৮৫",
+  "oshudh shilpo roptani shuru kobe 1985"
+ ],
+ "text": "- বাংলাদেশের ওষুধ শিল্প দেশের ওষুধের চাহিদার প্রায় ৯৮% মেটায় (BAPI/DGDA হিসাব) — অর্থাৎ দেশে খাওয়া প্রায় সব ওষুধ দেশেই তৈরি, মূলত জেনেরিক ওষুধ। রপ্তানি শুরু ১৯৮৫-এ।\n- রপ্তানি হয় ১৫০-এর বেশি দেশে (সরকারি Invest Bangladesh পাতায় ১৫০+, DGDA-র সাম্প্রতিক হিসাবে ১৬২ দেশ — গণনাভেদে সংখ্যা বদলায়), যুক্তরাষ্ট্র, যুক্তরাজ্য, EU, কানাডা, অস্ট্রেলিয়ার মতো কড়া নিয়ন্ত্রিত বাজারেও। রপ্তানি আয় ২০২৪-২৫ অর্থবছরে প্রায় ২১৩ মিলিয়ন ডলার, ২০২৫-২৬-এ ৩,২৫০ কোটি টাকা বলা হয়েছে (DGDA)। নিয়ন্ত্রক সংস্থা DGDA (ঔষধ প্রশাসন অধিদপ্তর)।\n- দুর্বল দিক: ওষুধের কাঁচামাল (API)-র ৮৫%-এর বেশি আমদানি করতে হয় (বছরে প্রায় ১.৩ বিলিয়ন ডলার)। WTO TRIPS ছাড়ে পেটেন্ট ওষুধের জেনেরিক বানানোর সুবিধা LDC হিসেবে ২০৩৩ পর্যন্ত/স্নাতকোত্তর সময়সীমা অনুযায়ী — সঠিক শেষ তারিখ CHECK OFFICIAL।",
+ "source": "Invest Bangladesh official pharma page (98% domestic demand met, exports 150+ countries incl USA/UK/EU/Canada/Australia, API imports over 85% about USD 1.3bn, TRIPS waiver to 2033), DGDA via Ajker Patrika Dec 2026 (162 countries, FY2025-26 Tk3,250 crore, exports began 1985), TBS/BAPI FY2024-25 USD 213m. Verified 2026-12-28."
+},
+{
+ "id": "nature-chalan-beel-largest-beel-bd",
+ "topic": "প্রকৃতি: চলন বিল দেশের সবচেয়ে বড় বিল নাটোর পাবনা সিরাজগঞ্জ",
+ "keywords": [
+  "চলন বিল কোথায় কোন কোন জেলায় সবচেয়ে বড় বিল",
+  "cholon beel kothay kon kon jelay sobcheye boro beel",
+  "chalan beel largest beel bangladesh area 368 square kilometre banglapedia",
+  "চলন বিলের আয়তন কত বর্গকিলোমিটার বর্ষায় শুকনো মৌসুমে",
+  "cholon beeler ayoton koto borgokilometre borshay shukno mousume",
+  "চলন বিল কিভাবে তৈরি হলো পুরনো ব্রহ্মপুত্র যমুনা",
+  "cholon beel kivabe toiri holo purono brahmaputra jamuna",
+  "চলন বিলে মাছ পাখি শিকার নিষেধ",
+  "cholon beele machh pakhi shikar nishedh",
+  "চলন বিল আর হাকালুকি হাওর পার্থক্য বিল হাওর",
+  "cholon beel ar hakaluki haor parthokko beel haor",
+  "চলন বিল শুকিয়ে যাচ্ছে পলি ভরাট",
+  "cholon beel shukiye jachchhe poli bhorat"
+ ],
+ "text": "- চলন বিল বাংলাদেশের সবচেয়ে বড় বিল (হাওর নয় — হাওর উত্তর-পূর্বের, সবচেয়ে বড় হাওর হাকালুকি)। এটি নাটোর, পাবনা, সিরাজগঞ্জ ও রাজশাহী জেলাজুড়ে (বড় অংশ সিরাজগঞ্জের রায়গঞ্জ ও পাবনার চাটমোহরে); প্রায় ২২টি ছোট বিল খাল দিয়ে যুক্ত, বর্ষায় একটানা পানির চাদর হয়।\n- Banglapedia হিসেবে বর্ষায় আয়তন প্রায় ৩৬৮ বর্গকিমি (দৈর্ঘ্য প্রায় ২৪ কিমি, প্রস্থ ১৩ কিমি); শুকনো মৌসুমে বেশিরভাগ শুকিয়ে মূল পানির অংশ থাকে মাত্র প্রায় ২৬-৩১ বর্গকিমি। তৈরি হয়েছিল পুরনো ব্রহ্মপুত্রের পানি যমুনার নতুন খাতে সরে যাওয়ার পর; শুরুতে আয়তন ছিল প্রায় ১,০৮৮ বর্গকিমি।\n- পলি ভরাট, রাস্তা-বাঁধ ও দখলে বিল দ্রুত সংকুচিত হচ্ছে, মাছ ও অতিথি পাখি কমছে। পাখি শিকার আইনে নিষেধ (বন্যপ্রাণী সংরক্ষণ আইন ২০১২)।",
+ "source": "Banglapedia Chalan Beel entry (largest beel, about 368 sq km monsoon, Rajshahi/Pabna/Sirajganj/Natore, 24km by 13km, 22 constituent beels, formed after old Brahmaputra shifted to Jamuna, originally about 1,088 sq km, dry-season core 25.9-31.08 sq km) and Dec 2026 silting reports. Verified 2026-12-28."
+},
+{
+ "id": "nature-hakaluki-haor-largest-haor-bd",
+ "topic": "প্রকৃতি: হাকালুকি হাওর দেশের সবচেয়ে বড় হাওর মৌলভীবাজার সিলেট রামসার নয়",
+ "keywords": [
+  "হাকালুকি হাওর কোথায় সবচেয়ে বড় হাওর মৌলভীবাজার সিলেট",
+  "hakaluki haor kothay sobcheye boro haor moulvibazar sylhet",
+  "hakaluki haor largest haor bangladesh area 181 square kilometre beels 238",
+  "হাকালুকি হাওরের আয়তন কত বর্গকিলোমিটার বিল কয়টি",
+  "hakaluki haorer ayoton koto borgokilometre beel koyti",
+  "হাকালুকি হাওর কি রামসার সাইট টাঙ্গুয়ার হাওর পার্থক্য",
+  "hakaluki haor ki ramsar site tanguar haor parthokko",
+  "হাকালুকি হাওর পরিবেশগত সংকটাপন্ন এলাকা ইসিএ কবে",
+  "hakaluki haor poribeshgoto songkotaponno elaka eca kobe",
+  "হাকালুকি হাওরে মাছ পাখি শিকার নিষেধ",
+  "hakaluki haore machh pakhi shikar nishedh",
+  "বাংলাদেশের সবচেয়ে বড় হাওর কোনটি",
+  "bangladesher sobcheye boro haor konti"
+ ],
+ "text": "- সবার আগে ভুল ধারণা ঠিক করুন: হাকালুকি হাওর রামসার সাইট নয় — বাংলাদেশের রামসার জলাভূমি মাত্র দুটি, সুন্দরবন (১৯৯২) ও টাঙ্গুয়ার হাওর (২০০০), যদিও কিছু সরকারি পর্যটন পাতায় হাকালুকিকে ভুল করে রামসার লেখা আছে। হাকালুকি ১৯৯৯-এ পরিবেশগত সংকটাপন্ন এলাকা (ECA) ঘোষিত।\n- হাকালুকি বাংলাদেশের সবচেয়ে বড় হাওর: মৌলভীবাজারের বড়লেখা, কুলাউড়া, জুড়ী ও সিলেটের গোলাপগঞ্জ, ফেঞ্চুগঞ্জ — এই ৫ উপজেলাজুড়ে, আয়তন প্রায় ১৮১ বর্গকিমি (প্রায় ১৮,৪০০ হেক্টর), ভেতরে ২৩৮টি আন্তঃসংযুক্ত বিল, আশপাশে প্রায় ১,৯০,০০০ মানুষের জীবিকা। বর্ষায় সব বিল মিলে এক বিশাল হ্রদ হয়, শীতে অতিথি পাখি আসে।\n- পাখি শিকার, নিষিদ্ধ জাল ও কারেন্ট জালে মাছ ধরা, হিজল-করচ গাছ কাটা নিষেধ; ২০২৫-২৬-এ হাওর সুরক্ষায় নতুন নির্দেশনা/আইনের খবর এসেছে — বর্তমান নিয়ম CHECK OFFICIAL।",
+ "source": "Beautiful Bangladesh/National Portal (largest haor, about 18,400 ha, 238 beels, Moulvibazar with part in Sylhet, ECA) corrected by Dec 2026 reports (not a Ramsar site; Bangladesh Ramsar sites are Sundarbans 1992 and Tanguar 2000; ECA Apr 1999; 181.15 sq km; about 190,000 people; five upazilas Barlekha/Kulaura/Juri/Golapganj/Fenchuganj). Verified 2026-12-28."
+},
+{
+ "id": "nature-satchari-national-park-habiganj-bd",
+ "topic": "প্রকৃতি ভ্রমণ: সাতছড়ি জাতীয় উদ্যান চুনারুঘাট হবিগঞ্জ উল্লুক টিকিট",
+ "keywords": [
+  "সাতছড়ি জাতীয় উদ্যান কোথায় চুনারুঘাট হবিগঞ্জ টিকিট কত",
+  "satchari jatiyo uddan kothay chunarughat habiganj ticket koto",
+  "satchari national park habiganj area 243 hectares established 2005 hoolock gibbon",
+  "সাতছড়ি নাম কেন সাতটি ছড়া ঝরনা",
+  "satchari nam keno sat-ti chhora jhorna",
+  "সাতছড়িতে কি কি প্রাণী উল্লুক লজ্জাবতী বানর পাখি",
+  "satcharite ki ki prani ulluk lojjaboti banor pakhi",
+  "সাতছড়ি আর লাউয়াছড়া পার্থক্য কোনটা কোথায়",
+  "satchari ar lawachara parthokko konta kothay",
+  "সাতছড়ি জাতীয় উদ্যানে রাতে থাকা যাবে কিনা",
+  "satchari jatiyo uddane rate thaka jabe kina",
+  "হবিগঞ্জে বন দেখতে কোথায় যাব সাতছড়ি রেমা কালেঙ্গা",
+  "habiganj e bon dekhte kothay jabo satchari rema kalenga"
+ ],
+ "text": "- সাতছড়ি জাতীয় উদ্যান হবিগঞ্জের চুনারুঘাট উপজেলার রঘুনন্দন পাহাড়ে (পাইকপাড়া ইউনিয়ন), আয়তন ২৪৩ হেক্টর, জাতীয় উদ্যান ঘোষণা ২০০৫-এ। নাম এসেছে বনের ভেতরের সাতটি ছড়া (পাহাড়ি ঝরনা/খাল) থেকে। মৌলভীবাজারের লাউয়াছড়া জাতীয় উদ্যান থেকে এটি আলাদা বন; কাছেই বড় রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্যও চুনারুঘাটে।\n- প্রাণীর মধ্যে পশ্চিমা উল্লুক (বিপন্ন), মুখপোড়া হনুমান, ফেয়ারের পাতা-বানর, লজ্জাবতী বানর, মেছো বিড়াল; পাখি প্রায় ১৫০-২০০ প্রজাতির হিসাব সূত্রভেদে বদলায়। বনের ভেতরে ত্রিপুরা সম্প্রদায়ের টিপরাপাড়া আছে।\n- প্রবেশ টিকিট ১ জুলাই ২০২৪ থেকে বাংলাদেশি প্রাপ্তবয়স্ক ১১৫ টাকা (ভ্যাটসহ), শিশু/ছাত্র প্রায় ৫৭ টাকা বলা হয় — যাওয়ার আগে CHECK OFFICIAL বন বিভাগ। রাতে বনে থাকা সাধারণত নিষেধ, রেস্টহাউস/ক্যাম্পিংয়ে বন বিভাগের আগাম অনুমতি লাগে।",
+ "source": "Forest Department fee reports Prothom Alo Jun-Jul 2024 (adult Tk115 incl VAT from 1 Jul 2024) and Dec 2026 guides (Raghunandan hill Chunarughat Habiganj, 243 ha, national park 2005, seven streams name, western hoolock gibbon/Phayre's langur/capped langur/slow loris, Tipra Para, Rema-Kalenga nearby, overnight only with Forest Department permission). Verified 2026-12-28."
+},
+{
+ "id": "tourism-boga-lake-ruma-bandarban-bd",
+ "topic": "ভ্রমণ: বগা লেক রুমা বান্দরবান বম পাড়া কেওক্রাডং গাইড অনুমতি",
+ "keywords": [
+  "বগা লেক কোথায় রুমা বান্দরবান কিভাবে যাব গাইড অনুমতি",
+  "boga lake kothay ruma bandarban kivabe jabo guide onumoti",
+  "boga lake bandarban ruma altitude 1246 feet bawm village keokradong",
+  "বগা লেকের উচ্চতা গভীরতা কত ফুট",
+  "boga laker uchchota gobhirota koto foot",
+  "বগা লেকে সাঁতার কাটা যাবে কিনা নিষেধ",
+  "boga lake e santar kata jabe kina nishedh",
+  "বগা লেকে রাতে থাকা বম পাড়া কটেজ খরচ",
+  "boga lake e rate thaka bawm para cottage khoroch",
+  "কেওক্রাডং বগা লেক থেকে কত দূর হাঁটা পথ",
+  "keokradong boga lake theke koto dur hanta poth",
+  "বান্দরবান রুমা ভ্রমণ খোলা আছে কিনা অনুমতি চেক",
+  "bandarban ruma bhromon khola ache kina onumoti check"
+ ],
+ "text": "- সবার আগে অনুমতি: রুমা-বগা লেক এলাকায় নিরাপত্তার কারণে ভ্রমণ মাঝে মাঝে বন্ধ/সীমিত থাকে (জুন ২০২৫-এ অনুমোদিত রুটে আবার খুলেছে বলা হয়)। যাওয়ার আগে বান্দরবান জেলা প্রশাসনের সর্বশেষ নির্দেশ CHECK OFFICIAL; রুমায় সেনা/পুলিশ চেকপোস্টে নাম-ঠিকানা-NID দিয়ে নিবন্ধন ও নিবন্ধিত স্থানীয় গাইড নেওয়া বাধ্যতামূলক, বিদেশিদের আগাম বিশেষ অনুমতি লাগে। লেকে সাঁতার কাটা নিষেধ।\n- বগা লেক (বগাকাইন) বান্দরবানের রুমা উপজেলায় পাহাড়ের ওপরের প্রাকৃতিক লেক, সমুদ্রপৃষ্ঠ থেকে প্রায় ১,২৪৬ ফুট উঁচু, আয়তন প্রায় ১৫ একর; গভীরতার হিসাব সূত্রভেদে বদলায় (গড় প্রায় ৩৮ মিটার, সর্বোচ্চ ৪৬.৫ মিটার মাপের কথা বলা হয়)। পাশে বম সম্প্রদায়ের বগাপাড়া, তাদের সাধারণ কটেজে রাতে থাকা যায়।\n- বগা লেক কেওক্রাডং যাওয়ার পথের প্রধান বিরতি; লেক থেকে কেওক্রাডং হাঁটা পথে প্রায় ৩-৪ ঘণ্টা (এখন গাড়ির রাস্তার খবরও এসেছে — CHECK OFFICIAL)। গাইড/জিপ/কটেজের ভাড়া মৌসুমভেদে বদলায়, আগে নিশ্চিত করুন।",
+ "source": "Dec 2026 Bandarban guides (Boga Lake Ruma about 1,246 ft, about 15 acres, average depth about 38m deepest 46.5m in 2010 survey, Bawm Boga Para cottages, reopened Jun 2025 approved routes, Ruma checkpoint registration with NID and registered guide mandatory, swimming prohibited, Keokradong 3-4 hours walk, fares change CHECK OFFICIAL district administration). Verified 2026-12-28."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
