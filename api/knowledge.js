@@ -19740,6 +19740,258 @@ const CHUNKS = [
  ],
  "text": "- সবার আগে অনুমতি: রুমা-বগা লেক এলাকায় নিরাপত্তার কারণে ভ্রমণ মাঝে মাঝে বন্ধ/সীমিত থাকে (জুন ২০২৫-এ অনুমোদিত রুটে আবার খুলেছে বলা হয়)। যাওয়ার আগে বান্দরবান জেলা প্রশাসনের সর্বশেষ নির্দেশ CHECK OFFICIAL; রুমায় সেনা/পুলিশ চেকপোস্টে নাম-ঠিকানা-NID দিয়ে নিবন্ধন ও নিবন্ধিত স্থানীয় গাইড নেওয়া বাধ্যতামূলক, বিদেশিদের আগাম বিশেষ অনুমতি লাগে। লেকে সাঁতার কাটা নিষেধ।\n- বগা লেক (বগাকাইন) বান্দরবানের রুমা উপজেলায় পাহাড়ের ওপরের প্রাকৃতিক লেক, সমুদ্রপৃষ্ঠ থেকে প্রায় ১,২৪৬ ফুট উঁচু, আয়তন প্রায় ১৫ একর; গভীরতার হিসাব সূত্রভেদে বদলায় (গড় প্রায় ৩৮ মিটার, সর্বোচ্চ ৪৬.৫ মিটার মাপের কথা বলা হয়)। পাশে বম সম্প্রদায়ের বগাপাড়া, তাদের সাধারণ কটেজে রাতে থাকা যায়।\n- বগা লেক কেওক্রাডং যাওয়ার পথের প্রধান বিরতি; লেক থেকে কেওক্রাডং হাঁটা পথে প্রায় ৩-৪ ঘণ্টা (এখন গাড়ির রাস্তার খবরও এসেছে — CHECK OFFICIAL)। গাইড/জিপ/কটেজের ভাড়া মৌসুমভেদে বদলায়, আগে নিশ্চিত করুন।",
  "source": "Dec 2026 Bandarban guides (Boga Lake Ruma about 1,246 ft, about 15 acres, average depth about 38m deepest 46.5m in 2010 survey, Bawm Boga Para cottages, reopened Jun 2025 approved routes, Ruma checkpoint registration with NID and registered guide mandatory, swimming prohibited, Keokradong 3-4 hours walk, fares change CHECK OFFICIAL district administration). Verified 2026-12-28."
+},
+{
+ "id": "edu-rabindra-university-shahjadpur-sirajganj-bd",
+ "topic": "শিক্ষা: রবীন্দ্র বিশ্ববিদ্যালয় শাহজাদপুর সিরাজগঞ্জ অস্থায়ী ক্যাম্পাস",
+ "keywords": [
+  "রবীন্দ্র বিশ্ববিদ্যালয় কোথায় শাহজাদপুর সিরাজগঞ্জ স্থায়ী ক্যাম্পাস আছে কিনা",
+  "rabindra bishwabidyaloy kothay shahjadpur sirajganj sthayi campus ache kina",
+  "rabindra university bangladesh shahjadpur established act 2016 classes 2018",
+  "রবীন্দ্র বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত আইন ২০১৬ ক্লাস শুরু ২০১৮",
+  "rabindra bishwabidyaloy kobe protisthito ain 2016 class shuru 2018",
+  "রবীন্দ্র বিশ্ববিদ্যালয়ে কি কি বিষয় বাংলা অর্থনীতি সমাজবিজ্ঞান সংগীত",
+  "rabindra bishwabidyaloye ki ki bishoy bangla orthoniti somajbiggan songit",
+  "রবীন্দ্র বিশ্ববিদ্যালয়ে ভর্তি কিভাবে",
+  "rabindra bishwabidyaloye vorti kivabe",
+  "রবীন্দ্র বিশ্ববিদ্যালয় কোথায়",
+  "rabindra bishwabidyaloy kothay",
+  "সিরাজগঞ্জে সরকারি বিশ্ববিদ্যালয় কোনটি রবীন্দ্র",
+  "sirajganj e sorkari bishwabidyaloy konti rabindra"
+ ],
+ "text": "- সবার আগে: রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ সরকারি বিশ্ববিদ্যালয়, সিরাজগঞ্জের শাহজাদপুরে (রবীন্দ্রনাথের স্মৃতিবিজড়িত এলাকা), কিন্তু এখনো স্থায়ী ক্যাম্পাস হয়নি — ক্লাস চলছে শাহজাদপুরের তিনটি স্থানীয় কলেজের ভবনে ভাড়া/অস্থায়ী ব্যবস্থায়। ওয়েবসাইট rub.ac.bd।\n- ভিত্তিপ্রস্তর ৮ মে ২০১৫, আইন পাস ২৬ জুলাই ২০১৬, শিক্ষা কার্যক্রম শুরু ২০১৮-এ (২০১৭-১৮ শিক্ষাবর্ষ)। দেশের ৪০তম সরকারি বিশ্ববিদ্যালয় বলা হয়।\n- ৪ অনুষদে ৫ বিভাগ: বাংলা, অর্থনীতি, সমাজবিজ্ঞান, ম্যানেজমেন্ট, সংগীত। স্থায়ী ক্যাম্পাসের প্রকল্প (বুড়িপোতাজিয়া মৌজায় প্রায় ১০০ একর, ট্যাগোর এস্টেটের জমি) আগস্ট ২০২৫-এ পরিবেশ ছাড়পত্রের শর্তে ECNEC অনুমোদন পেয়েছে, নির্মাণ শেষ হতে সময় লাগবে — ভর্তির তারিখ/আসন CHECK OFFICIAL rub.ac.bd।",
+ "source": "UNB and Daily Star Aug 2025 reports (40th public university, Shahjadpur Sirajganj, Act passed 26 Jul 2016, academic activities 2018 in 2017-18 session, 5 departments in 4 faculties Bangla/Economics/Sociology/Management/Music, temporary campuses in three local colleges, ECNEC Tk519.15 crore permanent campus on 100 acres Buripotajia conditional on environmental clearance). Verified 2026-12-28."
+},
+{
+ "id": "edu-jamalpur-science-technology-university-jstu-bd",
+ "topic": "শিক্ষা: জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় মেলান্দহ আগের নাম বঙ্গমাতা",
+ "keywords": [
+  "জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় মেলান্দহ আগের নাম বঙ্গমাতা",
+  "jamalpur biggan o projukti bishwabidyaloy kothay melandaha ager nam bangamata",
+  "jamalpur science and technology university jstu formerly bangamata established 2017",
+  "জামালপুর বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০১৭ নাম বদল ২০২৫",
+  "jamalpur bishwabidyaloy kobe protisthito 2017 nam bodol 2025",
+  "জামালপুর বিশ্ববিদ্যালয়ে কি কি বিষয় সিএসই ইইই ফিশারিজ ভূতত্ত্ব",
+  "jamalpur bishwabidyaloye ki ki bishoy cse eee fisheries bhutotto",
+  "জামালপুর বিশ্ববিদ্যালয়ে ভর্তি কিভাবে",
+  "jamalpur bishwabidyaloye vorti kivabe",
+  "জামালপুর বিশ্ববিদ্যালয় কোথায়",
+  "jamalpur bishwabidyaloy kothay",
+  "বঙ্গমাতা বিশ্ববিদ্যালয়ের নতুন নাম কি জামালপুর",
+  "bangamata bishwabidyaloyer notun nam ki jamalpur"
+ ],
+ "text": "- সবার আগে নামের বিভ্রান্তি: জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (JSTU) সরকারি বিশ্ববিদ্যালয়, ক্যাম্পাস জামালপুরের মেলান্দহে। আগের নাম ছিল বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়; জানুয়ারি-ফেব্রুয়ারি ২০২৫-এ নাম বদলে জামালপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় হয়েছে — পুরনো নামের পাতা দেখলে গুলিয়ে ফেলবেন না।\n- প্রতিষ্ঠা ২৮ নভেম্বর ২০১৭ (আইন নং ২৪, দেশের ৪৪তম সরকারি বিশ্ববিদ্যালয়), প্রথম শিক্ষাবর্ষ শুরু এপ্রিল ২০১৯, স্থায়ী ক্যাম্পাসে ওঠে জানুয়ারি ২০২১। জায়গাটিতে আগে ১৯৯৮-এ প্রতিষ্ঠিত ফিশারিজ কলেজ ছিল।\n- ৪ অনুষদে ৭ বিভাগ: CSE, EEE, ফিশারিজ, গণিত, ভূতত্ত্ব (জিওলজি), সমাজকর্ম, ম্যানেজমেন্ট। ভর্তির তারিখ/আসন CHECK OFFICIAL বিশ্ববিদ্যালয়ের বিজ্ঞপ্তিতে।",
+ "source": "JSTU records and renaming reports Dec 2026 (Melandaha Jamalpur, established 28 Nov 2017 Act 24 of 2017 as 44th public university, first session Apr 2019, permanent campus Jan 2021, formerly Bangamata Sheikh Fojilatunnesa Mujib Science and Technology University renamed Jan-Feb 2025 ordinance/gazette, 7 departments CSE/EEE/Fisheries/Mathematics/Geology/Social Work/Management in 4 faculties). Verified 2026-12-28."
+},
+{
+ "id": "edu-netrokona-university-formerly-sheikh-hasina-bd",
+ "topic": "শিক্ষা: নেত্রকোণা বিশ্ববিদ্যালয় আগের নাম শেখ হাসিনা বিশ্ববিদ্যালয় অস্থায়ী ক্যাম্পাস",
+ "keywords": [
+  "নেত্রকোণা বিশ্ববিদ্যালয় কোথায় আগের নাম শেখ হাসিনা বিশ্ববিদ্যালয়",
+  "netrokona bishwabidyaloy kothay ager nam sheikh hasina bishwabidyaloy",
+  "netrokona university formerly sheikh hasina university established 2018 departments",
+  "নেত্রকোণা বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০১৮ নাম বদল ২০২৫",
+  "netrokona bishwabidyaloy kobe protisthito 2018 nam bodol 2025",
+  "নেত্রকোণা বিশ্ববিদ্যালয়ে কি কি বিষয় সিএসই ইংরেজি অর্থনীতি",
+  "netrokona bishwabidyaloye ki ki bishoy cse english orthoniti",
+  "নেত্রকোণা বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস কোথায় সিংহের বাংলা",
+  "netrokona bishwabidyaloyer sthayi campus kothay singher bangla",
+  "নেত্রকোণা বিশ্ববিদ্যালয় কোথায়",
+  "netrokona bishwabidyaloy kothay",
+  "শেখ হাসিনা বিশ্ববিদ্যালয়ের নতুন নাম কি নেত্রকোণা",
+  "sheikh hasina bishwabidyaloyer notun nam ki netrokona"
+ ],
+ "text": "- সবার আগে নামের বিভ্রান্তি: নেত্রকোণা বিশ্ববিদ্যালয় সরকারি সাধারণ বিশ্ববিদ্যালয়; আগের নাম শেখ হাসিনা বিশ্ববিদ্যালয়, ফেব্রুয়ারি ২০২৫-এ নাম বদলে নেত্রকোণা বিশ্ববিদ্যালয় হয়েছে।\n- প্রতিষ্ঠা ফেব্রুয়ারি ২০১৮ (আইন নং ৯, ২০১৮; তারিখ সূত্রভেদে ১১/১২ ফেব্রুয়ারি), ক্লাস শুরু ২০১৮-১৯ শিক্ষাবর্ষে রাজুর বাজার এলাকার অস্থায়ী ভবনে। স্থায়ী ক্যাম্পাসের জন্য শিংহের বাংলা ইউনিয়নে প্রায় ৫০০ একর জমির পরিকল্পনা, নির্মাণে দেরির খবর বারবার এসেছে — বর্তমান অবস্থা CHECK OFFICIAL।\n- ৪ অনুষদে ৯ বিভাগ বলা হয়: বাংলা, ইংরেজি, ইতিহাস ও প্রত্নতত্ত্ব, অর্থনীতি, আন্তর্জাতিক সম্পর্ক, উন্নয়ন অধ্যয়ন, CSE, EEE, অ্যাকাউন্টিং। ভর্তির তারিখ/আসন CHECK OFFICIAL।",
+ "source": "Renaming ordinance reports Feb 2025 and university records Dec 2026 (formerly Sheikh Hasina University renamed Netrokona University Feb 2025, Act 9 of 2018, established 11-12 Feb 2018 by source, classes 2018-19 at temporary Rajur Bazar building, planned 500-acre permanent campus Shingher Bangla with construction delays reported, 9 departments in 4 faculties). Verified 2026-12-28."
+},
+{
+ "id": "edu-chandpur-science-technology-university-cstu-bd",
+ "topic": "শিক্ষা: চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় অস্থায়ী ক্যাম্পাস ওয়াপদা গেট",
+ "keywords": [
+  "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় অস্থায়ী ক্যাম্পাস ওয়াপদা গেট",
+  "chandpur biggan o projukti bishwabidyaloy kothay osthayi campus wapda gate",
+  "chandpur science and technology university cstu established act 2019 bill 2020",
+  "চাঁদপুর বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত আইন ২০১৯ বিল পাস ২০২০",
+  "chandpur bishwabidyaloy kobe protisthito ain 2019 bill pass 2020",
+  "চাঁদপুর বিশ্ববিদ্যালয়ে কি কি বিষয় সিএসই আইসিটি বিবিএ",
+  "chandpur bishwabidyaloye ki ki bishoy cse ict bba",
+  "চাঁদপুর বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস কোথায় লক্ষ্মীপুর ইউনিয়ন",
+  "chandpur bishwabidyaloyer sthayi campus kothay lakshmipur union",
+  "চাঁদপুর বিশ্ববিদ্যালয় কোথায়",
+  "chandpur bishwabidyaloy kothay",
+  "চাঁদপুর বিশ্ববিদ্যালয় কি সরকারি",
+  "chandpur bishwabidyaloy ki sorkari"
+ ],
+ "text": "- সবার আগে: চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (CSTU) সরকারি বিশ্ববিদ্যালয় হলেও এখনো অস্থায়ী/ভাড়া ক্যাম্পাসে চলছে — চাঁদপুর সদরের খলিশাডুলি, ওয়াপদা গেট, কুমিল্লা রোড এলাকায়। স্থায়ী ক্যাম্পাসের জায়গা সদরের লক্ষ্মীপুর ইউনিয়নে (প্রায় ৬০ একর) নিয়ে জমি অধিগ্রহণ বাতিল/অনিয়মের খবর এসেছে — বর্তমান অবস্থা CHECK OFFICIAL।\n- মন্ত্রিসভা খসড়া আইন অনুমোদন ২৩ ডিসেম্বর ২০১৯, সংসদে বিল পাস ৯ সেপ্টেম্বর ২০২০, প্রতিষ্ঠার বছর সাধারণত ২০২১ বলা হয়, অস্থায়ী ক্যাম্পাসে কার্যক্রম মে ২০২৩ থেকে বলা হয়েছে।\n- চালু বিভাগ মাত্র ৩টি: CSE, ICT, ব্যবসায় প্রশাসন (BBA)। EEE, সিভিল, টেক্সটাইলসহ বাকিগুলো প্রস্তাবিত — চালু ভেবে আবেদন করবেন না। ভর্তির তারিখ/আসন CHECK OFFICIAL।",
+ "source": "CSTU records and Dhaka Tribune/UNB land-acquisition reports (public university, cabinet draft 23 Dec 2019, bill passed 9 Sep 2020, established 2021, temporary rented campus Khalishaduli Wapda Gate Cumilla Road Chandpur Sadar since May 2023, permanent site Lakshmipur Union about 60 acres with acquisition cancelled amid irregularity allegations, active departments CSE/ICT/Business Administration only, others proposed). Verified 2026-12-28."
+},
+{
+ "id": "edu-gopalganj-science-technology-university-gstu-bd",
+ "topic": "শিক্ষা: গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় গোবরা আগের নাম বঙ্গবন্ধু",
+ "keywords": [
+  "গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোথায় গোবরা আগের নাম বঙ্গবন্ধু",
+  "gopalganj biggan o projukti bishwabidyaloy kothay gobra ager nam bangabandhu",
+  "gopalganj science and technology university gstu formerly bsmrstu established 2011",
+  "গোপালগঞ্জ বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত আইন ২০০১ ক্লাস শুরু ২০১১",
+  "gopalganj bishwabidyaloy kobe protisthito ain 2001 class shuru 2011",
+  "গোপালগঞ্জ বিশ্ববিদ্যালয়ে কয়টি অনুষদ বিভাগ ৩১",
+  "gopalganj bishwabidyaloye koyti onushod bibhag 31",
+  "গোপালগঞ্জ বিশ্ববিদ্যালয়ে ভর্তি কিভাবে জিএসটি",
+  "gopalganj bishwabidyaloye vorti kivabe gst",
+  "গোপালগঞ্জ বিশ্ববিদ্যালয় কোথায়",
+  "gopalganj bishwabidyaloy kothay",
+  "বশেমুরবিপ্রবির নতুন নাম কি গোপালগঞ্জ",
+  "bsmrstu er notun nam ki gopalganj"
+ ],
+ "text": "- সবার আগে নামের বিভ্রান্তি: গোপালগঞ্জ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (GSTU) সরকারি বিশ্ববিদ্যালয়, ক্যাম্পাস গোপালগঞ্জের গোবরায় (প্রায় ৫৫ একর)। আগের নাম বঙ্গবন্ধু শেখ মুজিবুর রহমান বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (বশেমুরবিপ্রবি/BSMRSTU); জানুয়ারি-ফেব্রুয়ারি ২০২৫-এ নাম বদলেছে। ওয়েবসাইট এখন gstu.edu.bd।\n- আইন ৮ জুলাই ২০০১ হলেও কাজ থেমে ছিল; শিক্ষা কার্যক্রম শুরু ২০১১-এ, তাই প্রতিষ্ঠার বছর ২০১১ বলা হয়।\n- ৮ অনুষদে ৩১টি বিভাগ বলা হয় (কোনো বছরে ৩৩-৩৪ পর্যন্ত খোলা হয়েছিল, সংখ্যা বদলায়) — প্রকৌশল, বিজ্ঞান, জীববিজ্ঞান, কৃষি, পশুচিকিৎসা, কলা, সামাজিক বিজ্ঞান, ব্যবসায় ও আইনসহ। স্নাতক ভর্তি সাধারণত GST গুচ্ছে; তারিখ/আসন CHECK OFFICIAL gstadmission.ac.bd।",
+ "source": "GSTU records and renaming reports Dec 2026 (Gobra Gopalganj about 55 acres, formerly Bangabandhu Sheikh Mujibur Rahman Science and Technology University renamed Jan-Feb 2025, Act 8 Jul 2001 with teaching from 2011, 8 faculties 31 departments in current lists vs 33-34 earlier, website gstu.edu.bd, GST admission CHECK OFFICIAL). Verified 2026-12-28."
+},
+{
+ "id": "edu-kurigram-agricultural-university-kuriau-bd",
+ "topic": "শিক্ষা: কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় অস্থায়ী ক্যাম্পাস চর কৃষি গবেষণা",
+ "keywords": [
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় কোথায় অস্থায়ী ক্যাম্পাস স্থায়ী ক্যাম্পাস",
+  "kurigram krishi bishwabidyaloy kothay osthayi campus sthayi campus",
+  "kurigram agricultural university kuriau established 2021 classes 2024 agriculture fisheries",
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত ২০২১ ক্লাস শুরু ২০২৪",
+  "kurigram krishi bishwabidyaloy kobe protisthito 2021 class shuru 2024",
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়ে ভর্তি কৃষি গুচ্ছ কিভাবে",
+  "kurigram krishi bishwabidyaloye vorti krishi guccho kivabe",
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয়ে কি কি অনুষদ কৃষি ফিশারিজ",
+  "kurigram krishi bishwabidyaloye ki ki onushod krishi fisheries",
+  "কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় কোথায়",
+  "kurigram krishi bishwabidyaloy kothay",
+  "কুড়িগ্রামে সরকারি বিশ্ববিদ্যালয় কোনটি কৃষি",
+  "kurigram e sorkari bishwabidyaloy konti krishi"
+ ],
+ "text": "- সবার আগে: কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় (KuriAU) সরকারি কৃষি বিশ্ববিদ্যালয় হলেও এখনো ভাড়া/অস্থায়ী ভবনে চলছে, স্থায়ী ক্যাম্পাস তৈরি হয়নি। ওয়েবসাইট kuriau.edu.bd।\n- বিল পাস সেপ্টেম্বর ২০২১ (প্রতিষ্ঠার তারিখ সূত্রভেদে ২২ সেপ্টেম্বর/২২ ডিসেম্বর ২০২১, কোনো তালিকায় ২০২২), UGC অনুমোদনের পর শিক্ষা কার্যক্রম শুরু ২০২৪-এ (২০২৩-২৪ শিক্ষাবর্ষ)।\n- ২ অনুষদ: কৃষি ও ফিশারিজ। গবেষণার জোর চরাঞ্চলের কৃষি, বন্যা-সহনশীল ফসল ও জলবায়ু অভিযোজনে। স্নাতক ভর্তি কৃষি গুচ্ছ (ACAS) পরীক্ষায়; তারিখ/আসন CHECK OFFICIAL acas.edu.bd।",
+ "source": "KuriAU official kuriau.edu.bd and UGC/Daily Star reports (bill passed Sep 2021, established date given 22 Sep or 22 Dec 2021 and 2022 in some lists, UGC permission to start 2023-24, academic activities 2024, rented temporary buildings, Agriculture and Fisheries faculties, charland/flood/climate research focus, agriculture cluster admission). Verified 2026-12-28."
+},
+{
+ "id": "nature-rema-kalenga-wildlife-sanctuary-habiganj-bd",
+ "topic": "প্রকৃতি ভ্রমণ: রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য চুনারুঘাট হবিগঞ্জ",
+ "keywords": [
+  "রেমা কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য কোথায় চুনারুঘাট হবিগঞ্জ আয়তন",
+  "rema kalenga bonnopran i obhoyaranno kothay chunarughat habiganj ayoton",
+  "rema-kalenga wildlife sanctuary habiganj area 1795 hectares established 1982",
+  "রেমা কালেঙ্গা কবে ঘোষণা ১৯৮২ সম্প্রসারণ ১৯৯৬ তারাপ হিল",
+  "rema kalenga kobe ghoshona 1982 somprosaron 1996 tarap hill",
+  "রেমা কালেঙ্গায় কি কি প্রাণী পাখি শকুন মেছো বিড়াল",
+  "rema kalengay ki ki prani pakhi shokun mecho biral",
+  "রেমা কালেঙ্গা আর সাতছড়ি পার্থক্য কোনটা কোথায়",
+  "rema kalenga ar satchari parthokko konta kothay",
+  "রেমা কালেঙ্গায় রাতে থাকা রেস্টহাউস অনুমতি",
+  "rema kalengay rate thaka resthouse onumoti",
+  "হবিগঞ্জে বড় বন কোনটি রেমা কালেঙ্গা",
+  "habiganj e boro bon konti rema kalenga"
+ ],
+ "text": "- রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য হবিগঞ্জের চুনারুঘাট উপজেলায়, তারাপ হিল সংরক্ষিত বনের অংশ; আয়তন প্রায় ১,৭৯৫ হেক্টর (কোনো হিসাবে ১,৯৯৫ হেক্টর বলা হয়)। এটি জাতীয় উদ্যান নয়, বন্যপ্রাণী অভয়ারণ্য — একই উপজেলার ছোট সাতছড়ি জাতীয় উদ্যান (২৪৩ হেক্টর) থেকে আলাদা ও অনেক বড়।\n- প্রথম ঘোষণা ১৯৮২-এ (১,০৯৫ হেক্টর, কোনো সূত্রে ১৯৮১), সম্প্রসারণ ১৯৯৬-এ। চিরসবুজ ও আধা-চিরসবুজ পাহাড়ি বন, উদ্ভিদ বৈচিত্র্যে দেশের অন্যতম সমৃদ্ধ।\n- সাদা-পিঠ শকুন, মেছো বিড়াল, বড় বাগডাশসহ প্রাণী রক্ষায় ঘোষিত। কালেঙ্গায় বন বিভাগের রেস্টহাউসে থাকতে সিলেট বিভাগীয় বন কর্মকর্তার আগাম অনুমতি লাগে; টিকিট/নিয়ম যাওয়ার আগে CHECK OFFICIAL বন বিভাগ।",
+ "source": "Forest Department protected-area lists and research papers (Chunarughat Habiganj, Tarap Hill Reserve Forest, gazetted 1982 at 1,095 ha with 1981 in some sources, expanded 1996 to 1,795.54 ha with 1,995 ha in some accounts, evergreen/semi-evergreen, white-rumped vulture/fishing cat/large Indian civet, Kalenga rest house needs Sylhet DFO permission). Verified 2026-12-28."
+},
+{
+ "id": "tourism-nafakhum-waterfall-thanchi-bandarban-bd",
+ "topic": "ভ্রমণ: নাফাখুম ঝরনা থানচি বান্দরবান অনুমতি গাইড নিষেধাজ্ঞা",
+ "keywords": [
+  "নাফাখুম ঝরনা কোথায় থানচি বান্দরবান কিভাবে যাব অনুমতি গাইড",
+  "nafakhum jhorna kothay thanchi bandarban kivabe jabo onumoti guide",
+  "nafakhum waterfall thanchi remakri sangu height 25 30 feet permission guide",
+  "নাফাখুম এখন খোলা আছে কিনা থানচি ভ্রমণ নিষেধ ডিসেম্বর ২০২৬",
+  "nafakhum ekhon khola ache kina thanchi bhromon nishedh december 2026",
+  "নাফাখুমে সাঁতার কাটা যাবে কিনা বিপদ গভীর পানি",
+  "nafakhum e santar kata jabe kina bipod gobhir pani",
+  "থানচি থেকে রেমাক্রি নৌকা কতক্ষণ হাঁটা পথ নাফাখুম",
+  "thanchi theke remakri nouka kotokkhon hanta poth nafakhum",
+  "নাফাখুম ঝরনা কত ফুট উঁচু রেমাক্রি খাল",
+  "nafakhum jhorna koto foot uchu remakri khal",
+  "বাংলাদেশের সবচেয়ে বড় ঝরনা কোনটি নাফাখুম",
+  "bangladesher sobcheye boro jhorna konti nafakhum"
+ ],
+ "text": "- সবার আগে অনুমতি ও নিরাপত্তা: নাফাখুম এলাকার ভ্রমণ বারবার বন্ধ-খোলা হয়েছে। আগস্ট ২০২৬-এ টিন্দুমুখ-নাফাখুম খুললেও ১০ ডিসেম্বর ২০২৬-এ বান্দরবান জেলা প্রশাসন পরবর্তী নির্দেশ না দেওয়া পর্যন্ত রোয়াংছড়ি, রুমা ও থানচির পর্যটন স্থানে যাওয়া নিরুৎসাহিত করেছে — যাওয়ার আগে জেলা প্রশাসনের সর্বশেষ নির্দেশ CHECK OFFICIAL, অনুমতি ছাড়া যাবেন না। থানচিতে BGB/পুলিশ চেকপোস্টে NID দিয়ে নিবন্ধন ও নিবন্ধিত গাইড বাধ্যতামূলক, বিকেল ৩টার পর থানচি থেকে রেমাক্রি যাওয়া যায় না। ঝরনার নিচের গভীর পানিতে নামা/লাফ দেওয়া বিপজ্জনক, প্রাণহানির ঘটনা ঘটেছে।\n- নাফাখুম বান্দরবানের থানচি উপজেলার রেমাক্রি ইউনিয়নে, সাঙ্গুর উপনদী রেমাক্রি খাল প্রায় ২৫-৩০ ফুট নিচে পড়ে তৈরি চওড়া ঝরনা; পানির পরিমাণে দেশের সবচেয়ে বড় ঝরনা বলা হয়।\n- পথ: বান্দরবান থেকে থানচি, সাঙ্গুতে ইঞ্জিন নৌকায় রেমাক্রি বাজার (প্রায় ২-২.৫ ঘণ্টা), তারপর খাল ধরে হাঁটা প্রায় ২-৩ ঘণ্টা। বর্ষায় পানি বেড়ে বিপদ বাড়ে, ভ্রমণ সীমিত থাকে। গাইড/নৌকার ভাড়া মৌসুমভেদে বদলায়, আগে নিশ্চিত করুন।",
+ "source": "District administration notices via TBS/Prothom Alo Dec 2026 (10 Dec 2026 notice discouraging Rowangchhari/Ruma/Thanchi visits until further notice after Aug 2026 Tindumukh-Nafakhum reopening), UNB/Beautiful Bangladesh route (Remakri Union Thanchi, Remakri stream drops 25-30 ft, boat Thanchi-Remakri 2-2.5h, trek 2-3h, registration and registered guide mandatory, no travel after 3pm, monsoon restriction, deep pool deaths). Verified 2026-12-28."
+},
+{
+ "id": "tourism-keokradong-peak-ruma-bandarban-bd",
+ "topic": "ভ্রমণ প্রকৃতি: কেওক্রাডং পাহাড় রুমা বান্দরবান উচ্চতা বিতর্ক সর্বোচ্চ শৃঙ্গ নয়",
+ "keywords": [
+  "কেওক্রাডং কোথায় রুমা বান্দরবান কিভাবে যাব বগা লেক গাইড",
+  "keokradong kothay ruma bandarban kivabe jabo boga lake guide",
+  "keokradong height 986 metres not highest peak saka haphong banglapedia",
+  "কেওক্রাডং কি বাংলাদেশের সবচেয়ে উঁচু পাহাড় সাকা হাফং তাজিং ডং",
+  "keokradong ki bangladesher sobcheye uchu pahar saka haphong tazing dong",
+  "কেওক্রাডংয়ের উচ্চতা কত ফুট মিটার ৩১৭২ ৯৮৬",
+  "keokradong er uchchota koto foot metre 3172 986",
+  "বাংলাদেশের সবচেয়ে উঁচু শৃঙ্গ কোনটি সাকা হাফং",
+  "bangladesher sobcheye uchu shringo konti saka haphong",
+  "কেওক্রাডং এখন খোলা আছে কিনা অনুমতি রুমা",
+  "keokradong ekhon khola ache kina onumoti ruma",
+  "বগা লেক থেকে কেওক্রাডং কত দূর",
+  "boga lake theke keokradong koto dur"
+ ],
+ "text": "- সবার আগে ভুল ধারণা ঠিক করুন: কেওক্রাডং বাংলাদেশের সবচেয়ে উঁচু শৃঙ্গ নয়, যদিও অনেক বইয়ে এখনো ১,২৩০ মিটার/৪,০৩৫ ফুট লেখা আছে। GPS/SRTM মাপে পরিচিত চূড়াটি প্রায় ৯৬৭-৯৮৬ মিটার (চূড়ার সাইনবোর্ডে ৩,১৭২ ফুট)। সবচেয়ে উঁচুর প্রধান দাবিদার সাকা হাফং (মৌদক মুয়াল, প্রায় ১,০৫২-১,০৬৪ মিটার, মিয়ানমার সীমান্তে); সরকারি হিসাবে তাজিং ডং (বিজয়) ১,২৮০ মিটার বলা হলেও GPS মাপে অনেক কম — ২০২৬-এ সার্ভে অব বাংলাদেশ নতুন GNSS মাপ শুরু করেছে, চূড়ান্ত সরকারি উচ্চতা এখনো প্রকাশ হয়নি।\n- কেওক্রাডং বান্দরবানের রুমা উপজেলায়, বগা লেক থেকে হাঁটা পথে প্রায় ৩-৪ ঘণ্টা (এখন গাড়ির রাস্তার খবরও এসেছে — CHECK OFFICIAL)।\n- রুমা এলাকায় চেকপোস্টে NID দিয়ে নিবন্ধন ও নিবন্ধিত গাইড বাধ্যতামূলক, নিরাপত্তার কারণে ভ্রমণ মাঝে মাঝে বন্ধ/সীমিত থাকে — যাওয়ার আগে বান্দরবান জেলা প্রশাসনের নির্দেশ CHECK OFFICIAL।",
+ "source": "Banglapedia Keokradong entry (long claimed 1,230m highest, SRTM/GPS/Russian mapping under 1,000m, summit signboard 3,172 ft, Garmin 974m, Saka Haphong GPS 1,064m in 2006 and SRTM 1,052m) with Dec 2026 reports (Tazing Dong official 1,280m vs GPS about 830m, Survey of Bangladesh GNSS survey from Apr 2026 unpublished by 1 Dec 2026, Ruma registration/guide rules CHECK OFFICIAL). Verified 2026-12-28."
+},
+{
+ "id": "science-atomic-energy-commission-baec-savar-bd",
+ "topic": "বিজ্ঞান: বাংলাদেশ পরমাণু শক্তি কমিশন বাপশক সাভার গবেষণা চুল্লি",
+ "keywords": [
+  "বাংলাদেশ পরমাণু শক্তি কমিশন কি কাজ করে সাভার গবেষণা চুল্লি",
+  "bangladesh poromanu shokti commission ki kaj kore savar gobeshona chulli",
+  "bangladesh atomic energy commission baec established 1973 aere savar triga reactor",
+  "পরমাণু শক্তি কমিশন কবে প্রতিষ্ঠিত ১৯৭৩ আগারগাঁও",
+  "poromanu shokti commission kobe protisthito 1973 agargaon",
+  "সাভারে গবেষণা চুল্লি কত মেগাওয়াট ট্রিগা ৩",
+  "savare gobeshona chulli koto megawatt triga 3",
+  "রূপপুর আর পরমাণু শক্তি কমিশন পার্থক্য",
+  "rooppur ar poromanu shokti commission parthokko",
+  "বাপশক কোথায়",
+  "bapshak kothay",
+  "বাংলাদেশে পারমাণবিক গবেষণা কোথায় হয় সাভার",
+  "bangladeshe paromanobik gobeshona kothay hoy savar"
+ ],
+ "text": "- বাংলাদেশ পরমাণু শক্তি কমিশন (বাপশক/BAEC) সরকারি গবেষণা সংস্থা, বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়ের অধীন, প্রধান কার্যালয় আগারগাঁও, ঢাকা। ওয়েবসাইট baec.gov.bd। কাজ: শান্তিপূর্ণ পরমাণু শক্তির গবেষণা ও প্রয়োগ — খাদ্য ও বিকিরণ জীববিজ্ঞান, চিকিৎসায় আইসোটোপ, কৃষি, শিল্পে বিকিরণ প্রযুক্তি।\n- প্রতিষ্ঠা ২৭ ফেব্রুয়ারি ১৯৭৩ রাষ্ট্রপতির আদেশে। সবচেয়ে বড় কেন্দ্র সাভারের গণকবাড়িতে পরমাণু শক্তি গবেষণা প্রতিষ্ঠান (AERE, ১৯৭৫), যেখানে ৩ মেগাওয়াট (তাপীয়) TRIGA Mark-II গবেষণা চুল্লি ১৯৮৬ থেকে চালু।\n- গুলিয়ে ফেলবেন না: সাভারেরটি গবেষণা চুল্লি, বিদ্যুৎ উৎপাদন করে না; রূপপুর পাবনার বিদ্যুৎকেন্দ্র আলাদা প্রকল্প।",
+ "source": "Banglapedia BAEC entry and IAEA country profile (established 27 Feb 1973 by Presidential Order, Ministry of Science and Technology, Agargaon Dhaka, AERE Savar Ganakbari established 1975, 3 MWth TRIGA Mark-II research reactor commissioned 1986, peaceful applications food/radiation biology/isotope/agriculture). Verified 2026-12-28."
+},
+{
+ "id": "science-sparso-space-remote-sensing-bangladesh-bd",
+ "topic": "বিজ্ঞান প্রযুক্তি: স্পারসো মহাকাশ গবেষণা দূর অনুধাবন স্যাটেলাইট ছবি",
+ "keywords": [
+  "স্পারসো কি কাজ করে মহাকাশ গবেষণা স্যাটেলাইট ছবি আগারগাঁও",
+  "sparso ki kaj kore mohakash gobeshona satellite chhobi agargaon",
+  "sparrso bangladesh space research remote sensing organisation established 1980",
+  "স্পারসো কবে প্রতিষ্ঠিত ১৯৮০ আইন ১৯৯১ প্রতিরক্ষা মন্ত্রণালয়",
+  "sparso kobe protisthito 1980 ain 1991 protirokkha montronaloy",
+  "বাংলাদেশ স্যাটেলাইট ১ আর স্পারসো পার্থক্য বিএসসিএল",
+  "bangladesh satellite 1 ar sparso parthokko bscl",
+  "স্যাটেলাইট ছবি দিয়ে বন্যা ফসল নদী পর্যবেক্ষণ স্পারসো",
+  "satellite chhobi diye bonna fosol nodi porjobekkhon sparso",
+  "স্পারসো কোথায়",
+  "sparso kothay",
+  "বাংলাদেশের মহাকাশ সংস্থা কোনটি স্পারসো",
+  "bangladesher mohakash songstha konti sparso"
+ ],
+ "text": "- স্পারসো (SPARRSO, বাংলাদেশ মহাকাশ গবেষণা ও দূর অনুধাবন প্রতিষ্ঠান) বাংলাদেশের সরকারি মহাকাশ ও রিমোট সেন্সিং সংস্থা, প্রতিরক্ষা মন্ত্রণালয়ের অধীন, কার্যালয় আগারগাঁও, ঢাকা। ওয়েবসাইট sparrso.gov.bd।\n- প্রতিষ্ঠা ১৯৮০-এ (মহাকাশ ও বায়ুমণ্ডল গবেষণা কেন্দ্র ও ল্যান্ডস্যাট কর্মসূচি মিলিয়ে), ১৯৯১-এর ২৯ নং আইনে বিধিবদ্ধ সংস্থা। কাজ স্যাটেলাইট ছবি ও GIS দিয়ে কৃষি/ফসলের হিসাব, বন, মৎস্য, পানিসম্পদ, নদী-উপকূল পরিবর্তন, বন্যার এলাকা ও আবহাওয়া পর্যবেক্ষণ।\n- গুলিয়ে ফেলবেন না: বাংলাদেশ স্যাটেলাইট-১ (যোগাযোগ স্যাটেলাইট) চালায় আলাদা কোম্পানি BSCL, স্পারসো নয়। নিজস্ব স্যাটেলাইট কর্মসূচির পরিকল্পনার খবর ২০২৬-এ এসেছে — বর্তমান অবস্থা CHECK OFFICIAL।",
+ "source": "Banglapedia SPARRSO entry, SPARRSO annual reports and UNOOSA 2023 Bangladesh statement (established 1980 merging SARC and Bangladesh Landsat Programme, Act 29 of 1991 statutory body, Ministry of Defence, Agargaon Dhaka, remote sensing/GIS for agriculture/forestry/fisheries/water/river-coast/flood/weather; Bangladesh Satellite-1 operated separately by BSCL). Verified 2026-12-28."
+},
+{
+ "id": "science-forest-research-institute-bfri-chattogram-bd",
+ "topic": "বিজ্ঞান বন: বাংলাদেশ বন গবেষণা ইনস্টিটিউট বিএফআরআই ষোলশহর চট্টগ্রাম",
+ "keywords": [
+  "বাংলাদেশ বন গবেষণা ইনস্টিটিউট কোথায় ষোলশহর চট্টগ্রাম কি কাজ করে",
+  "bangladesh bon gobeshona institute kothay sholashahar chattogram ki kaj kore",
+  "bangladesh forest research institute bfri established 1955 sholashahar chattogram",
+  "বিএফআরআই কবে প্রতিষ্ঠিত ১৯৫৫ বন গবেষণা",
+  "bfri kobe protisthito 1955 bon gobeshona",
+  "বন বিভাগ আর বন গবেষণা ইনস্টিটিউট পার্থক্য",
+  "bon bibhag ar bon gobeshona institute parthokko",
+  "বাঁশ বেত ঔষধি গাছ গবেষণা বিএফআরআই",
+  "bash bet oushodhi gachh gobeshona bfri",
+  "বিএফআরআই কোথায়",
+  "bfri kothay",
+  "কাঠ সংরক্ষণ সিজনিং গবেষণা কোথায় হয় চট্টগ্রাম",
+  "kath songrokkhon seasoning gobeshona kothay hoy chattogram"
+ ],
+ "text": "- বাংলাদেশ বন গবেষণা ইনস্টিটিউট (BFRI) দেশের জাতীয় বন ও বনজ পণ্য গবেষণা প্রতিষ্ঠান, প্রধান কার্যালয় চট্টগ্রামের ষোলশহরে (প্রায় ৭৫ একর), পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন। ওয়েবসাইট bfri.gov.bd। সারা দেশে প্রায় ২১টি গবেষণা স্টেশন/উপকেন্দ্র আছে।\n- যাত্রা ১৯৫৫-এ পূর্ব পাকিস্তান বন গবেষণাগার হিসেবে, ১৯৬৮-এ পূর্ণাঙ্গ গবেষণা ইনস্টিটিউট হয়।\n- দুই শাখায় প্রায় ১৭টি গবেষণা বিভাগ: বন ব্যবস্থাপনা (চারা/বাগান, ম্যানগ্রোভ, বীজ, মাটি, বন সুরক্ষা, ঔষধি গাছ) ও বনজ পণ্য (কাঠ সিজনিং ও সংরক্ষণ, বাঁশ-বেত, পাল্প-কাগজ, ভিনিয়ার)। গুলিয়ে ফেলবেন না: বন বিভাগ বন রক্ষা/পরিচালনা করে, BFRI গবেষণা করে — দুটি আলাদা প্রতিষ্ঠান।",
+ "source": "Banglapedia BFRI entry and institute records (Sholashahar Chattogram about 75 acres, established 1955 as East Pakistan Forest Research Laboratory, full institute 1968, Ministry of Environment Forest and Climate Change, 17 research divisions in Forest Management and Forest Products branches, about 21 research stations/sub-stations, separate from Forest Department). Verified 2026-12-28."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
