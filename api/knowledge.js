@@ -20259,7 +20259,7 @@ const CHUNKS = [
   "bepza kobe protisthito 1981 ain 1980 prothom epz chattogram 1983",
   "বাংলাদেশে কয়টি ইপিজেড আছে বেপজা ঢাকা মংলা কুমিল্লা উত্তরা ঈশ্বরদী আদমজী কর্ণফুলী",
   "bangladeshe koyti epz ache bepza dhaka mongla cumilla uttara ishwardi adamjee karnaphuli",
-  "বেপজা কোথায়",
+  "বেপজা কোথায়","বাংলাদেশে কয়টি ইপিজেড আছে বেপজা কি কাজ করে","কয়টি ইপিজেড আছে","bangladeshe koyti epz ache bepza ki kaj kore",
   "bepza kothay",
   "ইপিজেডে কারখানা করতে কোথায় আবেদন বেপজা ওয়ান স্টপ সার্ভিস",
   "epz e karkhana korte kothay abedon bepza one stop service"
@@ -20430,7 +20430,7 @@ const CHUNKS = [
   "bpc kobe protisthito 1976 oddhadesh 88 ain 2016",
   "পেট্রোল পাম্পে তেল কে সরবরাহ করে পদ্মা যমুনা মেঘনা অয়েল",
   "petrol pump e tel ke sorboraho kore padma jamuna meghna oil",
-  "বিপিসি কোথায়",
+  "বিপিসি কোথায়","পেট্রোবাংলা আর বিপিসির পার্থক্য কি","পেট্রোবাংলা ও বিপিসির মধ্যে পার্থক্য","petrobangla ar bpc er parthokko ki",
   "bpc kothay",
   "পেট্রোবাংলা আর বিপিসি পার্থক্য গ্যাস নাকি তেল",
   "petrobangla ar bpc parthokko gas naki tel"
