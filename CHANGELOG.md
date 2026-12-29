@@ -1,3 +1,37 @@
+## 2026-12-29 — Morning research batch (1260 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1248 -> 1260):
+  Bangladesh Agricultural Research Institute BARI Joydebpur
+  (all crops except rice/jute/sugarcane/tea guard, 1908 roots,
+  autonomous 4 Aug 1976, Act 2017), Bangladesh Rice Research
+  Institute BRRI Joydebpur (1 Oct 1970 EPRRI, Act 1973/2017,
+  BARI vs BRRI guard), Bangladesh Livestock Research Institute
+  BLRI Savar (Ordinance 23 Apr 1984, Act 2018, operations
+  1985-87 by source, DLS guard), Bangladesh Fisheries Research
+  Institute Mymensingh (Ordinance 11 Jul 1984, functioning 1986,
+  BFRI acronym clash with Forest BFRI guard, endangered fish),
+  Bangladesh Institute of Development Studies BIDS Agargaon
+  (PIDE 1957, Dhaka Jan 1971, charter/name 1974, not a
+  university guard), Bangladesh Bureau of Statistics BBS
+  (26 Aug 1974 four agencies merged, Statistics Act 2013,
+  census/GDP/inflation), Bangladesh Energy Regulatory
+  Commission BERC (Act 2003, effective 27 Apr 2004, tariff
+  public hearing restored Aug 2024, distributor guard),
+  Bangladesh Inland Water Transport Corporation BIWTC
+  (President's Order 28 of 26 Mar 1972, ferry operator vs
+  BIWTA regulator guard), Roads and Highways Department RHD
+  (1962 C&B split, about 22,000 km major network, LGED guard),
+  Local Government Engineering Department LGED (Cumilla Model
+  roots, LGEB Oct 1984, LGED Aug 1992, founder Kamrul Islam
+  Siddique), BIDA dissolved into Invest Bangladesh Authority
+  (formed 1 Sep 2016, Invest Bangladesh Act 2026 in force
+  20 Aug 2026, operations 23 Aug 2026, old registrations valid),
+  BEZA dissolved into Invest Bangladesh (Economic Zones Act
+  2010, Mirsarai National Special Economic Zone, BEPZA/EPZ
+  separate guard). Changing fees/dates CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-29-am/.
+
 ## 2026-12-28 — Afternoon research batch (1248 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1236 -> 1248):
