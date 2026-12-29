@@ -19995,6 +19995,258 @@ const CHUNKS = [
  ],
  "text": "- বাংলাদেশ বন গবেষণা ইনস্টিটিউট (BFRI) দেশের জাতীয় বন ও বনজ পণ্য গবেষণা প্রতিষ্ঠান, প্রধান কার্যালয় চট্টগ্রামের ষোলশহরে (প্রায় ৭৫ একর), পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন। ওয়েবসাইট bfri.gov.bd। সারা দেশে প্রায় ২১টি গবেষণা স্টেশন/উপকেন্দ্র আছে।\n- যাত্রা ১৯৫৫-এ পূর্ব পাকিস্তান বন গবেষণাগার হিসেবে, ১৯৬৮-এ পূর্ণাঙ্গ গবেষণা ইনস্টিটিউট হয়।\n- দুই শাখায় প্রায় ১৭টি গবেষণা বিভাগ: বন ব্যবস্থাপনা (চারা/বাগান, ম্যানগ্রোভ, বীজ, মাটি, বন সুরক্ষা, ঔষধি গাছ) ও বনজ পণ্য (কাঠ সিজনিং ও সংরক্ষণ, বাঁশ-বেত, পাল্প-কাগজ, ভিনিয়ার)। গুলিয়ে ফেলবেন না: বন বিভাগ বন রক্ষা/পরিচালনা করে, BFRI গবেষণা করে — দুটি আলাদা প্রতিষ্ঠান।",
  "source": "Banglapedia BFRI entry and institute records (Sholashahar Chattogram about 75 acres, established 1955 as East Pakistan Forest Research Laboratory, full institute 1968, Ministry of Environment Forest and Climate Change, 17 research divisions in Forest Management and Forest Products branches, about 21 research stations/sub-stations, separate from Forest Department). Verified 2026-12-28."
+},
+{
+ "id": "agriculture-bari-joydebpur-gazipur-bd",
+ "topic": "কৃষি গবেষণা: বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট বারি জয়দেবপুর গাজীপুর ধান ছাড়া ফসল",
+ "keywords": [
+  "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট বারি কোথায় জয়দেবপুর গাজীপুর কি কাজ করে",
+  "bangladesh krishi gobeshona institute bari kothay joydebpur gazipur ki kaj kore",
+  "bangladesh agricultural research institute bari established 1976 joydebpur crops except rice",
+  "বারি কবে প্রতিষ্ঠিত ১৯৭৬ ইতিহাস ১৯০৮ গবেষণাগার",
+  "bari kobe protisthito 1976 itihash 1908 gobeshonagar",
+  "বারি ধান গবেষণা করে কিনা ব্রি পাট চা আখ আলাদা",
+  "bari dhan gobeshona kore kina brri pat cha akh alada",
+  "সবজি ফল ডাল তেলবীজ মসলা নতুন জাত বারি গবেষণা",
+  "shobji fol dal telbij moshla notun jat bari gobeshona",
+  "বারি কোথায়",
+  "bari kothay",
+  "বাংলাদেশের সবচেয়ে বড় বহুফসল গবেষণা প্রতিষ্ঠান বারি",
+  "bangladesher sobcheye boro bohufosol gobeshona protisthan bari"
+ ],
+ "text": "- বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট (বারি/BARI) দেশের সবচেয়ে বড় বহুফসল গবেষণা প্রতিষ্ঠান, কৃষি মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কেন্দ্র গাজীপুরের জয়দেবপুরে (ঢাকা থেকে প্রায় ৩৫ কিমি উত্তরে)। ওয়েবসাইট bari.gov.bd।\n- বারি ধান, পাট, আখ ও চা ছাড়া প্রায় সব ফসল নিয়ে গবেষণা করে — সবজি, ফল, ডাল, তেলবীজ, মসলা, কন্দাল ফসল, গমসহ দুই শতাধিক ফসল; ওই চার ফসলের আলাদা গবেষণা প্রতিষ্ঠান আছে (ধান: ব্রি/BRRI)।\n- ইতিহাস: শিকড় ১৯০৮-এর ঢাকার কৃষি গবেষণাগারে, বারি হিসেবে স্বায়ত্তশাসিত প্রতিষ্ঠান হয় ৪ আগস্ট ১৯৭৬-এর অধ্যাদেশে (বর্তমান আইন বারি আইন ২০১৭)। জয়দেবপুরে স্থানান্তর শেষ হয় ১৯৮০-এ।",
+ "source": "Banglapedia BARI entry and BARI Act 2017 authentic English text via dpp.gov.bd (autonomous under Ministry of Agriculture, head office Joydebpur Gazipur, research on all crops except rice/jute/sugarcane/tea, origins 1908 Dhaka laboratory, converted 1976, shift completed 1980); Aug 2026 50th anniversary reports (Ordinance 62 of 4 Aug 1976, 212 crops). Verified 2026-12-29."
+},
+{
+ "id": "agriculture-brri-rice-joydebpur-gazipur-bd",
+ "topic": "কৃষি গবেষণা: বাংলাদেশ ধান গবেষণা ইনস্টিটিউট ব্রি জয়দেবপুর গাজীপুর নতুন ধানের জাত",
+ "keywords": [
+  "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট ব্রি কোথায় জয়দেবপুর গাজীপুর কি কাজ করে",
+  "bangladesh dhan gobeshona institute brri kothay joydebpur gazipur ki kaj kore",
+  "bangladesh rice research institute brri established 1 october 1970 joydebpur gazipur",
+  "ব্রি কবে প্রতিষ্ঠিত ১ অক্টোবর ১৯৭০ পূর্ব পাকিস্তান ধান গবেষণা",
+  "brri kobe protisthito 1 october 1970 purbo pakistan dhan gobeshona",
+  "ব্রি ধানের নতুন জাত উদ্ভাবন করে কিভাবে আঞ্চলিক স্টেশন",
+  "brri dhaner notun jat udbhabon kore kivabe ancholik station",
+  "বারি আর ব্রি পার্থক্য কোনটা ধান কোনটা অন্য ফসল",
+  "bari ar brri parthokko konta dhan konta onno fosol",
+  "ব্রি কোথায়",
+  "brri kothay",
+  "বাংলাদেশে ধান গবেষণা কোথায় হয় ব্রি",
+  "bangladeshe dhan gobeshona kothay hoy brri"
+ ],
+ "text": "- বাংলাদেশ ধান গবেষণা ইনস্টিটিউট (ব্রি/BRRI) দেশের জাতীয় ধান গবেষণা প্রতিষ্ঠান, কৃষি মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় গাজীপুরের জয়দেবপুরে (ঢাকা থেকে প্রায় ৩৬ কিমি উত্তরে)। ওয়েবসাইট brri.gov.bd।\n- প্রতিষ্ঠা ১ অক্টোবর ১৯৭০-এ পূর্ব পাকিস্তান ধান গবেষণা ইনস্টিটিউট হিসেবে; স্বাধীনতার পর ১৯৭৩-এর আইনে নাম হয় ব্রি (বর্তমান আইন ২০১৭)।\n- কাজ: বিভিন্ন পরিবেশের (বন্যা, লবণাক্ত, খরা) উপযোগী নতুন ধানের জাত ও চাষপ্রযুক্তি উদ্ভাবন; প্রায় ১৯টি গবেষণা বিভাগ ও সারা দেশে আঞ্চলিক স্টেশন আছে (টাঙ্গাইলসহ)। গুলিয়ে ফেলবেন না: ধান ব্রি, ধান ছাড়া অন্য ফসল বারি (BARI)।",
+ "source": "BRRI official gsfy.brri.gov.bd history and annual reports (established 1 Oct 1970 as East Pakistan Rice Research Institute at Joydebpur 36 km north of Dhaka, renamed by Act X of 1973, current BRRI Act 2017, 19 research divisions, 17 regional stations incl. Tangail, Ministry of Agriculture). Verified 2026-12-29."
+},
+{
+ "id": "agriculture-blri-livestock-savar-bd",
+ "topic": "প্রাণিসম্পদ গবেষণা: বাংলাদেশ প্রাণিসম্পদ গবেষণা ইনস্টিটিউট বিএলআরআই সাভার গরু ছাগল মুরগি",
+ "keywords": [
+  "বাংলাদেশ প্রাণিসম্পদ গবেষণা ইনস্টিটিউট বিএলআরআই কোথায় সাভার কি কাজ করে",
+  "bangladesh pranisompod gobeshona institute blri kothay savar ki kaj kore",
+  "bangladesh livestock research institute blri established 1984 savar cattle poultry",
+  "বিএলআরআই কবে প্রতিষ্ঠিত ১৯৮৪ অধ্যাদেশ কাজ শুরু",
+  "blri kobe protisthito 1984 oddhadesh kaj shuru",
+  "গরু ছাগল মুরগির জাত খাদ্য টিকা গবেষণা বিএলআরআই",
+  "goru chhagol murgir jat khaddo tika gobeshona blri",
+  "প্রাণিসম্পদ অধিদপ্তর আর বিএলআরআই পার্থক্য",
+  "pranisompod odhidoptor ar blri parthokko",
+  "বিএলআরআই কোথায়",
+  "blri kothay",
+  "বাংলাদেশে গবাদিপশু গবেষণা কোথায় হয় সাভার",
+  "bangladeshe gobadiposhu gobeshona kothay hoy savar"
+ ],
+ "text": "- বাংলাদেশ প্রাণিসম্পদ গবেষণা ইনস্টিটিউট (বিএলআরআই/BLRI) দেশের জাতীয় গবাদিপশু ও হাঁস-মুরগি গবেষণা প্রতিষ্ঠান, মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকার সাভারে (জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের কাছে, প্রায় ৪৯০-৫০০ একর)। ওয়েবসাইট blri.gov.bd।\n- প্রতিষ্ঠা ১৯৮৪-এর অধ্যাদেশে (২৩ এপ্রিল ১৯৮৪; বর্তমান আইন ২০১৮), কার্যক্রম জোরেশোরে শুরু ১৯৮৫-৮৭-এর দিকে — সূত্রভেদে সাল আলাদা বলা হয়।\n- কাজ: দেশি গরু-ছাগল-ভেড়া ও মুরগির জাত উন্নয়ন (খাঁটি দেশি জাত রেখে উৎপাদন বাড়ানো), পশুখাদ্য ও পুষ্টি, প্রাণিস্বাস্থ্য গবেষণা। গুলিয়ে ফেলবেন না: মাঠপর্যায়ে সেবা/টিকা দেয় প্রাণিসম্পদ অধিদপ্তর (DLS), গবেষণা করে বিএলআরআই।",
+ "source": "Banglapedia BLRI entry, bdlaws Livestock Research Institute Ordinance 1984 (23 Apr 1984, repealed by Act 53 of 2018) and TBS visit report (Savar near Jahangirnagar University over 490 acres, ordinance 1984 operations 1987, breed improvement keeping local purity, Ministry of Fisheries and Livestock). Verified 2026-12-29."
+},
+{
+ "id": "agriculture-fisheries-research-bfri-mymensingh-bd",
+ "topic": "মৎস্য গবেষণা: বাংলাদেশ মৎস্য গবেষণা ইনস্টিটিউট ময়মনসিংহ মাছের জাত বিলুপ্ত মাছ BFRI বিভ্রান্তি",
+ "keywords": [
+  "বাংলাদেশ মৎস্য গবেষণা ইনস্টিটিউট কোথায় ময়মনসিংহ কি কাজ করে মাছ",
+  "bangladesh motsho gobeshona institute kothay mymensingh ki kaj kore machh",
+  "bangladesh fisheries research institute established 1984 mymensingh freshwater station",
+  "মৎস্য গবেষণা ইনস্টিটিউট কবে প্রতিষ্ঠিত ১৯৮৪ কাজ শুরু ১৯৮৬",
+  "motsho gobeshona institute kobe protisthito 1984 kaj shuru 1986",
+  "বিলুপ্ত দেশি মাছ ফিরিয়ে আনা প্রজনন গবেষণা ময়মনসিংহ",
+  "bilupto deshi machh firiye ana projonon gobeshona mymensingh",
+  "মৎস্য অধিদপ্তর আর মৎস্য গবেষণা ইনস্টিটিউট পার্থক্য",
+  "motsho odhidoptor ar motsho gobeshona institute parthokko",
+  "মৎস্য গবেষণা ইনস্টিটিউট কোথায়",
+  "motsho gobeshona institute kothay",
+  "বাংলাদেশে মাছ গবেষণা কোথায় হয় ময়মনসিংহ",
+  "bangladeshe machh gobeshona kothay hoy mymensingh"
+ ],
+ "text": "- সবার আগে নামের বিভ্রান্তি: মৎস্য গবেষণা ইনস্টিটিউটকেও ইংরেজিতে BFRI বলা হয়, আবার বন গবেষণা ইনস্টিটিউটও BFRI — দুটি আলাদা প্রতিষ্ঠান। বাংলাদেশ মৎস্য গবেষণা ইনস্টিটিউট দেশের একমাত্র জাতীয় মৎস্য গবেষণা প্রতিষ্ঠান, মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ময়মনসিংহে। ওয়েবসাইট fri.gov.bd।\n- প্রতিষ্ঠা ১১ জুলাই ১৯৮৪-এর অধ্যাদেশে, কার্যক্রম শুরু ১৯৮৬-এ; ১৯৯৭-এ নামের আগে 'বাংলাদেশ' যোগ হয়। ময়মনসিংহের স্বাদুপানি কেন্দ্র ছাড়া চাঁদপুর, খুলনা, কক্সবাজার, বাগেরহাট, রাঙামাটিসহ বিভিন্ন কেন্দ্র/উপকেন্দ্র আছে।\n- কাজ: মাছের প্রজনন ও চাষপ্রযুক্তি, বিলুপ্তপ্রায় দেশি মাছ (যেমন পাবদা, গুলশা, টেংরা) কৃত্রিম প্রজননে ফিরিয়ে এনে চাষিদের কাছে পৌঁছে দেওয়া। গুলিয়ে ফেলবেন না: মাঠসেবা দেয় মৎস্য অধিদপ্তর, গবেষণা করে এই ইনস্টিটিউট।",
+ "source": "Banglapedia Bangladesh Fisheries Research Institute entry, FAO mandate note (Ordinance XLV of 11 Jul 1984, functioning 1986, renamed BFRI 1997, HQ Mymensingh, Ministry of Fisheries and Livestock) and BSS/Daily Star 2025-26 reports (only national fisheries research institute, centres Chandpur/Khulna/Cox's Bazar/Bagerhat/Rangamati, endangered indigenous fish breeding since 1986). Verified 2026-12-29."
+},
+{
+ "id": "gov-bids-development-studies-dhaka-bd",
+ "topic": "গবেষণা অর্থনীতি: বাংলাদেশ উন্নয়ন গবেষণা প্রতিষ্ঠান বিআইডিএস আগারগাঁও নীতি গবেষণা থিংক ট্যাংক",
+ "keywords": [
+  "বাংলাদেশ উন্নয়ন গবেষণা প্রতিষ্ঠান বিআইডিএস কি কাজ করে আগারগাঁও",
+  "bangladesh unnayan gobeshona protisthan bids ki kaj kore agargaon",
+  "bangladesh institute of development studies bids established 1957 pide renamed 1974",
+  "বিআইডিএস কবে প্রতিষ্ঠিত ১৯৫৭ পিআইডিই নাম বদল ১৯৭৪",
+  "bids kobe protisthito 1957 pide nam bodol 1974",
+  "বিআইডিএস কি সরকারি বিশ্ববিদ্যালয় নাকি গবেষণা প্রতিষ্ঠান",
+  "bids ki sorkari bishwabidyaloy naki gobeshona protisthan",
+  "দারিদ্র্য কৃষি জনসংখ্যা অর্থনীতি গবেষণা বিআইডিএস",
+  "daridro krishi jonoshongkha orthoniti gobeshona bids",
+  "বিআইডিএস কোথায়",
+  "bids kothay",
+  "বাংলাদেশের সবচেয়ে পুরনো থিংক ট্যাংক বিআইডিএস",
+  "bangladesher sobcheye purono think tank bids"
+ ],
+ "text": "- বাংলাদেশ উন্নয়ন গবেষণা প্রতিষ্ঠান (বিআইডিএস/BIDS) দেশের প্রধান নীতি-গবেষণা প্রতিষ্ঠান (থিংক ট্যাংক), স্বায়ত্তশাসিত সরকারি সংস্থা, কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট bids.org.bd। এটি বিশ্ববিদ্যালয় নয়, ডিগ্রি দেয় না — অর্থনীতি, দারিদ্র্য, কৃষি ও পল্লী উন্নয়ন, মানবসম্পদ, শিল্প ও জনসংখ্যা নিয়ে গবেষণা করে সরকারকে নীতি-পরামর্শ দেয়।\n- ইতিহাস: যাত্রা জুন ১৯৫৭-এ পাকিস্তান ইনস্টিটিউট অব ডেভেলপমেন্ট ইকোনমিকস (PIDE) হিসেবে, জানুয়ারি ১৯৭১-এ ঢাকায় স্থানান্তর, স্বাধীনতার পর বাংলাদেশ ইনস্টিটিউট অব ডেভেলপমেন্ট ইকোনমিকস, ১৯৭৪-এ সংসদীয় সনদ পেয়ে বর্তমান নাম বিআইডিএস। পরিচালনা পর্ষদের সভাপতি পরিকল্পনামন্ত্রী।",
+ "source": "BIDS official bids.org.bd About Us and Banglapedia BIDS entry (autonomous public multidisciplinary policy-research organisation, origin PIDE June 1957, moved to Dhaka Jan 1971, renamed BIDE after independence, Parliamentary Charter and BIDS name 1974, Board of Trustees chaired by Planning Minister, five research divisions). Verified 2026-12-29."
+},
+{
+ "id": "gov-bbs-statistics-census-bd",
+ "topic": "সরকার পরিসংখ্যান: বাংলাদেশ পরিসংখ্যান ব্যুরো বিবিএস জনশুমারি জিডিপি মূল্যস্ফীতি",
+ "keywords": [
+  "বাংলাদেশ পরিসংখ্যান ব্যুরো বিবিএস কি কাজ করে জনশুমারি জিডিপি",
+  "bangladesh porishongkhan bureau bbs ki kaj kore jonoshumari gdp",
+  "bangladesh bureau of statistics bbs established 26 august 1974 census statistics act 2013",
+  "বিবিএস কবে প্রতিষ্ঠিত ২৬ আগস্ট ১৯৭৪ চার সংস্থা একীভূত",
+  "bbs kobe protisthito 26 august 1974 char songstha ekibhuto",
+  "জনশুমারি কে করে বিবিএস কত বছর পর পর",
+  "jonoshumari ke kore bbs koto bochor por por",
+  "মূল্যস্ফীতি বেকারত্ব দারিদ্র্যের হিসাব কে প্রকাশ করে বিবিএস",
+  "mulloshfiti bekarotto daridrer hishab ke prokash kore bbs",
+  "বিবিএস কোথায়",
+  "bbs kothay",
+  "সরকারি পরিসংখ্যান কোথায় পাব বিবিএস ওয়েবসাইট",
+  "sorkari porishongkhan kothay pabo bbs website"
+ ],
+ "text": "- বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস/BBS) দেশের একমাত্র জাতীয় পরিসংখ্যান সংস্থা, পরিকল্পনা মন্ত্রণালয়ের পরিসংখ্যান ও তথ্য ব্যবস্থাপনা বিভাগের অধীন। ওয়েবসাইট bbs.gov.bd। সরকারি সব বড় হিসাব — জনশুমারি, জিডিপি/জাতীয় আয়, মূল্যস্ফীতি, বেকারত্ব ও শ্রমশক্তি, খানা আয়-ব্যয় ও দারিদ্র্য, কৃষি ও শিল্প পরিসংখ্যান — বিবিএস সংগ্রহ ও প্রকাশ করে।\n- প্রতিষ্ঠা ২৬ আগস্ট ১৯৭৪-এ, আগের চারটি পরিসংখ্যান সংস্থা (পরিসংখ্যান ব্যুরো, কৃষি পরিসংখ্যান ব্যুরো, কৃষি শুমারি কমিশন, জনসংখ্যা শুমারি কমিশন) একীভূত করে। আইনি ভিত্তি পরিসংখ্যান আইন ২০১৩।\n- জন ও গৃহ শুমারি সাধারণত প্রায় ১০ বছর পর পর হয় (সর্বশেষ ২০২২); পরের শুমারির তারিখ CHECK OFFICIAL bbs.gov.bd।",
+ "source": "BBS official nsds.bbs.gov.bd About BBS (established 26 Aug 1974 merging four statistical agencies, only national statistical office under Statistics and Informatics Division Ministry of Planning, Statistics Act 2013, censuses and surveys incl. population/agriculture/economic, national accounts); Population and Housing Census 2022 preliminary report. Verified 2026-12-29."
+},
+{
+ "id": "gov-berc-energy-regulator-tariff-bd",
+ "topic": "জ্বালানি নিয়ন্ত্রক: বাংলাদেশ এনার্জি রেগুলেটরি কমিশন বিইআরসি বিদ্যুৎ গ্যাসের দাম ট্যারিফ শুনানি",
+ "keywords": [
+  "বাংলাদেশ এনার্জি রেগুলেটরি কমিশন বিইআরসি কি কাজ করে বিদ্যুৎ গ্যাসের দাম",
+  "bangladesh energy regulatory commission berc ki kaj kore biddut gaser dam",
+  "bangladesh energy regulatory commission berc act 2003 tariff licence hearing",
+  "বিদ্যুতের দাম কে ঠিক করে বিইআরসি গণশুনানি",
+  "bidduter dam ke thik kore berc gonoshunani",
+  "গ্যাসের দাম বাড়ানোর সিদ্ধান্ত কে নেয় বিইআরসি",
+  "gaser dam baranor siddhanto ke ney berc",
+  "বিইআরসি কবে প্রতিষ্ঠিত ২০০৩ আইন কার্যকর ২০০৪",
+  "berc kobe protisthito 2003 ain karjokor 2004",
+  "বিইআরসি কোথায়",
+  "berc kothay",
+  "বিদ্যুৎ বিল বেশি আসলে অভিযোগ বিইআরসি নাকি বিতরণ কোম্পানি",
+  "biddut bill beshi ashle obhijog berc naki bitoron company"
+ ],
+ "text": "- বাংলাদেশ এনার্জি রেগুলেটরি কমিশন (বিইআরসি/BERC) বিদ্যুৎ, গ্যাস ও পেট্রোলিয়াম খাতের স্বাধীন বিধিবদ্ধ নিয়ন্ত্রক সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট berc.org.bd। কাজ: জ্বালানি কোম্পানিগুলোকে লাইসেন্স দেওয়া, গণশুনানি করে বিদ্যুৎ ও গ্যাসের ট্যারিফ (দাম) নির্ধারণ, লাইসেন্সধারী ও গ্রাহকের বিরোধ নিষ্পত্তি।\n- প্রতিষ্ঠা বিইআরসি আইন ২০০৩-এ (১৩ নং আইন), কমিশন কার্যকর হয় ২৭ এপ্রিল ২০০৪-এ। মাঝে সরকার নির্বাহী আদেশে দাম বাড়ানোর ক্ষমতা নিয়েছিল; আগস্ট ২০২৪-এ সেই ক্ষমতা তুলে নেওয়া হয়, ফলে দাম নির্ধারণে বিইআরসির গণশুনানির পথ ফিরে আসে — সর্বশেষ ট্যারিফ CHECK OFFICIAL berc.org.bd।\n- গুলিয়ে ফেলবেন না: আপনার বিল/মিটার সমস্যার প্রথম ঠিকানা নিজের বিতরণ কোম্পানি (ডিপিডিসি/ডেসকো/নেসকো/পল্লী বিদ্যুৎ), বিইআরসি দাম ও নিয়মের নিয়ন্ত্রক।",
+ "source": "BERC Act 2003 (Act 13 of 2003) gazette text via FAOLEX, Devex/BERC profile (established 13 Mar 2003, effective 27 Apr 2004, regulates electricity/gas/petroleum, licensing and tariff) and Aug 2024 reports revoking government executive price-setting without BERC public hearing. Verified 2026-12-29."
+},
+{
+ "id": "transport-biwtc-ferry-corporation-bd",
+ "topic": "নৌপরিবহন: বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্পোরেশন বিআইডব্লিউটিসি ফেরি পাটুরিয়া দৌলতদিয়া",
+ "keywords": [
+  "বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্পোরেশন বিআইডব্লিউটিসি কি কাজ করে ফেরি",
+  "bangladesh obhontorin nouporibohon corporation biwtc ki kaj kore ferry",
+  "bangladesh inland water transport corporation biwtc established 1972 ferry services",
+  "বিআইডব্লিউটিসি কবে প্রতিষ্ঠিত ১৯৭২ রাষ্ট্রপতির আদেশ ২৮",
+  "biwtc kobe protisthito 1972 rashtropotir adesh 28",
+  "পাটুরিয়া দৌলতদিয়া ফেরি কে চালায় বিআইডব্লিউটিসি",
+  "paturia daulatdia ferry ke chalay biwtc",
+  "বিআইডব্লিউটিএ আর বিআইডব্লিউটিসি পার্থক্য কোনটা ফেরি চালায়",
+  "biwta ar biwtc parthokko konta ferry chalay",
+  "বিআইডব্লিউটিসি কোথায়",
+  "biwtc kothay",
+  "সরকারি ফেরি রকেট স্টিমার কে চালায় বিআইডব্লিউটিসি",
+  "sorkari ferry rocket steamer ke chalay biwtc"
+ ],
+ "text": "- বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্পোরেশন (বিআইডব্লিউটিসি/BIWTC) সরকারি মালিকানাধীন নৌপরিবহন কোম্পানি, প্রধান কার্যালয় ঢাকার দিলকুশায়। ওয়েবসাইট biwtc.gov.bd। এটি দেশের প্রধান ফেরি পরিচালনাকারী — পাটুরিয়া-দৌলতদিয়া, আরিচা-কাজিরহাটসহ বিভিন্ন রুটে যানবাহন ফেরি (রো-রো/কেটাইপ), উপকূলীয় যাত্রী ও পণ্য পরিবহন, জাহাজ মেরামতের ডকইয়ার্ড চালায়; ঐতিহাসিক রকেট স্টিমারগুলোও এর।\n- প্রতিষ্ঠা ২৬ মার্চ ১৯৭২-এ রাষ্ট্রপতির আদেশ নং ২৮-এ, ইস্ট পাকিস্তান শিপিং কর্পোরেশন ও জাতীয়করণ করা বেসরকারি কোম্পানিগুলোর সম্পদ নিয়ে।\n- গুলিয়ে ফেলবেন না: বিআইডব্লিউটিসি জাহাজ/ফেরি চালায় (পরিচালনাকারী), বিআইডব্লিউটিএ নদীপথ ও বন্দরের নিয়ন্ত্রক/রক্ষণাবেক্ষণকারী। ফেরির সময়সূচি/ভাড়া CHECK OFFICIAL biwtc.gov.bd।",
+ "source": "bdlaws BIWTC Order 1972 (President's Order 28 of 26 Mar 1972, head office Dhaka, ferry/passenger/cargo/dockyard functions, East Pakistan Shipping Corporation assets) and BIWTC annual report/fleet records (119 vessels incl. 59 ferries as of 2024, Paturia-Daulatdia and Aricha-Kazirhat ro-ro routes, historic paddle steamers). Verified 2026-12-29."
+},
+{
+ "id": "transport-rhd-roads-highways-bd",
+ "topic": "সড়ক: সড়ক ও জনপথ অধিদপ্তর আরএইচডি মহাসড়ক জাতীয় আঞ্চলিক জেলা সড়ক সেতু রক্ষণাবেক্ষণ",
+ "keywords": [
+  "সড়ক ও জনপথ অধিদপ্তর আরএইচডি কি কাজ করে মহাসড়ক সেতু",
+  "sorok o jonopoth odhidoptor rhd ki kaj kore mohasorok setu",
+  "roads and highways department bangladesh rhd created 1962 major road bridge network",
+  "আরএইচডি কবে প্রতিষ্ঠিত ১৯৬২ নির্মাণ ও ভবন বিভাগ ভাগ",
+  "rhd kobe protisthito 1962 nirman o bhobon bibhag bhag",
+  "জাতীয় মহাসড়ক মেরামতের দায়িত্ব কার আরএইচডি",
+  "jatiyo mohasorok meramoter dayitto kar rhd",
+  "এলজিইডি আর আরএইচডি পার্থক্য কোন রাস্তা কার",
+  "lged ar rhd parthokko kon rasta kar",
+  "আরএইচডি কোথায়",
+  "rhd kothay",
+  "বাংলাদেশে মহাসড়ক কত কিলোমিটার আরএইচডি",
+  "bangladeshe mohasorok koto kilometre rhd"
+ ],
+ "text": "- সড়ক ও জনপথ অধিদপ্তর (আরএইচডি/RHD) সড়ক পরিবহন ও সেতু মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার তেজগাঁওয়ে (সড়ক ভবন)। ওয়েবসাইট rhd.gov.bd। দেশের প্রধান সড়ক নেটওয়ার্ক — জাতীয় মহাসড়ক, আঞ্চলিক মহাসড়ক ও জেলা সড়ক এবং সেগুলোর সেতু — নির্মাণ ও রক্ষণাবেক্ষণের দায়িত্ব এর; নেটওয়ার্ক প্রায় ২২ হাজার কিলোমিটার।\n- প্রতিষ্ঠা ১৯৬২-এ, পুরনো নির্মাণ ও ভবন (C&B) সংস্থা ভাগ হয়ে (অন্য অংশ গণপূর্ত অধিদপ্তর/PWD)।\n- গুলিয়ে ফেলবেন না: বড় মহাসড়ক আরএইচডি, গ্রামের/উপজেলা-ইউনিয়নের ছোট রাস্তা মূলত এলজিইডি ও স্থানীয় সরকার প্রতিষ্ঠান, শহরের ভেতরের রাস্তা সিটি কর্পোরেশন/পৌরসভা।",
+ "source": "RHD official rhd.gov.bd overview (created 1962 splitting Construction & Building organisation, other part Public Works Department, construction and maintenance of major road and bridge network, Tejgaon Dhaka) and ADB road-sector documents (network about 22,096 km national/regional/district roads). Verified 2026-12-29."
+},
+{
+ "id": "gov-lged-local-government-engineering-bd",
+ "topic": "স্থানীয় সরকার প্রকৌশল: এলজিইডি গ্রামীণ রাস্তা উপজেলা ইউনিয়ন বাজার স্কুল ভবন কুমিল্লা মডেল",
+ "keywords": [
+  "স্থানীয় সরকার প্রকৌশল অধিদপ্তর এলজিইডি কি কাজ করে গ্রামীণ রাস্তা",
+  "sthaniyo sorkar prokoushol odhidoptor lged ki kaj kore gramin rasta",
+  "local government engineering department lged upgraded august 1992 rural infrastructure",
+  "এলজিইডি কবে প্রতিষ্ঠিত ১৯৯২ ব্যুরো ১৯৮৪ কুমিল্লা মডেল",
+  "lged kobe protisthito 1992 bureau 1984 cumilla model",
+  "গ্রামের রাস্তা উপজেলা রাস্তা মেরামতের দায়িত্ব কার এলজিইডি",
+  "gramer rasta upazila rasta meramoter dayitto kar lged",
+  "ইউনিয়ন পরিষদ ভবন গ্রোথ সেন্টার বাজার নির্মাণ এলজিইডি",
+  "union parishad bhobon growth centre bazar nirman lged",
+  "এলজিইডি কোথায়",
+  "lged kothay",
+  "এলজিইডির প্রতিষ্ঠাতা কামরুল ইসলাম সিদ্দিক",
+  "lged er protisthata kamrul islam siddique"
+ ],
+ "text": "- স্থানীয় সরকার প্রকৌশল অধিদপ্তর (এলজিইডি/LGED) স্থানীয় সরকার বিভাগের অধীন দেশের অন্যতম বড় প্রকৌশল সংস্থা, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে, প্রতিটি জেলা ও উপজেলায় অফিস আছে। ওয়েবসাইট lged.gov.bd। কাজ: গ্রামীণ ও শহুরে স্থানীয় অবকাঠামো — উপজেলা ও ইউনিয়ন রাস্তা, ছোট সেতু-কালভার্ট, গ্রোথ সেন্টার/গ্রামীণ বাজার, ইউনিয়ন পরিষদ ও উপজেলা কমপ্লেক্স ভবন, ক্ষুদ্র পানিসম্পদ প্রকল্প — পরিকল্পনা, নির্মাণ ও রক্ষণাবেক্ষণে স্থানীয় সরকার প্রতিষ্ঠানগুলোকে কারিগরি সহায়তা।\n- ইতিহাস: শিকড় ১৯৬০-এর দশকের কুমিল্লা মডেলের পল্লী পূর্ত কর্মসূচিতে; ১৯৮২-এ ওয়ার্কস প্রোগ্রাম উইং, অক্টোবর ১৯৮৪-এ স্থানীয় সরকার প্রকৌশল ব্যুরো (LGEB), আগস্ট ১৯৯২-এ পূর্ণ অধিদপ্তর এলজিইডি। প্রতিষ্ঠাতা প্রধান প্রকৌশলী কামরুল ইসলাম সিদ্দিক।\n- গুলিয়ে ফেলবেন না: গ্রাম/উপজেলার রাস্তা এলজিইডি, জাতীয় মহাসড়ক আরএইচডি।",
+ "source": "LGED official history oldweb.lged.gov.bd and Banglapedia LGED entry (Cumilla Model Rural Works Programme roots 1960s, Works Programme Wing 1982, LGEB October 1984, upgraded LGED August 1992 headed by Chief Engineer, founder Quamrul Islam Siddique, technical assistance to Union/Upazila Parishads municipalities city corporations, upazila roads growth centres rural markets). Verified 2026-12-29."
+},
+{
+ "id": "money-bida-invest-bangladesh-merger-bd",
+ "topic": "বিনিয়োগ: বিডা বিলুপ্ত ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ ২০২৬ একীভূত শিল্প নিবন্ধন ওয়ান স্টপ সার্ভিস",
+ "keywords": [
+  "বিডা কি এখন আছে নাকি বিলুপ্ত ইনভেস্ট বাংলাদেশ ২০২৬",
+  "bida ki ekhon ache naki bilupto invest bangladesh 2026",
+  "bida dissolved invest bangladesh authority act 2026 merged beza pppa august 2026",
+  "বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ বিডা কবে প্রতিষ্ঠিত ২০১৬ বোর্ড অব ইনভেস্টমেন্ট",
+  "bangladesh biniyog unnayan kortripokkho bida kobe protisthito 2016 board of investment",
+  "শিল্প কারখানা নিবন্ধন এখন কোথায় করব ইনভেস্ট বাংলাদেশ",
+  "shilpo karkhana nibondhon ekhon kothay korbo invest bangladesh",
+  "বিদেশি বিনিয়োগ ওয়ার্ক পারমিট অনুমোদন এখন কোন সংস্থা",
+  "bideshi biniyog work permit onumodon ekhon kon songstha",
+  "ইনভেস্ট বাংলাদেশ কোথায়",
+  "invest bangladesh kothay",
+  "বিডার পুরনো নিবন্ধন কি বাতিল হয়ে গেছে",
+  "bidar purono nibondhon ki batil hoye geche"
+ ],
+ "text": "- সবার আগে বর্তমান অবস্থা: বিডা (বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ/BIDA) এখন আলাদা সংস্থা হিসেবে নেই। ইনভেস্ট বাংলাদেশ আইন ২০২৬ (১০৪ নং আইন, গেজেট ১৬ জুলাই ২০২৬) ২০ আগস্ট ২০২৬ থেকে কার্যকর হয়ে বিডা, বেজা (অর্থনৈতিক অঞ্চল কর্তৃপক্ষ) ও পিপিপি কর্তৃপক্ষ বিলুপ্ত করে একীভূত করেছে; ২৩ আগস্ট ২০২৬ থেকে সব কাজ চলছে ইনভেস্ট বাংলাদেশ কর্তৃপক্ষের নামে, প্রধানমন্ত্রীর কার্যালয়ের অধীন, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট investbangladesh.gov.bd।\n- বিডা ছিল ১ সেপ্টেম্বর ২০১৬-এ বোর্ড অব ইনভেস্টমেন্ট ও বেসরকারিকরণ কমিশন মিলিয়ে গঠিত দেশের শীর্ষ বিনিয়োগ প্রচার সংস্থা — শিল্প প্রকল্প নিবন্ধন, ওয়ান স্টপ সার্ভিস, বিদেশি কর্মীর ওয়ার্ক পারমিট সুপারিশ এসব কাজ এখন ইনভেস্ট বাংলাদেশ করে।\n- আগের বিডা নিবন্ধন/অনুমোদন বাতিল হয়নি, নতুন আইনের অধীনে বহাল আছে; নতুন আবেদন/সংশোধন ইনভেস্ট বাংলাদেশের নামে করতে হয়। ফি/পদ্ধতি CHECK OFFICIAL investbangladesh.gov.bd।",
+ "source": "Invest Bangladesh official press release investbangladesh.gov.bd and TBS/UNB Aug 2026 reports (Invest Bangladesh Act 2026 Act 104 gazetted 16 Jul 2026, in force 20 Aug 2026, operations from 23 Aug 2026, BIDA/BEZA/PPPA merged under Prime Minister's Office, assets staff contracts transferred) with Banglapedia BIDA entry (formed 1 Sep 2016 merging Board of Investment and Privatisation Commission). Verified 2026-12-29."
+},
+{
+ "id": "money-beza-economic-zones-invest-bangladesh-bd",
+ "topic": "অর্থনৈতিক অঞ্চল: বেজা বিলুপ্ত ইনভেস্ট বাংলাদেশ মিরসরাই অর্থনৈতিক অঞ্চল বেপজা ইপিজেড পার্থক্য",
+ "keywords": [
+  "বেজা কি এখন আছে নাকি বিলুপ্ত ইনভেস্ট বাংলাদেশ অর্থনৈতিক অঞ্চল",
+  "beza ki ekhon ache naki bilupto invest bangladesh orthonoitik onchol",
+  "beza bangladesh economic zones authority act 2010 merged invest bangladesh 2026",
+  "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা কবে প্রতিষ্ঠিত ২০১০",
+  "bangladesh orthonoitik onchol kortripokkho beza kobe protisthito 2010",
+  "মিরসরাই অর্থনৈতিক অঞ্চল জাতীয় বিশেষ অর্থনৈতিক অঞ্চল কে চালায়",
+  "mirsarai orthonoitik onchol jatiyo bishesh orthonoitik onchol ke chalay",
+  "ইপিজেড আর অর্থনৈতিক অঞ্চল পার্থক্য বেপজা বেজা",
+  "epz ar orthonoitik onchol parthokko bepza beza",
+  "অর্থনৈতিক অঞ্চলে কারখানা করতে এখন কোথায় আবেদন",
+  "orthonoitik onchole karkhana korte ekhon kothay abedon",
+  "বাংলাদেশে কয়টি অর্থনৈতিক অঞ্চল চালু আছে",
+  "bangladeshe koyti orthonoitik onchol chalu ache"
+ ],
+ "text": "- সবার আগে বর্তমান অবস্থা: বেজা (বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ/BEZA) এখন আলাদা সংস্থা হিসেবে নেই — ইনভেস্ট বাংলাদেশ আইন ২০২৬ কার্যকর হওয়ায় ২০ আগস্ট ২০২৬ থেকে বেজা, বিডা ও পিপিপি কর্তৃপক্ষ একীভূত হয়ে ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ হয়েছে; অর্থনৈতিক অঞ্চলের অনুমোদন/বরাদ্দ এখন সেখান থেকেই। ওয়েবসাইট investbangladesh.gov.bd।\n- বেজা গঠিত হয়েছিল বাংলাদেশ অর্থনৈতিক অঞ্চল আইন ২০১০-এ (৯ নভেম্বর ২০১০ গেজেট), প্রধানমন্ত্রীর কার্যালয়ের অধীন। সবচেয়ে বড় অঞ্চল চট্টগ্রামের মিরসরাই-সীতাকুণ্ড ও ফেনীর সোনাগাজীজুড়ে জাতীয় বিশেষ অর্থনৈতিক অঞ্চল (প্রায় ১৭ হাজার একর পরিকল্পনা)। একসময় ১০০টি অঞ্চলের পরিকল্পনা থাকলেও চালু অঞ্চল অনেক কম (২০২৬-এর খবরে প্রায় ১৮টি চালু বলা হয়েছে) — সংখ্যা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: ইপিজেড (রপ্তানি প্রক্রিয়াকরণ অঞ্চল) চালায় বেপজা (BEPZA), যা এই একীভূতকরণের বাইরে আলাদা আছে; অর্থনৈতিক অঞ্চল ছিল বেজা, এখন ইনভেস্ট বাংলাদেশ।",
+ "source": "Invest Bangladesh official press release and TBS Aug-Dec 2026 reports (BEZA/BIDA/PPPA dissolved and merged 20 Aug 2026 under Invest Bangladesh Act 2026, BEPZA not merged) with Devex/BEZA records (Economic Zones Act 2010, instituted 9 Nov 2010, Prime Minister's Office) and Daily Star 2026 (about 18 operational EZs, National Special Economic Zone Mirsarai-Sitakunda-Sonagazi about 17,000 acres planned). Verified 2026-12-29."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
