@@ -20247,6 +20247,234 @@ const CHUNKS = [
  ],
  "text": "- সবার আগে বর্তমান অবস্থা: বেজা (বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ/BEZA) এখন আলাদা সংস্থা হিসেবে নেই — ইনভেস্ট বাংলাদেশ আইন ২০২৬ কার্যকর হওয়ায় ২০ আগস্ট ২০২৬ থেকে বেজা, বিডা ও পিপিপি কর্তৃপক্ষ একীভূত হয়ে ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ হয়েছে; অর্থনৈতিক অঞ্চলের অনুমোদন/বরাদ্দ এখন সেখান থেকেই। ওয়েবসাইট investbangladesh.gov.bd।\n- বেজা গঠিত হয়েছিল বাংলাদেশ অর্থনৈতিক অঞ্চল আইন ২০১০-এ (৯ নভেম্বর ২০১০ গেজেট), প্রধানমন্ত্রীর কার্যালয়ের অধীন। সবচেয়ে বড় অঞ্চল চট্টগ্রামের মিরসরাই-সীতাকুণ্ড ও ফেনীর সোনাগাজীজুড়ে জাতীয় বিশেষ অর্থনৈতিক অঞ্চল (প্রায় ১৭ হাজার একর পরিকল্পনা)। একসময় ১০০টি অঞ্চলের পরিকল্পনা থাকলেও চালু অঞ্চল অনেক কম (২০২৬-এর খবরে প্রায় ১৮টি চালু বলা হয়েছে) — সংখ্যা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: ইপিজেড (রপ্তানি প্রক্রিয়াকরণ অঞ্চল) চালায় বেপজা (BEPZA), যা এই একীভূতকরণের বাইরে আলাদা আছে; অর্থনৈতিক অঞ্চল ছিল বেজা, এখন ইনভেস্ট বাংলাদেশ।",
  "source": "Invest Bangladesh official press release and TBS Aug-Dec 2026 reports (BEZA/BIDA/PPPA dissolved and merged 20 Aug 2026 under Invest Bangladesh Act 2026, BEPZA not merged) with Devex/BEZA records (Economic Zones Act 2010, instituted 9 Nov 2010, Prime Minister's Office) and Daily Star 2026 (about 18 operational EZs, National Special Economic Zone Mirsarai-Sitakunda-Sonagazi about 17,000 acres planned). Verified 2026-12-29."
+},
+{
+ "id": "industry-bepza-epz-authority-bd",
+ "topic": "শিল্প ইপিজেড: বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ অঞ্চল কর্তৃপক্ষ বেপজা আটটি ইপিজেড",
+ "keywords": [
+  "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ অঞ্চল কর্তৃপক্ষ বেপজা কি কাজ করে ইপিজেড",
+  "bangladesh roptani prokriyakoron onchol kortripokkho bepza ki kaj kore epz",
+  "bangladesh export processing zones authority bepza act 1980 established 15 april 1981 eight epz",
+  "বেপজা কবে প্রতিষ্ঠিত ১৯৮১ আইন ১৯৮০ প্রথম ইপিজেড চট্টগ্রাম ১৯৮৩",
+  "bepza kobe protisthito 1981 ain 1980 prothom epz chattogram 1983",
+  "বাংলাদেশে কয়টি ইপিজেড আছে বেপজা ঢাকা মংলা কুমিল্লা উত্তরা ঈশ্বরদী আদমজী কর্ণফুলী",
+  "bangladeshe koyti epz ache bepza dhaka mongla cumilla uttara ishwardi adamjee karnaphuli",
+  "বেপজা কোথায়",
+  "bepza kothay",
+  "ইপিজেডে কারখানা করতে কোথায় আবেদন বেপজা ওয়ান স্টপ সার্ভিস",
+  "epz e karkhana korte kothay abedon bepza one stop service"
+ ],
+ "text": "- বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ অঞ্চল কর্তৃপক্ষ (বেপজা/BEPZA) প্রধানমন্ত্রীর কার্যালয়ের অধীন সরকারি সংস্থা, প্রধান কার্যালয় ঢাকার ধানমন্ডি গ্রিন রোডে। ওয়েবসাইট bepza.gov.bd। কাজ: রপ্তানি প্রক্রিয়াকরণ অঞ্চল (ইপিজেড) তৈরি, উন্নয়ন, পরিচালনা ও নিয়ন্ত্রণ, দেশি-বিদেশি বিনিয়োগ আকর্ষণ ও ওয়ান স্টপ সার্ভিস দেওয়া।\n- বেপজা আইন ১৯৮০-এর পর গেজেটে আনুষ্ঠানিক প্রতিষ্ঠা ১৫ এপ্রিল ১৯৮১; প্রথম ইপিজেড চট্টগ্রামে ১৯৮৩-এ। এখন চালু ইপিজেড ৮টি: চট্টগ্রাম, ঢাকা (সাভার), মংলা, কুমিল্লা, উত্তরা (নীলফামারী), ঈশ্বরদী, আদমজী ও কর্ণফুলী; মিরসরাইয়ে বেপজা অর্থনৈতিক অঞ্চল এবং যশোর ও পটুয়াখালী ইপিজেড উন্নয়নাধীন (২০২৬-এর সরকারি তথ্য) — সর্বশেষ অবস্থা CHECK OFFICIAL bepza.gov.bd।\n- গুলিয়ে ফেলবেন না: ইপিজেড চালায় বেপজা (আলাদা আছে); সাধারণ অর্থনৈতিক অঞ্চল ছিল বেজা, এখন ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ।",
+ "source": "BEPZA official bepza.gov.bd Who We Are and 45-year article Apr 2026 (BEPZA Act 1980, gazette establishment 15 Apr 1981, first Chattogram EPZ 1983, eight operational EPZs Dhaka Mongla Cumilla Uttara Ishwardi Karnaphuli Adamjee, BEPZA Economic Zone Mirsharai, Jashore and Patuakhali EPZ under development, Prime Minister's Office). Verified 2026-12-29."
+},
+{
+ "id": "energy-bpdb-power-development-board-bd",
+ "topic": "বিদ্যুৎ: বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড পিডিবি একক ক্রেতা বিতরণ কোম্পানি পার্থক্য",
+ "keywords": [
+  "বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড পিডিবি কি কাজ করে বিদ্যুৎ কেনে বেচে",
+  "bangladesh biddut unnayan board pdb ki kaj kore biddut kene beche",
+  "bangladesh power development board bpdb established 31 may 1972 presidential order 59 single buyer",
+  "পিডিবি কবে প্রতিষ্ঠিত ৩১ মে ১৯৭২ রাষ্ট্রপতির আদেশ ৫৯ ওয়াপদা ভাগ",
+  "pdb kobe protisthito 31 may 1972 rashtropotir adesh 59 wapda bhag",
+  "ঢাকায় বিদ্যুৎ বিল কে দেয় ডিপিডিসি ডেসকো পিডিবি নাকি",
+  "dhakay biddut bill ke dey dpdc desco pdb naki",
+  "পিডিবি কোথায়",
+  "pdb kothay",
+  "গ্রামে পল্লী বিদ্যুৎ আর শহরে পিডিবি ডেসকো ডিপিডিসি নেসকো পার্থক্য",
+  "grame polli biddut ar shohore pdb desco dpdc nesco parthokko"
+ ],
+ "text": "- বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড (পিডিবি/BPDB) বিদ্যুৎ বিভাগের অধীন রাষ্ট্রায়ত্ত সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট bpdb.gov.bd। এটি দেশের বিদ্যুৎ খাতের 'মাদার অর্গানাইজেশন': সরকারি বিদ্যুৎকেন্দ্র চালায়, বেসরকারি ও যৌথ প্রকল্প থেকে বিদ্যুৎ কিনে (একক ক্রেতা/single buyer) বিতরণ কোম্পানিগুলোর কাছে পাইকারি বেচে, আর নিজের বিতরণ অঞ্চলে (চট্টগ্রাম, কুমিল্লা, ময়মনসিংহ, সিলেটসহ) সরাসরি গ্রাহককেও বিদ্যুৎ দেয়।\n- প্রতিষ্ঠা ৩১ মে ১৯৭২-এ রাষ্ট্রপতির আদেশ নং ৫৯-এ, পুরনো পানি ও বিদ্যুৎ উন্নয়ন কর্তৃপক্ষ (ওয়াপদা) ভাগ হয়ে (পানির অংশ পাউবো/BWDB)। শুরুতে উৎপাদন, সঞ্চালন, বিতরণ সবই এর ছিল; সংস্কারে সঞ্চালন গেছে পাওয়ার গ্রিড বাংলাদেশে, বিতরণ ভাগ হয়েছে।\n- গুলিয়ে ফেলবেন না: আপনার বিল/মিটারের ঠিকানা নিজের বিতরণ কোম্পানি — দক্ষিণ ঢাকা ও নারায়ণগঞ্জে ডিপিডিসি, উত্তর ঢাকায় ডেসকো, রাজশাহী-রংপুরের শহরে নেসকো, গ্রামে পল্লী বিদ্যুৎ সমিতি; দাম নির্ধারণ করে বিইআরসি।",
+ "source": "BPDB Annual Report 2016-17 and IPE report 2022-23 via Ministry of Finance (statutory body created 31 May 1972 by Presidential Order 59 after bifurcation of Bangladesh Water and Power Development Authority, single buyer purchasing from IPPs and selling bulk to DPDC DESCO WZPDCL REB NESCO and own distribution zones, Power Division). Verified 2026-12-29."
+},
+{
+ "id": "energy-petrobangla-gas-corporation-bd",
+ "topic": "গ্যাস: পেট্রোবাংলা বাংলাদেশ তেল গ্যাস ও খনিজ সম্পদ কর্পোরেশন তিতাস বিতরণ পার্থক্য",
+ "keywords": [
+  "পেট্রোবাংলা কি কাজ করে গ্যাস অনুসন্ধান উত্তোলন সরবরাহ",
+  "petrobangla ki kaj kore gas onushondhan uttolon sorboraho",
+  "petrobangla bangladesh oil gas mineral corporation established 1972 ordinance 1974 subsidiaries",
+  "পেট্রোবাংলা কবে প্রতিষ্ঠিত ১৯৭২ অধ্যাদেশ ১৯৭৪ নাম",
+  "petrobangla kobe protisthito 1972 oddhadesh 1974 nam",
+  "বাসায় গ্যাস বিল কে দেয় তিতাস নাকি পেট্রোবাংলা",
+  "bashay gas bill ke dey titas naki petrobangla",
+  "পেট্রোবাংলা কোথায়",
+  "petrobangla kothay",
+  "পেট্রোবাংলার অধীন কোম্পানি বাপেক্স তিতাস জালালাবাদ বাখরাবাদ কর্ণফুলী",
+  "petrobanglar odhin company bapex titas jalalabad bakhrabad karnaphuli"
+ ],
+ "text": "- পেট্রোবাংলা (বাংলাদেশ তেল, গ্যাস ও খনিজ সম্পদ কর্পোরেশন) জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন রাষ্ট্রায়ত্ত সংস্থা, প্রধান কার্যালয় ঢাকার কারওয়ান বাজারে। ওয়েবসাইট petrobangla.org.bd। দেশের তেল-গ্যাস অনুসন্ধান, উত্তোলন, সঞ্চালন, বিতরণ ও বিপণনের শীর্ষ সংস্থা; কাজ করে অধীনস্থ প্রায় ১৩টি কোম্পানির মাধ্যমে — অনুসন্ধানে বাপেক্স, গ্যাসক্ষেত্রে বিজিএফসিএল ও সিলেট গ্যাস ফিল্ডস, সঞ্চালনে জিটিসিএল, বিতরণে তিতাসসহ আঞ্চলিক কোম্পানি।\n- ইতিহাস: ২৬ মার্চ ১৯৭২-এ রাষ্ট্রপতির আদেশ ২৭-এ বাংলাদেশ খনিজ, তেল ও গ্যাস কর্পোরেশন; ২২ আগস্ট ১৯৭৪-এর অধ্যাদেশে নাম হয় পেট্রোবাংলা; ১৯৮৫-এ খনিজ অংশ আবার মিলে বর্তমান রূপ (বর্তমান আইন ২০২২)। ৯ আগস্ট ১৯৭৫-এ শেলের কাছ থেকে পাঁচটি বড় গ্যাসক্ষেত্র (তিতাস, হবিগঞ্জ, রশিদপুর, কৈলাশটিলা, বাখরাবাদ) কিনে রাষ্ট্রায়ত্ত করা হয়।\n- গুলিয়ে ফেলবেন না: বাসার গ্যাস সংযোগ/বিল/লিকের ঠিকানা নিজের এলাকার বিতরণ কোম্পানি (ঢাকাসহ বড় এলাকায় তিতাস, চট্টগ্রামে কর্ণফুলী, সিলেটে জালালাবাদ); পেট্রোবাংলা মূল সংস্থা। পেট্রোল-ডিজেলের কাজ বিপিসির, পেট্রোবাংলার নয়।",
+ "source": "Petrobangla Annual Report 2020 genesis chapter and World Bank Second Gas Development Project 1985 (President's Order 27 of 26 Mar 1972, Ordinance XV of 22 Aug 1974 short name Petrobangla, Ordinance 21 of 11 Apr 1985 merger, 13 subsidiary companies incl. BAPEX BGFCL SGFL GTCL Titas Jalalabad Bakhrabad Pashchimanchal Karnaphuli Sundarban, five gas fields bought from Shell 9 Aug 1975). Verified 2026-12-29."
+},
+{
+ "id": "transport-caab-civil-aviation-bd",
+ "topic": "বিমান চলাচল: বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ ক্যাব বিমানবন্দর নিয়ন্ত্রক",
+ "keywords": [
+  "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ ক্যাব কি কাজ করে বিমানবন্দর",
+  "bangladesh beshamorik biman cholachol kortripokkho caab ki kaj kore bimanbondor",
+  "civil aviation authority of bangladesh caab established 1985 ordinance airports regulator",
+  "ক্যাব কবে প্রতিষ্ঠিত ১৯৮৫ অধ্যাদেশ আইন ২০১৭",
+  "caab kobe protisthito 1985 oddhadesh ain 2017",
+  "বিমানবন্দর কে চালায় ক্যাব নাকি বিমান বাংলাদেশ এয়ারলাইন্স",
+  "bimanbondor ke chalay caab naki biman bangladesh airlines",
+  "ক্যাব কোথায়",
+  "caab kothay",
+  "পাইলট লাইসেন্স বিমান নিবন্ধন কে দেয় ক্যাব",
+  "pilot licence biman nibondhon ke dey caab"
+ ],
+ "text": "- বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ (ক্যাব/CAAB) বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকার কুর্মিটোলায় (শাহজালাল বিমানবন্দরের পাশে)। ওয়েবসাইট caab.gov.bd। এটি দেশের বিমান চলাচলের নিয়ন্ত্রক এবং বিমানবন্দর পরিচালনাকারী — দুই ভূমিকাই এর।\n- কাজ: বিমানবন্দর তৈরি ও রক্ষণাবেক্ষণ, আকাশপথে যান নিয়ন্ত্রণ (এয়ার ট্রাফিক কন্ট্রোল), বিমান নিবন্ধন ও উড্ডয়ন-যোগ্যতা যাচাই, পাইলট ও এয়ারলাইন্সের লাইসেন্স, নিরাপত্তা তদারকি; আন্তর্জাতিক মান মেনে চলে আইসিএও (ICAO) অনুযায়ী।\n- ইতিহাস: স্বাধীনতার পর বেসামরিক বিমান চলাচল অধিদপ্তর, ১৯৮২-এ বিমানবন্দর উন্নয়ন সংস্থার সঙ্গে মিলে কর্তৃপক্ষ, বর্তমান ক্যাব ১৯৮৫-এর অধ্যাদেশে (বর্তমান আইন বেসামরিক বিমান চলাচল কর্তৃপক্ষ আইন ২০১৭)। গুলিয়ে ফেলবেন না: বিমান চালায় এয়ারলাইন্স (বিমান বাংলাদেশসহ), বিমানবন্দর ও নিয়ম চালায় ক্যাব।",
+ "source": "Banglapedia CAAB entry and CAAB history via Wikipedia citing official history (autonomous body for airports runways air traffic control, Department of Civil Aviation merged with Airports Development Agency 1982, present CAAB by Ordinance XXXVIII of 1985, Civil Aviation Authority Act 2017, HQ Kurmitola Dhaka, operating licences and aircraft fitness, ICAO standards). Verified 2026-12-29."
+},
+{
+ "id": "gov-bwdb-water-development-board-bd",
+ "topic": "পানি বন্যা: বাংলাদেশ পানি উন্নয়ন বোর্ড পাউবো বাঁধ সেচ নদীভাঙন",
+ "keywords": [
+  "বাংলাদেশ পানি উন্নয়ন বোর্ড পাউবো কি কাজ করে বাঁধ বন্যা সেচ",
+  "bangladesh pani unnayan board paubo ki kaj kore bandh bonna sech",
+  "bangladesh water development board bwdb established 1972 act 2000 flood control drainage irrigation",
+  "পাউবো কবে প্রতিষ্ঠিত ১৯৭২ ওয়াপদা ভাগ আইন ২০০০",
+  "paubo kobe protisthito 1972 wapda bhag ain 2000",
+  "নদীভাঙন রোধ বাঁধ মেরামতের দায়িত্ব কার পাউবো",
+  "nodibhangon rodh bandh meramoter dayitto kar paubo",
+  "পাউবো কোথায়",
+  "paubo kothay",
+  "বন্যার পূর্বাভাস কেন্দ্র এফএফডব্লিউসি কার অধীন পাউবো",
+  "bonnar purbabhash kendro ffwc kar odhin paubo"
+ ],
+ "text": "- বাংলাদেশ পানি উন্নয়ন বোর্ড (পাউবো/BWDB) পানি সম্পদ মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকার গ্রিন রোডের পানি ভবনে। ওয়েবসাইট bwdb.gov.bd। দেশের পানিসম্পদ ব্যবস্থাপনার প্রধান সংস্থা: বন্যা নিয়ন্ত্রণ বাঁধ, উপকূলীয় বাঁধ ও পোল্ডার, সেচ ও নিষ্কাশন খাল, নদীশাসন ও নদীভাঙন রোধ, ব্যারেজ ও রেগুলেটর নির্মাণ-রক্ষণাবেক্ষণ।\n- ইতিহাস: ১৯৫৪-৫৬-র পরপর বন্যার পর ১৯৫৯-এ পূর্ব পাকিস্তান ওয়াপদা; স্বাধীনতার পর ১৯৭২-এ রাষ্ট্রপতির আদেশ ৫৯-এ ওয়াপদা ভাগ হয়ে পানির অংশ পাউবো, বিদ্যুতের অংশ পিডিবি। বর্তমান আইন বাংলাদেশ পানি উন্নয়ন বোর্ড আইন ২০০০।\n- বন্যার পূর্বাভাস ও সতর্কীকরণ কেন্দ্র (FFWC) পাউবোর অধীন — বন্যার পানির স্তরের পূর্বাভাস সেখান থেকে আসে; আবহাওয়ার পূর্বাভাস দেয় আবহাওয়া অধিদপ্তর (BMD), দুটি আলাদা।",
+ "source": "Banglapedia BWDB entry and ADRC peer review 2010 (EPWAPDA formed 1959 after 1954-56 floods and Krug mission, split 1972 under President's Order 59 into BWDB and BPDB, BWDB Act 2000, flood control drainage irrigation embankments river bank protection coastal embankments, FFWC established 1972 under BWDB, Pani Bhaban Green Road Dhaka). Verified 2026-12-29."
+},
+{
+ "id": "disaster-bmd-meteorological-department-bd",
+ "topic": "আবহাওয়া: বাংলাদেশ আবহাওয়া অধিদপ্তর বিএমডি ঘূর্ণিঝড় সতর্ক সংকেত ১ থেকে ১১",
+ "keywords": [
+  "বাংলাদেশ আবহাওয়া অধিদপ্তর বিএমডি কি কাজ করে আবহাওয়ার পূর্বাভাস",
+  "bangladesh abhawa odhidoptor bmd ki kaj kore abhawar purbabhash",
+  "bangladesh meteorological department bmd cyclone warning signals 1 to 11 storm warning centre",
+  "ঘূর্ণিঝড় সতর্ক সংকেত কয়টি ১ থেকে ১১ মানে কি মহাবিপদ সংকেত",
+  "ghurnijhor sotorko songket koyti 1 theke 11 mane ki mohabipod songket",
+  "সমুদ্রবন্দরে মহাবিপদ সংকেত ৮ ৯ ১০ মানে কি",
+  "somudrobonddore mohabipod songket 8 9 10 mane ki",
+  "আবহাওয়া অধিদপ্তর কোথায়",
+  "abhawa odhidoptor kothay",
+  "কালবৈশাখী ভারী বৃষ্টির সতর্কবার্তা কে দেয় আবহাওয়া অধিদপ্তর",
+  "kalbaishakhi bhari brishtir sotorkobarta ke dey abhawa odhidoptor"
+ ],
+ "text": "- বাংলাদেশ আবহাওয়া অধিদপ্তর (বিএমডি/BMD) প্রতিরক্ষা মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট bmd.gov.bd। কাজ: সারা দেশের আবহাওয়া পর্যবেক্ষণ ও পূর্বাভাস, ঘূর্ণিঝড়-কালবৈশাখী-ভারী বৃষ্টি-কুয়াশার সতর্কবার্তা, নৌ ও বিমান চলাচলের জন্য বিশেষ পূর্বাভাস; এর ঝড় সতর্কীকরণ কেন্দ্র (Storm Warning Centre) ঘূর্ণিঝড়ের সতর্ক সংকেত দেয়।\n- সমুদ্রবন্দরের জন্য ঘূর্ণিঝড় সতর্ক সংকেত ১১টি: ১-২ দূরবর্তী সতর্ক/সাবধান, ৩-৪ স্থানীয় সতর্ক, ৫-৭ বিপদ সংকেত, ৮-১০ মহাবিপদ সংকেত, ১১ মানে আবহাওয়া কেন্দ্রের সঙ্গে যোগাযোগ বিচ্ছিন্ন কিন্তু স্থানীয়ভাবে আবহাওয়া অত্যন্ত বিপজ্জনক। সংকেত বাড়া মানে ঝড় উপকূলের দিকে এগোচ্ছে ও শক্তি বাড়ছে — আশ্রয়কেন্দ্রে যাওয়ার নির্দেশ এলে দেরি করবেন না।\n- গুলিয়ে ফেলবেন না: আবহাওয়া ও ঘূর্ণিঝড়ের সতর্কবার্তা বিএমডি, বন্যার পানির পূর্বাভাস পাউবোর FFWC, উপকূলে সতর্কবার্তা পৌঁছে দেওয়া ও আশ্রয়ে নেওয়ায় সাহায্য করে সিপিপি স্বেচ্ছাসেবীরা।",
+ "source": "BMD Storm Warning Centre role in ADRC/WMO presentations and UNB signal explainer citing BMD (BMD entrusted with all weather forecasting, cyclone formation and storm surge prediction, warnings to CPP ports media, 11 seaport signals: 1-4 precautionary, 5-7 danger, 8-10 great danger, 11 communication failure with extreme local danger). Verified 2026-12-29."
+},
+{
+ "id": "transport-bba-bridge-authority-bd",
+ "topic": "সেতু: বাংলাদেশ সেতু কর্তৃপক্ষ বিবিএ পদ্মা সেতু যমুনা সেতু টোল ১৫০০ মিটার",
+ "keywords": [
+  "বাংলাদেশ সেতু কর্তৃপক্ষ বিবিএ কি কাজ করে পদ্মা যমুনা সেতু টোল",
+  "bangladesh setu kortripokkho bba ki kaj kore padma jamuna setu toll",
+  "bangladesh bridge authority bba established 1985 jamuna bridge authority act 2016 bridges 1500 metre",
+  "সেতু কর্তৃপক্ষ কবে প্রতিষ্ঠিত ১৯৮৫ যমুনা সেতু কর্তৃপক্ষ নাম বদল",
+  "setu kortripokkho kobe protisthito 1985 jamuna setu kortripokkho nam bodol",
+  "পদ্মা সেতুর টোল কে নেয় সেতু কর্তৃপক্ষ",
+  "padma setur toll ke ney setu kortripokkho",
+  "সেতু কর্তৃপক্ষ কোথায়",
+  "setu kortripokkho kothay",
+  "ছোট সেতু আর বড় সেতু কার দায়িত্ব আরএইচডি বিবিএ পার্থক্য",
+  "chhoto setu ar boro setu kar dayitto rhd bba parthokko"
+ ],
+ "text": "- বাংলাদেশ সেতু কর্তৃপক্ষ (বিবিএ/BBA) সড়ক পরিবহন ও সেতু মন্ত্রণালয়ের সেতু বিভাগের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট bba.gov.bd। কাজ: বড় সেতু (আইনে ১,৫০০ মিটার বা তার বেশি), টোল সড়ক, টানেল, উড়াল সড়ক (এলিভেটেড এক্সপ্রেসওয়ে) ও ফ্লাইওভার নির্মাণ, পরিচালনা, রক্ষণাবেক্ষণ ও টোল আদায়।\n- ইতিহাস: ৪ জুলাই ১৯৮৫-এর অধ্যাদেশে যমুনা বহুমুখী সেতু কর্তৃপক্ষ হিসেবে শুরু যমুনা সেতু বানাতে; পরে নাম বদলে বাংলাদেশ সেতু কর্তৃপক্ষ (বর্তমান আইন ২০১৬)। এর বড় কাজ যমুনা (বঙ্গবন্ধু) সেতু (৪.৮ কিমি, চালু ১৯৯৮) ও পদ্মা সেতু (৬.১৫ কিমি, চালু ২৫ জুন ২০২২), কর্ণফুলী টানেলও এর অধীন।\n- গুলিয়ে ফেলবেন না: বড় সেতু/টানেলের টোল সেতু কর্তৃপক্ষের, সাধারণ মহাসড়ক ও ছোট সেতু আরএইচডির, গ্রামের রাস্তা এলজিইডির। টোলের হার CHECK OFFICIAL bba.gov.bd।",
+ "source": "ADB Padma Bridge resettlement document and IPE report 2022-23 (Jamuna Multipurpose Bridge Authority created by Ordinance XXXIV of 4 Jul 1985 to construct Jamuna Bridge, renamed Bangladesh Bridge Authority, BBA Act 2016, bridges 1500m or longer toll roads flyovers expressways tunnels, Bridges Division, Padma 6.15 km opened 25 Jun 2022 Jamuna 4.8 km opened 1998). Verified 2026-12-29."
+},
+{
+ "id": "transport-dmtcl-dhaka-metro-company-bd",
+ "topic": "মেট্রোরেল কোম্পানি: ঢাকা মাস ট্রানজিট কোম্পানি ডিএমটিসিএল এমআরটি লাইন ৬ পরিচালনা",
+ "keywords": [
+  "ঢাকা মাস ট্রানজিট কোম্পানি ডিএমটিসিএল কি কাজ করে মেট্রোরেল চালায়",
+  "dhaka mass transit company dmtcl ki kaj kore metrorail chalay",
+  "dhaka mass transit company limited dmtcl established 3 june 2013 mrt line 6 operator",
+  "ডিএমটিসিএল কবে প্রতিষ্ঠিত ৩ জুন ২০১৩ সরকারি কোম্পানি",
+  "dmtcl kobe protisthito 3 june 2013 sorkari company",
+  "মেট্রোরেল কে চালায় ডিএমটিসিএল নাকি বাংলাদেশ রেলওয়ে",
+  "metrorail ke chalay dmtcl naki bangladesh railway",
+  "ডিএমটিসিএল কোথায়",
+  "dmtcl kothay",
+  "এমআরটি লাইন ১ লাইন ৫ নির্মাণ কে করে ডিএমটিসিএল",
+  "mrt line 1 line 5 nirman ke kore dmtcl"
+ ],
+ "text": "- ঢাকা মাস ট্রানজিট কোম্পানি লিমিটেড (ডিএমটিসিএল/DMTCL) সম্পূর্ণ সরকারি মালিকানাধীন কোম্পানি, সড়ক পরিবহন ও মহাসড়ক বিভাগের অধীন। ওয়েবসাইট dmtcl.gov.bd। ঢাকার মেট্রোরেল (এমআরটি) লাইনগুলোর পরিকল্পনা, নকশা, অর্থায়ন, নির্মাণ, পরিচালনা ও রক্ষণাবেক্ষণের দায়িত্ব এর — চালু এমআরটি লাইন ৬ (উত্তরা-মতিঝিল) এরাই চালায়।\n- প্রতিষ্ঠা ৩ জুন ২০১৩-এ, ঢাকার ২০ বছর মেয়াদি কৌশলগত পরিবহন পরিকল্পনা (STP) বাস্তবায়নে; লাইন ৬-এর অর্থায়নে সরকারের সঙ্গে জাইকার ঋণচুক্তি হয় ২০১৩-এ, নির্মাণ শুরু ২৬ জুন ২০১৬, প্রথম অংশে যাত্রী চলাচল শুরু ২৯ ডিসেম্বর ২০২২ — দেশের প্রথম মেট্রোরেল।\n- গুলিয়ে ফেলবেন না: মেট্রোরেল ডিএমটিসিএল, আন্তঃজেলা ট্রেন বাংলাদেশ রেলওয়ে — আলাদা সংস্থা, আলাদা টিকিট। ভাড়া/সময়সূচি CHECK OFFICIAL dmtcl.gov.bd।",
+ "source": "Devex DMTCL profile from official project documents and New Age Dec 2022 (fully government-owned company established 3 Jun 2013 to plan survey design finance construct maintain and operate metro rails in Dhaka, STP implementation, JICA loan Jan-Feb 2013, MRT Line 6 construction from 26 Jun 2016, first section opened 29 Dec 2022). Verified 2026-12-29."
+},
+{
+ "id": "industry-bcic-chemical-fertilizer-bd",
+ "topic": "শিল্প সার: বাংলাদেশ রাসায়নিক শিল্প কর্পোরেশন বিসিআইসি ইউরিয়া সার কারখানা",
+ "keywords": [
+  "বাংলাদেশ রাসায়নিক শিল্প কর্পোরেশন বিসিআইসি কি কাজ করে সার কারখানা",
+  "bangladesh rashayonik shilpo corporation bcic ki kaj kore shar karkhana",
+  "bangladesh chemical industries corporation bcic established 1 july 1976 fertilizer factories",
+  "বিসিআইসি কবে প্রতিষ্ঠিত ১ জুলাই ১৯৭৬ তিন কর্পোরেশন মিলে",
+  "bcic kobe protisthito 1 july 1976 tin corporation mile",
+  "ইউরিয়া সার কে বানায় বিসিআইসির কারখানা ঘোড়াশাল আশুগঞ্জ",
+  "urea shar ke banay bcic er karkhana ghorashal ashuganj",
+  "বিসিআইসি কোথায়",
+  "bcic kothay",
+  "সার আমদানি বিতরণ বিসিআইসি নাকি বিএডিসি পার্থক্য",
+  "shar amdani bitoron bcic naki badc parthokko"
+ ],
+ "text": "- বাংলাদেশ রাসায়নিক শিল্প কর্পোরেশন (বিসিআইসি/BCIC) শিল্প মন্ত্রণালয়ের অধীন সম্পূর্ণ সরকারি কর্পোরেশন, প্রধান কার্যালয় ঢাকার মতিঝিল দিলকুশায় (বিসিআইসি ভবন)। ওয়েবসাইট bcic.gov.bd। দেশের অন্যতম বড় শিল্প গোষ্ঠী: অধীনস্থ ১৩টি বড়-মাঝারি প্রতিষ্ঠানের মধ্যে ৮টি সার কারখানা (ইউরিয়া, টিএসপি, ডিএপি), কর্ণফুলি কাগজ কল, সিমেন্ট, কাচ, স্যানিটারি ওয়্যার ও ইনসুলেটর কারখানা।\n- প্রতিষ্ঠা ১ জুলাই ১৯৭৬-এ রাষ্ট্রপতির আদেশে, আগের তিনটি কর্পোরেশন (সার-রাসায়নিক-ওষুধ, কাগজ ও বোর্ড, চামড়া) মিলিয়ে; শুরুতে ৮৮টি জাতীয়করণ প্রতিষ্ঠান ছিল, পরে অনেকগুলো বেসরকারি/বন্ধ হয়েছে।\n- সারের দাম/সরবরাহের সরকারি সিদ্ধান্তে বিসিআইসি উৎপাদন ও বাফার মজুতের দায়িত্বে থাকে; মাঠে কৃষকের কাছে সার পৌঁছানোর বিতরণ ব্যবস্থা আলাদা (ডিলার নেটওয়ার্ক, বিএডিসিসহ) — দাম CHECK OFFICIAL।",
+ "source": "APO 2025 case studies citing Bangladesh National Portal and BCIC profile (fully government-owned, established July 1976 by presidential decree merging Bangladesh Fertilizer Chemical and Pharmaceutical Corporation, Paper and Board Corporation and Tanneries Corporation, started with 88 enterprises, now 13 enterprises incl. eight fertilizer factories one paper mill, BCIC Bhaban Dilkusha Dhaka). Verified 2026-12-29."
+},
+{
+ "id": "energy-bpc-petroleum-corporation-bd",
+ "topic": "জ্বালানি তেল: বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন বিপিসি ডিজেল অকটেন আমদানি পদ্মা যমুনা মেঘনা",
+ "keywords": [
+  "বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন বিপিসি কি কাজ করে ডিজেল অকটেন আমদানি",
+  "bangladesh petroleum corporation bpc ki kaj kore diesel octane amdani",
+  "bangladesh petroleum corporation bpc ordinance 13 november 1976 fuel import eastern refinery",
+  "বিপিসি কবে প্রতিষ্ঠিত ১৯৭৬ অধ্যাদেশ ৮৮ আইন ২০১৬",
+  "bpc kobe protisthito 1976 oddhadesh 88 ain 2016",
+  "পেট্রোল পাম্পে তেল কে সরবরাহ করে পদ্মা যমুনা মেঘনা অয়েল",
+  "petrol pump e tel ke sorboraho kore padma jamuna meghna oil",
+  "বিপিসি কোথায়",
+  "bpc kothay",
+  "পেট্রোবাংলা আর বিপিসি পার্থক্য গ্যাস নাকি তেল",
+  "petrobangla ar bpc parthokko gas naki tel"
+ ],
+ "text": "- বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন (বিপিসি/BPC) জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন রাষ্ট্রায়ত্ত কর্পোরেশন, প্রধান কার্যালয় চট্টগ্রামে। ওয়েবসাইট bpc.gov.bd। দেশের জ্বালানি তেলের আমদানি, পরিশোধন, মজুত ও বিপণনের দায়িত্ব এর: অপরিশোধিত ও পরিশোধিত তেল আমদানি করে, ইস্টার্ন রিফাইনারিতে পরিশোধন হয়, তারপর অধীনস্থ পদ্মা, যমুনা ও মেঘনা অয়েল কোম্পানির মাধ্যমে ডিপো থেকে পেট্রোল পাম্প ও শিল্পে ডিজেল-অকটেন-পেট্রোল-কেরোসিন পৌঁছায়।\n- প্রতিষ্ঠা ১৩ নভেম্বর ১৯৭৬-এর অধ্যাদেশ নং ৮৮-এ (পরে বিপিসি আইন ২০১৬); আগে এই কাজ পেট্রোবাংলার ছিল, ১৯৭৬-এ আলাদা করা হয়। অধীনস্থ মোট ৮টি কোম্পানি (ইস্টার্ন রিফাইনারি, তিন তেল বিপণন কোম্পানি, এলপি গ্যাস, লুব্রিকেন্ট ও বিটুমিনসহ)।\n- গুলিয়ে ফেলবেন না: প্রাকৃতিক গ্যাস পেট্রোবাংলা, তেল (ডিজেল/অকটেন) বিপিসি। জ্বালানির দাম সরকার নির্ধারণ করে — সর্বশেষ দাম CHECK OFFICIAL।",
+ "source": "Banglapedia BPC entry and BPC Ordinance 1976 text (Ordinance 88 of 13 Nov 1976 for import of crude and refined oil, refining, distribution and marketing of fuel oils excluding natural gas, head office Chattogram, eight companies incl. Eastern Refinery and Padma Jamuna Meghna oil companies; replaced by BPC Act 2016 per IPE report 2023-24). Verified 2026-12-29."
+},
+{
+ "id": "transport-bsc-shipping-corporation-bd",
+ "topic": "জাহাজ: বাংলাদেশ শিপিং কর্পোরেশন বিএসসি জাতীয় পতাকাবাহী জাহাজ বাংলার দূত",
+ "keywords": [
+  "বাংলাদেশ শিপিং কর্পোরেশন বিএসসি কি কাজ করে জাহাজ পণ্য পরিবহন",
+  "bangladesh shipping corporation bsc ki kaj kore jahaj ponno poribohon",
+  "bangladesh shipping corporation established 5 february 1972 presidential order 10 national flag carrier",
+  "বিএসসি কবে প্রতিষ্ঠিত ৫ ফেব্রুয়ারি ১৯৭২ বাংলার দূত প্রথম জাহাজ",
+  "bsc kobe protisthito 5 february 1972 banglar doot prothom jahaj",
+  "সরকারি জাহাজ কয়টি বিএসসি খাদ্যশস্য অপরিশোধিত তেল বহন",
+  "sorkari jahaj koyti bsc khaddoshossho oporishodhito tel bohon",
+  "বিএসসি কোথায়",
+  "bsc kothay",
+  "বন্দর কর্তৃপক্ষ আর শিপিং কর্পোরেশন পার্থক্য",
+  "bonddor kortripokkho ar shipping corporation parthokko"
+ ],
+ "text": "- বাংলাদেশ শিপিং কর্পোরেশন (বিএসসি/BSC) নৌপরিবহন মন্ত্রণালয়ের অধীন রাষ্ট্রায়ত্ত কোম্পানি, প্রধান কার্যালয় চট্টগ্রামে। আন্তর্জাতিক সমুদ্রপথে দেশের একমাত্র জাতীয় পতাকাবাহী (national flag carrier) সরকারি জাহাজ কোম্পানি: বাল্ক জাহাজ ও তেলের ট্যাংকারে খাদ্যশস্য, অপরিশোধিত তেলসহ আমদানি পণ্য বহন, জাহাজ ভাড়া (চার্টার) ও মেরামতের কাজ করে। ঢাকা স্টক এক্সচেঞ্জে তালিকাভুক্ত, সরকারের শেয়ার সংখ্যাগরিষ্ঠ।\n- প্রতিষ্ঠা ৫ ফেব্রুয়ারি ১৯৭২-এ রাষ্ট্রপতির আদেশ নং ১০-এ (বর্তমান আইন ২০১৭); প্রথম জাহাজ 'বাংলার দূত' (১৯৭২), তারপর 'বাংলার সম্পদ'। একসময় বহরে অনেক জাহাজ থাকলেও পুরনো জাহাজ বাদ দিয়ে বহর ছোট হয়ে গিয়েছিল; ২০১৮-১৯-এ চীনা ঋণে ৬টি নতুন জাহাজ যোগ হয় — বর্তমান বহরের সংখ্যা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: বিএসসি জাহাজ চালায়, বন্দর চালায় বন্দর কর্তৃপক্ষ (চট্টগ্রাম/মংলা/পায়রা), নদীপথের নিয়ন্ত্রক বিআইডব্লিউটিএ।",
+ "source": "Banglapedia BSC entry and IPE report 2023-24 (established by President's Order 10 on 5 Feb 1972, BSC Act 2017, HQ Chattogram, only national flag carrier on international sea routes, first ships Banglar Doot 1972 and Banglar Sampad 1973, listed DSE 1977, government majority share, six new vessels added 2018-19). Verified 2026-12-29."
+},
+{
+ "id": "science-gsb-geological-survey-bd",
+ "topic": "ভূতত্ত্ব খনিজ: বাংলাদেশ ভূতাত্ত্বিক জরিপ অধিদপ্তর জিএসবি কয়লা চুনাপাথর মানচিত্র",
+ "keywords": [
+  "বাংলাদেশ ভূতাত্ত্বিক জরিপ অধিদপ্তর জিএসবি কি কাজ করে খনিজ অনুসন্ধান",
+  "bangladesh bhutattik jorip odhidoptor gsb ki kaj kore khonij onushondhan",
+  "geological survey of bangladesh gsb established 1972 mineral exploration geological mapping",
+  "জিএসবি কবে প্রতিষ্ঠিত ১৯৭২ ভূতাত্ত্বিক জরিপ পাকিস্তান থেকে",
+  "gsb kobe protisthito 1972 bhutattik jorip pakistan theke",
+  "বাংলাদেশে কয়লা চুনাপাথর কঠিন শিলা কোথায় আবিষ্কার জিএসবি",
+  "bangladeshe koyla chunapathor kothin shila kothay abishkar gsb",
+  "জিএসবি কোথায়",
+  "gsb kothay",
+  "তেল গ্যাস ছাড়া খনিজ অনুসন্ধান কে করে জিএসবি পেট্রোবাংলা পার্থক্য",
+  "tel gas chhara khonij onushondhan ke kore gsb petrobangla parthokko"
+ ],
+ "text": "- বাংলাদেশ ভূতাত্ত্বিক জরিপ অধিদপ্তর (জিএসবি/GSB) জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার সেগুনবাগিচায়। ওয়েবসাইট gsb.gov.bd। কাজ: সারা দেশের ভূতাত্ত্বিক মানচিত্র তৈরি, তেল-গ্যাস ছাড়া অন্য খনিজ (কয়লা, চুনাপাথর, সাদা মাটি, কাচ বালি, কঠিন শিলা, পিট) অনুসন্ধান ও মজুত নির্ণয়, ভূ-প্রকৌশল ও প্রাকৃতিক দুর্যোগের ভূতাত্ত্বিক মূল্যায়নে সরকারকে পরামর্শ।\n- ইতিহাস: স্বাধীনতার পর ১৯৭২-এ পাকিস্তান ভূতাত্ত্বিক জরিপের পূর্বাঞ্চলীয় অংশের লোকবল ও সুবিধা নিয়ে শুরু (ঐতিহ্য ১৮৩৬-এর ভারতীয় ভূতাত্ত্বিক জরিপ পর্যন্ত যায়); ১০ নভেম্বর ১৯৭২-এর মন্ত্রিসভা সিদ্ধান্তে তেল-গ্যাস বাদে খনিজ অনুসন্ধানের দায়িত্ব জিএসবিকে দেওয়া হয়, ১৯৮০-এ পূর্ণাঙ্গ স্থায়ী অধিদপ্তর। বড় আবিষ্কারের মধ্যে বড়পুকুরিয়া কয়লা ও মধ্যপাড়া কঠিন শিলা।\n- গুলিয়ে ফেলবেন না: তেল-গ্যাস অনুসন্ধান পেট্রোবাংলা/বাপেক্স, অন্য খনিজ ও ভূতাত্ত্বিক মানচিত্র জিএসবি; ভূমিকম্পের তাৎক্ষণিক তথ্য আবহাওয়া অধিদপ্তরের ভূকম্পন পর্যবেক্ষণ থেকে আসে।",
+ "source": "Banglapedia GSB entry and Episodes 2001 GSB profile (beginning 1972 with Eastern Division of Geological Survey of Pakistan in Dhaka, legacy of Geological Survey of India 1836, cabinet decision 10 Nov 1972 mineral exploration except oil and gas entrusted to GSB, full-fledged permanent department 1980, discoveries coal limestone white clay glass sand hard rock, HQ Segunbagicha Dhaka). Verified 2026-12-29."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
