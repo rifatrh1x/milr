@@ -1,3 +1,31 @@
+## 2026-12-29 — Afternoon research batch (1272 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1260 -> 1272):
+  BEPZA export processing zones (Act 1980, gazette 15 Apr 1981,
+  first Chattogram EPZ 1983, eight operational EPZs, BEZA/Invest
+  Bangladesh guard), BPDB power board (31 May 1972 Order 59,
+  WAPDA split, single buyer, DPDC/DESCO/NESCO/Palli Bidyut
+  guard), Petrobangla (1972 Order 27, name 1974, 13 companies,
+  Titas distribution and BPC guards), CAAB civil aviation
+  (1985 Ordinance, Act 2017, regulator plus airport operator,
+  airline guard), BWDB water board (EPWAPDA 1959, split 1972,
+  Act 2000, FFWC under BWDB), BMD meteorological department
+  (Storm Warning Centre, 11 cyclone signals 5-7 danger 8-10
+  great danger 11 communication failure), Bangladesh Bridge
+  Authority (1985 Jamuna authority, Act 2016, 1500m bridges,
+  Padma/Jamuna toll), DMTCL Dhaka metro company (3 Jun 2013,
+  MRT Line 6 operator, Railway guard), BCIC chemical industries
+  (1 Jul 1976 three corporations merged, 13 enterprises eight
+  fertilizer factories), BPC petroleum corporation (Ordinance 88
+  of 13 Nov 1976, Eastern Refinery, Padma/Jamuna/Meghna,
+  Petrobangla guard), Bangladesh Shipping Corporation
+  (5 Feb 1972 Order 10, national flag carrier, Banglar Doot),
+  Geological Survey of Bangladesh (1972 from GSP eastern
+  division, minerals except oil/gas, Barapukuria/Madhyapara).
+  Changing fees/dates CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-29-pm/.
+
 ## 2026-12-29 — Morning research batch (1260 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1248 -> 1260):
