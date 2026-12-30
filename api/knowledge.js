@@ -20833,6 +20833,10 @@ const CHUNKS = [
   "mirpur gulshan uttara bidyut bill desco naki dpdc",
   "ডেসকো কোথায়",
   "desco kothay",
+  "ডেসকো কোন কোন এলাকায় বিদ্যুৎ দেয়",
+  "desco kon kon elakay bidyut dey",
+  "মিরপুরে বিদ্যুৎ বিল ডেসকো নাকি ডিপিডিসি",
+  "mirpure bidyut bill desco naki dpdc",
   "ডেসকো আর ডিপিডিসি পার্থক্য উত্তর দক্ষিণ ঢাকা",
   "desco ar dpdc parthokko uttor dokkhin dhaka"
  ],
@@ -20852,6 +20856,8 @@ const CHUNKS = [
   "puran dhaka motijheel dhanmondi bidyut bill dpdc naki desco",
   "ডিপিডিসি কোথায়",
   "dpdc kothay",
+  "ডিপিডিসি কোন কোন এলাকায় বিদ্যুৎ দেয়",
+  "dpdc kon kon elakay bidyut dey",
   "ডেসা কি এখন আছে ডিপিডিসি হয়েছে",
   "desa ki ekhon ache dpdc hoyeche"
  ],
@@ -20871,6 +20877,8 @@ const CHUNKS = [
   "rajshahi rangpur shohore bidyut bill nesco naki polli bidyut",
   "নেসকো কোথায়",
   "nesco kothay",
+  "নেসকো কোন কোন এলাকায় বিদ্যুৎ দেয়",
+  "nesco kon kon elakay bidyut dey",
   "টাঙ্গাইলে বিদ্যুৎ কে দেয় নেসকো নাকি পল্লী বিদ্যুৎ",
   "tangaile bidyut ke dey nesco naki polli bidyut"
  ],
