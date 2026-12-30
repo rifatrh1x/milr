@@ -20703,6 +20703,236 @@ const CHUNKS = [
  ],
  "text": "- সৈয়দপুর বিমানবন্দর নীলফামারী জেলার সৈয়দপুরে, রংপুর বিভাগের প্রধান অভ্যন্তরীণ বিমানবন্দর। কোড SPD / VGSD। পরিচালনা করে ক্যাব। অভ্যন্তরীণ ফ্লাইট শুরু ১৯৭৯-এ; এখন মূল রুট ঢাকা-সৈয়দপুর। রংপুর শহর থেকে প্রায় ৪৫ কিলোমিটার, উত্তরাঞ্চলের যাত্রীরা মূলত এই বিমানবন্দরই ব্যবহার করেন।\n- একটিই রানওয়ে (১৬/৩৪), লম্বা ৬,০০০ ফুট (১,৮২৯ মিটার) — ছোট রানওয়ের কারণে মাঝারি আকারের বিমান চলে। রানওয়ে বাড়িয়ে আন্তর্জাতিক করার পরিকল্পনা ও আলোচনা আছে, কিন্তু এখনো এটি অভ্যন্তরীণ বিমানবন্দর; পরিকল্পনার সর্বশেষ অবস্থা CHECK OFFICIAL caab.gov.bd।\n- কোন এয়ারলাইন্স কখন ফ্লাইট চালায় তা বদলায় — টিকিটের আগে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: রংপুর শহরে চালু বেসামরিক বিমানবন্দর নেই, সৈয়দপুরই উত্তরাঞ্চলের গেটওয়ে।",
  "source": "CAAB-sourced airport data and Daily Inqilab upgrade report citing CAAB (Saidpur Airport domestic, Nilphamari district Rangpur division, IATA SPD ICAO VGSD, operated by CAAB, domestic flights started 1979 on Dhaka route, runway 16/34 6000 ft 1829 m, international upgrade plan with runway expansion to 12000 ft still at planning/financing stage). Verified 2026-12-30."
+},
+{
+ "id": "transport-chattogram-port-authority-cpa-bd",
+ "topic": "বন্দর: চট্টগ্রাম বন্দর কর্তৃপক্ষ সিপিএ কর্ণফুলী প্রধান সমুদ্রবন্দর ১৮৮৭ ১৯৭৬",
+ "keywords": [
+  "চট্টগ্রাম বন্দর কর্তৃপক্ষ সিপিএ কি কাজ করে প্রধান সমুদ্রবন্দর",
+  "chattogram bondor kortripakkha cpa ki kaj kore prodhan somudrobondor",
+  "chattogram port authority cpa karnaphuli main seaport bangladesh ordinance 1976 cpa.gov.bd",
+  "চট্টগ্রাম বন্দর কবে চালু ১৮৮৭ আইন ২৫ এপ্রিল ১৮৮৮",
+  "chattogram bondor kobe chalu 1887 ain 25 april 1888",
+  "বাংলাদেশের সবচেয়ে বড় বন্দর কোনটা চট্টগ্রাম কর্ণফুলী",
+  "bangladesher sobcheye boro bondor konta chattogram karnaphuli",
+  "সিপিএ কোথায়",
+  "cpa kothay",
+  "চট্টগ্রাম বন্দর আর মোংলা বন্দর পার্থক্য প্রথম দ্বিতীয়",
+  "chattogram bondor ar mongla bondor parthokko prothom dwitiyo"
+ ],
+ "text": "- চট্টগ্রাম বন্দর কর্তৃপক্ষ (সিপিএ/CPA) নৌপরিবহন মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, কর্ণফুলী নদীর ডান তীরে চট্টগ্রামে অবস্থিত দেশের প্রধান ও সবচেয়ে ব্যস্ত সমুদ্রবন্দর পরিচালনা করে। ওয়েবসাইট cpa.gov.bd। আমদানি-রপ্তানি পণ্য ও কনটেইনার ওঠানামা, জেটি, গুদাম ও জাহাজ চলাচল ব্যবস্থাপনা এর কাজ।\n- ইতিহাস: আধুনিক বন্দরের ভিত্তি পোর্ট কমিশনার্স আইন ১৮৮৭, আনুষ্ঠানিক কার্যক্রম শুরু ২৫ এপ্রিল ১৮৮৮; ১ এপ্রিল ১৯২৮-এ প্রধান বন্দর (মেজর পোর্ট) ঘোষণা; জুলাই ১৯৬০-এ চট্টগ্রাম পোর্ট ট্রাস্ট, সেপ্টেম্বর ১৯৭৬-এর অধ্যাদেশে চট্টগ্রাম বন্দর কর্তৃপক্ষ। বোর্ডে চেয়ারম্যান ও সর্বোচ্চ চার সদস্য।\n- গুলিয়ে ফেলবেন না: বন্দর চালানো সিপিএর কাজ, শুল্ক (কাস্টমস) আদায় আলাদা কর্তৃপক্ষের; মোংলা দ্বিতীয় সমুদ্রবন্দর, পায়রা তৃতীয়। ফি ও জাহাজের সূচি CHECK OFFICIAL cpa.gov.bd।",
+ "source": "Banglapedia Chittagong Port Authority entry (principal maritime port, right bank of Karnaphuli, Port Commissioners Act 1887, formal operation 25 Apr 1888, major port 1 Apr 1928, Port Trust July 1960, CPA by Ordinance Sep 1976, autonomous under Ministry of Shipping, board chairman plus not more than four members, cpa.gov.bd). Verified 2026-12-30."
+},
+{
+ "id": "transport-mongla-port-authority-mpa-bd",
+ "topic": "বন্দর: মোংলা বন্দর কর্তৃপক্ষ এমপিএ বাগেরহাট পশুর নদী দ্বিতীয় সমুদ্রবন্দর চালনা ১৯৫০",
+ "keywords": [
+  "মোংলা বন্দর কর্তৃপক্ষ এমপিএ কি কাজ করে দ্বিতীয় সমুদ্রবন্দর",
+  "mongla bondor kortripakkha mpa ki kaj kore dwitiyo somudrobondor",
+  "mongla port authority mpa bagerhat pashur river second seaport established 1 december 1950 chalna",
+  "মোংলা বন্দর কবে প্রতিষ্ঠিত ১ ডিসেম্বর ১৯৫০ চালনা নাম",
+  "mongla bondor kobe protisthito 1 december 1950 chalna nam",
+  "মোংলা বন্দর কোথায় বাগেরহাট খুলনা থেকে কত দূর",
+  "mongla bondor kothay bagerhat khulna theke koto dur",
+  "মোংলা বন্দর কোথায়",
+  "mongla bondor kothay",
+  "মোংলা বন্দর কর্তৃপক্ষ কোথায়",
+  "mongla bondor kortripakkha kothay",
+  "চালনা বন্দর থেকে মোংলা নাম কবে ১৯৮৭",
+  "chalna bondor theke mongla nam kobe 1987"
+ ],
+ "text": "- মোংলা বন্দর কর্তৃপক্ষ (এমপিএ/MPA) বাগেরহাটের মোংলায় পশুর নদীর তীরে অবস্থিত দেশের দ্বিতীয় সমুদ্রবন্দর পরিচালনা করে, দক্ষিণ-পশ্চিম অঞ্চলের আমদানি-রপ্তানির প্রধান গেটওয়ে। ওয়েবসাইট mpa.gov.bd। খুলনা শহর থেকে প্রায় ৪৮ কিলোমিটার দক্ষিণে।\n- ইতিহাস: প্রতিষ্ঠা ১ ডিসেম্বর ১৯৫০-এ খুলনার চালনা এলাকায় 'চালনা বন্দর' নামে; ভৌগোলিক কারণে কয়েক বছরের মধ্যে কার্যক্রম মোংলায় সরে আসে। মে ১৯৭৭-এ স্বায়ত্তশাসিত চালনা বন্দর কর্তৃপক্ষ, মার্চ ১৯৮৭-এ নাম হয় মোংলা বন্দর কর্তৃপক্ষ (পোর্ট অব চালনা অথরিটি আইন ১৯৮৭)।\n- গুলিয়ে ফেলবেন না: চট্টগ্রাম প্রথম/প্রধান বন্দর, মোংলা দ্বিতীয়, পায়রা তৃতীয়; সুন্দরবনের পাশ দিয়ে জাহাজ চলায় পরিবেশগত নিয়ম এখানে বিশেষ গুরুত্বপূর্ণ। ফি ও সূচি CHECK OFFICIAL mpa.gov.bd।",
+ "source": "BSS 1 Dec 2025 and TBS Mongla Port reports (second seaport, commissioned as Chalna Port in Khulna 1 Dec 1950, operations shifted to Mongla Bagerhat after three years for geographical reasons, autonomous Chalna Port Authority May 1977, renamed Mongla Port Authority March 1987 under Port of Chalna Authority Act 1987, 48 km south of Khulna on Pashur). Verified 2026-12-30."
+},
+{
+ "id": "transport-bangladesh-railway-br-institution-bd",
+ "topic": "রেলওয়ে: বাংলাদেশ রেলওয়ে রেল ভবন ঢাকা পূর্ব পশ্চিম জোন ১৮৬২ দর্শনা জগতি",
+ "keywords": [
+  "বাংলাদেশ রেলওয়ে কি সরকারি প্রতিষ্ঠান রেল ভবন ঢাকা পূর্ব পশ্চিম জোন",
+  "bangladesh railway ki sorkari protisthan rail bhaban dhaka purbo poschim zone",
+  "bangladesh railway state owned rail bhaban dhaka east zone west zone railway.gov.bd ministry of railways",
+  "বাংলাদেশে প্রথম ট্রেন কবে ১৫ নভেম্বর ১৮৬২ দর্শনা জগতি",
+  "bangladeshe prothom train kobe 15 november 1862 darshana jagati",
+  "বাংলাদেশ রেলওয়ে নেটওয়ার্ক কত কিলোমিটার স্টেশন কয়টি",
+  "bangladesh railway network koto kilometre station koyti",
+  "বাংলাদেশ রেলওয়ে কোথায়",
+  "bangladesh railway kothay",
+  "মেট্রোরেল আর বাংলাদেশ রেলওয়ে পার্থক্য",
+  "metrorail ar bangladesh railway parthokko"
+ ],
+ "text": "- বাংলাদেশ রেলওয়ে রেলপথ মন্ত্রণালয়ের অধীন রাষ্ট্রায়ত্ত রেল পরিবহন সংস্থা, সদর দপ্তর ঢাকার রেল ভবনে। ওয়েবসাইট railway.gov.bd, অনলাইন টিকিট eticket.railway.gov.bd। সারা দেশের আন্তঃনগর, মেইল ও মালবাহী ট্রেন এবং রেললাইন-স্টেশন পরিচালনা করে। দুটি জোন: পূর্ব জোন (সদর চট্টগ্রাম) ও পশ্চিম জোন (সদর রাজশাহী)।\n- ইতিহাস: এই ভূখণ্ডে প্রথম রেললাইন চালু ১৫ নভেম্বর ১৮৬২-তে, দর্শনা থেকে কুষ্টিয়ার জগতি পর্যন্ত ৫৩.১১ কিলোমিটার ব্রডগেজ লাইন। পশ্চিমে ব্রডগেজ, পূর্বে মিটারগেজ — এই ঐতিহাসিক ভাগ এখনো আছে, মাঝে ডুয়ালগেজ লাইন বাড়ছে। নেটওয়ার্ক প্রায় সাড়ে তিন হাজার কিলোমিটার, স্টেশন পাঁচ শতাধিক (সর্বশেষ সংখ্যা CHECK OFFICIAL)।\n- গুলিয়ে ফেলবেন না: ঢাকার মেট্রোরেল চালায় ডিএমটিসিএল, আন্তঃজেলা ট্রেন বাংলাদেশ রেলওয়ের; কমলাপুর কেন্দ্রীয় স্টেশন।",
+ "source": "Bangladesh Railway records via Wikipedia and Railway Gazette (state-owned rail agency under Ministry of Railways, HQ Rail Bhaban Dhaka, East and West zones, first 53.11 km broad-gauge line Darshana to Jagati opened 15 Nov 1862, network about 3,600 km in older counts and about 3,422 route-km FY2022-23 with 533 stations, broad west metre east dual gauge growing). Verified 2026-12-30."
+},
+{
+ "id": "transport-barishal-airport-bzl-bd",
+ "topic": "বিমানবন্দর: বরিশাল বিমানবন্দর বিএলজেড রহমতপুর বাবুগঞ্জ অভ্যন্তরীণ রানওয়ে ৬০০০ ফুট",
+ "keywords": [
+  "বরিশাল বিমানবন্দর কোথায় রহমতপুর বাবুগঞ্জ বিএলজেড",
+  "barishal bimanbondor kothay rahmatpur babuganj bzl",
+  "barishal airport bzl vgbr rahmatpur babuganj domestic airport caab runway 6000 feet",
+  "বরিশাল থেকে ঢাকা ফ্লাইট আছে কিনা কোন এয়ারলাইন্স",
+  "barishal theke dhaka flight ache kina kon airlines",
+  "বরিশাল বিমানবন্দর রানওয়ে কত ফুট ৬০০০",
+  "barishal bimanbondor runway koto foot 6000",
+  "বরিশাল এয়ারপোর্ট কোথায়",
+  "barishal airport kothay",
+  "বরিশাল বিমানবন্দর আন্তর্জাতিক কিনা অভ্যন্তরীণ",
+  "barishal bimanbondor antorjatik kina obhyontorin"
+ ],
+ "text": "- বরিশাল বিমানবন্দর বরিশাল শহরের কাছে বাবুগঞ্জ উপজেলার রহমতপুর এলাকায়। কোড BZL / VGBR। পরিচালনা করে বেসামরিক বিমান চলাচল কর্তৃপক্ষ (ক্যাব)। এটি অভ্যন্তরীণ বিমানবন্দর — আন্তর্জাতিক ফ্লাইট এখান থেকে চলে না।\n- একটিই রানওয়ে (১৭/৩৫), লম্বা প্রায় ৬,০০০ ফুট (১,৮২৭ মিটার), চওড়া ১০০ ফুট; ছোট রানওয়ের কারণে মাঝারি আকারের বিমান ওঠানামা করে। রানওয়ে বাড়ানোর পরিকল্পনা ক্যাবের উন্নয়ন তালিকায় আছে, সর্বশেষ অবস্থা CHECK OFFICIAL caab.gov.bd।\n- কোন এয়ারলাইন্স কখন ঢাকা-বরিশাল ফ্লাইট চালায় তা বদলায়, কখনো বন্ধও থাকে — টিকিটের আগে এয়ারলাইন্সে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: বরিশাল বিশ্ববিদ্যালয় ক্যাম্পাসও একই রহমতপুর এলাকায় হলেও আলাদা জায়গা।",
+ "source": "CAAB official Barisal airport page (ICAO VGBR IATA BZL, runway 6000x100 ft, future plan to increase to 8500 ft, airport manager apmbarisal@caab.gov.bd) and airport data (domestic airport serving Barishal, Rahamatpur Babuganj, runway 17/35 5995 ft 1827 m asphalt, operated by CAAB). Verified 2026-12-30."
+},
+{
+ "id": "transport-shah-makhdum-airport-rajshahi-bd",
+ "topic": "বিমানবন্দর: শাহ মখদুম বিমানবন্দর রাজশাহী আরজেএইচ অভ্যন্তরীণ ১৯৮৪ রানওয়ে",
+ "keywords": [
+  "শাহ মখদুম বিমানবন্দর রাজশাহী কোথায় আরজেএইচ",
+  "shah makhdum bimanbondor rajshahi kothay rjh",
+  "shah makhdum airport rajshahi rjh vgrj domestic airport caab runway 6000 feet 1984",
+  "রাজশাহী থেকে ঢাকা ফ্লাইট শাহ মখদুম বিমানবন্দর",
+  "rajshahi theke dhaka flight shah makhdum bimanbondor",
+  "শাহ মখদুম বিমানবন্দর কবে চালু ১৯৮৪ রানওয়ে সম্প্রসারণ",
+  "shah makhdum bimanbondor kobe chalu 1984 runway somprosaron",
+  "রাজশাহী এয়ারপোর্ট কোথায়",
+  "rajshahi airport kothay",
+  "রাজশাহী বিমানবন্দর আন্তর্জাতিক কিনা অভ্যন্তরীণ",
+  "rajshahi bimanbondor antorjatik kina obhyontorin"
+ ],
+ "text": "- শাহ মখদুম বিমানবন্দর রাজশাহী শহরের উত্তর দিকে, রাজশাহী-নওগাঁ মহাসড়কের পাশে। কোড RJH / VGRJ। পরিচালনা করে ক্যাব। এটি অভ্যন্তরীণ বিমানবন্দর, মূল রুট ঢাকা-রাজশাহী। নামকরণ রাজশাহীর প্রখ্যাত সাধক শাহ মখদুমের নামে।\n- যাত্রা শুরু ১৯৮৪-তে ৬,০০০ ফুট রানওয়ে নিয়ে। রানওয়ে (১৭/৩৫) সম্প্রসারণ ও টার্মিনাল আধুনিকায়নের প্রকল্প চলমান বলে খবরে এসেছে; বর্তমান দৈর্ঘ্য ও কাজের অগ্রগতি CHECK OFFICIAL caab.gov.bd — প্রকল্প শেষ মানেই আন্তর্জাতিক ফ্লাইট চালু নয়।\n- ফ্লাইটের সূচি বদলায়, টিকিটের আগে এয়ারলাইন্সে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: রাজশাহী রেলস্টেশন শহরের ভেতরে, বিমানবন্দর শহরের বাইরে উত্তরে।",
+ "source": "CAAB AIP VGRJ Shah Mokhdum Airport Rajshahi (ICAO VGRJ, about 7 km north of town, CAAB administration) and Dhaka Tribune expansion report (started 1984 with 6000 ft runway, expansion project to 10000 ft and terminal modernisation under CAAB, runway reported about 6600 ft during works). Verified 2026-12-30."
+},
+{
+ "id": "transport-jashore-airport-jsr-bd",
+ "topic": "বিমানবন্দর: যশোর বিমানবন্দর জেএসআর অভ্যন্তরীণ বিমান বাহিনী ঘাঁটি মতিউর রহমান রানওয়ে ৮০০০ ফুট",
+ "keywords": [
+  "যশোর বিমানবন্দর কোথায় জেএসআর শহর থেকে কত দূর",
+  "jashore bimanbondor kothay jsr shohor theke koto dur",
+  "jashore airport jsr vgjr domestic caab bangladesh air force base matiur rahman runway 8000 feet",
+  "যশোর থেকে ঢাকা ফ্লাইট কোন এয়ারলাইন্স",
+  "jashore theke dhaka flight kon airlines",
+  "যশোর বিমানবন্দর নতুন টার্মিনাল কবে ২০২৩ রানওয়ে ৮০০০ ফুট",
+  "jashore bimanbondor notun terminal kobe 2023 runway 8000 foot",
+  "যশোর এয়ারপোর্ট কোথায়",
+  "jashore airport kothay",
+  "খুলনা থেকে বিমানে ঢাকা যশোর বিমানবন্দর ব্যবহার",
+  "khulna theke bimane dhaka jashore bimanbondor byabohar"
+ ],
+ "text": "- যশোর বিমানবন্দর যশোর শহর থেকে প্রায় ৭ কিলোমিটার উত্তরে। কোড JSR / VGJR। পরিচালনা করে ক্যাব, একই সঙ্গে বাংলাদেশ বিমান বাহিনীর মতিউর রহমান ঘাঁটি ও বিমান বাহিনী একাডেমির প্রশিক্ষণ মাঠ হিসেবে ব্যবহৃত হয় — বেসামরিক-সামরিক যৌথ বিমানবন্দর। অভ্যন্তরীণ বিমানবন্দর, যাত্রী রুট মূলত যশোর-ঢাকা। খুলনাঞ্চলের যাত্রীরাও এই বিমানবন্দর ব্যবহার করেন।\n- রানওয়ে (১৬/৩৪) ৮,০০০ ফুট (২,৪৩৮ মিটার), অভ্যন্তরীণ বিমানবন্দরগুলোর মধ্যে তুলনামূলক লম্বা। নতুন টার্মিনাল ভবন উদ্বোধন ৩১ জুলাই ২০২৩-এ। রানওয়ে আন্তর্জাতিক মানে উন্নীত করার প্রকল্পের খবর আছে, সর্বশেষ অবস্থা CHECK OFFICIAL caab.gov.bd।\n- ফ্লাইট সূচি বদলায়, টিকিটের আগে এয়ারলাইন্সে CHECK OFFICIAL।",
+ "source": "CAAB official Jashore airport page (operated by CAAB, also used by Bangladesh Air Force as BAF Matiur Rahman Base and Air Force Academy training airfield, 7 km north of Jashore city, only Dhaka destination for passengers, ICAO VGJR IATA JSR) and airport data (runway 16/34 8000 ft 2438 m, new terminal inaugurated 31 Jul 2023). Verified 2026-12-30."
+},
+{
+ "id": "energy-desco-dhaka-electric-supply-bd",
+ "topic": "বিদ্যুৎ: ডেসকো ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানি উত্তর ঢাকা টঙ্গী মিরপুর গুলশান উত্তরা ১৯৯৬",
+ "keywords": [
+  "ডেসকো কি কোন এলাকায় বিদ্যুৎ দেয় উত্তর ঢাকা টঙ্গী",
+  "desco ki kon elakay bidyut dey uttor dhaka tongi",
+  "desco dhaka electric supply company northern dhaka tongi mirpur gulshan uttara established 3 november 1996",
+  "ডেসকো কবে প্রতিষ্ঠিত ৩ নভেম্বর ১৯৯৬ মিরপুর ১৯৯৮",
+  "desco kobe protisthito 3 november 1996 mirpur 1998",
+  "মিরপুর গুলশান উত্তরা বিদ্যুৎ বিল ডেসকো নাকি ডিপিডিসি",
+  "mirpur gulshan uttara bidyut bill desco naki dpdc",
+  "ডেসকো কোথায়",
+  "desco kothay",
+  "ডেসকো আর ডিপিডিসি পার্থক্য উত্তর দক্ষিণ ঢাকা",
+  "desco ar dpdc parthokko uttor dokkhin dhaka"
+ ],
+ "text": "- ডেসকো (ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানি লিমিটেড) বিদ্যুৎ বিভাগের অধীন সরকারি মালিকানাধীন বিতরণ কোম্পানি। ঢাকার উত্তরাংশ — মিরপুর, পল্লবী, গুলশান, বনানী, বারিধারা, বাড্ডা, উত্তরা, দক্ষিণখান, উত্তরখান, ক্যান্টনমেন্ট এলাকা — এবং গাজীপুরের টঙ্গীতে বিদ্যুৎ বিতরণ করে। ওয়েবসাইট desco.org.bd। নতুন সংযোগ, প্রিপেইড মিটার ও বিলের কাজ এলাকার বিক্রয় ও বিতরণ বিভাগে।\n- কোম্পানি হিসেবে নিবন্ধন ৩ নভেম্বর ১৯৯৬-এ (কোম্পানি আইন ১৯৯৪); কার্যক্রম শুরু সেপ্টেম্বর ১৯৯৮-এ মিরপুর এলাকা ডেসা থেকে নিয়ে, গুলশান এলাকা ২০০৩-এ, টঙ্গী ২০০৭-এ যুক্ত হয়।\n- গুলিয়ে ফেলবেন না: উত্তর ঢাকা ও টঙ্গী ডেসকো, দক্ষিণ ও মধ্য ঢাকা এবং নারায়ণগঞ্জের অংশ ডিপিডিসি, গ্রামে পল্লী বিদ্যুৎ। বিল/ট্যারিফ CHECK OFFICIAL desco.org.bd।",
+ "source": "DESCO company profile via annual report and ADB project document (incorporated 3 Nov 1996 under Companies Act 1994, set up to take over DESA distribution in northern Dhaka, operations from Mirpur Sep 1998, Gulshan Apr 2003, Tongi Mar 2007, distributes in northern Dhaka and Tongi Gazipur, under Power Division). Verified 2026-12-30."
+},
+{
+ "id": "energy-dpdc-dhaka-power-distribution-bd",
+ "topic": "বিদ্যুৎ: ডিপিডিসি ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি দক্ষিণ ঢাকা নারায়ণগঞ্জ ২০০৫ ডেসা",
+ "keywords": [
+  "ডিপিডিসি কি কোন এলাকায় বিদ্যুৎ দেয় দক্ষিণ ঢাকা নারায়ণগঞ্জ",
+  "dpdc ki kon elakay bidyut dey dokkhin dhaka narayanganj",
+  "dpdc dhaka power distribution company southern dhaka narayanganj registered 25 october 2005 commercial operation 1 july 2008 desa",
+  "ডিপিডিসি কবে প্রতিষ্ঠিত ২৫ অক্টোবর ২০০৫ ডেসা বিলুপ্ত ২০০৮",
+  "dpdc kobe protisthito 25 october 2005 desa bilupto 2008",
+  "পুরান ঢাকা মতিঝিল ধানমন্ডি বিদ্যুৎ বিল ডিপিডিসি নাকি ডেসকো",
+  "puran dhaka motijheel dhanmondi bidyut bill dpdc naki desco",
+  "ডিপিডিসি কোথায়",
+  "dpdc kothay",
+  "ডেসা কি এখন আছে ডিপিডিসি হয়েছে",
+  "desa ki ekhon ache dpdc hoyeche"
+ ],
+ "text": "- ডিপিডিসি (ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড) বিদ্যুৎ বিভাগের অধীন সম্পূর্ণ সরকারি মালিকানাধীন বিতরণ কোম্পানি। ঢাকার দক্ষিণ ও মধ্যাংশ (ডেসকো এলাকা বাদে) এবং নারায়ণগঞ্জ শহর, সিদ্ধিরগঞ্জ, ডেমরা, ফতুল্লা এলাকায় বিদ্যুৎ বিতরণ করে। ওয়েবসাইট dpdc.org.bd।\n- নিবন্ধন ২৫ অক্টোবর ২০০৫-এ কোম্পানি আইন ১৯৯৪-এর অধীনে, বিদ্যুৎ খাত সংস্কার কর্মসূচির অংশ হিসেবে; বাণিজ্যিক কার্যক্রম শুরু ১ জুলাই ২০০৮-এ ঢাকা ইলেকট্রিক সাপ্লাই অথরিটি (ডেসা) থেকে দায়িত্ব নিয়ে — ডেসা বিলুপ্ত হয়ে ডিপিডিসি হয়, ডেসা এখন আর নেই।\n- গুলিয়ে ফেলবেন না: দক্ষিণ-মধ্য ঢাকা ও নারায়ণগঞ্জ ডিপিডিসি, উত্তর ঢাকা ও টঙ্গী ডেসকো, গ্রামে পল্লী বিদ্যুৎ। বিল/ট্যারিফ CHECK OFFICIAL dpdc.org.bd।",
+ "source": "Banglapedia DPDC entry and DPDC official executive summary Feb 2025 (public limited company under Power Division, registered 25 Oct 2005 Companies Act 1994, commercial operation 1 Jul 2008 taking over DESA assets and liabilities, DESA abolished 2008, area southern Dhaka and adjoining Narayanganj townships, government owns 100 percent). Verified 2026-12-30."
+},
+{
+ "id": "energy-nesco-northern-electricity-rajshahi-rangpur-bd",
+ "topic": "বিদ্যুৎ: নেসকো নর্দান ইলেকট্রিসিটি সাপ্লাই রাজশাহী রংপুর বিভাগ ২০০৫ ২০১৬",
+ "keywords": [
+  "নেসকো কি কোন এলাকায় বিদ্যুৎ দেয় রাজশাহী রংপুর বিভাগ",
+  "nesco ki kon elakay bidyut dey rajshahi rangpur bibhag",
+  "nesco northern electricity supply plc rajshahi rangpur divisions 16 districts registered 3 august 2005 commercial operation 1 october 2016",
+  "নেসকো কবে প্রতিষ্ঠিত ২০০৫ কার্যক্রম ১ অক্টোবর ২০১৬",
+  "nesco kobe protisthito 2005 karjokrom 1 october 2016",
+  "রাজশাহী রংপুর শহরে বিদ্যুৎ বিল নেসকো নাকি পল্লী বিদ্যুৎ",
+  "rajshahi rangpur shohore bidyut bill nesco naki polli bidyut",
+  "নেসকো কোথায়",
+  "nesco kothay",
+  "টাঙ্গাইলে বিদ্যুৎ কে দেয় নেসকো নাকি পল্লী বিদ্যুৎ",
+  "tangaile bidyut ke dey nesco naki polli bidyut"
+ ],
+ "text": "- নেসকো (নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি) রাষ্ট্রায়ত্ত বিদ্যুৎ বিতরণ কোম্পানি, প্রধান কার্যালয় রাজশাহীতে। রাজশাহী ও রংপুর বিভাগের শহর-পৌর এলাকায় বিদ্যুৎ বিতরণ করে — ২টি সিটি কর্পোরেশন, ১৬ জেলা, ৩৯ উপজেলা ও ৩৭ পৌরসভা এলাকা এর আওতায় (সর্বশেষ হিসাব CHECK OFFICIAL nesco.gov.bd)।\n- নিবন্ধন ৩ আগস্ট ২০০৫-এ নর্থ-ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি নামে; বাণিজ্যিক কার্যক্রম শুরু ১ অক্টোবর ২০১৬-তে বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) উত্তর-পশ্চিম জোনের বিতরণ ব্যবস্থা নিয়ে; ১২ সেপ্টেম্বর ২০১৭-তে নাম হয় নর্দান ইলেকট্রিসিটি সাপ্লাই কোম্পানি।\n- গুলিয়ে ফেলবেন না: রাজশাহী-রংপুরের শহর এলাকা নেসকো, গ্রামে পল্লী বিদ্যুৎ; টাঙ্গাইল ঢাকা বিভাগে, নেসকোর আওতায় নয়।",
+ "source": "NESCO Annual Report 2024-25 company formation and jurisdiction (registered as NWZPDCL 3 Aug 2005 Companies Act 1994, commercial operations 1 Oct 2016 after MoU with BPDB 1 Aug 2016, renamed Northern Electricity Supply Company 12 Sep 2017, distributes in city and municipal areas of Rajshahi and Rangpur divisions, 2 city corporations 16 districts 39 upazilas 37 municipalities, HQ Rajshahi). Verified 2026-12-30."
+},
+{
+ "id": "gov-rajuk-dhaka-development-authority-bd",
+ "topic": "নগর উন্নয়ন: রাজউক রাজধানী উন্নয়ন কর্তৃপক্ষ ঢাকা ডিআইটি ১৯৫৬ ১৯৮৭ ভবন অনুমোদন",
+ "keywords": [
+  "রাজউক কি কাজ করে ঢাকা ভবন অনুমোদন মাস্টারপ্ল্যান",
+  "rajuk ki kaj kore dhaka bhaban onumodon masterplan",
+  "rajuk rajdhani unnayan kartripakkha dhaka development authority dit 1956 transformed 1987 building approval",
+  "রাজউক কবে প্রতিষ্ঠিত ডিআইটি ১৯৫৬ রাজউক ১৯৮৭",
+  "rajuk kobe protisthito dit 1956 rajuk 1987",
+  "ঢাকায় বাড়ি বানাতে রাজউক অনুমোদন কেন লাগে",
+  "dhakay bari banate rajuk onumodon keno lage",
+  "রাজউক কোথায়",
+  "rajuk kothay",
+  "রাজউক আর সিটি কর্পোরেশন পার্থক্য ঢাকা",
+  "rajuk ar city corporation parthokko dhaka"
+ ],
+ "text": "- রাজউক (রাজধানী উন্নয়ন কর্তৃপক্ষ) গৃহায়ণ ও গণপূর্ত মন্ত্রণালয়ের অধীন সংবিধিবদ্ধ সংস্থা, ঢাকা মহানগরীর পরিকল্পিত উন্নয়ন, ভূমি ব্যবহার নিয়ন্ত্রণ ও ভবন নকশা অনুমোদনের দায়িত্বে। ওয়েবসাইট rajuk.gov.bd। ঢাকায় ভবন নির্মাণে রাজউকের অনুমোদন ছাড়া নির্মাণ বেআইনি হতে পারে; অনুমোদন প্রক্রিয়া ও ফি CHECK OFFICIAL।\n- ইতিহাস: শুরু ঢাকা ইমপ্রুভমেন্ট ট্রাস্ট (ডিআইটি) হিসেবে ১৯৫৬-তে, নগর উন্নয়ন আইন ১৯৫৩-এর অধীনে, ঢাকা ও নারায়ণগঞ্জের উন্নয়নের জন্য; ১৯৫৯-এ প্রথম মাস্টারপ্ল্যান। নগর উন্নয়ন (সংশোধন) আইন ১৯৮৭-তে ডিআইটি রূপ নেয় রাজউকে; ১৯৯১-তে আওতা বেড়ে হয় ৫৯০ বর্গমাইল। বোর্ডে চেয়ারম্যান ও সর্বোচ্চ পাঁচ সদস্য।\n- গুলিয়ে ফেলবেন না: পরিকল্পনা ও ভবন অনুমোদন রাজউকের, রাস্তা-ড্রেন-বর্জ্য ও হোল্ডিং ট্যাক্স সিটি কর্পোরেশনের।",
+ "source": "Banglapedia Rajdhani Unnayan Kartripakkha entry (statutory body under Ministry of Housing and Public Works, planning and development of Dhaka metropolitan city, formerly Dhaka Improvement Trust founded 1956 under Town Improvement Act 1953 for Dhaka and Narayanganj, transformed into RAJUK by Town Improvement Amendment Act 1987, jurisdiction increased 1991 to 590 sq miles, board chairman plus not more than five members, approves building design). Verified 2026-12-30."
+},
+{
+ "id": "money-pksf-palli-karma-sahayak-foundation-bd",
+ "topic": "ক্ষুদ্রঋণ: পিকেএসএফ পল্লী কর্ম-সহায়ক ফাউন্ডেশন ১৯৯০ শীর্ষ প্রতিষ্ঠান অংশীদার সংস্থা",
+ "keywords": [
+  "পিকেএসএফ কি কাজ করে ক্ষুদ্রঋণ শীর্ষ প্রতিষ্ঠান",
+  "pksf ki kaj kore khudrorin shirsho protisthan",
+  "pksf palli karma sahayak foundation established may 1990 apex microcredit partner organizations government bangladesh",
+  "পিকেএসএফ কবে প্রতিষ্ঠিত মে ১৯৯০ সরকার",
+  "pksf kobe protisthito may 1990 sorkar",
+  "পিকেএসএফ থেকে সরাসরি ঋণ পাওয়া যায় কিনা অংশীদার সংস্থা",
+  "pksf theke sorasori rin pawa jay kina ongshidar songstha",
+  "পিকেএসএফ কোথায়",
+  "pksf kothay",
+  "পিকেএসএফ আর গ্রামীণ ব্যাংক পার্থক্য",
+  "pksf ar grameen bank parthokko"
+ ],
+ "text": "- সাবধান: পিকেএসএফ (পল্লী কর্ম-সহায়ক ফাউন্ডেশন) সাধারণ মানুষকে সরাসরি ঋণ দেয় না। এটি সরকার প্রতিষ্ঠিত অলাভজনক শীর্ষ (অ্যাপেক্স) প্রতিষ্ঠান, যা অংশীদার সংস্থা (পিও) — এনজিও ও ক্ষুদ্রঋণ প্রতিষ্ঠানগুলোকে — তহবিল ও সক্ষমতা সহায়তা দেয়; ঋণ মানুষের কাছে পৌঁছায় ওই অংশীদার সংস্থার মাধ্যমে। ওয়েবসাইট pksf.org.bd।\n- প্রতিষ্ঠা মে ১৯৯০-এ বাংলাদেশ সরকারের উদ্যোগে, কোম্পানি আইন ১৯১৩/১৯৯৪-এর অধীনে নিবন্ধিত অলাভজনক কোম্পানি হিসেবে; উদ্দেশ্য কর্মসংস্থানের মাধ্যমে টেকসই দারিদ্র্য বিমোচন। এখন কাজ ৬৪ জেলায় বিস্তৃত, ক্ষুদ্রঋণের পাশাপাশি উদ্যোগ, কৃষি, জলবায়ু ও সামাজিক সুরক্ষা কর্মসূচি আছে।\n- গুলিয়ে ফেলবেন না: গ্রামীণ ব্যাংক সরাসরি সদস্যদের ঋণ দেয়, পিকেএসএফ তহবিল দেয় সংস্থাগুলোকে; ক্ষুদ্রঋণ প্রতিষ্ঠানের লাইসেন্স ও নিয়ন্ত্রণ এমআরএর কাজ।",
+ "source": "PKSF official About Us and PKSF at a Glance (established by Government of Bangladesh in May 1990 as not-for-profit company under Companies Act 1913/1994, apex development organisation for sustainable poverty reduction through employment generation, provides funds to partner organisations for microcredit, footprint all 64 districts). Verified 2026-12-30."
+},
+{
+ "id": "science-survey-of-bangladesh-sob-mapping-bd",
+ "topic": "মানচিত্র: বাংলাদেশ জরিপ অধিদপ্তর এসওবি জাতীয় মানচিত্র প্রতিরক্ষা মন্ত্রণালয় তেজগাঁও ১৭৬৭",
+ "keywords": [
+  "বাংলাদেশ জরিপ অধিদপ্তর এসওবি কি কাজ করে জাতীয় মানচিত্র",
+  "bangladesh jorip odhidoptor sob ki kaj kore jatiyo manchitro",
+  "survey of bangladesh sob national mapping surveying authority ministry of defence tejgaon dhaka",
+  "জরিপ অধিদপ্তর কবে প্রতিষ্ঠিত বেঙ্গল সার্ভে ১ জানুয়ারি ১৭৬৭",
+  "jorip odhidoptor kobe protisthito bengal survey 1 january 1767",
+  "বাংলাদেশের সরকারি মানচিত্র কোথা থেকে পাওয়া যায় জরিপ অধিদপ্তর",
+  "bangladesher sorkari manchitro kotha theke pawa jay jorip odhidoptor",
+  "জরিপ অধিদপ্তর কোথায়",
+  "jorip odhidoptor kothay",
+  "জমির মৌজা নকশা আর জাতীয় মানচিত্র পার্থক্য জরিপ অধিদপ্তর",
+  "jomir mouja noksha ar jatiyo manchitro parthokko jorip odhidoptor"
+ ],
+ "text": "- বাংলাদেশ জরিপ অধিদপ্তর (এসওবি/SOB) দেশের জাতীয় জরিপ ও মানচিত্র প্রণয়নকারী সংস্থা, প্রতিরক্ষা মন্ত্রণালয়ের অধীনে, প্রধান সার্ভেয়ার জেনারেল। ক্যাম্পাস ও বিক্রয় কেন্দ্র ঢাকার তেজগাঁও শিল্প এলাকায়। ওয়েবসাইট sob.gov.bd। কাজ: ভূ-নিয়ন্ত্রণ নেটওয়ার্ক, টপোগ্রাফিক মানচিত্র তৈরি ও হালনাগাদ, আন্তর্জাতিক সীমানা মানচিত্র, আকাশছবি সংরক্ষণ ও নিয়ন্ত্রণ।\n- ইতিহাস: শুরু ১ জানুয়ারি ১৭৬৭-তে 'বেঙ্গল সার্ভে' হিসেবে অবিভক্ত ভারতে; ১৯৪৭-এর পর সার্ভে অব পাকিস্তানের ঢাকা আঞ্চলিক কার্যালয়, ১৯৭১-এ স্বাধীন বাংলাদেশে রূপ নেয় জরিপ অধিদপ্তরে। সারা দেশের ১:৫০,০০০ স্কেলের টপোগ্রাফিক ডেটাবেস তৈরি করেছে, মানচিত্র সাধারণত ৫-৭ বছর পরপর হালনাগাদ হয়।\n- গুলিয়ে ফেলবেন না: জমির মৌজা নকশা ও খতিয়ান ভূমি জরিপ/ভূমি মন্ত্রণালয়ের আলাদা ব্যবস্থা, জাতীয় টপোগ্রাফিক মানচিত্র এসওবির।",
+ "source": "Banglapedia Survey of Bangladesh entry (national surveying and mapping agency, began as Bengal Survey 1 Jan 1767 in undivided India, Survey of Pakistan regional office Dhaka after 1947, transformed into Survey of Bangladesh under Ministry of Defence in 1971, Surveyor General head, geodetic networks, topographic maps, international boundary demarcation, aerial photography, 1:50000 topographic database, maps updated every five to seven years, sales centre Tejgaon Industrial Area Dhaka). Verified 2026-12-30."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
