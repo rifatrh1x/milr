@@ -20475,6 +20475,234 @@ const CHUNKS = [
  ],
  "text": "- বাংলাদেশ ভূতাত্ত্বিক জরিপ অধিদপ্তর (জিএসবি/GSB) জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার সেগুনবাগিচায়। ওয়েবসাইট gsb.gov.bd। কাজ: সারা দেশের ভূতাত্ত্বিক মানচিত্র তৈরি, তেল-গ্যাস ছাড়া অন্য খনিজ (কয়লা, চুনাপাথর, সাদা মাটি, কাচ বালি, কঠিন শিলা, পিট) অনুসন্ধান ও মজুত নির্ণয়, ভূ-প্রকৌশল ও প্রাকৃতিক দুর্যোগের ভূতাত্ত্বিক মূল্যায়নে সরকারকে পরামর্শ।\n- ইতিহাস: স্বাধীনতার পর ১৯৭২-এ পাকিস্তান ভূতাত্ত্বিক জরিপের পূর্বাঞ্চলীয় অংশের লোকবল ও সুবিধা নিয়ে শুরু (ঐতিহ্য ১৮৩৬-এর ভারতীয় ভূতাত্ত্বিক জরিপ পর্যন্ত যায়); ১০ নভেম্বর ১৯৭২-এর মন্ত্রিসভা সিদ্ধান্তে তেল-গ্যাস বাদে খনিজ অনুসন্ধানের দায়িত্ব জিএসবিকে দেওয়া হয়, ১৯৮০-এ পূর্ণাঙ্গ স্থায়ী অধিদপ্তর। বড় আবিষ্কারের মধ্যে বড়পুকুরিয়া কয়লা ও মধ্যপাড়া কঠিন শিলা।\n- গুলিয়ে ফেলবেন না: তেল-গ্যাস অনুসন্ধান পেট্রোবাংলা/বাপেক্স, অন্য খনিজ ও ভূতাত্ত্বিক মানচিত্র জিএসবি; ভূমিকম্পের তাৎক্ষণিক তথ্য আবহাওয়া অধিদপ্তরের ভূকম্পন পর্যবেক্ষণ থেকে আসে।",
  "source": "Banglapedia GSB entry and Episodes 2001 GSB profile (beginning 1972 with Eastern Division of Geological Survey of Pakistan in Dhaka, legacy of Geological Survey of India 1836, cabinet decision 10 Nov 1972 mineral exploration except oil and gas entrusted to GSB, full-fledged permanent department 1980, discoveries coal limestone white clay glass sand hard rock, HQ Segunbagicha Dhaka). Verified 2026-12-29."
+},
+{
+ "id": "agriculture-bjri-jute-research-dhaka-bd",
+ "topic": "পাট গবেষণা: বাংলাদেশ পাট গবেষণা ইনস্টিটিউট বিজেআরআই মানিক মিয়া এভিনিউ মানিকগঞ্জ",
+ "keywords": [
+  "বাংলাদেশ পাট গবেষণা ইনস্টিটিউট বিজেআরআই কি কাজ করে পাটের জাত",
+  "bangladesh pat gobeshona institute bjri ki kaj kore pater jat",
+  "bangladesh jute research institute bjri established 1951 act 1974 headquarters sher-e-bangla nagar",
+  "বিজেআরআই কবে প্রতিষ্ঠিত ১৯৫১ আইন ১৯৭৪ ২০১৭",
+  "bjri kobe protisthito 1951 ain 1974 2017",
+  "পাট গবেষণা কোথায় হয় মানিকগঞ্জ কেন্দ্রীয় গবেষণা খামার",
+  "pat gobeshona kothay hoy manikganj kendriyo gobeshona khamar",
+  "বিজেআরআই কোথায়",
+  "bjri kothay",
+  "সবচেয়ে পুরনো একক ফসল গবেষণা ইনস্টিটিউট পাট বিজেআরআই",
+  "sobcheye purono ekok fosol gobeshona institute pat bjri"
+ ],
+ "text": "- বাংলাদেশ পাট গবেষণা ইনস্টিটিউট (বিজেআরআই/BJRI) কৃষি মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত গবেষণা প্রতিষ্ঠান, প্রধান কার্যালয় ঢাকার শেরেবাংলা নগর মানিক মিয়া এভিনিউয়ে। ওয়েবসাইট bjri.gov.bd। দেশের সবচেয়ে পুরনো একক-ফসল (mono-crop) গবেষণা ইনস্টিটিউট: পাট ও সহযোগী আঁশ ফসলের উন্নত জাত, চাষ প্রযুক্তি, আঁশের বহুমুখী ব্যবহার ও বীজ নিয়ে গবেষণা করে।\n- ইতিহাস: ঢাকায় পাট গবেষণা শুরু ১৯০৪-এ; ১৯৩৬-এ পাট কৃষি গবেষণাগার, ১৯৫১-এ বর্তমান জায়গায় পাট গবেষণা ইনস্টিটিউট; স্বাধীনতার পর ১৯৭৪-এর আইনে বিজেআরআই (বর্তমান আইন ২০১৭, আইন নং ১৬)। কেন্দ্রীয় গবেষণা খামার মানিকগঞ্জে, আঞ্চলিক কেন্দ্র রংপুর, ফরিদপুর, কিশোরগঞ্জ ও চান্দিনায়।\n- গুলিয়ে ফেলবেন না: পাটের জাত/প্রযুক্তি বিজেআরআই, পাটকল ও পাটপণ্য বাণিজ্য আলাদা সংস্থার কাজ; সাধারণ ফসলের গবেষণা বারি (BARI), ধানের ব্রি (BRRI)।",
+ "source": "Banglapedia BJRI entry and BJRI Act 2017 (Act 16 of 2017 repealing 1974 Act XIII, head office Dhaka; jute research began Dhaka 1904, Jute Agricultural Research Laboratory 1936, Jute Research Institute reorganised at present Sher-e-Bangla Nagar site 1951, oldest mono-crop institute, HQ Manik Miah Avenue, Central Research Station Manikganj about 55 km northwest). Verified 2026-12-30."
+},
+{
+ "id": "agriculture-btri-tea-research-sreemangal-bd",
+ "topic": "চা গবেষণা: বাংলাদেশ চা গবেষণা ইনস্টিটিউট বিটিআরআই শ্রীমঙ্গল চা বোর্ড ক্লোন",
+ "keywords": [
+  "বাংলাদেশ চা গবেষণা ইনস্টিটিউট বিটিআরআই কি কাজ করে চায়ের ক্লোন",
+  "bangladesh cha gobeshona institute btri ki kaj kore chayer clone",
+  "bangladesh tea research institute btri sreemangal established 28 february 1957 upgraded 1973 tea board",
+  "বিটিআরআই কবে প্রতিষ্ঠিত ২৮ ফেব্রুয়ারি ১৯৫৭ ১৯৭৩ ইনস্টিটিউট",
+  "btri kobe protisthito 28 february 1957 1973 institute",
+  "চা গবেষণা কোথায় হয় শ্রীমঙ্গল মৌলভীবাজার",
+  "cha gobeshona kothay hoy sreemangal moulvibazar",
+  "বিটিআরআই কোথায়",
+  "btri kothay",
+  "চা বোর্ড আর চা গবেষণা ইনস্টিটিউট পার্থক্য",
+  "cha board ar cha gobeshona institute parthokko"
+ ],
+ "text": "- বাংলাদেশ চা গবেষণা ইনস্টিটিউট (বিটিআরআই/BTRI) বাংলাদেশ চা বোর্ডের অধীন স্বায়ত্তশাসিত প্রতিষ্ঠান, শ্রীমঙ্গল শহর থেকে প্রায় ৩ কিলোমিটার দূরে মৌলভীবাজারে। ওয়েবসাইট btri.gov.bd। দেশের একমাত্র চা গবেষণা প্রতিষ্ঠান: উন্নত চা ক্লোন উদ্ভাবন, চা চাষ ও কারখানায় চা তৈরির প্রযুক্তি, মাটি-সার, রোগ-পোকা নিয়ে গবেষণা এবং বাগানগুলোকে পরামর্শ দেয়।\n- ইতিহাস: ২৮ ফেব্রুয়ারি ১৯৫৭-এ শ্রীমঙ্গলে পাকিস্তান চা গবেষণা কেন্দ্র হিসেবে শুরু; স্বাধীনতার পর ১৯৭৩-এ উন্নীত হয়ে বাংলাদেশ চা গবেষণা ইনস্টিটিউট। জাতীয় কৃষি গবেষণা ব্যবস্থার (NARS) অন্যতম ইনস্টিটিউট।\n- গুলিয়ে ফেলবেন না: চা শিল্প নিয়ন্ত্রণ, নিলাম ও শ্রমিক কল্যাণ চা বোর্ডের (প্রধান কার্যালয় চট্টগ্রামে), চায়ের বিজ্ঞানভিত্তিক গবেষণা বিটিআরআইর; এটি পর্যটন জায়গা নয়, ঢুকতে অনুমতি লাগে।",
+ "source": "Banglapedia BTRI entry (autonomous organisation under Bangladesh Tea Board, Pakistan Tea Research Station at Srimangal 28 Feb 1957, raised to Bangladesh Tea Research Institute 1973, about 3.2 km from Srimangal town, NARS institute) and Dhaka Tribune National Tea Day report (upgraded 1973). Verified 2026-12-30."
+},
+{
+ "id": "agriculture-bsri-sugarcrop-research-ishwardi-bd",
+ "topic": "আখ গবেষণা: বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট বিএসআরআই ঈশ্বরদী পাবনা",
+ "keywords": [
+  "বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট বিএসআরআই কি কাজ করে আখের জাত",
+  "bangladesh sugarcrop gobeshona institute bsri ki kaj kore akher jat",
+  "bangladesh sugarcrop research institute bsri ishwardi pabna act 2019 sugarcane research",
+  "বিএসআরআই কবে প্রতিষ্ঠিত ১৯৩১ ১৯৫১ ঈশ্বরদী আইন ১৯৯৬ ২০১৯",
+  "bsri kobe protisthito 1931 1951 ishwardi ain 1996 2019",
+  "আখ গবেষণা কোথায় হয় ঈশ্বরদী পাবনা",
+  "akh gobeshona kothay hoy ishwardi pabna",
+  "বিএসআরআই কোথায়",
+  "bsri kothay",
+  "আখ ছাড়া আর কি গবেষণা করে তাল খেজুর গোলপাতা বিট",
+  "akh chhara ar ki gobeshona kore tal khejur golpata beet"
+ ],
+ "text": "- বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট (বিএসআরআই/BSRI) কৃষি মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত জাতীয় গবেষণা প্রতিষ্ঠান, প্রধান কার্যালয় পাবনার ঈশ্বরদীতে। ওয়েবসাইট bsri.gov.bd। আখের পাশাপাশি অন্য মিষ্টি ফসল — তাল, খেজুর, গোলপাতা, সুগার বিট — এর উন্নত জাত ও চাষ প্রযুক্তি, চিনি-গুড়-চিবিয়ে খাওয়ার আখসহ বহুমুখী ব্যবহার নিয়ে গবেষণা করে।\n- ইতিহাস: শুরু ১৯৩১-এ ঢাকায় আখ বীজ পরীক্ষা কেন্দ্র; ১৯৫১-এ ঈশ্বরদীতে আখ গবেষণা কেন্দ্র; ১৯৭৩-এ চিনি ও খাদ্য শিল্প কর্পোরেশনের অধীনে, ১৯৮৯-এ আবার কৃষি মন্ত্রণালয়ে; ১৯৯৬-এর আইনে স্বায়ত্তশাসিত, ২০১৫-এ নাম হয় সুগারক্রপ গবেষণা ইনস্টিটিউট, বর্তমান আইন ২০১৯ (আইন নং ১৭, প্রধান কার্যালয় ঈশ্বরদী)।\n- গুলিয়ে ফেলবেন না: আখের জাত/প্রযুক্তি বিএসআরআই, চিনিকল চালানো আলাদা কর্পোরেশনের কাজ; ধান ব্রি, অন্য ফসল বারি।",
+ "source": "Banglapedia Bangladesh Sugarcane Research Institute entry and BSRI Act 2019 authentic English text SRO 337-Law/2020 (origin Sugarcane Seedling Testing Station Dhaka 1931, Sugarcane Research Station 1951, transferred to Sugar and Food Industries Corporation 1973, back to Agriculture 1989, autonomous by Act 1996, renamed Sugarcrop 2015, Act XVII of 2019 head office Ishurdi Pabna). Verified 2026-12-30."
+},
+{
+ "id": "agriculture-cotton-development-board-cdb-bd",
+ "topic": "তুলা: তুলা উন্নয়ন বোর্ড সিডিবি খামারবাড়ি ঢাকা ১৯৭২ তুলা চাষ গবেষণা",
+ "keywords": [
+  "তুলা উন্নয়ন বোর্ড সিডিবি কি কাজ করে তুলা চাষ গবেষণা",
+  "tula unnayan board cdb ki kaj kore tula chash gobeshona",
+  "cotton development board bangladesh cdb established 14 december 1972 khamarbari dhaka ministry of agriculture",
+  "তুলা উন্নয়ন বোর্ড কবে প্রতিষ্ঠিত ১৪ ডিসেম্বর ১৯৭২",
+  "tula unnayan board kobe protisthito 14 december 1972",
+  "বাংলাদেশে তুলা চাষ সম্প্রসারণ কে করে সিডিবি",
+  "bangladeshe tula chash somprosaron ke kore cdb",
+  "তুলা উন্নয়ন বোর্ড কোথায়",
+  "tula unnayan board kothay",
+  "তুলা গবেষণা বারি থেকে সিডিবিতে কবে আসে ১৯৯১",
+  "tula gobeshona bari theke cdb te kobe ashe 1991"
+ ],
+ "text": "- তুলা উন্নয়ন বোর্ড (সিডিবি/CDB) কৃষি মন্ত্রণালয়ের অধীন সরকারি সংস্থা, প্রধান কার্যালয় ঢাকার খামারবাড়ি ফার্মগেটে (তুলা ভবন)। ওয়েবসাইট cdb.gov.bd। কাজ: দেশে তুলা চাষ চালু ও সম্প্রসারণ, তুলার গবেষণা, উন্নত বীজ ও উপকরণ সরবরাহে সাহায্য, চাষিদের প্রশিক্ষণ ও মাঠপর্যায়ে সম্প্রসারণ সেবা।\n- প্রতিষ্ঠা ১৪ ডিসেম্বর ১৯৭২-এ সরকারি সিদ্ধান্তে (গেজেট ১৪ জানুয়ারি ১৯৭৩), স্বাধীনতার পর বস্ত্রকলের তুলার ঘাটতি মেটাতে দেশে তুলা চাষ বাড়ানোর উদ্দেশ্যে; পরীক্ষামূলক চাষ শুরু ১৯৭৪-৭৫-এ। তুলা গবেষণার দায়িত্ব বারি থেকে সিডিবিতে আসে ১৯৯১-এ, এখন গবেষণা ও সম্প্রসারণ দুটোই বোর্ড করে।\n- গুলিয়ে ফেলবেন না: মাঠে তুলা ফলানো ও গবেষণা সিডিবির, সুতা-কাপড়ের কারখানা ও রপ্তানি বেসরকারি বস্ত্র খাতের; তুলা আমদানির বাণিজ্যও আলাদা।",
+ "source": "Banglapedia Cotton Development Board entry and CDB gazette resolution No. III/Cotton-8/72-393 of 14 Dec 1972 published 14 Jan 1973 (established 1972 to introduce and promote cotton cultivation, HQ Khamarbari Dhaka, extension and research units, Executive Director head; research transferred from BARI to CDB in 1991 per CDB/CottonConnect profile, experimental cultivation 1974-75). Verified 2026-12-30."
+},
+{
+ "id": "industry-handloom-board-tant-bd",
+ "topic": "তাঁত: বাংলাদেশ তাঁত বোর্ড হ্যান্ডলুম বোর্ড তাঁতী কল্যাণ ১৯৭৮ আইন ২০১৩",
+ "keywords": [
+  "বাংলাদেশ তাঁত বোর্ড কি কাজ করে তাঁতী কল্যাণ হ্যান্ডলুম",
+  "bangladesh tant board ki kaj kore tanti kollan handloom",
+  "bangladesh handloom board established january 1978 ordinance 1977 act 2013 weavers",
+  "তাঁত বোর্ড কবে প্রতিষ্ঠিত ১৯৭৮ অধ্যাদেশ ১৯৭৭ আইন ২০১৩",
+  "tant board kobe protisthito 1978 oddhadesh 1977 ain 2013",
+  "তাঁতীদের প্রশিক্ষণ ঋণ নকশা সাহায্য কোথায় তাঁত বোর্ড",
+  "tantider proshikkhon rin noksha shahajjo kothay tant board",
+  "তাঁত বোর্ড কোথায়",
+  "tant board kothay",
+  "হ্যান্ডলুম আর পাওয়ারলুম পার্থক্য তাঁত বোর্ড",
+  "handloom ar powerloom parthokko tant board"
+ ],
+ "text": "- বাংলাদেশ তাঁত বোর্ড (Bangladesh Handloom Board) বস্ত্র ও পাট মন্ত্রণালয়ের অধীন সরকারি সংস্থা, প্রধান কার্যালয় ঢাকায়। কাজ: হস্তচালিত তাঁত শিল্পের উন্নয়ন ও প্রান্তিক তাঁতীদের কল্যাণ — উপকরণ (সুতা-রং) সরবরাহে সাহায্য, নতুন নকশা, প্রশিক্ষণ, প্রযুক্তি আধুনিকায়ন, তাঁত গণনা ও মাঠপর্যায়ে সেবা কেন্দ্রের মাধ্যমে সহায়তা।\n- ইতিহাস: ৩১ ডিসেম্বর ১৯৭৭-এর অধ্যাদেশে (অধ্যাদেশ নং ৬৩) প্রতিষ্ঠার বিধান, বোর্ড চালু জানুয়ারি ১৯৭৮-এ; পুরনো অধ্যাদেশ বাতিল করে বর্তমান আইন বাংলাদেশ তাঁত বোর্ড আইন ২০১৩ (আইন নং ৬৪)।\n- গুলিয়ে ফেলবেন না: তাঁত বোর্ড হাতে চালানো তাঁত (হ্যান্ডলুম) ও তাঁতীদের জন্য; বিদ্যুৎচালিত পাওয়ারলুম ও বড় বস্ত্র কারখানা আলাদা খাত, সেখানে এই বোর্ডের সরাসরি ভূমিকা নেই। ঋণ/প্রকল্পের সর্বশেষ তথ্য CHECK OFFICIAL।",
+ "source": "bdlaws Bangladesh Handloom Board Ordinance LXIII of 31 Dec 1977 (repealed by Bangladesh Handloom Board Act 64 of 2013, head office Dhaka) and Banglapedia Handloom Board entry (established January 1978 to safeguard marginal weavers, modernisation of handloom industries, head office Dhaka with units elsewhere); Prothom Alo weavers report (established 1977 goal keeping poor weavers employed). Verified 2026-12-30."
+},
+{
+ "id": "gov-bard-rural-development-cumilla-bd",
+ "topic": "পল্লী উন্নয়ন: বাংলাদেশ পল্লী উন্নয়ন একাডেমী বার্ড কুমিল্লা কোটবাড়ি আখতার হামিদ খান কুমিল্লা মডেল",
+ "keywords": [
+  "বাংলাদেশ পল্লী উন্নয়ন একাডেমী বার্ড কি কাজ করে প্রশিক্ষণ গবেষণা",
+  "bangladesh polli unnayan academy bard ki kaj kore proshikkhon gobeshona",
+  "bangladesh academy for rural development bard cumilla kotbari established 27 may 1959 akhter hameed khan comilla model",
+  "বার্ড কবে প্রতিষ্ঠিত ২৭ মে ১৯৫৯ আখতার হামিদ খান",
+  "bard kobe protisthito 27 may 1959 akhter hameed khan",
+  "কুমিল্লা মডেল কি সমবায় পল্লী উন্নয়ন বার্ড",
+  "cumilla model ki somobay polli unnayan bard",
+  "বার্ড কোথায়",
+  "bard kothay",
+  "বার্ড আর বগুড়ার আরডিএ পার্থক্য",
+  "bard ar bogurar rda parthokko"
+ ],
+ "text": "- বাংলাদেশ পল্লী উন্নয়ন একাডেমী (বার্ড/BARD) স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের পল্লী উন্নয়ন ও সমবায় বিভাগের অধীন স্বায়ত্তশাসিত জাতীয় প্রতিষ্ঠান, কুমিল্লা শহর থেকে প্রায় ১০ কিলোমিটার দূরে কোটবাড়িতে ১৫৬ একর ক্যাম্পাসে। ওয়েবসাইট bard.gov.bd। তিনটি মূল কাজ: পল্লী উন্নয়নে প্রশিক্ষণ, গবেষণা ও কর্ম-গবেষণা (action research)।\n- যাত্রা শুরু ২৭ মে ১৯৫৯-এ, প্রতিষ্ঠাতা পরিচালক ড. আখতার হামিদ খান। তাঁর নেতৃত্বে এখানেই গড়ে ওঠে আন্তর্জাতিকভাবে পরিচিত 'কুমিল্লা মডেল' — সমবায়, প্রশিক্ষণ ও স্থানীয় প্রতিষ্ঠান গড়ে গ্রাম উন্নয়নের পদ্ধতি। বর্তমান আইন বার্ড আইন ২০১৭।\n- গুলিয়ে ফেলবেন না: কুমিল্লার বার্ড (১৯৫৯) আর বগুড়ার পল্লী উন্নয়ন একাডেমী আরডিএ (১৯৭৪) আলাদা দুটি প্রতিষ্ঠান, কাজের ধরন কাছাকাছি।",
+ "source": "Banglapedia BARD entry and Financial Express BARD profile (autonomous national institution for training research and experiment on rural development, established 1959 in Comilla, Kotbari 10 km from town 156-acre campus, Comilla model initiated by founder-director Akhter Hameed Khan; journey started 27 May 1959, BARD Act 2017). Verified 2026-12-30."
+},
+{
+ "id": "gov-rda-rural-development-bogura-bd",
+ "topic": "পল্লী উন্নয়ন: পল্লী উন্নয়ন একাডেমী আরডিএ বগুড়া শেরপুর ১৯৭৪ প্রশিক্ষণ গবেষণা",
+ "keywords": [
+  "পল্লী উন্নয়ন একাডেমী আরডিএ বগুড়া কি কাজ করে প্রশিক্ষণ গবেষণা",
+  "polli unnayan academy rda bogura ki kaj kore proshikkhon gobeshona",
+  "rural development academy rda bogura sherpur established 19 june 1974 training research action research",
+  "আরডিএ কবে প্রতিষ্ঠিত ১৯ জুন ১৯৭৪ বগুড়া",
+  "rda kobe protisthito 19 june 1974 bogura",
+  "বগুড়া শেরপুর পল্লী উন্নয়ন একাডেমী কোথায়",
+  "bogura sherpur polli unnayan academy kothay",
+  "আরডিএ কোথায়",
+  "rda kothay",
+  "আরডিএ আর কুমিল্লার বার্ড পার্থক্য কোনটা আগে",
+  "rda ar cumillar bard parthokko konta age"
+ ],
+ "text": "- পল্লী উন্নয়ন একাডেমী (আরডিএ/RDA), বগুড়া — স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের পল্লী উন্নয়ন ও সমবায় বিভাগের অধীন স্বায়ত্তশাসিত জাতীয় প্রতিষ্ঠান, বগুড়া শহর থেকে প্রায় ১৬ কিলোমিটার দূরে শেরপুর উপজেলায়। ওয়েবসাইট rda.gov.bd। পল্লী উন্নয়ন বিষয়ে প্রশিক্ষণ, গবেষণা ও কর্ম-গবেষণার বিশেষায়িত প্রতিষ্ঠান।\n- প্রতিষ্ঠা ১৯ জুন ১৯৭৪-এ, স্বাধীন বাংলাদেশের প্রথম পঞ্চবার্ষিক পরিকল্পনার আওতায়; ১৯৯০-এ আইনের মাধ্যমে জাতীয় প্রতিষ্ঠান হিসেবে স্বীকৃতি। সেচ ও পানি ব্যবস্থাপনা, কৃষি ও গ্রামীণ জীবিকায় এর কর্ম-গবেষণা পরিচিত।\n- গুলিয়ে ফেলবেন না: বগুড়ার আরডিএ (১৯৭৪) আর কুমিল্লার বার্ড (১৯৫৯, আখতার হামিদ খানের কুমিল্লা মডেল) আলাদা; দুটোই প্রশিক্ষণ-গবেষণা প্রতিষ্ঠান, সরাসরি ঋণ দেওয়ার ব্যাংক নয়।",
+ "source": "RDA official profile and BSS 27 Jul 2023 report (Rural Development Academy Bogura established 19 June 1974 as specialised national institution for rural development training research and action research, Sherpur about 16 km from Bogra town, autonomous under Rural Development and Co-operatives Division; Banglapedia lists 1973 founding year variant). Verified 2026-12-30."
+},
+{
+ "id": "transport-shah-amanat-airport-chattogram-bd",
+ "topic": "বিমানবন্দর: শাহ আমানত আন্তর্জাতিক বিমানবন্দর চট্টগ্রাম পতেঙ্গা সিজিপি দ্বিতীয় বৃহত্তম",
+ "keywords": [
+  "শাহ আমানত আন্তর্জাতিক বিমানবন্দর চট্টগ্রাম কোথায় পতেঙ্গা সিজিপি",
+  "shah amanat antorjatik bimanbondor chattogram kothay patenga cgp",
+  "shah amanat international airport chattogram cgp vgeg patenga second largest airport bangladesh caab",
+  "চট্টগ্রাম বিমানবন্দর কত বড় দ্বিতীয় বৃহত্তম রানওয়ে ২৯৪০ মিটার",
+  "chattogram bimanbondor koto boro dwitiyo brihottomo runway 2940 metre",
+  "শাহ আমানত বিমানবন্দর নাম কবে ২০০৫",
+  "shah amanat bimanbondor nam kobe 2005",
+  "চট্টগ্রাম এয়ারপোর্ট কোথায়",
+  "chattogram airport kothay",
+  "ঢাকা শাহজালাল আর চট্টগ্রাম শাহ আমানত পার্থক্য",
+  "dhaka shahjalal ar chattogram shah amanat parthokko"
+ ],
+ "text": "- শাহ আমানত আন্তর্জাতিক বিমানবন্দর চট্টগ্রামের পতেঙ্গায়, কর্ণফুলী নদীর তীরে। কোড CGP (টিকিটে) / VGEG। পরিচালনা করে বেসামরিক বিমান চলাচল কর্তৃপক্ষ (ক্যাব)। ঢাকার হযরত শাহজালালের পর এটি দেশের দ্বিতীয় বৃহত্তম আন্তর্জাতিক বিমানবন্দর। ওয়েবসাইট saia.gov.bd।\n- একটিই রানওয়ে (০৫/২৩), লম্বা ২,৯৪০ মিটার (৯,৬৪৬ ফুট); বড় বিমান ওঠানামা করতে পারে। ২০০৫-এর এপ্রিলে নাম হয় শাহ আমানত আন্তর্জাতিক বিমানবন্দর। পাশে বিমান বাহিনীর ঘাঁটিও আছে, তাই এটি বেসামরিক-সামরিক যৌথ ব্যবহারের বিমানবন্দর।\n- কোন কোন দেশে সরাসরি ফ্লাইট আছে তা বদলায় — টিকিটের আগে এয়ারলাইন্সে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: ঢাকার শাহজালাল সবচেয়ে বড়, চট্টগ্রামের শাহ আমানত দ্বিতীয়, সিলেটের ওসমানী তৃতীয়।",
+ "source": "CAAB official Shah Amanat page (second largest airport in Bangladesh, operated by CAAB, renamed Shah Amanat International Airport April 2005, located Patenga southwest of Chattogram on Karnaphuli bank, 20 km west of port, IATA CGP ICAO VGEG) and runway 05/23 2940 m from CAAB-sourced airport data. Verified 2026-12-30."
+},
+{
+ "id": "transport-osmani-airport-sylhet-bd",
+ "topic": "বিমানবন্দর: ওসমানী আন্তর্জাতিক বিমানবন্দর সিলেট জেডওয়াইএল তৃতীয় বৃহত্তম এমএজি ওসমানী",
+ "keywords": [
+  "ওসমানী আন্তর্জাতিক বিমানবন্দর সিলেট কোথায় জেডওয়াইএল",
+  "osmani antorjatik bimanbondor sylhet kothay zyl",
+  "osmani international airport sylhet zyl vgsy third largest airport bangladesh caab",
+  "সিলেট বিমানবন্দর আন্তর্জাতিক কবে ২০০২ নাম ওসমানী কেন",
+  "sylhet bimanbondor antorjatik kobe 2002 nam osmani keno",
+  "সিলেট থেকে লন্ডন সরাসরি ফ্লাইট ওসমানী বিমানবন্দর",
+  "sylhet theke london sorasori flight osmani bimanbondor",
+  "ওসমানী বিমানবন্দর কোথায়",
+  "osmani bimanbondor kothay",
+  "সিলেট ওসমানী মেডিকেল আর ওসমানী বিমানবন্দর আলাদা",
+  "sylhet osmani medical ar osmani bimanbondor alada"
+ ],
+ "text": "- ওসমানী আন্তর্জাতিক বিমানবন্দর সিলেট শহরের উত্তর-পূর্বে। কোড ZYL / VGSY। পরিচালনা করে ক্যাব। ঢাকা ও চট্টগ্রামের পর এটি দেশের তৃতীয় বৃহত্তম বিমানবন্দর। ওয়েবসাইট oia.gov.bd। নামকরণ মুক্তিযুদ্ধের সর্বাধিনায়ক জেনারেল এম এ জি ওসমানীর নামে।\n- ইতিহাস: নির্মাণ ১৯৪৪-৪৫-এ দ্বিতীয় বিশ্বযুদ্ধের সময়, আগে নাম ছিল সিলেট বেসামরিক বিমানবন্দর; ২০০২-এ আন্তর্জাতিক বিমানবন্দর ঘোষণা, পরে রানওয়ে ও টার্মিনাল সম্প্রসারণে বড় বিমান চলাচলের উপযোগী হয়। রানওয়ে (১১/২৯) প্রায় ৩,১২০ মিটার। প্রবাসী-অধ্যুষিত সিলেটের জন্য এই বিমানবন্দর বিশেষ গুরুত্বপূর্ণ।\n- সরাসরি আন্তর্জাতিক রুট বদলায় — টিকিটের আগে এয়ারলাইন্সে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: ওসমানী বিমানবন্দর আর সিলেট ওসমানী মেডিকেল কলেজ হাসপাতাল আলাদা জায়গা।",
+ "source": "CAAB official Osmani page (built 1944-45 during WWII to check Japanese aggression from Burma, formerly Sylhet Civil Airport, designated international airport 2002 with first Biman international arrival, located northeast of Sylhet city, IATA ZYL ICAO VGSY) and airport data (third largest after Dhaka and Chattogram, named after General M A G Osmani, runway 11/29 about 3120 m). Verified 2026-12-30."
+},
+{
+ "id": "transport-coxs-bazar-airport-status-bd",
+ "topic": "বিমানবন্দর: কক্সবাজার বিমানবন্দর সিএক্সবি আন্তর্জাতিক মর্যাদা স্থগিত গেজেট রানওয়ে সম্প্রসারণ",
+ "keywords": [
+  "কক্সবাজার বিমানবন্দর কি আন্তর্জাতিক বিমানবন্দর মর্যাদা স্থগিত",
+  "coxs bazar bimanbondor ki antorjatik bimanbondor morjada sthogito",
+  "coxs bazar airport cxb international status gazette suspended 24 october 2025 runway 9000 feet",
+  "কক্সবাজার থেকে বিদেশে সরাসরি ফ্লাইট আছে কিনা",
+  "coxs bazar theke bideshe sorasori flight ache kina",
+  "কক্সবাজার বিমানবন্দর রানওয়ে কত ফুট সম্প্রসারণ সমুদ্রে",
+  "coxs bazar bimanbondor runway koto foot somprosaron somudre",
+  "কক্সবাজার এয়ারপোর্ট কোথায়",
+  "coxs bazar airport kothay",
+  "বাংলাদেশে আন্তর্জাতিক বিমানবন্দর কয়টি ঢাকা চট্টগ্রাম সিলেট কক্সবাজার",
+  "bangladeshe antorjatik bimanbondor koyti dhaka chattogram sylhet coxs bazar"
+ ],
+ "text": "- সাবধান, অবস্থা বদলেছে: কক্সবাজার বিমানবন্দরকে (কোড CXB / VGCB, পরিচালনায় ক্যাব) ১৩ অক্টোবর ২০২৫-এ গেজেটে দেশের চতুর্থ আন্তর্জাতিক বিমানবন্দর ঘোষণা করা হয়েছিল, কিন্তু মাত্র ১১ দিন পর ২৪ অক্টোবর ২০২৫-এ সরকার সেই গেজেট স্থগিত করে — এয়ারলাইন্সগুলো আন্তর্জাতিক ফ্লাইট চালাতে আগ্রহ না দেখানোয়। তাই নিয়মিত আন্তর্জাতিক ফ্লাইট আছে ধরে নেবেন না; সর্বশেষ অবস্থা CHECK OFFICIAL caab.gov.bd ও এয়ারলাইন্সে।\n- সম্প্রসারণ চলমান: রানওয়ে ৬,৭৭৫ ফুট থেকে বাড়িয়ে ৯,০০০ ফুট (২,৭৪৩ মিটার) করা হয়েছে, আরও বাড়িয়ে সমুদ্রের দিকে প্রায় ১০,৭০০ ফুট করার প্রকল্প ও নতুন টার্মিনালের কাজ এগোচ্ছে।\n- গুলিয়ে ফেলবেন না: নিয়মিত আন্তর্জাতিক ফ্লাইটের বিমানবন্দর ঢাকা (শাহজালাল), চট্টগ্রাম (শাহ আমানত) ও সিলেট (ওসমানী); কক্সবাজারের আন্তর্জাতিক মর্যাদা ঘোষণা-স্থগিতের মধ্যে আছে।",
+ "source": "bdnews24 13 Oct 2025 gazette declaring Cox's Bazar fourth international airport and bdnews24 24 Oct 2025 government suspending that gazette after 11 days as airlines showed no interest, runway extended 6775 to 9000 ft; CAAB AIP Supplement 06/25 (VGCB runway 17/35 2743x45 m). Later status must be CHECK OFFICIAL. Verified 2026-12-30."
+},
+{
+ "id": "transport-kamalapur-railway-station-dhaka-bd",
+ "topic": "রেলস্টেশন: কমলাপুর রেলস্টেশন ঢাকা কেন্দ্রীয় স্টেশন ১৯৬৮ ছাতা ছাদ সবচেয়ে বড় ব্যস্ত",
+ "keywords": [
+  "কমলাপুর রেলস্টেশন ঢাকা কোথায় কেন্দ্রীয় স্টেশন সবচেয়ে বড়",
+  "kamalapur railstation dhaka kothay kendriyo station sobcheye boro",
+  "kamalapur railway station dhaka central station opened 1 may 1968 largest busiest bangladesh",
+  "কমলাপুর স্টেশন কবে চালু ১ মে ১৯৬৮ উদ্বোধন ২৭ এপ্রিল",
+  "kamalapur station kobe chalu 1 may 1968 udbodhon 27 april",
+  "কমলাপুর স্টেশনের ছাতার মতো ছাদ নকশা ডানহাম বুগি",
+  "kamalapur stationer chhatar moto chhad noksha dunham boughy",
+  "কমলাপুর স্টেশন কোথায়",
+  "kamalapur station kothay",
+  "ঢাকার পুরনো ফুলবাড়িয়া স্টেশন বদলে কমলাপুর কেন",
+  "dhakar purono fulbaria station bodle kamalapur keno"
+ ],
+ "text": "- কমলাপুর রেলস্টেশন (আনুষ্ঠানিক নাম ঢাকা রেলওয়ে স্টেশন) ঢাকার কমলাপুরে দেশের কেন্দ্রীয় রেলস্টেশন — সবচেয়ে বড় ও সবচেয়ে ব্যস্ত স্টেশন, সারা দেশের আন্তঃনগর ট্রেনের প্রধান টার্মিনাল। মালিক বাংলাদেশ রেলওয়ে।\n- উদ্বোধন ২৭ এপ্রিল ১৯৬৮, যাত্রী চলাচল শুরু ১ মে ১৯৬৮; পুরনো ফুলবাড়িয়া স্টেশনের বদলে তৈরি। নকশা করেন লুইস বার্জারের মার্কিন স্থপতি ড্যানিয়েল ডানহাম ও রবার্ট বুগি — ছাতার মতো বাঁকানো কংক্রিটের ছাদ এর পরিচিত চেহারা। এখানেই দেশের প্রথম ইনল্যান্ড কনটেইনার ডিপো (১৯৮৭)।\n- ট্রেনের সময়সূচি ও টিকিট CHECK OFFICIAL railway.gov.bd / eticket.railway.gov.bd। গুলিয়ে ফেলবেন না: কমলাপুর আন্তঃজেলা ট্রেনের স্টেশন (বাংলাদেশ রেলওয়ে), মেট্রোরেল আলাদা (ডিএমটিসিএল)।",
+ "source": "Daily Star Kamalapur gateway feature and station records (inaugurated 27 April 1968, opened 1 May 1968 replacing Fulbaria, designers Daniel Dunham and Robert Boughey of Louis Berger with parasol concrete roof, largest and busiest station in the country, owned by Bangladesh Railway, first inland container depot opened 11 April 1987). Verified 2026-12-30."
+},
+{
+ "id": "transport-saidpur-airport-nilphamari-bd",
+ "topic": "বিমানবন্দর: সৈয়দপুর বিমানবন্দর নীলফামারী এসপিডি অভ্যন্তরীণ উত্তরাঞ্চল রংপুর",
+ "keywords": [
+  "সৈয়দপুর বিমানবন্দর নীলফামারী কোথায় এসপিডি অভ্যন্তরীণ",
+  "soiyodpur bimanbondor nilphamari kothay spd obhyontorin",
+  "saidpur airport spd vgsd nilphamari domestic airport rangpur division caab runway 6000 feet",
+  "সৈয়দপুর থেকে ঢাকা ফ্লাইট কোন এয়ারলাইন্স",
+  "soiyodpur theke dhaka flight kon airlines",
+  "সৈয়দপুর বিমানবন্দর আন্তর্জাতিক হবে কিনা সম্প্রসারণ পরিকল্পনা",
+  "soiyodpur bimanbondor antorjatik hobe kina somprosaron porikolpona",
+  "সৈয়দপুর এয়ারপোর্ট কোথায়",
+  "soiyodpur airport kothay",
+  "রংপুরে বিমানবন্দর আছে কিনা সৈয়দপুর ব্যবহার",
+  "rangpure bimanbondor ache kina soiyodpur byabohar"
+ ],
+ "text": "- সৈয়দপুর বিমানবন্দর নীলফামারী জেলার সৈয়দপুরে, রংপুর বিভাগের প্রধান অভ্যন্তরীণ বিমানবন্দর। কোড SPD / VGSD। পরিচালনা করে ক্যাব। অভ্যন্তরীণ ফ্লাইট শুরু ১৯৭৯-এ; এখন মূল রুট ঢাকা-সৈয়দপুর। রংপুর শহর থেকে প্রায় ৪৫ কিলোমিটার, উত্তরাঞ্চলের যাত্রীরা মূলত এই বিমানবন্দরই ব্যবহার করেন।\n- একটিই রানওয়ে (১৬/৩৪), লম্বা ৬,০০০ ফুট (১,৮২৯ মিটার) — ছোট রানওয়ের কারণে মাঝারি আকারের বিমান চলে। রানওয়ে বাড়িয়ে আন্তর্জাতিক করার পরিকল্পনা ও আলোচনা আছে, কিন্তু এখনো এটি অভ্যন্তরীণ বিমানবন্দর; পরিকল্পনার সর্বশেষ অবস্থা CHECK OFFICIAL caab.gov.bd।\n- কোন এয়ারলাইন্স কখন ফ্লাইট চালায় তা বদলায় — টিকিটের আগে CHECK OFFICIAL। গুলিয়ে ফেলবেন না: রংপুর শহরে চালু বেসামরিক বিমানবন্দর নেই, সৈয়দপুরই উত্তরাঞ্চলের গেটওয়ে।",
+ "source": "CAAB-sourced airport data and Daily Inqilab upgrade report citing CAAB (Saidpur Airport domestic, Nilphamari district Rangpur division, IATA SPD ICAO VGSD, operated by CAAB, domestic flights started 1979 on Dhaka route, runway 16/34 6000 ft 1829 m, international upgrade plan with runway expansion to 12000 ft still at planning/financing stage). Verified 2026-12-30."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
