@@ -1,3 +1,28 @@
+## 2026-12-30 — Morning research batch (1284 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1272 -> 1284):
+  BJRI jute research Dhaka/Manikganj (1904 roots, 1936 lab, 1951
+  institute, Acts 1974/2017, oldest mono-crop), BTRI tea research
+  Sreemangal (28 Feb 1957 station, institute 1973, Tea Board guard),
+  BSRI sugarcrop research Ishwardi (1931 Dhaka, 1951 Ishwardi,
+  autonomous 1996, renamed 2015, Act 2019), Cotton Development
+  Board (14 Dec 1972, Khamarbari, research from BARI 1991),
+  Handloom Board Tant Board (Ordinance 1977, running Jan 1978,
+  Act 2013, powerloom guard), BARD Cumilla Kotbari (27 May 1959,
+  Akhter Hameed Khan, Comilla Model, RDA guard), RDA Bogura
+  Sherpur (19 June 1974, BARD guard), Shah Amanat Airport
+  Chattogram Patenga CGP (second largest, runway 2940 m, renamed
+  Apr 2005), Osmani Airport Sylhet ZYL (1944-45, international
+  2002, third largest), Cox's Bazar Airport CXB (international
+  gazette 13 Oct 2025 suspended 24 Oct 2025 restriction-first,
+  runway 9000 ft), Kamalapur Railway Station Dhaka (inaugurated
+  27 Apr 1968, opened 1 May 1968, Dunham/Boughey umbrella roof),
+  Saidpur Airport Nilphamari SPD (domestic since 1979, runway
+  6000 ft, international plan not yet). Changing status/flights
+  CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-30-am/.
+
 ## 2026-12-29 — Afternoon research batch (1272 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1260 -> 1272):
