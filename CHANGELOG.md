@@ -1,3 +1,30 @@
+## 2026-12-30 — Afternoon research batch (1296 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1284 -> 1296):
+  Chattogram Port Authority CPA (Port Commissioners Act 1887,
+  formal operation 25 Apr 1888, major port 1928, Trust 1960,
+  Authority Ordinance 1976, Karnaphuli), Mongla Port Authority
+  (Chalna 1 Dec 1950, shifted to Mongla Bagerhat, autonomous
+  1977, renamed 1987, second seaport), Bangladesh Railway
+  (Rail Bhaban, East/West zones, first line Darshana-Jagati
+  15 Nov 1862, metro guard), Barishal Airport BZL (Rahmatpur
+  Babuganj, domestic, runway 6000 ft), Shah Makhdum Airport
+  Rajshahi RJH (1984, domestic, expansion CHECK OFFICIAL),
+  Jashore Airport JSR (7 km north, CAAB plus Air Force base,
+  runway 8000 ft, new terminal 31 Jul 2023), DESCO (3 Nov 1996,
+  Mirpur 1998, north Dhaka and Tongi, DPDC guard), DPDC
+  (25 Oct 2005, commercial 1 Jul 2008 replacing DESA, south
+  Dhaka and Narayanganj), NESCO (registered 3 Aug 2005,
+  commercial 1 Oct 2016, Rajshahi and Rangpur city areas,
+  Tangail guard), RAJUK (DIT 1956, RAJUK 1987, building
+  approval, city corporation guard), PKSF (May 1990 apex,
+  no direct loans restriction-first, partner organisations),
+  Survey of Bangladesh SOB (Bengal Survey 1 Jan 1767,
+  Ministry of Defence, Tejgaon, mouja map guard). Changing
+  fees/dates/status CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-30-pm/.
+
 ## 2026-12-30 — Morning research batch (1284 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1272 -> 1284):
