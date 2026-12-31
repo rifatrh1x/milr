@@ -1,3 +1,33 @@
+## 2026-12-31 — Morning research batch (1308 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1296 -> 1308):
+  BADC agricultural development corporation (Ordinance 37 of
+  16 Oct 1961, BAISSC 1975-76 guard, seed non-urea fertilizer
+  minor irrigation, BARI/BCIC guard), DAE agricultural extension
+  (1870 roots, present form 1982 six agencies merged, upazila
+  agriculture office, 16123), DLS livestock services (1893 civil
+  veterinary roots, 1948/1960 reorganisations, Pasusampad Bhaban
+  Farmgate, hotline 16358, BLRI guard), DoF fisheries department
+  (1975 central and 1984 marine mergers, Segunbagicha, fisher
+  registration, BFRI acronym guard), Forest Department (1870,
+  social and coastal forestry from 1980s, about 36 lakh acres,
+  DoE guard), DoE environment department (1977 cell, 1985
+  pollution control, reorganised 1989, ECA 1995 clearance),
+  BIWTA inland water authority (31 Oct 1958 Ordinance LXXV,
+  river ports launch terminals dredging, BIWTC guard), DGHS
+  health directorate (1958 office upgraded 1980 per own profile,
+  Mohakhali, 16263, DGDA guard), UGC university grants
+  commission (President Order 10 of 1973 effective 16 Dec 1972,
+  Agargaon, board guard), BTEB technical education board
+  (Act 1 of 1967 operative June 1969, Act 2018, diploma and
+  vocational, Agargaon), NCTB curriculum textbook board
+  (1954 roots, 1983 merger Ordinance LVII, Act 2018, free
+  textbooks), BANBEIS education statistics bureau (1977 after
+  Qudrat-e-Khoda report, Palashi-Nilkhet, BBS guard). Changing
+  fees/dates/status CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-31-am/.
+
 ## 2026-12-30 — Afternoon research batch (1296 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1284 -> 1296):
