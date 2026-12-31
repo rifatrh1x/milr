@@ -20956,7 +20956,10 @@ const CHUNKS = [
   "বিএডিসি কোথায়",
   "badc kothay",
   "বিএডিসি আর বিএআরআই পার্থক্য বীজ গবেষণা",
-  "badc ar bari parthokko bij gobeshona"
+  "badc ar bari parthokko bij gobeshona",
+    "বিএডিসি কবে প্রতিষ্ঠিত",
+   "badc kobe protisthito",
+   "বিএডিসি কি"
  ],
  "text": "- বিএডিসি (বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন) কৃষি মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সরকারি সংস্থা, সদর দপ্তর ঢাকায়, সারা দেশে উপজেলা পর্যায় পর্যন্ত কার্যালয় আছে। ওয়েবসাইট badc.gov.bd। মূল কাজ: কৃষকের জন্য বীজ উৎপাদন-সংগ্রহ-বিতরণ, ইউরিয়া ছাড়া অন্য সার (টিএসপি, ডিএপি, এমওপি) আমদানি-বিতরণ এবং ক্ষুদ্র সেচের ব্যবস্থা।\n- ইতিহাস: প্রতিষ্ঠা ১৬ অক্টোবর ১৯৬১-তে তৎকালীন পূর্ব পাকিস্তান কৃষি উন্নয়ন কর্পোরেশন হিসেবে, কৃষি উন্নয়ন কর্পোরেশন অধ্যাদেশ ১৯৬১ (অধ্যাদেশ ৩৭) অনুযায়ী; ১৯৭৫-এ সংক্ষেপে নাম বদলে বাংলাদেশ কৃষি উপকরণ সরবরাহ ও সেবা কর্পোরেশন হলেও ১৯৭৬-এ আবার বিএডিসি নাম ফিরে আসে।\n- গুলিয়ে ফেলবেন না: নতুন জাত উদ্ভাবন গবেষণা প্রতিষ্ঠানের (বিএআরআই/ব্রি) কাজ, বীজ বহুগুণ করে কৃষকের কাছে পৌঁছে দেওয়া বিএডিসির; ইউরিয়া সার উৎপাদন বিসিআইসির কারখানায়। বীজ-সারের দাম ও প্রাপ্যতা CHECK OFFICIAL badc.gov.bd বা স্থানীয় বিএডিসি কার্যালয়ে।",
  "source": "Banglapedia BADC entry and BADC Ordinance 1961 (Ordinance XXXVII of 16 Oct 1961, East Pakistan Agricultural Development Corporation, renamed BAISSC 1975 and restored BADC 1976, autonomous body under Ministry of Agriculture, seed non-urea fertilizer and minor irrigation, offices down to upazila) plus Dhaka Tribune 65th anniversary report. Verified 2026-12-31."
@@ -20975,7 +20978,9 @@ const CHUNKS = [
   "ডিএই কোথায়",
   "dae kothay",
   "কৃষি সম্প্রসারণ অধিদপ্তর আর বিএডিসি পার্থক্য পরামর্শ উপকরণ",
-  "krishi somprosaron odhidoptor ar badc parthokko poramorsho upokoron"
+  "krishi somprosaron odhidoptor ar badc parthokko poramorsho upokoron",
+    "কৃষি সম্প্রসারণ অধিদপ্তর কবে গঠিত",
+   "ডিএই কি"
  ],
  "text": "- কৃষি সম্প্রসারণ অধিদপ্তর (ডিএই/DAE) কৃষি মন্ত্রণালয়ের অধীন সবচেয়ে বড় অধিদপ্তর, ওয়েবসাইট dae.gov.bd। কাজ: গবেষণায় পাওয়া নতুন প্রযুক্তি ও পদ্ধতি কৃষকের কাছে পৌঁছে দেওয়া, ফসলের রোগ-পোকা ও চাষাবাদে পরামর্শ, প্রশিক্ষণ ও প্রদর্শনী। প্রতিটি উপজেলায় উপজেলা কৃষি অফিস ও মাঠ পর্যায়ে উপসহকারী কৃষি কর্মকর্তা আছেন — ফসলের সমস্যায় প্রথমে সেখানেই যাওয়া যায়।\n- ইতিহাস: শিকড় ১৮৭০-এ রাজস্ব বিভাগের অংশ হিসেবে কৃষি বিভাগ, ১৯০৬-এ স্বতন্ত্র কৃষি বিভাগ; বর্তমান ডিএই গঠিত ১৯৮২-তে প্রযুক্তি হস্তান্তরের ছয়টি সংস্থা (সম্প্রসারণ ও ব্যবস্থাপনা, পাট, উদ্ভিদ সংরক্ষণ, উদ্যানতত্ত্ব বোর্ড, তামাক উন্নয়ন বোর্ড, সিইআরডিআই) একীভূত করে।\n- গুলিয়ে ফেলবেন না: পরামর্শ ও সম্প্রসারণ ডিএইর, বীজ-সার সরবরাহ বিএডিসির, জাত উদ্ভাবন বিএআরআই/ব্রির। কৃষি কল সেন্টার ১৬১২৩।",
  "source": "DAE official history as reproduced by APAARI SPS system and Daily Post (agriculture department 1870 under Revenue, independent 1906, present DAE formed 1982 merging six technology-transfer agencies, largest department under Ministry of Agriculture, office in every upazila, dae.gov.bd). Verified 2026-12-31."
@@ -20994,7 +20999,9 @@ const CHUNKS = [
   "প্রাণিসম্পদ অধিদপ্তর কোথায়",
   "pranisampad odhidoptor kothay",
   "প্রাণিসম্পদ অধিদপ্তর আর বিএলআরআই পার্থক্য সেবা গবেষণা",
-  "pranisampad odhidoptor ar blri parthokko seba gobeshona"
+  "pranisampad odhidoptor ar blri parthokko seba gobeshona",
+    "প্রাণিসম্পদ অধিদপ্তর কবে প্রতিষ্ঠিত",
+   "ডিএলএস কি"
  ],
  "text": "- প্রাণিসম্পদ অধিদপ্তর (ডিএলএস/DLS) মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার ফার্মগেটে কৃষি খামার সড়কের পশুসম্পদ ভবনে। ওয়েবসাইট dls.gov.bd, প্রাণিসম্পদ কল সেন্টার ১৬৩৫৮। কাজ: গবাদিপশু ও হাঁস-মুরগির চিকিৎসা ও রোগ নিয়ন্ত্রণ, টিকা, কৃত্রিম প্রজনন, খামার উন্নয়ন ও প্রশিক্ষণ। প্রতিটি উপজেলায় উপজেলা প্রাণিসম্পদ অফিস ও ভেটেরিনারি হাসপাতাল আছে।\n- ইতিহাস: শিকড় ব্রিটিশ আমলের সিভিল ভেটেরিনারি বিভাগে (১৮৯৩-তে বেঙ্গল ভেটেরিনারি ইনস্টিটিউট ও হাসপাতাল); ১৯৪৮-এ পূর্ব পাকিস্তান পশুপালন অধিদপ্তর, ১৯৬০-এ প্রাণিসম্পদ সেবা অধিদপ্তর, পরে বর্তমান নাম। প্রতিষ্ঠার প্রাচীনতম শিকড় নিয়ে সূত্রে ভিন্ন সাল (১৭৭৫/১৭৯৫) পাওয়া যায়, তাই এক সালকে চূড়ান্ত ধরা ঠিক নয়।\n- গুলিয়ে ফেলবেন না: মাঠের সেবা ও টিকা ডিএলএসের, গবেষণা বিএলআরআইর (সাভার)। টিকার সময়সূচি CHECK OFFICIAL স্থানীয় প্রাণিসম্পদ অফিসে।",
  "source": "Banglapedia Department of Livestock Services entry (civil veterinary activities from 1893, Bengal Veterinary Institute and Hospital same year, Directorate of Animal Husbandry East Pakistan 1948, Directorate of Livestock Services 1960, principal office Pasusampad Bhaban Krishi Khamar Sarak Farmgate Dhaka, veterinary coverage and extension) plus DLS hotline 16358 reports. Verified 2026-12-31."
@@ -21013,7 +21020,9 @@ const CHUNKS = [
   "মৎস্য অধিদপ্তর কোথায়",
   "motsho odhidoptor kothay",
   "মৎস্য অধিদপ্তর আর বিএফআরআই পার্থক্য সেবা গবেষণা",
-  "motsho odhidoptor ar bfri parthokko seba gobeshona"
+  "motsho odhidoptor ar bfri parthokko seba gobeshona",
+    "মৎস্য অধিদপ্তর কবে প্রতিষ্ঠিত",
+   "ডিওএফ কি"
  ],
  "text": "- মৎস্য অধিদপ্তর (ডিওএফ/DoF) মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, সদর দপ্তর ঢাকার সেগুনবাগিচায়। ওয়েবসাইট fisheries.gov.bd। কাজ: মাছ চাষের প্রযুক্তি সম্প্রসারণ ও প্রশিক্ষণ, জেলে নিবন্ধন ও জেলে কার্ড, মৎস্য আইন প্রয়োগে সহায়তা, ইলিশসহ মাছ সংরক্ষণ কর্মসূচি, মাছের পোনা উৎপাদন খামার। জেলা ও উপজেলা পর্যায়ে মৎস্য অফিস আছে।\n- ইতিহাস: শিকড় ব্রিটিশ বাংলার মৎস্য বিভাগে (১৯০৮-এ প্রথম, বারবার বিলুপ্ত ও পুনর্গঠনের পর ১৯৪২-এ পুনরুজ্জীবিত); স্বাধীনতার পর এপ্রিল ১৯৭৫-এ কেন্দ্রীয় মৎস্য বিভাগ এবং ১৯৮৪-তে কেন্দ্রীয় সামুদ্রিক মৎস্য বিভাগ (সামুদ্রিক উইং হিসেবে) এর সঙ্গে একীভূত হয়।\n- গুলিয়ে ফেলবেন না: মাঠের সেবা ও নিবন্ধন মৎস্য অধিদপ্তরের, গবেষণা বাংলাদেশ মৎস্য গবেষণা ইনস্টিটিউটের (ময়মনসিংহ, বিএফআরআই — বন গবেষণার বিএফআরআই আলাদা)। নিষেধাজ্ঞার তারিখ প্রতি বছর CHECK OFFICIAL।",
  "source": "Department of Fisheries official background via ministry documents (East Pakistan DoF continuing after independence, Central Fisheries Department merged April 1975, Central Marine Fisheries Department merged 1984 as Marine Fisheries wing, under Ministry of Fisheries and Livestock, HQ Segunbagicha Dhaka, fisheries.gov.bd, aquaculture extension and fisher registration). Verified 2026-12-31."
@@ -21032,7 +21041,8 @@ const CHUNKS = [
   "বন অধিদপ্তর কোথায়",
   "bon odhidoptor kothay",
   "বন অধিদপ্তর আর পরিবেশ অধিদপ্তর পার্থক্য বন দূষণ",
-  "bon odhidoptor ar poribesh odhidoptor parthokko bon dushon"
+  "bon odhidoptor ar poribesh odhidoptor parthokko bon dushon",
+    "বন অধিদপ্তর কবে প্রতিষ্ঠিত"
  ],
  "text": "- বন অধিদপ্তর পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন সরকারি সংস্থা, সদর দপ্তর ঢাকায়। ওয়েবসাইট bforest.gov.bd। কাজ: সরকারি সংরক্ষিত ও রক্ষিত বন, জাতীয় উদ্যান ও বন্যপ্রাণী অভয়ারণ্য ব্যবস্থাপনা, উপকূলীয় ও সামাজিক বনায়ন, জাতীয় উদ্ভিদ উদ্যান পরিচালনা। সুন্দরবনসহ সংরক্ষিত বনে ঢুকতে বন বিভাগের অনুমতি লাগে।\n- ইতিহাস: প্রতিষ্ঠা ১৮৭০-এ ব্রিটিশ আমলে; ১৯৪৭-এর আগে বাংলা ও আসাম বন বিভাগের অধীনে, ১৯৪৭-৬২-তে প্রাদেশিক বন বিভাগ, ১৯৭১-এ স্বাধীন বাংলাদেশের বন অধিদপ্তর। শুরুতে প্রাকৃতিক বন দেখাশোনা, ১৯৮০-এর দশক থেকে সামাজিক বনায়ন ও উপকূলে ঘূর্ণিঝড়-রোধী বনায়ন বড় আকারে শুরু হয়। এর ব্যবস্থাপনায় বনভূমি প্রায় ৩৬ লাখ একর বলে উল্লেখ আছে।\n- গুলিয়ে ফেলবেন না: বন ও বন্যপ্রাণী বন অধিদপ্তরের, শিল্পদূষণ ও পরিবেশ ছাড়পত্র পরিবেশ অধিদপ্তরের, বন গবেষণা বিএফআরআইর (চট্টগ্রাম)।",
  "source": "Forest Department history records and USAID capacity report on BFIS bforest.gov.bd (established 1870 British era, Bengal and Assam circles before 1947, provincial department 1947-62, Bangladesh Forest Department from 1971, social forestry from 1980s, coastal afforestation, about 3.617 million acres under management, National Botanical Garden responsibility). Verified 2026-12-31."
@@ -21051,7 +21061,9 @@ const CHUNKS = [
   "পরিবেশ অধিদপ্তর কোথায়",
   "poribesh odhidoptor kothay",
   "পরিবেশ অধিদপ্তর আর বন অধিদপ্তর পার্থক্য",
-  "poribesh odhidoptor ar bon odhidoptor parthokko"
+  "poribesh odhidoptor ar bon odhidoptor parthokko",
+    "পরিবেশ অধিদপ্তর কবে গঠিত",
+   "ডিওই কি"
  ],
  "text": "- পরিবেশ অধিদপ্তর (ডিওই/DoE) পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, সদর দপ্তর ঢাকায়, মহাপরিচালকের নেতৃত্বে। ওয়েবসাইট doe.gov.bd। কাজ: পরিবেশ সংরক্ষণ আইন ১৯৯৫ বাস্তবায়ন, শিল্প-কারখানার পরিবেশ ছাড়পত্র (ইসিসি), দূষণ পর্যবেক্ষণ ও জরিমানা, পরিবেশগত সংকটাপন্ন এলাকা (ইসিএ) তদারকি, বায়ু-পানি-শব্দের মান নির্ধারণে সহায়তা।\n- ইতিহাস: ১৯৭৭-এ পরিবেশ দূষণ নিয়ন্ত্রণ অধ্যাদেশের অধীনে পরিবেশ দূষণ নিয়ন্ত্রণ বোর্ড ও সেল, ১৯৮৫-তে দূষণ নিয়ন্ত্রণ বিভাগ, ১৯৮৯-এ পুনর্গঠিত হয়ে পরিবেশ অধিদপ্তর — একই বছরে পরিবেশ ও বন মন্ত্রণালয়ও গঠিত হয়।\n- গুলিয়ে ফেলবেন না: দূষণ ও ছাড়পত্র পরিবেশ অধিদপ্তরের, বন-বন্যপ্রাণী বন অধিদপ্তরের। ছাড়পত্রের শ্রেণি ও ফি CHECK OFFICIAL doe.gov.bd।",
  "source": "Department of Environment history records (Environment Pollution Control Board and Cell 1977 under 1977 Ordinance, Pollution Control Department 1985, reorganized as Department of Environment 1989 under Director General, implements Environment Conservation Act 1995, regulates pollution and fines industries, doe.gov.bd). Verified 2026-12-31."
@@ -21070,7 +21082,9 @@ const CHUNKS = [
   "বিআইডব্লিউটিএ কোথায়",
   "biwta kothay",
   "বিআইডব্লিউটিএ আর বিআইডব্লিউটিসি পার্থক্য কর্তৃপক্ষ ফেরি",
-  "biwta ar biwtc parthokko kortripakkha ferry"
+  "biwta ar biwtc parthokko kortripakkha ferry",
+    "বিআইডব্লিউটিএ কবে প্রতিষ্ঠিত",
+   "biwta kobe protisthito"
  ],
  "text": "- বিআইডব্লিউটিএ (বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ) নৌপরিবহন মন্ত্রণালয়ের অধীন সংবিধিবদ্ধ কর্তৃপক্ষ, চেয়ারম্যানের নেতৃত্বে। ওয়েবসাইট biwta.gov.bd। কাজ: অভ্যন্তরীণ নৌপথের উন্নয়ন-রক্ষণাবেক্ষণ ও নিয়ন্ত্রণ, নদীবন্দর ও লঞ্চঘাট পরিচালনা, নদী ড্রেজিং, হাইড্রোগ্রাফিক জরিপ ও পাইলটেজ সেবা। পুরনো হিসাবে ২১টি নদীবন্দর ও প্রায় ৩৮০টি লঞ্চ টার্মিনাল তদারকির উল্লেখ আছে, বর্তমান সংখ্যা CHECK OFFICIAL।\n- ইতিহাস: প্রতিষ্ঠা ৩১ অক্টোবর ১৯৫৮-তে পূর্ব পাকিস্তান অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ হিসেবে, অধ্যাদেশ ৭৫ (১৯৫৮) অনুযায়ী; ৪ নভেম্বর ১৯৫৮-তে তিন সদস্যের কর্তৃপক্ষ গঠিত হয় মাত্র ৩৭ জন কর্মকর্তা নিয়ে। স্বাধীনতার পর নাম হয় বিআইডব্লিউটিএ।\n- গুলিয়ে ফেলবেন না: নৌপথ ও ঘাটের কর্তৃপক্ষ বিআইডব্লিউটিএ, সরকারি ফেরি ও জাহাজ চালায় বিআইডব্লিউটিসি (কর্পোরেশন)।",
  "source": "Banglapedia BIWTA entry and Inland Water Transport Authority Ordinance 1958 on bdlaws (established 31 Oct 1958 Ordinance LXXV as East Pakistan authority, three-member authority 4 Nov 1958 with 37 officers, development maintenance and control of inland water transport and navigable waterways, 21 river ports and 380 launch terminals in older count, dredging unit 1991, chairman headed). Verified 2026-12-31."
@@ -21089,7 +21103,9 @@ const CHUNKS = [
   "স্বাস্থ্য অধিদপ্তর কোথায়",
   "sastho odhidoptor kothay",
   "স্বাস্থ্য অধিদপ্তর আর ঔষধ প্রশাসন পার্থক্য হাসপাতাল ওষুধ",
-  "sastho odhidoptor ar oushodh proshason parthokko hospital oshudh"
+  "sastho odhidoptor ar oushodh proshason parthokko hospital oshudh",
+    "স্বাস্থ্য অধিদপ্তর কবে প্রতিষ্ঠিত",
+   "ডিজিএইচএস কি"
  ],
  "text": "- স্বাস্থ্য অধিদপ্তর (ডিজিএইচএস/DGHS) স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীন প্রধান নির্বাহী অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, কার্যালয় ঢাকার মহাখালীতে। ওয়েবসাইট dghs.gov.bd, স্বাস্থ্য বাতায়ন ১৬২৬৩। কাজ: সারা দেশে সরকারি স্বাস্থ্যসেবা নিশ্চিত করা — মেডিকেল কলেজ হাসপাতাল থেকে উপজেলা স্বাস্থ্য কমপ্লেক্স ও কমিউনিটি ক্লিনিক পর্যন্ত ব্যবস্থাপনা, ইপিআই টিকাদানসহ রোগ নিয়ন্ত্রণ কর্মসূচি, স্বাস্থ্য তথ্য ব্যবস্থা।\n- ইতিহাস: সূত্রভেদে শুরুর সাল নিয়ে মতভেদ আছে; অধিদপ্তরের নিজস্ব পরিচিতি অনুযায়ী ১৯৫৮-তে স্বাস্থ্য পরিদপ্তর হিসেবে গঠিত, ১৯৮০-তে অধিদপ্তরে উন্নীত। ২৪ নভেম্বর ২০১৯-এর প্রজ্ঞাপনে চিকিৎসা শিক্ষা আলাদা অধিদপ্তরে (স্বাস্থ্য শিক্ষা অধিদপ্তর) যায়।\n- গুলিয়ে ফেলবেন না: হাসপাতাল ও স্বাস্থ্যসেবা স্বাস্থ্য অধিদপ্তরের, ওষুধের লাইসেন্স ঔষধ প্রশাসন অধিদপ্তরের (ডিজিডিএ), পরিবার পরিকল্পনা আলাদা অধিদপ্তরের। জরুরি প্রয়োজনে ৯৯৯।",
  "source": "DGHS official profile as reproduced in ministry listings (established as health directorate office 1958, upgraded to Directorate General 1980, Mohakhali Dhaka, ensures healthcare at all levels, manages services and implements policy, medical education separated by notification 24 Nov 2019, dghs.gov.bd, health call centre 16263). Verified 2026-12-31."
@@ -21108,7 +21124,10 @@ const CHUNKS = [
   "ইউজিসি কোথায়",
   "ugc kothay",
   "ইউজিসি আর শিক্ষা বোর্ড পার্থক্য বিশ্ববিদ্যালয় এসএসসি এইচএসসি",
-  "ugc ar shikkha board parthokko bishwabidyaloy ssc hsc"
+  "ugc ar shikkha board parthokko bishwabidyaloy ssc hsc",
+    "ইউজিসি কবে প্রতিষ্ঠিত",
+   "ugc kobe protisthito",
+   "ইউজিসি কি"
  ],
  "text": "- ইউজিসি (বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরী কমিশন) দেশের উচ্চশিক্ষার শীর্ষ সংবিধিবদ্ধ সংস্থা, শিক্ষা মন্ত্রণালয়ের অধীনে, কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট ugc.gov.bd। কাজ: সরকারি-বেসরকারি সব বিশ্ববিদ্যালয়ের সমন্বয় ও মান তদারকি, সরকারি বিশ্ববিদ্যালয়ে সরকারি অনুদান বরাদ্দ-বিতরণ, উচ্চশিক্ষার চাহিদা মূল্যায়ন ও উন্নয়ন পরিকল্পনা, সরকারকে পরামর্শ।\n- ইতিহাস: গঠিত রাষ্ট্রপতির আদেশ ১০ (১৯৭৩) অনুযায়ী, কার্যকর ধরা হয় ১৬ ডিসেম্বর ১৯৭২ থেকে; আদেশের তারিখ ১৫ ফেব্রুয়ারি ১৯৭৩। ২০১০-এ একে উচ্চশিক্ষা কমিশনে রূপ দেওয়ার ঘোষণা এলেও নাম এখনো ইউজিসিই আছে।\n- গুলিয়ে ফেলবেন না: বিশ্ববিদ্যালয় পর্যায় ইউজিসির, এসএসসি-এইচএসসি শিক্ষা বোর্ডগুলোর, ডিপ্লোমা কারিগরি শিক্ষা বোর্ডের (বিটিইবি)। কোনো বিশ্ববিদ্যালয় স্বীকৃত কিনা ভর্তির আগে CHECK OFFICIAL ugc.gov.bd।",
  "source": "University Grants Commission of Bangladesh Order 1973 on bdlaws (President Order No 10 of 1973 dated 15 Feb 1973 deemed effective 16 Dec 1972, assess university education needs, determine financial needs) and UGC profile (apex statutory body for public and private universities, Agargaon Dhaka, allocates government grants to public universities, ugc.gov.bd). Verified 2026-12-31."
@@ -21127,7 +21146,10 @@ const CHUNKS = [
   "বিটিইবি কোথায়",
   "bteb kothay",
   "বিটিইবি আর সাধারণ শিক্ষা বোর্ড পার্থক্য ডিপ্লোমা এসএসসি",
-  "bteb ar sadharan shikkha board parthokko diploma ssc"
+  "bteb ar sadharan shikkha board parthokko diploma ssc",
+    "ডিপ্লোমা সার্টিফিকেট কোন বোর্ড দেয়",
+   "কারিগরি শিক্ষা বোর্ড কবে চালু",
+   "বিটিইবি কি"
  ],
  "text": "- বিটিইবি (বাংলাদেশ কারিগরি শিক্ষা বোর্ড) শিক্ষা মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত বোর্ড, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে শেরেবাংলা নগরে। ওয়েবসাইট bteb.gov.bd। কাজ: এসএসসি (ভোকেশনাল), এইচএসসি (ভোকেশনাল), চার বছর মেয়াদি ডিপ্লোমা ইন ইঞ্জিনিয়ারিং, ডিপ্লোমা ইন এগ্রিকালচার ও ডিপ্লোমা ইন মেডিকেল টেকনোলজিসহ কারিগরি শিক্ষার পাঠ্যক্রম, অধিভুক্তি, ভর্তি, পরীক্ষা ও সনদ নিয়ন্ত্রণ। পলিটেকনিকের ডিপ্লোমা সনদ এই বোর্ডই দেয়।\n- ইতিহাস: পূর্ব পাকিস্তান কারিগরি শিক্ষা বোর্ড গঠিত হয় কারিগরি শিক্ষা আইন ১ (১৯৬৭) অনুযায়ী, বর্তমান রূপে কার্যকর জুন ১৯৬৯ থেকে; পুরনো আইন রহিত করে এখন বাংলাদেশ কারিগরি শিক্ষা বোর্ড আইন ২০১৮ কার্যকর।\n- গুলিয়ে ফেলবেন না: ডিপ্লোমা ও ভোকেশনাল বিটিইবির, সাধারণ এসএসসি-এইচএসসি আঞ্চলিক শিক্ষা বোর্ডের, বিশ্ববিদ্যালয় ইউজিসির আওতায়। ফলাফল ও ভর্তি CHECK OFFICIAL bteb.gov.bd।",
  "source": "BTEB official about page and Technical Education Act 1967 on bdlaws (East Pakistan Technical Education Board by Act No 1 of 1967, operative in present form June 1969, now Bangladesh Technical Education Board, HQ Sher-e-Bangla Nagar Agargaon, regulates SSC Vocational HSC Vocational and four-year diplomas, 1967 Act repealed by BTEB Act 2018). Verified 2026-12-31."
@@ -21146,7 +21168,9 @@ const CHUNKS = [
   "এনসিটিবি কোথায়",
   "nctb kothay",
   "এনসিটিবি আর শিক্ষা বোর্ড পার্থক্য বই পরীক্ষা",
-  "nctb ar shikkha board parthokko boi porikkha"
+  "nctb ar shikkha board parthokko boi porikkha",
+    "এনসিটিবি কবে গঠিত",
+   "এনসিটিবি কি"
  ],
  "text": "- এনসিটিবি (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড) শিক্ষা মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট nctb.gov.bd, এখান থেকে পাঠ্যবইয়ের পিডিএফ পাওয়া যায়। কাজ: প্রাক-প্রাথমিক থেকে উচ্চমাধ্যমিক পর্যন্ত শিক্ষাক্রম ও সিলেবাস তৈরি-সংশোধন, পাঠ্যবই প্রণয়ন-অনুমোদন ও বিতরণ ব্যবস্থা, শিক্ষক নির্দেশিকা তৈরি। ২০১০ সাল থেকে সরকার বছরের শুরুতে প্রাথমিক ও মাধ্যমিক শিক্ষার্থীদের বিনামূল্যে বই দেয়।\n- ইতিহাস: শিকড় ১৯৫৪-র পূর্ব পাকিস্তান স্কুল পাঠ্যপুস্তক বোর্ডে; ১৯৭১-এ বাংলাদেশ স্কুল পাঠ্যপুস্তক বোর্ড, ১৯৮১-তে জাতীয় শিক্ষাক্রম উন্নয়ন কেন্দ্র; ১৯৮৩-তে দুটি একীভূত হয়ে বর্তমান বোর্ড, জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড অধ্যাদেশ ৫৭ (২ অক্টোবর ১৯৮৩) অনুযায়ী, পরে আইন ২০১৮।\n- গুলিয়ে ফেলবেন না: বই ও শিক্ষাক্রম এনসিটিবির, এসএসসি-এইচএসসি পরীক্ষা ও ফল শিক্ষা বোর্ডগুলোর।",
  "source": "Banglapedia NCTB entry and NCTB Ordinance 1983 on bdlaws (East Pakistan School Textbook Board 1954, Bangladesh School Textbook Board 1971, National Curriculum Development Centre 1981, merged 1983 as National Curriculum and Textbook Board under Ordinance LVII of 2 Oct 1983, later Act 2018, curricula syllabi textbooks and teacher guides pre-university, nctb.gov.bd). Verified 2026-12-31."
@@ -21165,7 +21189,9 @@ const CHUNKS = [
   "ব্যানবেইস কোথায়",
   "banbeis kothay",
   "ব্যানবেইস আর বিবিএস পার্থক্য শিক্ষা পরিসংখ্যান জনশুমারি",
-  "banbeis ar bbs parthokko shikkha porisongkhan jonoshumari"
+  "banbeis ar bbs parthokko shikkha porisongkhan jonoshumari",
+    "ব্যানবেইস কবে প্রতিষ্ঠিত",
+   "ব্যানবেইস কি"
  ],
  "text": "- ব্যানবেইস (বাংলাদেশ শিক্ষাতথ্য ও পরিসংখ্যান ব্যুরো) শিক্ষা মন্ত্রণালয়ের অধীন সংযুক্ত অধিদপ্তর, কার্যালয় ঢাকার পলাশী-নীলক্ষেত সড়কে (১ সোনারগাঁও রোড)। ওয়েবসাইট banbeis.gov.bd। এটি শিক্ষা খাতের তথ্য সংগ্রহ-সংকলন-প্রকাশের একমাত্র সরকারি সংস্থা: মাধ্যমিক, উচ্চমাধ্যমিক ও বিশ্ববিদ্যালয় পর্যায়ের প্রতিষ্ঠান জরিপ, বার্ষিক শিক্ষা পরিসংখ্যান বই, শিক্ষাপ্রতিষ্ঠানের ডেটাবেস ও ইআইআইএন সংক্রান্ত তথ্য ব্যবস্থা এর কাজের মধ্যে পড়ে।\n- ইতিহাস: ড. মুহাম্মদ কুদরত-ই-খুদা শিক্ষা কমিশনের ১৯৭৪-এর প্রতিবেদনের সুপারিশে প্রতিষ্ঠা ১৯৭৭-এ; শুরু ধানমন্ডির ভাড়া বাসায়, পরে পলাশী-নীলক্ষেতে নিজস্ব ভবনে। দুটি বিভাগ: পরিসংখ্যান এবং ডকুমেন্টেশন-লাইব্রেরি-প্রকাশনা।\n- গুলিয়ে ফেলবেন না: শিক্ষা খাতের পরিসংখ্যান ব্যানবেইসের, জনশুমারি ও সার্বিক পরিসংখ্যান বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস)।",
  "source": "BANBEIS ministry profile and history records (established 1977 as attached department of Ministry of Education following Qudrat-e-Khoda Commission report 1974, only government organisation for educational information and statistics, started rented premises Dhanmondi moved to Palashi-Nilkhet 1 Sonargaon Road Dhaka-1205, statistics and documentation library publication divisions, annual education survey). Verified 2026-12-31."
