@@ -1,3 +1,28 @@
+## 2026-12-31 — Afternoon research batch (1320 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1308 -> 1320):
+  DGFP family planning directorate (programme nationalised 1965,
+  separate directorate Aug 1975, Kawran Bazar, DGHS guard), DSS
+  social services (1961, Agargaon Shamajseba Bhaban, allowances,
+  2 Jan National Social Services Day), DWA women affairs (1972
+  rehabilitation board roots, directorate 1984, upgraded Nov
+  1990), DSHE secondary and higher education (DPI upgraded
+  1981, 2025 split reports CHECK OFFICIAL), DPE primary
+  education (1981 after 1973 nationalisation), DME madrasa
+  education (1 Jul 2015, board and Qawmi guards), DTE technical
+  education (1960, Agargaon, BTEB guard, year dispute noted),
+  Department of Archaeology (1947, present name 1990, Agargaon
+  2006), Department of Public Libraries (central library 1958,
+  department 1984, Sufia Kamal Shahbagh, archives guard), PID
+  press information (amalgamated 1972, formation 1973,
+  accreditation), DIP immigration and passports (1962
+  directorate, separate department 1973, Agargaon), Bangladesh
+  Parjatan Corporation (President Order 143 of 27 Nov 1972,
+  work from 1 Jan 1973, petroleum BPC guard). Changing
+  fees/dates/status CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2026-12-31-pm/.
+
 ## 2026-12-31 — Morning research batch (1308 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1296 -> 1308):
