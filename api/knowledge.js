@@ -21195,6 +21195,234 @@ const CHUNKS = [
  ],
  "text": "- ব্যানবেইস (বাংলাদেশ শিক্ষাতথ্য ও পরিসংখ্যান ব্যুরো) শিক্ষা মন্ত্রণালয়ের অধীন সংযুক্ত অধিদপ্তর, কার্যালয় ঢাকার পলাশী-নীলক্ষেত সড়কে (১ সোনারগাঁও রোড)। ওয়েবসাইট banbeis.gov.bd। এটি শিক্ষা খাতের তথ্য সংগ্রহ-সংকলন-প্রকাশের একমাত্র সরকারি সংস্থা: মাধ্যমিক, উচ্চমাধ্যমিক ও বিশ্ববিদ্যালয় পর্যায়ের প্রতিষ্ঠান জরিপ, বার্ষিক শিক্ষা পরিসংখ্যান বই, শিক্ষাপ্রতিষ্ঠানের ডেটাবেস ও ইআইআইএন সংক্রান্ত তথ্য ব্যবস্থা এর কাজের মধ্যে পড়ে।\n- ইতিহাস: ড. মুহাম্মদ কুদরত-ই-খুদা শিক্ষা কমিশনের ১৯৭৪-এর প্রতিবেদনের সুপারিশে প্রতিষ্ঠা ১৯৭৭-এ; শুরু ধানমন্ডির ভাড়া বাসায়, পরে পলাশী-নীলক্ষেতে নিজস্ব ভবনে। দুটি বিভাগ: পরিসংখ্যান এবং ডকুমেন্টেশন-লাইব্রেরি-প্রকাশনা।\n- গুলিয়ে ফেলবেন না: শিক্ষা খাতের পরিসংখ্যান ব্যানবেইসের, জনশুমারি ও সার্বিক পরিসংখ্যান বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস)।",
  "source": "BANBEIS ministry profile and history records (established 1977 as attached department of Ministry of Education following Qudrat-e-Khoda Commission report 1974, only government organisation for educational information and statistics, started rented premises Dhanmondi moved to Palashi-Nilkhet 1 Sonargaon Road Dhaka-1205, statistics and documentation library publication divisions, annual education survey). Verified 2026-12-31."
+},
+{
+ "id": "health-dgfp-family-planning-directorate-bd",
+ "topic": "স্বাস্থ্য: পরিবার পরিকল্পনা অধিদপ্তর ডিজিএফপি জন্মনিয়ন্ত্রণ মা ও শিশু কারওয়ান বাজার ১৯৭৫",
+ "keywords": [
+  "পরিবার পরিকল্পনা অধিদপ্তর ডিজিএফপি কি কাজ করে",
+  "poribar porikolpona odhidoptor dgfp ki kaj kore",
+  "dgfp directorate general family planning bangladesh contraceptive maternal child health kawran bazar dgfp.gov.bd",
+  "পরিবার পরিকল্পনা অধিদপ্তর কবে গঠিত আগস্ট ১৯৭৫ আলাদা অধিদপ্তর",
+  "poribar porikolpona odhidoptor kobe gothito august 1975 alada odhidoptor",
+  "পরিবার পরিকল্পনা অধিদপ্তর কোথায়",
+  "poribar porikolpona odhidoptor kothay",
+  "ডিজিএফপি কোথায়",
+  "dgfp kothay",
+  "পরিবার পরিকল্পনা অধিদপ্তর আর স্বাস্থ্য অধিদপ্তর পার্থক্য",
+  "poribar porikolpona odhidoptor ar sastho odhidoptor parthokko"
+ ],
+ "text": "- পরিবার পরিকল্পনা অধিদপ্তর (ডিজিএফপি/DGFP) স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকার কারওয়ান বাজারে (৬ কাওরান বাজার সড়ক)। ওয়েবসাইট dgfp.gov.bd। কাজ: জন্মনিয়ন্ত্রণ পদ্ধতি ও সেবা পৌঁছে দেওয়া, মা ও শিশু স্বাস্থ্য, প্রজনন ও কিশোর স্বাস্থ্য, ইউনিয়ন স্বাস্থ্য ও পরিবার কল্যাণ কেন্দ্র এবং মাঠকর্মী পরিবার কল্যাণ সহকারীদের মাধ্যমে গ্রাম পর্যায়ে সেবা।\n- ইতিহাস: পরিবার পরিকল্পনা কর্মসূচি ১৯৬৫-তে সরকারি কর্মসূচি হিসেবে জাতীয় পর্যায়ে শুরু; আগস্ট ১৯৭৫-এ আলাদা পরিবার পরিকল্পনা অধিদপ্তর গঠিত হয়। ১৯৯৮-২০০৩-এ স্বাস্থ্যের সঙ্গে মাঠ পর্যায়ে একীভূত থাকার পর ১ জানুয়ারি ২০০৪ থেকে আবার আলাদা কাঠামো ফিরে আসে।\n- গুলিয়ে ফেলবেন না: জন্মনিয়ন্ত্রণ ও মা-শিশু সেবা এই অধিদপ্তরের, সাধারণ হাসপাতাল স্বাস্থ্য অধিদপ্তরের (ডিজিএইচএস)। সেবা ও পদ্ধতির প্রাপ্যতা CHECK OFFICIAL dgfp.gov.bd বা নিকটস্থ পরিবার কল্যাণ কেন্দ্রে।",
+ "source": "DGFP programme history phases and Daily Star roundtable by DGFP director (family planning nationalised 1965, board to full directorate by 1975, separate Directorate of Family Planning created August 1975, merged field level 1998-2003 and separated again 1 Jan 2004, FWA and Union Health and Family Welfare Centres, HQ 6 Kawran Bazar Road Dhaka, dgfp.gov.bd) plus BSS report on maternal child reproductive adolescent health mandate. Verified 2026-12-31."
+},
+{
+ "id": "gov-dss-social-services-department-bd",
+ "topic": "সরকারি: সমাজসেবা অধিদপ্তর ডিএসএস বয়স্ক বিধবা প্রতিবন্ধী ভাতা আগারগাঁও ১৯৬১",
+ "keywords": [
+  "সমাজসেবা অধিদপ্তর ডিএসএস কি কাজ করে ভাতা",
+  "somajseba odhidoptor dss ki kaj kore bhata",
+  "dss department of social services bangladesh old age widow disability allowance agargaon dss.gov.bd",
+  "সমাজসেবা অধিদপ্তর কবে প্রতিষ্ঠিত ১৯৬১ জাতীয় সমাজসেবা দিবস ২ জানুয়ারি",
+  "somajseba odhidoptor kobe protisthito 1961 jatiya somajseba dibos 2 january",
+  "সমাজসেবা অধিদপ্তর কোথায়",
+  "somajseba odhidoptor kothay",
+  "ডিএসএস কোথায়",
+  "dss kothay",
+  "বয়স্ক ভাতা কোন অধিদপ্তর দেয় সমাজসেবা",
+  "boyosko bhata kon odhidoptor dey somajseba"
+ ],
+ "text": "- সমাজসেবা অধিদপ্তর (ডিএসএস/DSS) সমাজকল্যাণ মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে সমাজসেবা ভবনে (ই-৮/বি-১, শেরেবাংলা নগর)। ওয়েবসাইট dss.gov.bd। কাজ: বয়স্ক, বিধবা ও প্রতিবন্ধী ভাতাসহ সামাজিক নিরাপত্তা কর্মসূচি, অনাথ ও সুবিধাবঞ্চিত শিশুদের সেবা, গ্রামীণ সমাজসেবা, প্রতিবন্ধী ব্যক্তিদের সেবা ও পুনর্বাসন। জেলা ও উপজেলা পর্যায়ে সমাজসেবা অফিস আছে — ভাতার আবেদন সাধারণত সেখান দিয়েই হয়।\n- ইতিহাস: প্রতিষ্ঠা ১৯৬১-তে তৎকালীন পূর্ব পাকিস্তান সরকারের অধীনে; সমাজসেবা ভবন উদ্বোধন ১৯৯৯-এ। ২ জানুয়ারি জাতীয় সমাজসেবা দিবস (মন্ত্রিপরিষদ বিভাগ ৪ জুন ২০১২-তে ঘোষণা করে)।\n- গুলিয়ে ফেলবেন না: ভাতা ও সামাজিক সুরক্ষা সমাজসেবা অধিদপ্তরের, মহিলা বিষয়ক অধিদপ্তর আলাদা। ভাতার পরিমাণ, যোগ্যতা ও আবেদনের সময় CHECK OFFICIAL dss.gov.bd বা উপজেলা সমাজসেবা অফিসে।",
+ "source": "DSS service profile and department history (commenced 1961 under Ministry of Social Welfare, HQ E-8/B-1 Agargaon Sher-e-Bangla Nagar Dhaka-1207, Shamajseba Bhaban inaugurated 1999, 2 January declared National Social Services Day by Cabinet Division 4 June 2012, social safety net for elderly widows orphans and persons with disabilities, dss.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "gov-dwa-women-affairs-department-bd",
+ "topic": "সরকারি: মহিলা বিষয়ক অধিদপ্তর ডিডব্লিউএ নারী প্রশিক্ষণ ভিজিডি এসকাটন ১৯৮৪ ১৯৯০",
+ "keywords": [
+  "মহিলা বিষয়ক অধিদপ্তর ডিডব্লিউএ কি কাজ করে",
+  "mohila bishoyok odhidoptor dwa ki kaj kore",
+  "dwa department of women affairs bangladesh women training vgd eskaton dwa.gov.bd",
+  "মহিলা বিষয়ক অধিদপ্তর ইতিহাস ১৯৮৪ অধিদপ্তর ১৯৯০ বিভাগ",
+  "mohila bishoyok odhidoptor itihas 1984 odhidoptor 1990 bibhag",
+  "মহিলা বিষয়ক অধিদপ্তর কোথায়",
+  "mohila bishoyok odhidoptor kothay",
+  "ডিডব্লিউএ কোথায়",
+  "dwa kothay",
+  "নারীদের সরকারি প্রশিক্ষণ কোন অধিদপ্তর মহিলা বিষয়ক",
+  "narider sorkari proshikkhon kon odhidoptor mohila bishoyok"
+ ],
+ "text": "- মহিলা বিষয়ক অধিদপ্তর (ডিডব্লিউএ/DWA) নারী ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dwa.gov.bd। কাজ: নারীর আর্থসামাজিক উন্নয়ন, দরিদ্র নারীদের প্রশিক্ষণ ও আয়বর্ধক কর্মসূচি (ভিজিডিসহ), নারী নির্যাতন প্রতিরোধে সহায়তা ও কাউন্সেলিং, ডে-কেয়ার সেন্টার পরিচালনা। জেলা ও উপজেলা পর্যায়ে মহিলা বিষয়ক অফিস আছে।\n- ইতিহাস: শিকড় ১৯৭২-এর বাংলাদেশ মহিলা পুনর্বাসন বোর্ডে; মহিলা বিষয়ক অধিদপ্তর গঠিত ১৯৮৪-তে, নভেম্বর ১৯৯০-এ সরকার এর মর্যাদা উন্নীত করে বর্তমান অধিদপ্তর করে। তাই শুধু ১৯৭২ সালকে এই অধিদপ্তরের প্রতিষ্ঠা বলা ঠিক নয়।\n- গুলিয়ে ফেলবেন না: নারী উন্নয়ন কর্মসূচি এই অধিদপ্তরের, ভাতা সমাজসেবা অধিদপ্তরের, শিশুদের একাডেমি বাংলাদেশ শিশু একাডেমি আলাদা। নির্যাতনের শিকার হলে জাতীয় হেল্পলাইন ১০৯। কর্মসূচিতে ভর্তি CHECK OFFICIAL dwa.gov.bd বা উপজেলা মহিলা বিষয়ক অফিসে।",
+ "source": "Gender background report and department history summaries (first Women Affairs Directorate 1976 merged 1978, Directorate created following 1982 Martial Law Committee recommendation and came into existence 1984, upgraded to Department of Women Affairs November 1990, roots in 1972 Women Rehabilitation Board, under Ministry of Women and Children Affairs, training day care and anti-violence counselling, dwa.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "edu-dshe-secondary-higher-education-directorate-bd",
+ "topic": "শিক্ষা: মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর ডিএসএইচই স্কুল কলেজ শিক্ষক এমপিও ১৯৮১",
+ "keywords": [
+  "মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর ডিএসএইচই কি কাজ করে",
+  "madhyamik o ucchoshikkha odhidoptor dshe ki kaj kore",
+  "dshe directorate secondary higher education bangladesh school college teacher mpo dshe.gov.bd",
+  "মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর কবে গঠিত ১৯৮১ জনশিক্ষা পরিচালক",
+  "madhyamik o ucchoshikkha odhidoptor kobe gothito 1981 jonoshikkha porichalok",
+  "ডিএসএইচই কোথায়",
+  "dshe kothay",
+  "মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর কোথায়",
+  "madhyamik o ucchoshikkha odhidoptor kothay",
+  "স্কুল কলেজ শিক্ষক এমপিও কোন অধিদপ্তর মাধ্যমিক উচ্চশিক্ষা",
+  "school college shikkhok mpo kon odhidoptor madhyamik ucchoshikkha"
+ ],
+ "text": "- মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর (ডিএসএইচই/DSHE) শিক্ষা মন্ত্রণালয়ের অধীন অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dshe.gov.bd। কাজ: মাধ্যমিক ও উচ্চমাধ্যমিক বিদ্যালয় এবং কলেজ পর্যায়ের প্রতিষ্ঠান প্রশাসন ও তদারকি, সরকারি স্কুল-কলেজের শিক্ষক ব্যবস্থাপনা, বেসরকারি শিক্ষকদের এমপিও সংক্রান্ত কাজ, শিক্ষা প্রতিষ্ঠানের স্বীকৃতি ও মান উন্নয়নে ভূমিকা।\n- ইতিহাস: শিকড় ব্রিটিশ আমলের জনশিক্ষা পরিচালকের কার্যালয়ে (ডিপিআই); ১৯৮১-তে ডিপিআই উন্নীত হয়ে মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর হয়। ২০২৫-এ একে আলাদা মাধ্যমিক শিক্ষা অধিদপ্তর ও কলেজ শিক্ষা অধিদপ্তরে ভাগের খবর প্রকাশিত হয়েছে — বর্তমান কাঠামো CHECK OFFICIAL dshe.gov.bd।\n- গুলিয়ে ফেলবেন না: স্কুল-কলেজ প্রশাসন এই অধিদপ্তরের, এসএসসি-এইচএসসি পরীক্ষা শিক্ষা বোর্ডগুলোর, প্রাথমিক শিক্ষা আলাদা অধিদপ্তরের (ডিপিই), বিশ্ববিদ্যালয় ইউজিসির আওতায়।",
+ "source": "Teachers Portal gov.bd history of secondary and higher education (Woods Despatch 1854 proposed DPI, office of Director of Public Instruction upgraded as Directorate of Secondary and Higher Education in 1981, under Ministry of Education headed by Director General, controls secondary higher secondary and tertiary institutions) plus Oct 2025 reports of split into Directorate of Secondary Education and Directorate of College Education marked CHECK OFFICIAL. Verified 2026-12-31."
+},
+{
+ "id": "edu-dpe-primary-education-directorate-bd",
+ "topic": "শিক্ষা: প্রাথমিক শিক্ষা অধিদপ্তর ডিপিই সরকারি প্রাথমিক বিদ্যালয় শিক্ষক ১৯৮১ মিরপুর",
+ "keywords": [
+  "প্রাথমিক শিক্ষা অধিদপ্তর ডিপিই কি কাজ করে",
+  "prathomik shikkha odhidoptor dpe ki kaj kore",
+  "dpe directorate primary education bangladesh government primary school teachers established 1981 dpe.gov.bd",
+  "প্রাথমিক শিক্ষা অধিদপ্তর কবে প্রতিষ্ঠিত ১৯৮১ জাতীয়করণ ১৯৭৩",
+  "prathomik shikkha odhidoptor kobe protisthito 1981 jatiyokoron 1973",
+  "ডিপিই কোথায়",
+  "dpe kothay",
+  "প্রাথমিক শিক্ষা অধিদপ্তর কোথায়",
+  "prathomik shikkha odhidoptor kothay",
+  "সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক নিয়োগ কোন অধিদপ্তর ডিপিই",
+  "sorkari prathomik bidyaloyer shikkhok niyog kon odhidoptor dpe"
+ ],
+ "text": "- প্রাথমিক শিক্ষা অধিদপ্তর (ডিপিই/DPE) প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dpe.gov.bd। কাজ: সরকারি প্রাথমিক বিদ্যালয়ের প্রশাসন ও তদারকি, প্রাথমিক শিক্ষক নিয়োগ-বদলি-প্রশিক্ষণ ব্যবস্থাপনা, উপবৃত্তিসহ প্রাথমিক শিক্ষা কর্মসূচি বাস্তবায়ন। বিভাগ, জেলা ও উপজেলা পর্যায়ে প্রাথমিক শিক্ষা অফিস আছে।\n- ইতিহাস: ১৯৭৩-এ প্রায় ৩৭ হাজার প্রাথমিক বিদ্যালয় জাতীয়করণের পর সেগুলো পরিচালনার জন্য ১৯৮১-তে প্রাথমিক শিক্ষা অধিদপ্তর প্রতিষ্ঠিত হয়; ২০১৩-তে আরও প্রায় ২৬ হাজার বিদ্যালয় জাতীয়করণ হয়।\n- গুলিয়ে ফেলবেন না: প্রাথমিক (১ম-৫ম শ্রেণি) এই অধিদপ্তরের, মাধ্যমিক ও উচ্চশিক্ষা আলাদা অধিদপ্তরের, পাঠ্যবই এনসিটিবির। শিক্ষক নিয়োগের বিজ্ঞপ্তি CHECK OFFICIAL dpe.gov.bd।",
+ "source": "BANSDOC gov.bd education diagnostic and DPE history reports (Directorate of Primary Education created 1981 as independent organisation headed by Director General, controls coordinates and regulates field administration, 37 thousand primary schools nationalised 1973 under Primary Education Taking Over Act 1974, 26 thousand more nationalised 2013, under Ministry of Primary and Mass Education, dpe.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "edu-dme-madrasa-education-directorate-bd",
+ "topic": "শিক্ষা: মাদ্রাসা শিক্ষা অধিদপ্তর ডিএমই আলিয়া মাদ্রাসা এমপিও ১ জুলাই ২০১৫",
+ "keywords": [
+  "মাদ্রাসা শিক্ষা অধিদপ্তর ডিএমই কি কাজ করে",
+  "madrasa shikkha odhidoptor dme ki kaj kore",
+  "dme directorate madrasa education bangladesh alia madrasa teacher mpo established 1 july 2015 dme.gov.bd",
+  "মাদ্রাসা শিক্ষা অধিদপ্তর কবে প্রতিষ্ঠিত ১ জুলাই ২০১৫",
+  "madrasa shikkha odhidoptor kobe protisthito 1 july 2015",
+  "ডিএমই কোথায়",
+  "dme kothay",
+  "মাদ্রাসা শিক্ষা অধিদপ্তর কোথায়",
+  "madrasa shikkha odhidoptor kothay",
+  "আলিয়া মাদ্রাসার শিক্ষক এমপিও কোন অধিদপ্তর মাদ্রাসা শিক্ষা",
+  "alia madrasar shikkhok mpo kon odhidoptor madrasa shikkha"
+ ],
+ "text": "- মাদ্রাসা শিক্ষা অধিদপ্তর (ডিএমই/DME) শিক্ষা মন্ত্রণালয়ের কারিগরি ও মাদ্রাসা শিক্ষা বিভাগের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dme.gov.bd। কাজ: আলিয়া মাদ্রাসাগুলোর প্রশাসন ও তদারকি, মাদ্রাসা শিক্ষকদের এমপিও ও বদলি নীতিসহ ব্যবস্থাপনা, মাদ্রাসা শিক্ষার মান উন্নয়ন।\n- ইতিহাস: আগে মাদ্রাসা শিক্ষা দেখত মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর; আলাদা মাদ্রাসা শিক্ষা অধিদপ্তর প্রতিষ্ঠিত হয় ১ জুলাই ২০১৫-তে। ২০১৬-তে শিক্ষা মন্ত্রণালয় দুই বিভাগে ভাগ হলে এটি কারিগরি ও মাদ্রাসা শিক্ষা বিভাগের অধীনে আসে।\n- গুলিয়ে ফেলবেন না: মাদ্রাসা প্রশাসন এই অধিদপ্তরের, দাখিল-আলিম পরীক্ষা ও সনদ বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ডের, কওমি মাদ্রাসা এই অধিদপ্তরের আওতায় নয়। এমপিও ও বদলির নিয়ম CHECK OFFICIAL dme.gov.bd।",
+ "source": "Directorate of Madrasa Education history and Financial Express 2014 report (established 1 July 2015, previously madrasa education supervised by DSHE, gazette 13 Feb 2014 creating about 50 posts including Director General, under Technical and Madrasah Education Division formed 30 Nov 2016, oversees alia madrasas, dme.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "edu-dte-technical-education-directorate-bd",
+ "topic": "শিক্ষা: কারিগরি শিক্ষা অধিদপ্তর ডিটিই পলিটেকনিক টেকনিক্যাল স্কুল কলেজ আগারগাঁও ১৯৬০",
+ "keywords": [
+  "কারিগরি শিক্ষা অধিদপ্তর ডিটিই কি কাজ করে পলিটেকনিক",
+  "karigori shikkha odhidoptor dte ki kaj kore polytechnic",
+  "dte directorate technical education bangladesh polytechnic technical school college agargaon techedu.gov.bd",
+  "কারিগরি শিক্ষা অধিদপ্তর কবে প্রতিষ্ঠিত ১৯৬০",
+  "karigori shikkha odhidoptor kobe protisthito 1960",
+  "ডিটিই কোথায়",
+  "dte kothay",
+  "কারিগরি শিক্ষা অধিদপ্তর কোথায়",
+  "karigori shikkha odhidoptor kothay",
+  "কারিগরি শিক্ষা অধিদপ্তর আর বিটিইবি পার্থক্য প্রশাসন পরীক্ষা",
+  "karigori shikkha odhidoptor ar bteb parthokko proshason porikkha"
+ ],
+ "text": "- কারিগরি শিক্ষা অধিদপ্তর (ডিটিই/DTE) শিক্ষা মন্ত্রণালয়ের কারিগরি ও মাদ্রাসা শিক্ষা বিভাগের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে (এফ-৪/বি, শেরেবাংলা নগর)। ওয়েবসাইট techedu.gov.bd। কাজ: সরকারি পলিটেকনিক ইনস্টিটিউট, টেকনিক্যাল স্কুল ও কলেজ এবং ইঞ্জিনিয়ারিং কলেজের প্রশাসন, শিক্ষক-কর্মচারী ব্যবস্থাপনা, কারিগরি শিক্ষার সম্প্রসারণ ও উন্নয়ন প্রকল্প।\n- ইতিহাস: প্রতিষ্ঠা ১৯৬০-এ, তখন বাংলাদেশ পাকিস্তানের অংশ; মাত্র পাঁচটি কারিগরি প্রতিষ্ঠান নিয়ে যাত্রা শুরু বলে উল্লেখ আছে। একটি সূত্রে (বাংলাপিডিয়ার টিভিইটি নিবন্ধে) ১৯৮০ সালও পাওয়া যায়, তাই প্রতিষ্ঠার সালে মতভেদ আছে — বেশিরভাগ সূত্র ১৯৬০ বলে।\n- গুলিয়ে ফেলবেন না: প্রতিষ্ঠান প্রশাসন এই অধিদপ্তরের, ডিপ্লোমা-ভোকেশনালের পাঠ্যক্রম পরীক্ষা ও সনদ কারিগরি শিক্ষা বোর্ডের (বিটিইবি)। ভর্তির তথ্য CHECK OFFICIAL techedu.gov.bd।",
+ "source": "UNESCO TVET profile and DTE institutional profile (Directorate of Technical Education established 1960 under Ministry of Education, HQ F-4/B Agargaon Administrative Area Sher-e-Bangla Nagar Dhaka-1207, responsible for polytechnic institutes technical schools and colleges and engineering colleges, human resource management development and academic supervision, techedu.gov.bd; Banglapedia TVET entry gives 1980 so year is disputed). Verified 2026-12-31."
+},
+{
+ "id": "culture-archaeology-department-bd",
+ "topic": "সংস্কৃতি: প্রত্নতত্ত্ব অধিদপ্তর প্রাচীন নিদর্শন সংরক্ষণ খনন আগারগাঁও ১৯৪৭ ১৯৯০",
+ "keywords": [
+  "প্রত্নতত্ত্ব অধিদপ্তর কি কাজ করে প্রাচীন নিদর্শন সংরক্ষণ",
+  "protnototto odhidoptor ki kaj kore prachin nidorshon songrokkhon",
+  "department of archaeology bangladesh heritage sites excavation conservation agargaon archaeology.gov.bd",
+  "প্রত্নতত্ত্ব অধিদপ্তর ইতিহাস ১৯৪৭ বর্তমান নাম ১৯৯০ আগারগাঁও ২০০৬",
+  "protnototto odhidoptor itihas 1947 bortoman nam 1990 agargaon 2006",
+  "প্রত্নতত্ত্ব অধিদপ্তর কোথায়",
+  "protnototto odhidoptor kothay",
+  "পুরনো স্থাপনা সংরক্ষণ কোন অধিদপ্তর প্রত্নতত্ত্ব",
+  "purono sthapona songrokkhon kon odhidoptor protnototto",
+  "প্রত্নতত্ত্ব অধিদপ্তর আর জাতীয় জাদুঘর পার্থক্য",
+  "protnototto odhidoptor ar jatiya jadughor parthokko"
+ ],
+ "text": "- প্রত্নতত্ত্ব অধিদপ্তর সংস্কৃতি বিষয়ক মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার আগারগাঁও প্রশাসনিক এলাকায় (এফ-৪/এ, শেরেবাংলা নগর)। ওয়েবসাইট archaeology.gov.bd। কাজ: দেশের প্রাচীন নিদর্শন ও ঐতিহাসিক স্থাপনা খুঁজে বের করা, খনন, সংরক্ষণ ও রক্ষণাবেক্ষণ, সাইট জাদুঘর পরিচালনা। এর অধীনে পাঁচ শতাধিক সংরক্ষিত ঐতিহ্য স্থান আছে বলে উল্লেখ পাওয়া যায়, বর্তমান সংখ্যা CHECK OFFICIAL।\n- ইতিহাস: শিকড় ১৮৬১-র আর্কিওলজিক্যাল সার্ভে অব ইন্ডিয়ায়; এই অঞ্চলের প্রত্নতত্ত্ব বিভাগ প্রতিষ্ঠা ১৯৪৭-এ, প্রথম অফিস রাজশাহীর বরেন্দ্র গবেষণা জাদুঘরে। স্বাধীনতার পর নাম ছিল প্রত্নতত্ত্ব ও জাদুঘর অধিদপ্তর, ১৯৯০-এ বর্তমান নাম প্রত্নতত্ত্ব অধিদপ্তর, ২০০৬-এ আগারগাঁওয়ে স্থানান্তর।\n- গুলিয়ে ফেলবেন না: ঐতিহ্য স্থান ও খনন এই অধিদপ্তরের, ঢাকার জাতীয় জাদুঘর আলাদা প্রতিষ্ঠান।",
+ "source": "Banglapedia Department of Archaeology entry (established 1947, first office Varendra Research Museum Rajshahi then shifted Dhaka, Department of Archaeology and Museums autonomous 1972, renamed Department of Archaeology 1990, shifted Agargaon Administrative Area Sher-e-Bangla Nagar 2006, search unearthing preservation and protection of ancient remains, archaeology.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "culture-public-libraries-department-bd",
+ "topic": "সংস্কৃতি: গণগ্রন্থাগার অধিদপ্তর সুফিয়া কামাল জাতীয় গণগ্রন্থাগার শাহবাগ জেলা গ্রন্থাগার ১৯৮৪",
+ "keywords": [
+  "গণগ্রন্থাগার অধিদপ্তর কি কাজ করে জেলা গ্রন্থাগার",
+  "gonogronthagar odhidoptor ki kaj kore jela gronthagar",
+  "department of public libraries bangladesh sufia kamal national public library shahbagh district libraries publiclibrary.gov.bd",
+  "গণগ্রন্থাগার অধিদপ্তর কবে গঠিত ১৯৮৪ কেন্দ্রীয় গণগ্রন্থাগার ১৯৫৮",
+  "gonogronthagar odhidoptor kobe gothito 1984 kendriya gonogronthagar 1958",
+  "গণগ্রন্থাগার অধিদপ্তর কোথায়",
+  "gonogronthagar odhidoptor kothay",
+  "সুফিয়া কামাল জাতীয় গণগ্রন্থাগার কোথায় শাহবাগ",
+  "sufia kamal jatiya gonogronthagar kothay shahbagh",
+  "গণগ্রন্থাগার অধিদপ্তর আর জাতীয় গ্রন্থাগার পার্থক্য",
+  "gonogronthagar odhidoptor ar jatiya gronthagar parthokko"
+ ],
+ "text": "- গণগ্রন্থাগার অধিদপ্তর সংস্কৃতি বিষয়ক মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর। এটি দেশের সরকারি গণগ্রন্থাগার ব্যবস্থা পরিচালনা করে — প্রতিটি জেলায় সরকারি গণগ্রন্থাগারসহ। এর কেন্দ্র ঢাকার শাহবাগের সুফিয়া কামাল জাতীয় গণগ্রন্থাগার (১০ কাজী নজরুল ইসলাম অ্যাভিনিউ), দেশের সবচেয়ে বড় গণগ্রন্থাগার। ওয়েবসাইট publiclibrary.gov.bd।\n- ইতিহাস: ঢাকা কেন্দ্রীয় গণগ্রন্থাগারের ভিত্তি ১৯৫৪-তে, জনসাধারণের জন্য খোলে ২২ মার্চ ১৯৫৮-তে ১০,০৪০ বই নিয়ে; ১৯৭৮-এ শাহবাগের ভবনে সরে আসে। জেলা পর্যায়ের গ্রন্থাগার পরিচালনার জন্য গণগ্রন্থাগার অধিদপ্তর গঠিত হয় ১৯৮৪-তে (কোনো কোনো সূত্রে ১৯৮৩)। শাহবাগের পুরনো ভবন ভেঙে নতুন ভবন নির্মাণাধীন — পুনরায় খোলার তারিখ CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: সাধারণ পাঠকের গণগ্রন্থাগার এই অধিদপ্তরের, জাতীয় গ্রন্থাগার ও জাতীয় আর্কাইভস (আগারগাঁও) আলাদা — সেখানে সরকারি নথি ও প্রকাশনা সংরক্ষণ হয়।",
+ "source": "Banglapedia Library entry and Sufia Kamal National Public Library history (foundation 1954, opened to public 22 March 1958 with 10040 books, moved Shahbagh 1978, Department of Public Libraries established 1984 with central library as headquarters per Banglapedia, some reports say 1983, largest public library at 10 Kazi Nazrul Islam Avenue Shahbagh, district government public libraries under it, publiclibrary.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "gov-pid-press-information-department-bd",
+ "topic": "সরকারি: তথ্য অধিদফতর পিআইডি সরকারি সংবাদ হ্যান্ডআউট প্রেস অ্যাক্রেডিটেশন সচিবালয় ১৯৭৩",
+ "keywords": [
+  "তথ্য অধিদফতর পিআইডি কি কাজ করে সরকারি সংবাদ",
+  "tathya odhidoptor pid ki kaj kore sorkari songbad",
+  "pid press information department bangladesh government handout press accreditation secretariat pressinform.gov.bd",
+  "তথ্য অধিদফতর কবে গঠিত ১৯৭৩ কেন্দ্রীয় প্রাদেশিক একীভূত ১৯৭২",
+  "tathya odhidoptor kobe gothito 1973 kendriya pradeshik ekibhuto 1972",
+  "পিআইডি কোথায়",
+  "pid kothay",
+  "তথ্য অধিদফতর কোথায়",
+  "tathya odhidoptor kothay",
+  "সাংবাদিক প্রেস কার্ড অ্যাক্রেডিটেশন কোন অধিদফতর পিআইডি",
+  "sangbadik press card accreditation kon odhidoptor pid"
+ ],
+ "text": "- তথ্য অধিদফতর (পিআইডি/PID) তথ্য ও সম্প্রচার মন্ত্রণালয়ের অধীন সরকারি অধিদফতর, প্রধান তথ্য কর্মকর্তার নেতৃত্বে, কার্যালয় ঢাকার বাংলাদেশ সচিবালয় এলাকায়। ওয়েবসাইট pressinform.gov.bd। কাজ: সরকারের নীতি, সিদ্ধান্ত ও উন্নয়ন কর্মকাণ্ডের তথ্য হ্যান্ডআউট ও ছবির মাধ্যমে সংবাদমাধ্যমে পৌঁছে দেওয়া, সাংবাদিকদের প্রেস অ্যাক্রেডিটেশন কার্ড, সরকারি অনুষ্ঠানের সংবাদ কভারেজ সমন্বয়। এটি ছুটির দিনেও খোলা থাকে বলে উল্লেখ আছে।\n- ইতিহাস: শিকড় পূর্ব পাকিস্তান আমলের আঞ্চলিক তথ্য অফিসে; স্বাধীনতার পর ১৯৭২-এ কেন্দ্রীয় ও প্রাদেশিক অফিস একীভূত হয়, গঠন সাল হিসেবে সাধারণত ১৯৭৩ উল্লেখ করা হয়। ১৯৮৪-তে গবেষণা ও তথ্য সংরক্ষণ বিভাগ এর সঙ্গে একীভূত হয়।\n- গুলিয়ে ফেলবেন না: সরকারি সংবাদ প্রচার এই অধিদফতরের, রাষ্ট্রীয় সংবাদ সংস্থা বাংলাদেশ সংবাদ সংস্থা (বাসস) আলাদা, চলচ্চিত্র ও প্রকাশনা অধিদপ্তরও আলাদা।",
+ "source": "PID institutional history summaries (existed in East Pakistan era, central and provincial offices amalgamated under PID in 1972 with full work from then, formation commonly listed 1973, Research and Information Preservation merged 1984 on Enam Committee suggestion, disseminates government activities policy and development plans through press handouts, press accreditation, pressinform.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "gov-dip-immigration-passports-department-bd",
+ "topic": "সরকারি: ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর ডিআইপি পাসপোর্ট অফিস আগারগাঁও ১৯৭৩ ১৯৬২",
+ "keywords": [
+  "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর ডিআইপি কি কাজ করে",
+  "immigration o passport odhidoptor dip ki kaj kore",
+  "dip department immigration passports bangladesh passport office agargaon established 1973 dip.gov.bd",
+  "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর কবে প্রতিষ্ঠিত ১৯৭৩ ১৯৬২ অধিদপ্তর",
+  "immigration o passport odhidoptor kobe protisthito 1973 1962 odhidoptor",
+  "ডিআইপি কোথায়",
+  "dip kothay",
+  "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর কোথায়",
+  "immigration o passport odhidoptor kothay",
+  "পাসপোর্ট অফিস কোন অধিদপ্তরের অধীনে ইমিগ্রেশন পাসপোর্ট",
+  "passport office kon odhidoptorer odhine immigration passport"
+ ],
+ "text": "- ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর (ডিআইপি/DIP) স্বরাষ্ট্র মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট dip.gov.bd, ই-পাসপোর্টের জন্য epassport.gov.bd। কাজ: বাংলাদেশি নাগরিকদের পাসপোর্ট ইস্যু, বিদেশিদের ভিসা সংক্রান্ত কাজ, সারা দেশে বিভাগীয় পাসপোর্ট ও ভিসা অফিস এবং আঞ্চলিক পাসপোর্ট অফিস পরিচালনা।\n- ইতিহাস: যাত্রা শুরু ১৯৬২-তে অধিদপ্তর হিসেবে ঢাকা, চট্টগ্রাম, সিলেট, রাজশাহী ও খুলনা অফিস নিয়ে; মুক্তিযুদ্ধের পর ১৯৭৩-এ আলাদা অধিদপ্তর হিসেবে প্রতিষ্ঠিত। ২০১০-এ মেশিন রিডেবল পাসপোর্ট (এমআরপি), জানুয়ারি ২০২০-তে ই-পাসপোর্ট চালু হয়।\n- গুলিয়ে ফেলবেন না: পাসপোর্ট এই অধিদপ্তরের, বিদেশে কাজের অনুমতি ও জনশক্তি রপ্তানি বিএমইটির, জাতীয় পরিচয়পত্র নির্বাচন কমিশনের। ফি ও আবেদন CHECK OFFICIAL epassport.gov.bd।",
+ "source": "DIP official history as reproduced in institutional profiles (started as Directorate in 1962 with Dhaka zonal and regional offices in Dhaka Chattogram Sylhet Rajshahi Khulna, established as separate Department of Immigration and Passports in 1973 after Liberation War, organogram upgraded 1981 1998 2001, machine readable passport from 2010, HQ Agargaon Dhaka under Ministry of Home Affairs, dip.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "tourism-parjatan-corporation-bpc-bd",
+ "topic": "পর্যটন: বাংলাদেশ পর্যটন করপোরেশন বিপিসি সরকারি হোটেল মোটেল রাষ্ট্রপতির আদেশ ১৪৩ ১৯৭২",
+ "keywords": [
+  "বাংলাদেশ পর্যটন করপোরেশন বিপিসি কি কাজ করে সরকারি হোটেল",
+  "bangladesh porjoton corporation bpc ki kaj kore sorkari hotel",
+  "bpc bangladesh parjatan corporation tourism hotels motels presidential order 143 1972 parjatan.gov.bd",
+  "পর্যটন করপোরেশন কবে প্রতিষ্ঠিত ২৭ নভেম্বর ১৯৭২ আদেশ ১৪৩ কাজ শুরু ১৯৭৩",
+  "porjoton corporation kobe protisthito 27 november 1972 adesh 143 kaj shuru 1973",
+  "পর্যটন করপোরেশন কোথায়",
+  "porjoton corporation kothay",
+  "বিপিসি পর্যটন কোথায়",
+  "bpc porjoton kothay",
+  "পর্যটন করপোরেশন আর পেট্রোলিয়াম করপোরেশন বিপিসি পার্থক্য",
+  "porjoton corporation ar petroleum corporation bpc parthokko"
+ ],
+ "text": "- বাংলাদেশ পর্যটন করপোরেশন (বিপিসি/BPC) বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সরকারি সংস্থা, দেশের জাতীয় পর্যটন সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট parjatan.gov.bd। কাজ: পর্যটন প্রচার ও উন্নয়ন, পর্যটন অবকাঠামো তৈরি, সারা দেশে সরকারি হোটেল-মোটেল-রেস্তোরাঁ ও পর্যটন সুবিধা পরিচালনা, জাতীয় হোটেল ও পর্যটন প্রশিক্ষণ ইনস্টিটিউটের মাধ্যমে জনবল প্রশিক্ষণ।\n- ইতিহাস: প্রতিষ্ঠা রাষ্ট্রপতির আদেশ ১৪৩ (১৯৭২) অনুযায়ী, ২৭ নভেম্বর ১৯৭২; কার্যক্রম শুরু ১ জানুয়ারি ১৯৭৩।\n- গুলিয়ে ফেলবেন না: পর্যটনের বিপিসি আর জ্বালানি তেলের বাংলাদেশ পেট্রোলিয়াম করপোরেশন (বিপিসি) সম্পূর্ণ আলাদা দুটি সংস্থা, শুধু সংক্ষেপ এক। হোটেল বুকিং ও ভাড়া CHECK OFFICIAL parjatan.gov.bd বা hotels.gov.bd।",
+ "source": "Bangladesh Parjatan Corporation Order 1972 on bdlaws and BPC official about page (President Order No 143 of 27 Nov 1972 establishing corporation for promotion better operation and development of tourism, functions commenced 1 Jan 1973, head office Dhaka, hotels motels restaurants and tourist facilities, National Hotel and Tourism Training Institute 1974, parjatan.gov.bd). Verified 2026-12-31."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
