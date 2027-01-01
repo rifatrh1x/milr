@@ -21651,6 +21651,234 @@ const CHUNKS = [
  ],
  "text": "- সীমা আগে: বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি (বিডিআরসিএস/BDRCS) সরকারি অধিদপ্তর নয়, সাধারণ এনজিওও নয় — এটি আন্তর্জাতিক রেড ক্রস ও রেড ক্রিসেন্ট আন্দোলনের জাতীয় সোসাইটি, মানবিক কাজে সরকারের সহায়ক সংস্থা হিসেবে আইন দ্বারা স্বীকৃত।\n- জাতীয় সদর দপ্তর ঢাকার বড় মগবাজারে রেড ক্রিসেন্ট সড়কে (৬৮৪-৬৮৬)। ওয়েবসাইট bdrcs.org। সারা দেশে ৬৮টি ইউনিট (৬৪ জেলায় ও ৪টি নগর ইউনিট)। কাজ: বন্যা-ঘূর্ণিঝড়সহ দুর্যোগে ত্রাণ ও উদ্ধার সহায়তা, ঘূর্ণিঝড় প্রস্তুতি কর্মসূচির (সিপিপি) স্বেচ্ছাসেবী কার্যক্রম, রক্ত কেন্দ্র ও স্বেচ্ছা রক্তদান, হাসপাতাল ও মা-শিশু স্বাস্থ্যসেবা, প্রাথমিক চিকিৎসা প্রশিক্ষণ।\n- ইতিহাস: রাষ্ট্রপতির আদেশ ২৬ (১৯৭৩) অনুযায়ী ৩১ মার্চ ১৯৭৩-এ বাংলাদেশ রেড ক্রস সোসাইটি গঠিত হয়, ১৬ ডিসেম্বর ১৯৭১ থেকে কার্যকর ধরে। ৪ এপ্রিল ১৯৮৮-তে ২৫ নং আইনে নাম ও প্রতীক বদলে রেড ক্রিসেন্ট হয়। রাষ্ট্রপতি পদাধিকারবলে সোসাইটির সভাপতি।\n- গুলিয়ে ফেলবেন না: মানবিক সহায়তা ও স্বেচ্ছাসেবী সেবা রেড ক্রিসেন্টের, সরকারি ত্রাণ সমন্বয় দুর্যোগ ব্যবস্থাপনা অধিদপ্তরের। রক্ত কেন্দ্রের ঠিকানা ও সময় CHECK OFFICIAL bdrcs.org।",
  "source": "BDRCS official history page (Bangladesh Red Cross Society constituted 31 Mar 1973 by President Order 26 of 1973 with retrospective effect from 16 Dec 1971, name and emblem changed to Red Crescent 4 Apr 1988 vide Act 25 of 1988, President ex-officio President, National Headquarters Red Crescent Sarak Boro Moghbazar Dhaka, 68 units, auxiliary to government in disaster management, bdrcs.org). Verified 2027-01-01."
+},
+{
+ "id": "jobs-nsda-skills-development-authority-bd",
+ "topic": "চাকরি: জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ এনএসডিএ দক্ষতা প্রশিক্ষণ সার্টিফিকেট আগারগাঁও ২০১৮",
+ "keywords": [
+  "জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ এনএসডিএ কি কাজ করে",
+  "jatiya dokkhota unnoyon kortripokkho nsda ki kaj kore",
+  "nsda national skills development authority bangladesh skills training certification agargaon nsda.gov.bd",
+  "এনএসডিএ কবে প্রতিষ্ঠিত আইন ২০১৮ কাজ শুরু ২০১৯",
+  "nsda kobe protisthito ain 2018 kaj shuru 2019",
+  "এনএসডিএ কোথায়",
+  "nsda kothay",
+  "দক্ষতা উন্নয়ন কর্তৃপক্ষ কোথায় আগারগাঁও",
+  "dokkhota unnoyon kortripokkho kothay agargaon",
+  "এনএসডিএ আর কারিগরি শিক্ষা বোর্ড বিটিইবি পার্থক্য",
+  "nsda ar karigori shikkha board bteb parthokko"
+ ],
+ "text": "- জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ (এনএসডিএ/NSDA) প্রধানমন্ত্রীর কার্যালয়ের অধীন সরকারি কর্তৃপক্ষ, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে বিনিয়োগ ভবনে। ওয়েবসাইট nsda.gov.bd, সেবার পোর্টাল skillsportal.gov.bd। কাজ: সারা দেশের দক্ষতা উন্নয়ন প্রশিক্ষণের সমন্বয়, নিয়ন্ত্রণ ও পর্যবেক্ষণ, জাতীয় দক্ষতা নীতি ও মান ঠিক করা, প্রশিক্ষণ প্রতিষ্ঠান নিবন্ধন এবং দক্ষতা সার্টিফিকেশনের কাঠামো — যাতে প্রশিক্ষণপ্রাপ্তদের দেশি-বিদেশি চাকরির বাজারে স্বীকৃতি মেলে।\n- ইতিহাস: জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ আইন ২০১৮ (২০১৮ সালের ৪৫ নং আইন, সংসদে পাস ১ অক্টোবর ২০১৮) অনুযায়ী প্রতিষ্ঠা, আগের জাতীয় দক্ষতা উন্নয়ন পরিষদকে (এনএসডিসি) রূপান্তর করে; কার্যক্রম শুরু ২০১৯-এ, বিধিমালা ২০২০-এ।\n- গুলিয়ে ফেলবেন না: দক্ষতা প্রশিক্ষণের জাতীয় সমন্বয় ও মান এনএসডিএর, ডিপ্লোমা-কারিগরি শিক্ষার পরীক্ষা ও সনদ কারিগরি শিক্ষা বোর্ডের (বিটিইবি), প্রশিক্ষণ কেন্দ্র চালানো সংশ্লিষ্ট মন্ত্রণালয়-অধিদপ্তর ও বেসরকারি প্রতিষ্ঠানের। কোর্স, নিবন্ধন ও সার্টিফিকেটের বর্তমান নিয়ম CHECK OFFICIAL nsda.gov.bd।",
+ "source": "National Skills Development Authority Act 2018 authentic text in Bangladesh Gazette (Act XLV of 2018 dated 1 Oct 2018, head office in Dhaka) plus ILO Bangladesh skills strategy (NSDC transitioned to NSDA under 2018 Act and 2020 Rules, high-level autonomous body under Prime Ministers Office coordinating skills development) and Financial Express (headquartered Biniyog Bhaban Agargaon, started operation 2019, skillsportal.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "culture-national-archives-bangladesh-bd",
+ "topic": "সংস্কৃতি: বাংলাদেশ জাতীয় আরকাইভস পুরনো সরকারি নথি সংরক্ষণ আগারগাঁও ১৯৭৩",
+ "keywords": [
+  "বাংলাদেশ জাতীয় আরকাইভস কি কাজ করে পুরনো নথি",
+  "bangladesh jatiya archives ki kaj kore purono nothi",
+  "national archives bangladesh old government records preservation agargaon nanl.gov.bd",
+  "জাতীয় আরকাইভস কবে প্রতিষ্ঠিত ১৯৭৩ অধিদপ্তর ১৯৭২",
+  "jatiya archives kobe protisthito 1973 odhidoptor 1972",
+  "জাতীয় আরকাইভস কোথায়",
+  "jatiya archives kothay",
+  "বাংলাদেশ জাতীয় আরকাইভস কোথায় আগারগাঁও",
+  "bangladesh jatiya archives kothay agargaon",
+  "জাতীয় আরকাইভস আর জাতীয় গ্রন্থাগার পার্থক্য",
+  "jatiya archives ar jatiya gronthagar parthokko"
+ ],
+ "text": "- বাংলাদেশ জাতীয় আরকাইভস দেশের স্থায়ী মূল্যের সরকারি নথি ও ঐতিহাসিক দলিল সংগ্রহ, সংরক্ষণ ও গবেষণার জন্য দেওয়ার কেন্দ্রীয় ভান্ডার, জাতীয় আরকাইভস ও গ্রন্থাগার অধিদপ্তরের অধীন (সংস্কৃতি বিষয়ক মন্ত্রণালয়), ভবন ঢাকার আগারগাঁওয়ে শেরেবাংলা নগরে জাতীয় গ্রন্থাগার কমপ্লেক্সের পাশে। ওয়েবসাইট nanl.gov.bd। সংগ্রহে সচিবালয় ও জেলা রেকর্ড রুমের পুরনো নথি, গেজেট, পত্রিকা ও পাণ্ডুলিপি আছে; জেলা নথির কিছু ১৭৬০-এর দশক পর্যন্ত পুরনো বলে জানা যায় — সংগ্রহের বর্তমান পরিমাণ CHECK OFFICIAL।\n- ইতিহাস: আরকাইভস ও গ্রন্থাগার অধিদপ্তর গঠিত হয় নভেম্বর ১৯৭২-এ, জাতীয় আরকাইভসের যাত্রা ১৯৭৩-এ ঢাকা বিশ্ববিদ্যালয়ের কাছে এলিফ্যান্ট রোডে ভাড়া বাড়িতে। ১৯৮৫-তে সংগ্রহ আগারগাঁওয়ে জাতীয় গ্রন্থাগার ভবনে ওঠে, নিজস্ব আরকাইভস ভবনের ভিত্তিপ্রস্তর ২০০১-এ, প্রথম ধাপ ২০০৪ ও দ্বিতীয় ধাপ ২০১২-তে শেষ হয়। জাতীয় আরকাইভস অধ্যাদেশ ছিল ১৯৮৩-তে।\n- গুলিয়ে ফেলবেন না: পুরনো সরকারি নথি ও দলিল জাতীয় আরকাইভসের, বই পড়া ও ধার জাতীয় গ্রন্থাগার/গণগ্রন্থাগারের, জমির খতিয়ান ভূমি রেকর্ড ও জরিপ অধিদপ্তর ও জেলা রেকর্ড রুমের। পাঠক হিসেবে নথি দেখার নিয়ম CHECK OFFICIAL nanl.gov.bd।",
+ "source": "National Archives history summaries (Directorate of Archives and Libraries established November 1972, National Archives founded 1973 in rented building at Elephant Road, shifted to National Library building Agargaon 1985, foundation stone 2001, first phase 2004 and second 2012, 5-storey administrative and 7-storey stack building Agargaon Sher-e-Bangla Nagar Dhaka-1207, district records from 1760s) plus National Archives Ordinance XXXIX of 18 Aug 1983. Verified 2027-01-01."
+},
+{
+ "id": "gov-dlrs-land-records-surveys-bd",
+ "topic": "সরকারি: ভূমি রেকর্ড ও জরিপ অধিদপ্তর ডিএলআরএস খতিয়ান মৌজা ম্যাপ জরিপ তেজগাঁও",
+ "keywords": [
+  "ভূমি রেকর্ড ও জরিপ অধিদপ্তর ডিএলআরএস কি কাজ করে খতিয়ান",
+  "bhumi record o jorip odhidoptor dlrs ki kaj kore khatian",
+  "dlrs directorate land records surveys bangladesh khatian mouza map settlement tejgaon dlrs.gov.bd",
+  "ভূমি রেকর্ড ও জরিপ অধিদপ্তর ইতিহাস ১৮৮৫ ১৯৭৫",
+  "bhumi record o jorip odhidoptor itihas 1885 1975",
+  "ডিএলআরএস কোথায়",
+  "dlrs kothay",
+  "ভূমি রেকর্ড ও জরিপ অধিদপ্তর কোথায় তেজগাঁও",
+  "bhumi record o jorip odhidoptor kothay tejgaon",
+  "খতিয়ান মৌজা ম্যাপ কোন অধিদপ্তর তৈরি করে ডিএলআরএস",
+  "khatian mouza map kon odhidoptor toiri kore dlrs"
+ ],
+ "text": "- ভূমি রেকর্ড ও জরিপ অধিদপ্তর (ডিএলআরএস/DLRS) ভূমি মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকার তেজগাঁওয়ে, মহাপরিচালকের নেতৃত্বে। ওয়েবসাইট dlrs.gov.bd। কাজ: সারা দেশে ভূমি জরিপ চালিয়ে মৌজা ম্যাপ ও খতিয়ান (স্বত্বলিপি) তৈরি ও হালনাগাদ, জোনাল সেটেলমেন্ট অফিসগুলোর মাধ্যমে সিএস, এসএ, আরএস, বিএসসহ বিভিন্ন জরিপের রেকর্ড প্রস্তুত ও সংরক্ষণ।\n- ইতিহাস: শিকড় ১৮৮৫-র যৌথ ভূমি রেকর্ড ও জরিপ অধিদপ্তরে; ১৮৮৮-তে ভূমি রেকর্ড বিভাগ স্বতন্ত্র হয়। স্বাধীন বাংলাদেশে ১৯৭৫-এ ভূমি রেকর্ড ও জরিপ অধিদপ্তর গঠিত হয়।\n- গুলিয়ে ফেলবেন না: জরিপ করে খতিয়ান-ম্যাপ তৈরি এই অধিদপ্তরের, কেনা-বেচার পর নামজারি উপজেলা ভূমি অফিসে এসি (ল্যান্ড) করেন, দলিল নিবন্ধন সাব-রেজিস্ট্রি অফিসের, আর সাধারণ মানচিত্র ও জিওডেটিক জরিপ জরিপ অধিদপ্তরের (সার্ভে অব বাংলাদেশ)। খতিয়ানের অনুলিপি ও ফি CHECK OFFICIAL dlrs.gov.bd ও ভূমি মন্ত্রণালয়ের পোর্টাল।",
+ "source": "Land Record and Survey Department history (origins Joint Directorate of Land Record and Survey established 1885, Land Record Department independent 1888, Government of Bangladesh created Department of Land Records and Surveys in 1975, headquarters Tejgaon Dhaka, responsible for surveying and keeping land records, dlrs.gov.bd) plus DLRS survey-stage descriptions (kistwar khanapuri bujharat attestation final publication). Verified 2027-01-01."
+},
+{
+ "id": "law-law-commission-bangladesh-bd",
+ "topic": "আইন: বাংলাদেশ আইন কমিশন পুরনো আইন সংস্কার সুপারিশ ৯ সেপ্টেম্বর ১৯৯৬",
+ "keywords": [
+  "বাংলাদেশ আইন কমিশন কি কাজ করে আইন সংস্কার",
+  "bangladesh ain commission ki kaj kore ain songskar",
+  "law commission bangladesh review laws recommend reform act 1996 dhaka",
+  "আইন কমিশন কবে গঠিত ৯ সেপ্টেম্বর ১৯৯৬ আইন",
+  "ain commission kobe gothito 9 september 1996 ain",
+  "আইন কমিশন কোথায়",
+  "ain commission kothay",
+  "বাংলাদেশ আইন কমিশন কোথায় ঢাকা",
+  "bangladesh ain commission kothay dhaka",
+  "আইন কমিশন আর সুপ্রিম কোর্ট পার্থক্য",
+  "ain commission ar supreme court parthokko"
+ ],
+ "text": "- সীমা আগে: বাংলাদেশ আইন কমিশন আদালত নয়, এখানে মামলা বা রায় হয় না — এটি আইন পর্যালোচনা করে সংস্কারের সুপারিশ দেওয়ার স্বাধীন গবেষণা প্রতিষ্ঠান; সুপারিশ আইনে পরিণত হবে কি না তা সরকার ও জাতীয় সংসদের সিদ্ধান্ত।\n- প্রধান কার্যালয় ঢাকায়। কাজ: পুরনো ও অকার্যকর আইন যাচাই করে সংশোধন বা নতুন আইনের খসড়া সুপারিশ, বিচারব্যবস্থা আধুনিকায়নের প্রস্তাব, প্রতি দুই বছরে অগ্রাধিকারভিত্তিক কর্মপরিকল্পনা। কমিশনে সভাপতিসহ তিন সদস্য থাকেন, মেয়াদ তিন বছর; সভাপতি সাধারণত অবসরপ্রাপ্ত প্রধান বিচারপতি বা আপিল বিভাগের বিচারপতিদের মধ্য থেকে নিয়োগ পান — বর্তমান সভাপতি-সদস্য CHECK OFFICIAL।\n- ইতিহাস: ১৯৯৪-এর সরকারি সিদ্ধান্তের পর ২৫ মে ১৯৯৬-এ অস্থায়ী আইন সংস্কার কমিশন গঠিত হয়; আইন কমিশন আইন ১৯৯৬ (১৯৯৬ সালের ১৯ নং আইন) ৯ সেপ্টেম্বর ১৯৯৬-এ রাষ্ট্রপতির সম্মতি পেলে তা স্থায়ী আইন কমিশনে রূপ নেয়, প্রথম সভাপতি সাবেক প্রধান বিচারপতি ফজলে কাদেরি মোহাম্মদ আবদুল মুনিম।\n- গুলিয়ে ফেলবেন না: আইন সংস্কারের সুপারিশ আইন কমিশনের, আইন পাস জাতীয় সংসদের, বিচার সুপ্রিম কোর্ট ও অধস্তন আদালতের।",
+ "source": "Banglapedia Law Commission entry (independent body set up by Act of Jatiya Sangsad to keep laws under review and recommend reforms, resolution 1994, law reforms commission constituted May 1996, Law Commission Act passed 9 Sep 1996 converting it into permanent commission, not less than three members including chairman, three-year tenure) plus Law Commission Act XIX of 1996 assent 9 Sep 1996 and first chairman former Chief Justice F K M A Munim. Verified 2027-01-01."
+},
+{
+ "id": "media-press-council-bangladesh-bd",
+ "topic": "মিডিয়া: বাংলাদেশ প্রেস কাউন্সিল সংবাদপত্র অভিযোগ সাংবাদিকতা নীতিমালা ১৯৭৪ ১৯৭৯",
+ "keywords": [
+  "বাংলাদেশ প্রেস কাউন্সিল কি কাজ করে সংবাদপত্র অভিযোগ",
+  "bangladesh press council ki kaj kore songbadpotro obhijog",
+  "bangladesh press council newspaper complaint journalistic ethics act 1974 presscouncil.gov.bd",
+  "প্রেস কাউন্সিল কবে গঠিত ১৮ আগস্ট ১৯৭৯ আইন ১৯৭৪",
+  "press council kobe gothito 18 august 1979 ain 1974",
+  "প্রেস কাউন্সিল কোথায়",
+  "press council kothay",
+  "ভুল খবর ছাপলে কোথায় অভিযোগ প্রেস কাউন্সিল",
+  "bhul khobor chaple kothay obhijog press council",
+  "প্রেস কাউন্সিল আর তথ্য কমিশন পার্থক্য",
+  "press council ar tottho commission parthokko"
+ ],
+ "text": "- সীমা আগে: বাংলাদেশ প্রেস কাউন্সিল সংবাদপত্র বন্ধ করা বা জরিমানার আদালত নয় — এটি আধা-বিচারিক প্রতিষ্ঠান; সাংবাদিকতার নীতিমালা ভেঙে খবর ছাপা হলে অভিযোগ শুনে তদন্ত করে সংশ্লিষ্ট সম্পাদক, সাংবাদিক বা পত্রিকাকে সতর্ক বা তিরস্কার করতে পারে। মানহানির ক্ষতিপূরণ চাইলে আদালতের মামলা আলাদা পথ।\n- কাজ: সংবাদপত্রের স্বাধীনতা রক্ষা, সংবাদপত্র ও সংবাদ সংস্থার মান বজায় রাখা ও উন্নত করা, সাংবাদিকদের আচরণবিধি, পত্রিকা-সংবাদ সংস্থা-সাংবাদিকের বিরুদ্ধে অভিযোগ নিষ্পত্তি। সভাপতি হন সুপ্রিম কোর্টের বিচারপতি বা সেই যোগ্যতার ব্যক্তি, রাষ্ট্রপতি মনোনীত করেন; সদস্যদের মধ্যে কর্মরত সাংবাদিক, সম্পাদক ও পত্রিকা মালিকদের প্রতিনিধি থাকেন। ওয়েবসাইট presscouncil.gov.bd, কার্যালয় ঢাকায়।\n- ইতিহাস: প্রেস কাউন্সিল আইন ১৯৭৪ (১৯৭৪ সালের ২৫ নং আইন, ১৪ ফেব্রুয়ারি ১৯৭৪) অনুযায়ী কাউন্সিল গঠিত হয় ১৮ আগস্ট ১৯৭৯-এ, কাজ শুরু তারপর থেকে।\n- গুলিয়ে ফেলবেন না: খবরের নীতিমালা নিয়ে অভিযোগ প্রেস কাউন্সিলের, সরকারি তথ্য না পেলে তথ্য কমিশনের, টিভি-রেডিওর লাইসেন্স তথ্য ও সম্প্রচার মন্ত্রণালয়ের। অভিযোগের বর্তমান পদ্ধতি CHECK OFFICIAL presscouncil.gov.bd।",
+ "source": "Banglapedia Press Laws entry (Press Council Act promulgated February 1974, Press Council established 18 Aug 1979 to maintain freedom of press and improve quality of news, chaired by Supreme Court judge or qualified person nominated by President, adjudicates complaints against newspaper news agency or journalist and may rebuke or warn) plus Press Council Act XXV of 14 Feb 1974 sections 11 and 13 on bdlaws. Verified 2027-01-01."
+},
+{
+ "id": "tourism-bangladesh-tourism-board-btb-bd",
+ "topic": "পর্যটন: বাংলাদেশ ট্যুরিজম বোর্ড বিটিবি জাতীয় পর্যটন সংস্থা ট্যুর অপারেটর নিবন্ধন ২০১০",
+ "keywords": [
+  "বাংলাদেশ ট্যুরিজম বোর্ড কি কাজ করে পর্যটন",
+  "bangladesh tourism board ki kaj kore porjoton",
+  "bangladesh tourism board national tourism organisation tour operator registration act 2010 tourismboard.gov.bd",
+  "ট্যুরিজম বোর্ড কবে গঠিত ১৩ সেপ্টেম্বর ২০১০ আইন",
+  "tourism board kobe gothito 13 september 2010 ain",
+  "ট্যুরিজম বোর্ড কোথায়",
+  "tourism board kothay",
+  "বাংলাদেশ ট্যুরিজম বোর্ড কোথায় ঢাকা",
+  "bangladesh tourism board kothay dhaka",
+  "ট্যুরিজম বোর্ড আর পর্যটন করপোরেশন পার্থক্য",
+  "tourism board ar porjatan corporation parthokko"
+ ],
+ "text": "- বাংলাদেশ ট্যুরিজম বোর্ড দেশের জাতীয় পর্যটন সংস্থা (এনটিও), বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের অধীন বিধিবদ্ধ বোর্ড, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট tourismboard.gov.bd। কাজ: পর্যটন শিল্পের সামগ্রিক উন্নয়ন, নিয়ন্ত্রণ, সমন্বয় ও প্রচার, দেশ-বিদেশে বাংলাদেশকে পর্যটন গন্তব্য হিসেবে তুলে ধরা, ট্যুর অপারেটর ও ট্যুর গাইড নিবন্ধন-লাইসেন্স সংক্রান্ত সেবা।\n- ইতিহাস: বাংলাদেশ ট্যুরিজম বোর্ড আইন ২০১০ (২০১০ সালের ৩৭ নং আইন, ১৮ জুলাই ২০১০) অনুযায়ী সরকার বোর্ড গঠন করে ১৩ সেপ্টেম্বর ২০১০-এ।\n- গুলিয়ে ফেলবেন না: পর্যটনের জাতীয় প্রচার ও নিয়ন্ত্রণ ট্যুরিজম বোর্ডের, সরকারি হোটেল-মোটেল ও পর্যটন ব্যবসা পরিচালনা বাংলাদেশ পর্যটন করপোরেশনের (১৯৭২-৭৩), আর চা বোর্ডের সংক্ষেপও বিটিবি হলেও সেটি সম্পূর্ণ আলাদা প্রতিষ্ঠান। নিবন্ধন ও লাইসেন্সের ফি CHECK OFFICIAL tourismboard.gov.bd।",
+ "source": "Bangladesh Tourism Board Act 2010 authentic English text (Act XXXVII of 18 Jul 2010, board for development regulation coordination and administration of tourism, head office in Dhaka, Parjatan Corporation chairman on governing body) plus Financial Express reports (government formed BTB 13 Sep 2010, national tourism organisation role distinct from Parjatan Corporation running hotels motels, tourismboard.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "sports-national-sports-council-nsc-bd",
+ "topic": "খেলা: জাতীয় ক্রীড়া পরিষদ এনএসসি ফেডারেশন স্বীকৃতি স্টেডিয়াম পুরানা পল্টন ১৯৭৪ ২০১৮",
+ "keywords": [
+  "জাতীয় ক্রীড়া পরিষদ এনএসসি কি কাজ করে ফেডারেশন",
+  "jatiya krira porishod nsc ki kaj kore federation",
+  "national sports council nsc bangladesh sports federations recognition stadiums purana paltan nsc.gov.bd",
+  "জাতীয় ক্রীড়া পরিষদ কবে গঠিত আইন ১৯৭৪ আইন ২০১৮",
+  "jatiya krira porishod kobe gothito ain 1974 ain 2018",
+  "জাতীয় ক্রীড়া পরিষদ কোথায়",
+  "jatiya krira porishod kothay",
+  "এনএসসি কোথায় পুরানা পল্টন",
+  "nsc kothay purana paltan",
+  "জাতীয় ক্রীড়া পরিষদ আর বিকেএসপি পার্থক্য",
+  "jatiya krira porishod ar bksp parthokko"
+ ],
+ "text": "- জাতীয় ক্রীড়া পরিষদ (এনএসসি/NSC) যুব ও ক্রীড়া মন্ত্রণালয়ের অধীন দেশের ক্রীড়া খাতের শীর্ষ সরকারি সংস্থা, প্রধান কার্যালয় ঢাকার পুরানা পল্টনে এনএসসি টাওয়ারে (৬২/৩ তোপখানা রোড)। ওয়েবসাইট nsc.gov.bd। কাজ: খেলাধুলার উন্নয়ন ও নিয়ন্ত্রণ এবং ক্রীড়া কার্যক্রমের সমন্বয়, জাতীয় ক্রীড়া ফেডারেশন ও সংস্থাগুলোকে স্বীকৃতি দেওয়া, স্টেডিয়াম ও ক্রীড়া অবকাঠামো তৈরি-রক্ষণাবেক্ষণে ভূমিকা, জেলা-উপজেলা ক্রীড়া সংস্থার কাঠামো।\n- ইতিহাস: স্বাধীনতার পর ১৯৭২-এ ক্রীড়া নিয়ন্ত্রণ সংস্থা গঠিত হয়; জাতীয় ক্রীড়া পরিষদ আইন ১৯৭৪ (১৯৭৪ সালের ৫৭ নং আইন, ৩০ জুলাই ১৯৭৪) অনুযায়ী পরিষদ বিধিবদ্ধ রূপ পায়। ১৯৭৪-এর আইন বাতিল করে জাতীয় ক্রীড়া পরিষদ আইন ২০১৮ (২০১৮ সালের ৪৯ নং আইন) এসেছে, পরিষদ সেই আইনেই চলছে।\n- গুলিয়ে ফেলবেন না: সামগ্রিক ক্রীড়া প্রশাসন ও ফেডারেশনের স্বীকৃতি এই পরিষদের, খেলোয়াড়দের আবাসিক শিক্ষা-প্রশিক্ষণ বিকেএসপির, অলিম্পিকে দল পাঠানো বাংলাদেশ অলিম্পিক সংস্থার, নির্দিষ্ট খেলার জাতীয় দল সংশ্লিষ্ট ফেডারেশন-বোর্ডের।",
+ "source": "Banglapedia Sports Organisations entry (NSC apex sports organisation under Ministry of Youth and Sports, set up 1974, national federations and district associations registered with NSC) plus National Sports Council Act LVII of 30 Jul 1974 repealed by National Sports Council Act 49 of 2018 on bdlaws, and NSC Tower 62/3 Topkhana Road Purana Paltan Dhaka address. Verified 2027-01-01."
+},
+{
+ "id": "sports-bcb-cricket-board-bd",
+ "topic": "খেলা: বাংলাদেশ ক্রিকেট বোর্ড বিসিবি জাতীয় দল ঘরোয়া ক্রিকেট মিরপুর শেরেবাংলা ১৯৭২",
+ "keywords": [
+  "বাংলাদেশ ক্রিকেট বোর্ড বিসিবি কি কাজ করে জাতীয় দল",
+  "bangladesh cricket board bcb ki kaj kore jatiya dol",
+  "bcb bangladesh cricket board governing body national team domestic cricket mirpur tigercricket.com.bd",
+  "ক্রিকেট বোর্ড কবে প্রতিষ্ঠিত ১৯৭২ আইসিসি পূর্ণ সদস্য ২০০০",
+  "cricket board kobe protisthito 1972 icc purno sodosyo 2000",
+  "বিসিবি কোথায়",
+  "bcb kothay",
+  "ক্রিকেট বোর্ড কোথায় মিরপুর শেরেবাংলা স্টেডিয়াম",
+  "cricket board kothay mirpur sherebangla stadium",
+  "বিসিবি আর জাতীয় ক্রীড়া পরিষদ পার্থক্য ক্রিকেট",
+  "bcb ar jatiya krira porishod parthokko cricket"
+ ],
+ "text": "- বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি/BCB) দেশের ক্রিকেটের নিয়ন্ত্রক সংস্থা, সদর দপ্তর ঢাকার মিরপুরে শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে। ওয়েবসাইট tigercricket.com.bd। কাজ: পুরুষ ও নারী জাতীয় দলসহ সব স্তরের জাতীয় দল গঠন ও পরিচালনা, ঘরোয়া ক্রিকেট লিগ-টুর্নামেন্ট আয়োজন, আন্তর্জাতিক সিরিজ ও টুর্নামেন্ট আয়োজন, ক্রিকেটের উন্নয়ন ও খেলোয়াড় চুক্তি।\n- ইতিহাস: ১৯৭২-এ বাংলাদেশ ক্রিকেট কন্ট্রোল বোর্ড নামে প্রতিষ্ঠা, পরে নাম হয় বাংলাদেশ ক্রিকেট বোর্ড। আইসিসির সহযোগী সদস্য ১৯৭৭-এ, পূর্ণ সদস্য (টেস্ট মর্যাদা) ২৬ জুন ২০০০-এ।\n- সীমা: লাইভ স্কোর বা ম্যাচের ফল এই ভান্ডারের তথ্য নয়, বর্তমান ম্যাচের খবর আলাদা যাচাই করতে হয়। গুলিয়ে ফেলবেন না: ক্রিকেটের সবকিছু বিসিবির, সামগ্রিক ক্রীড়া প্রশাসন জাতীয় ক্রীড়া পরিষদের, ফুটবল বাফুফের। টিকিট ও সূচি CHECK OFFICIAL tigercricket.com.bd।",
+ "source": "Bangladesh Cricket Board profile (founded 1972 as Bangladesh Cricket Control Board, governing body of cricket in Bangladesh, headquarters Sher-e-Bangla National Cricket Stadium Mirpur Dhaka, tigercricket.com.bd, ICC associate member 1977 and Full Member 26 Jun 2000). Verified 2027-01-01."
+},
+{
+ "id": "sports-bff-football-federation-bd",
+ "topic": "খেলা: বাংলাদেশ ফুটবল ফেডারেশন বাফুফে জাতীয় দল লিগ মতিঝিল ১৫ জুলাই ১৯৭২",
+ "keywords": [
+  "বাংলাদেশ ফুটবল ফেডারেশন বাফুফে কি কাজ করে জাতীয় দল",
+  "bangladesh football federation bafufe ki kaj kore jatiya dol",
+  "bff bangladesh football federation bafufe national team league motijheel bff.com.bd",
+  "বাফুফে কবে প্রতিষ্ঠিত ১৫ জুলাই ১৯৭২ ফিফা সদস্য ১৯৭৬",
+  "bafufe kobe protisthito 15 july 1972 fifa sodosyo 1976",
+  "বাফুফে কোথায়",
+  "bafufe kothay",
+  "ফুটবল ফেডারেশন কোথায় মতিঝিল বাফুফে ভবন",
+  "football federation kothay motijheel bafufe bhaban",
+  "বাফুফে আর জাতীয় ক্রীড়া পরিষদ পার্থক্য ফুটবল",
+  "bafufe ar jatiya krira porishod parthokko football"
+ ],
+ "text": "- বাংলাদেশ ফুটবল ফেডারেশন (বাফুফে/BFF) দেশের ফুটবলের নিয়ন্ত্রক সংস্থা, সদর দপ্তর ঢাকার মতিঝিলে বাফুফে ভবনে (১৪/বি টয়েনবি সার্কুলার রোড)। ওয়েবসাইট bff.com.bd। কাজ: পুরুষ ও নারী জাতীয় দলসহ জাতীয় দলগুলো পরিচালনা, ঘরোয়া পেশাদার ও অপেশাদার লিগ-টুর্নামেন্ট আয়োজন, বয়সভিত্তিক ফুটবল উন্নয়ন।\n- ইতিহাস: প্রতিষ্ঠা ১৫ জুলাই ১৯৭২, প্রথম সভাপতি তৎকালীন শিক্ষা ও সংস্কৃতি মন্ত্রী মো. ইউসুফ আলী। এশিয়ান ফুটবল কনফেডারেশনের (এএফসি) সদস্য হয় সত্তরের দশকের শুরুতে (সাল নিয়ে সূত্রে ১৯৭৩ ও ১৯৭৪ দুটোই পাওয়া যায়), ফিফার সদস্য ১৯৭৬-এ, দক্ষিণ এশীয় ফুটবল ফেডারেশনের (সাফ) প্রতিষ্ঠাতা সদস্য। বাফুফে ভবন উদ্বোধন ১০ এপ্রিল ২০০৫।\n- সীমা: লাইভ স্কোর, র্যাংকিং বা ম্যাচের ফল এই ভান্ডারের তথ্য নয়। গুলিয়ে ফেলবেন না: ফুটবলের সবকিছু বাফুফের, ক্রিকেট বিসিবির, সামগ্রিক ক্রীড়া প্রশাসন জাতীয় ক্রীড়া পরিষদের। সূচি ও টিকিট CHECK OFFICIAL bff.com.bd।",
+ "source": "Bangladesh Football Federation profile (founded 15 Jul 1972, first president Md Yousuf Ali, AFC membership reported 1973 in some sources and 1974 in others, FIFA affiliation 1976, SAFF founding member, headquarters BFF House 14/B Toyenbee Circular Road Motijheel Dhaka, BFF Bhaban inaugurated 10 Apr 2005, bff.com.bd). Verified 2027-01-01."
+},
+{
+ "id": "sports-boa-olympic-association-bd",
+ "topic": "খেলা: বাংলাদেশ অলিম্পিক সংস্থা বিওএ অলিম্পিক দল পুরানা পল্টন স্বীকৃতি ১৯৮০",
+ "keywords": [
+  "বাংলাদেশ অলিম্পিক সংস্থা বিওএ কি কাজ করে অলিম্পিক দল",
+  "bangladesh olympic songstha boa ki kaj kore olympic dol",
+  "boa bangladesh olympic association national olympic committee noc ban purana paltan nocban.org",
+  "অলিম্পিক সংস্থা আইওসি স্বীকৃতি ১২ ফেব্রুয়ারি ১৯৮০",
+  "olympic songstha ioc shikriti 12 february 1980",
+  "বিওএ কোথায়",
+  "boa kothay",
+  "বাংলাদেশ অলিম্পিক সংস্থা কোথায় অলিম্পিক ভবন পুরানা পল্টন",
+  "bangladesh olympic songstha kothay olympic bhaban purana paltan",
+  "অলিম্পিক সংস্থা আর জাতীয় ক্রীড়া পরিষদ পার্থক্য",
+  "olympic songstha ar jatiya krira porishod parthokko"
+ ],
+ "text": "- বাংলাদেশ অলিম্পিক সংস্থা (বিওএ/BOA) দেশের জাতীয় অলিম্পিক কমিটি (এনওসি), আইওসি কোড BAN, কার্যালয় ঢাকার পুরানা পল্টনে অলিম্পিক ভবনে (রাজউক অ্যাভিনিউ, আউটার স্টেডিয়াম)। ওয়েবসাইট nocban.org। কাজ: অলিম্পিক গেমসসহ আন্তর্জাতিক বহু-ক্রীড়া আসরে বাংলাদেশ দলের অংশগ্রহণ সংগঠন, অলিম্পিক আন্দোলন প্রচার, জাতীয় ফেডারেশনগুলোর সঙ্গে সমন্বয়।\n- ইতিহাস: সংস্থা গঠনের সাল নিয়ে সূত্রে অমিল আছে — নিজস্ব ওয়েবসাইটে সংগঠিত হওয়ার সাল ১৯৭৬, অলিম্পিডিয়ায় গঠন ১৯৭৯ বলা হয়েছে; নিশ্চিত তথ্য হলো আন্তর্জাতিক অলিম্পিক কমিটির (আইওসি) স্বীকৃতি ১২ ফেব্রুয়ারি ১৯৮০। বাংলাদেশ প্রথম অলিম্পিকে অংশ নেয় ১৯৮৪-র লস অ্যাঞ্জেলেস গেমসে, প্রথম ক্রীড়াবিদ স্প্রিন্টার সাইদুর রহমান ডন।\n- গুলিয়ে ফেলবেন না: অলিম্পিকসহ আন্তর্জাতিক আসরে দল পাঠানো বিওএর, স্টেডিয়াম ও ফেডারেশনের স্বীকৃতিসহ সামগ্রিক ক্রীড়া প্রশাসন জাতীয় ক্রীড়া পরিষদের, নির্দিষ্ট খেলার দল সংশ্লিষ্ট ফেডারেশনের। বর্তমান কর্মকর্তা CHECK OFFICIAL nocban.org।",
+ "source": "Olympedia Bangladesh Olympic Association and Bangladesh country pages (founded 1979, IOC recognition at Lake Placid session 12 Feb 1980, first competed Los Angeles 1984, Saidur Rahman Dawn first participant) plus BOA official history page (organised 1976, recognition 1980, Olympic Bhaban Rajuk Avenue Outer Stadium Purana Paltan Dhaka, nocban.org) and Olympics.com NOC listing (code BAN, recognition year 1980). Verified 2027-01-01."
+},
+{
+ "id": "science-baera-atomic-energy-regulatory-bd",
+ "topic": "বিজ্ঞান: বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষ বায়েরা লাইসেন্স বিকিরণ নিরাপত্তা আগারগাঁও ২০১৩",
+ "keywords": [
+  "বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষ বায়েরা কি কাজ করে লাইসেন্স",
+  "bangladesh poromanu shokti niyontron kortripokkho baera ki kaj kore licence",
+  "baera bangladesh atomic energy regulatory authority nuclear radiation licence safety agargaon baera.gov.bd",
+  "বায়েরা কবে গঠিত ১২ ফেব্রুয়ারি ২০১৩ আইন ২০১২",
+  "baera kobe gothito 12 february 2013 ain 2012",
+  "বায়েরা কোথায়",
+  "baera kothay",
+  "পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষ কোথায় আগারগাঁও",
+  "poromanu shokti niyontron kortripokkho kothay agargaon",
+  "বায়েরা আর পরমাণু শক্তি কমিশন বিএইসি পার্থক্য",
+  "baera ar poromanu shokti commission baec parthokko"
+ ],
+ "text": "- সীমা আগে: বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষ (বায়েরা/BAERA) বিদ্যুৎকেন্দ্র চালায় না — এটি নিয়ন্ত্রক সংস্থা; রূপপুরসহ পরমাণু স্থাপনা ও বিকিরণ ব্যবহারের নিরাপত্তা নিশ্চিত করা, মান ঠিক করা, লাইসেন্স দেওয়া বা বাতিল করা এবং পরিদর্শন এর কাজ।\n- বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়ের অধীন বিধিবদ্ধ কর্তৃপক্ষ, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট baera.gov.bd। এক্স-রে, সিটি স্ক্যানসহ বিকিরণ যন্ত্র ও তেজস্ক্রিয় পদার্থ ব্যবহারে বায়েরার অনুমোদন লাগে; রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের নিরাপত্তা তদারকিও এর হাতে।\n- ইতিহাস: বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ আইন ২০১২ (২০১২ সালের ১৯ নং আইন, ১৯ জুন ২০১২) অনুযায়ী কর্তৃপক্ষ গঠিত হয় ১২ ফেব্রুয়ারি ২০১৩-তে; আগের ১৯৯৩-এর আইন বাতিল হয়।\n- গুলিয়ে ফেলবেন না: নিয়ন্ত্রণ ও লাইসেন্স বায়েরার, পরমাণু গবেষণা ও বিদ্যুৎকেন্দ্র বাস্তবায়ন পরমাণু শক্তি কমিশনের (বিএইসি)। লাইসেন্সের ফি ও শর্ত CHECK OFFICIAL baera.gov.bd।",
+ "source": "Bangladesh Atomic Energy Regulatory Act 2012 authentic text (Act 19 of 19 Jun 2012, authority established under section 4, head office in Dhaka, licensing safety standards inspection) plus IAEA national report (BAERA established February 2013 to oversee safety aspects, granted Rooppur siting licence 2016) and agency profile (formed 12 Feb 2013, under Ministry of Science and Technology, baera.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "env-nrcc-river-conservation-commission-bd",
+ "topic": "পরিবেশ: জাতীয় নদী রক্ষা কমিশন নদী দখল দূষণ সুপারিশ আইন ২০১৩ গঠন ২০১৪",
+ "keywords": [
+  "জাতীয় নদী রক্ষা কমিশন কি কাজ করে নদী দখল দূষণ",
+  "jatiya nodi rokkha commission ki kaj kore nodi dokhol dushon",
+  "nrcc national river conservation commission bangladesh river encroachment pollution act 2013 nrcc.gov.bd",
+  "নদী রক্ষা কমিশন কবে গঠিত ২০১৪ আইন ২০১৩",
+  "nodi rokkha commission kobe gothito 2014 ain 2013",
+  "নদী রক্ষা কমিশন কোথায়",
+  "nodi rokkha commission kothay",
+  "জাতীয় নদী রক্ষা কমিশন কোথায় ঢাকা",
+  "jatiya nodi rokkha commission kothay dhaka",
+  "নদী রক্ষা কমিশন আর পানি উন্নয়ন বোর্ড পার্থক্য",
+  "nodi rokkha commission ar pani unnoyon board parthokko"
+ ],
+ "text": "- সীমা আগে: জাতীয় নদী রক্ষা কমিশন নিজে উচ্ছেদ অভিযান চালানো বা জরিমানা করার সংস্থা নয় — আইন অনুযায়ী এর মূল কাজ সরকারকে সুপারিশ করা; দখল উচ্ছেদ ও দূষণ বন্ধের বাস্তবায়ন সংশ্লিষ্ট প্রশাসন ও সংস্থার হাতে। নদীকে জীবন্ত সত্তা ঘোষণা করে হাইকোর্ট এই কমিশনকেই নদীর আইনি অভিভাবক বলেছেন (রায়ের পূর্ণাঙ্গ অনুলিপি ১ জুলাই ২০১৯)।\n- বিধিবদ্ধ কমিশন, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট nrcc.gov.bd। কাজ: নদী দখল, পানি ও পরিবেশ দূষণ, শিল্পকারখানার দূষণ, অবৈধ স্থাপনা প্রতিরোধ এবং নদীর স্বাভাবিক প্রবাহ ফেরানো, নাব্যতা ও বহুমুখী ব্যবহার নিয়ে সরকারকে সুপারিশ, বার্ষিক প্রতিবেদন দেওয়া।\n- ইতিহাস: ২০০৯-এ হাইকোর্ট সরকারকে নদী রক্ষা কমিশন গঠনের নির্দেশ দেন; জাতীয় নদী রক্ষা কমিশন আইন ২০১৩ (২০১৩ সালের ২৯ নং আইন, ২২ জুলাই ২০১৩) পাসের পর কমিশন গঠিত হয় ২০১৪-তে (৫ আগস্ট ২০১৪ বলে জানা যায়)।\n- গুলিয়ে ফেলবেন না: নদী রক্ষায় সুপারিশ ও অভিভাবকত্ব এই কমিশনের, বাঁধ-সেচ-নদী শাসনের প্রকৌশল কাজ পানি উন্নয়ন বোর্ডের, নৌপথ ও ড্রেজিং বিআইডব্লিউটিএর।",
+ "source": "National River Conservation Commission Act 2013 authentic English text (Act XXIX of 22 Jul 2013, commission to prevent illegal occupation pollution and ensure navigability, head office Dhaka, chairman and not more than five members) plus Daily Star law watch (High Court 2009 direction, commission established September 2014, section 12 recommendation function, Turag living entity judgment full text 1 Jul 2019 naming NRCC legal guardian) and Prothom Alo (formed 5 Aug 2014, nrcc.gov.bd). Verified 2027-01-01."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
