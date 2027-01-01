@@ -1,3 +1,34 @@
+## 2027-01-01 — Afternoon research batch (1344 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1332 -> 1344):
+  NSDA skills development authority (Act XLV of 1 Oct 2018,
+  work from 2019, Biniyog Bhaban Agargaon, BTEB guard),
+  National Archives (directorate Nov 1972, archives 1973
+  Elephant Road, Agargaon building phases 2004/2012, library
+  guard), DLRS land records and surveys (1885 roots, 1975
+  department, Tejgaon, khatian mouza map, mutation guard),
+  Law Commission (temporary 25 May 1996, Act XIX assent
+  9 Sep 1996, recommendation-only restriction-first),
+  Press Council (Act XXV 14 Feb 1974, formed 18 Aug 1979,
+  warn/reprimand only restriction-first), Bangladesh Tourism
+  Board (Act XXXVII 18 Jul 2010, formed 13 Sep 2010, NTO,
+  Parjatan Corporation and Tea Board BTB guards), National
+  Sports Council (1972 roots, Act LVII 30 Jul 1974 replaced
+  by Act 49 of 2018, NSC Tower Purana Paltan), BCB cricket
+  board (1972 control board, ICC full member 26 Jun 2000,
+  Mirpur Sher-e-Bangla), BFF football federation (15 Jul
+  1972, FIFA 1976, AFC year dispute noted, Motijheel), BOA
+  Olympic association (founding year dispute noted, IOC
+  recognition 12 Feb 1980, first Games 1984, Purana Paltan),
+  BAERA atomic regulatory authority (Act 19 of 19 Jun 2012,
+  formed 12 Feb 2013, licence not operator restriction-
+  first, BAEC guard), NRCC river conservation commission
+  (Act XXIX 22 Jul 2013, formed 2014, recommendation-only
+  restriction-first, BWDB guard). Changing fees/dates/status
+  CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2027-01-01-pm/.
+
 ## 2027-01-01 — Morning research batch (1332 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1320 -> 1332):
