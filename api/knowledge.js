@@ -21423,6 +21423,234 @@ const CHUNKS = [
  ],
  "text": "- বাংলাদেশ পর্যটন করপোরেশন (বিপিসি/BPC) বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত সরকারি সংস্থা, দেশের জাতীয় পর্যটন সংস্থা, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট parjatan.gov.bd। কাজ: পর্যটন প্রচার ও উন্নয়ন, পর্যটন অবকাঠামো তৈরি, সারা দেশে সরকারি হোটেল-মোটেল-রেস্তোরাঁ ও পর্যটন সুবিধা পরিচালনা, জাতীয় হোটেল ও পর্যটন প্রশিক্ষণ ইনস্টিটিউটের মাধ্যমে জনবল প্রশিক্ষণ।\n- ইতিহাস: প্রতিষ্ঠা রাষ্ট্রপতির আদেশ ১৪৩ (১৯৭২) অনুযায়ী, ২৭ নভেম্বর ১৯৭২; কার্যক্রম শুরু ১ জানুয়ারি ১৯৭৩।\n- গুলিয়ে ফেলবেন না: পর্যটনের বিপিসি আর জ্বালানি তেলের বাংলাদেশ পেট্রোলিয়াম করপোরেশন (বিপিসি) সম্পূর্ণ আলাদা দুটি সংস্থা, শুধু সংক্ষেপ এক। হোটেল বুকিং ও ভাড়া CHECK OFFICIAL parjatan.gov.bd বা hotels.gov.bd।",
  "source": "Bangladesh Parjatan Corporation Order 1972 on bdlaws and BPC official about page (President Order No 143 of 27 Nov 1972 establishing corporation for promotion better operation and development of tourism, functions commenced 1 Jan 1973, head office Dhaka, hotels motels restaurants and tourist facilities, National Hotel and Tourism Training Institute 1974, parjatan.gov.bd). Verified 2026-12-31."
+},
+{
+ "id": "law-acc-anti-corruption-commission-bd",
+ "topic": "আইন: দুর্নীতি দমন কমিশন দুদক এসিসি ঘুষ অভিযোগ হটলাইন ১০৬ সেগুনবাগিচা ২০০৪",
+ "keywords": [
+  "দুর্নীতি দমন কমিশন দুদক কি কাজ করে ঘুষ অভিযোগ",
+  "durniti domon commission dudok ki kaj kore ghush obhijog",
+  "acc anti corruption commission bangladesh bribe complaint hotline 106 segunbagicha acc.org.bd",
+  "দুদক কবে গঠিত ২১ নভেম্বর ২০০৪ আইন ২০০৪",
+  "dudok kobe gothito 21 november 2004 ain 2004",
+  "দুদক কোথায়",
+  "dudok kothay",
+  "এসিসি কোথায়",
+  "acc kothay",
+  "সরকারি অফিসে ঘুষ চাইলে কোথায় অভিযোগ দুদক ১০৬",
+  "sorkari office e ghush chaile kothay obhijog dudok 106"
+ ],
+ "text": "- সীমা আগে: দুর্নীতি দমন কমিশন (দুদক/ACC) শুধু দুদক আইন ২০০৪-এর তফসিলভুক্ত অপরাধ (ঘুষ, সরকারি সম্পদ আত্মসাৎ, ক্ষমতার অপব্যবহার, অবৈধ সম্পদ, মানি লন্ডারিং সংশ্লিষ্ট) অনুসন্ধান ও তদন্ত করে — সব ধরনের ব্যক্তিগত বিরোধ বা সাধারণ অপরাধ এর আওতায় নয়, সেগুলো থানা-আদালতের বিষয়।\n- এটি আইন দ্বারা প্রতিষ্ঠিত স্বাধীন কমিশন, প্রধান কার্যালয় ঢাকার ১ সেগুনবাগিচা। ওয়েবসাইট acc.org.bd। কাজ: দুর্নীতির অভিযোগ গ্রহণ, অনুসন্ধান-তদন্ত, বিশেষ জজ আদালতে মামলা, দুর্নীতি প্রতিরোধে সচেতনতা ও গণশুনানি। অভিযোগের টোল-ফ্রি হটলাইন ১০৬ (সাধারণত অফিস সময়ে), এছাড়া লিখিত অভিযোগ ও জেলা সমন্বিত কার্যালয়েও দেওয়া যায় — বর্তমান পদ্ধতি CHECK OFFICIAL acc.org.bd।\n- ইতিহাস: দুর্নীতি দমন কমিশন আইন ২০০৪ (২০০৪ সালের ৫ নং আইন) ২৩ ফেব্রুয়ারি ২০০৪-এ প্রণীত, ৯ মে ২০০৪ থেকে কার্যকর; কমিশন গঠিত হয় ২১ নভেম্বর ২০০৪-এ।\n- গুলিয়ে ফেলবেন না: দুর্নীতির তদন্ত দুদকের, সাধারণ অপরাধের তদন্ত পুলিশের, সরকারি কর্মচারীর বিভাগীয় শাস্তি সংশ্লিষ্ট মন্ত্রণালয়-অধিদপ্তরের।",
+ "source": "ACC Act 2004 authentic text in Bangladesh Gazette (Act V of 2004 dated 23 Feb 2004, independent commission for prevention inquiry and investigation of corruption, head office in Dhaka) plus ACC Annual Report 2019 (1 Segunbagicha Dhaka-1000, toll-free Hotline-106 complaint centre, integrated district offices) and formation date 21 Nov 2004 with Act in force 9 May 2004. Verified 2027-01-01."
+},
+{
+ "id": "jobs-bpsc-public-service-commission-bd",
+ "topic": "চাকরি: বাংলাদেশ সরকারী কর্ম কমিশন বিপিএসসি বিসিএস নন-ক্যাডার নিয়োগ আগারগাঁও ১৯৭২ ১৯৭৭",
+ "keywords": [
+  "বাংলাদেশ সরকারী কর্ম কমিশন বিপিএসসি কি কাজ করে বিসিএস",
+  "bangladesh sorkari kormo commission bpsc ki kaj kore bcs",
+  "bpsc bangladesh public service commission bcs non cadre recruitment agargaon bpsc.gov.bd",
+  "সরকারি কর্ম কমিশন ইতিহাস ১৯৭২ দুই কমিশন এক কমিশন ২২ ডিসেম্বর ১৯৭৭",
+  "sorkari kormo commission itihas 1972 dui commission ek commission 22 december 1977",
+  "বিপিএসসি কোথায়",
+  "bpsc kothay",
+  "সরকারি কর্ম কমিশন কোথায়",
+  "sorkari kormo commission kothay",
+  "বিসিএস পরীক্ষা কে নেয় সরকারি কর্ম কমিশন বিপিএসসি",
+  "bcs porikkha ke ney sorkari kormo commission bpsc"
+ ],
+ "text": "- বাংলাদেশ সরকারী কর্ম কমিশন (বিপিএসসি/BPSC) সাংবিধানিক প্রতিষ্ঠান (সংবিধানের ১৩৭-১৪১ অনুচ্ছেদ), প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে। ওয়েবসাইট bpsc.gov.bd। কাজ: বিসিএস পরীক্ষা নিয়ে ক্যাডার কর্মকর্তা বাছাই, নন-ক্যাডারসহ বিভিন্ন সরকারি পদের প্রতিযোগিতামূলক পরীক্ষা, নিয়োগ-পদোন্নতি-বদলির নীতিতে রাষ্ট্রপতিকে (সরকারকে) পরামর্শ।\n- সীমা: সব সরকারি চাকরি বিপিএসসি নেয় না — অনেক পদ সংশ্লিষ্ট মন্ত্রণালয়, অধিদপ্তর বা প্রতিষ্ঠান নিজে নিয়োগ দেয়। কোন পদের নিয়োগ কে নেবে তা বিজ্ঞপ্তিতেই লেখা থাকে, CHECK OFFICIAL bpsc.gov.bd।\n- ইতিহাস: স্বাধীনতার পর মে ১৯৭২-এ রাষ্ট্রপতির আদেশ ৩৪ অনুযায়ী দুটি কমিশন (প্রথম ও দ্বিতীয়) গঠিত হয়; ১৯৭৩-এর আদেশ ২৫-এ তা নিয়মিত হয়। নভেম্বর ১৯৭৭-এর অধ্যাদেশে দুটি মিলে একক বাংলাদেশ সরকারী কর্ম কমিশন হয়, কার্যকর ২২ ডিসেম্বর ১৯৭৭ থেকে।\n- গুলিয়ে ফেলবেন না: বিসিএস ও বিপিএসসির পরীক্ষা এই কমিশনের, প্রাথমিক শিক্ষক নিয়োগ প্রাথমিক শিক্ষা অধিদপ্তরের, ব্যাংকার্স সিলেকশন কমিটি আলাদা।",
+ "source": "Banglapedia Bangladesh Public Service Commission entry (constitutional body to recruit for government services and posts, two commissions established May 1972 under President Order 34 of 1972, regularised by President Order 25 of 1973, single Bangladesh Public Service Commission came into being 22 Dec 1977, Articles 137-141, conducts tests and examinations for selection) plus bpsc.gov.bd and Agargaon office reports. Verified 2027-01-01."
+},
+{
+ "id": "sports-bksp-krira-shikkha-savar-bd",
+ "topic": "খেলা: বিকেএসপি ক্রীড়া শিক্ষা প্রতিষ্ঠান আবাসিক খেলোয়াড় প্রশিক্ষণ জিরানী সাভার ১৯৮৬",
+ "keywords": [
+  "বিকেএসপি কি কাজ করে ক্রীড়া শিক্ষা খেলোয়াড় প্রশিক্ষণ",
+  "bksp ki kaj kore krira shikkha kheloyar proshikkhon",
+  "bksp bangladesh krira shikkha protishtan national sports institute residential savar bksp.gov.bd",
+  "বিকেএসপি কবে প্রতিষ্ঠিত ১৪ এপ্রিল ১৯৮৬ অধ্যাদেশ ১৯৮৩",
+  "bksp kobe protisthito 14 april 1986 oddhadesh 1983",
+  "বিকেএসপি কোথায়",
+  "bksp kothay",
+  "ক্রীড়া শিক্ষা প্রতিষ্ঠান কোথায় জিরানী সাভার",
+  "krira shikkha protisthan kothay jirani savar",
+  "বিকেএসপি আর জাতীয় ক্রীড়া পরিষদ পার্থক্য",
+  "bksp ar jatiya krira porishod parthokko"
+ ],
+ "text": "- বাংলাদেশ ক্রীড়া শিক্ষা প্রতিষ্ঠান (বিকেএসপি/BKSP) দেশের জাতীয় ক্রীড়া শিক্ষা প্রতিষ্ঠান, যুব ও ক্রীড়া মন্ত্রণালয়ের অধীন বিধিবদ্ধ স্বায়ত্তশাসিত প্রতিষ্ঠান, মূল ক্যাম্পাস ঢাকার সাভারের জিরানী বাজারে (প্রায় ১১৯ একর)। ওয়েবসাইট bksp.gov.bd। এটি আবাসিক প্রতিষ্ঠান — প্রতিভাবান শিশু-কিশোর খেলোয়াড়দের সাধারণ শিক্ষার পাশাপাশি ক্রিকেট, ফুটবল, অ্যাথলেটিকস, সাঁতার, আর্চারিসহ নানা খেলায় দীর্ঘমেয়াদি প্রশিক্ষণ দেওয়া হয়; আঞ্চলিক কেন্দ্রও আছে।\n- ইতিহাস: প্রকল্প শুরু ১৯৭৬-এ জাতীয় ক্রীড়া পরিষদের অধীনে, ১৯৮৩-র অধ্যাদেশে বর্তমান নাম ও স্বতন্ত্র মর্যাদা পায়, নিয়মিত প্রশিক্ষণ ও শিক্ষা কার্যক্রম শুরু ১৯৮৬-তে (পূর্ণ কার্যক্রম ১৪ এপ্রিল ১৯৮৬)।\n- গুলিয়ে ফেলবেন না: খেলোয়াড় তৈরি ও ক্রীড়া শিক্ষা বিকেএসপির, খেলাধুলার সামগ্রিক প্রশাসন জাতীয় ক্রীড়া পরিষদের, জাতীয় দল নির্বাচন সংশ্লিষ্ট ফেডারেশন ও বোর্ডের। ভর্তির বয়স, শ্রেণি ও ট্রায়ালের তারিখ CHECK OFFICIAL bksp.gov.bd।",
+ "source": "Banglapedia Bangladesh Krira Shiksha Pratisthan entry (project initiated 1976, renamed BKSP by ordinance 1983, began functioning 1986 with regular training and education, Jirani Savar 119 acres, statutory autonomous institute under Ministry of Youth and Sports) plus Business Standard profile (full operations 14 Apr 1986, residential, sports disciplines, regional centres, bksp.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "culture-shishu-academy-children-bd",
+ "topic": "সংস্কৃতি: বাংলাদেশ শিশু একাডেমি শিশুদের গান নাচ আঁকা আবৃত্তি দোয়েল চত্বর ১৯৭৬",
+ "keywords": [
+  "বাংলাদেশ শিশু একাডেমি কি কাজ করে শিশুদের প্রশিক্ষণ",
+  "bangladesh shishu academy ki kaj kore shishuder proshikkhon",
+  "bangladesh shishu academy children cultural training doyel chattar shahbagh established 1976",
+  "শিশু একাডেমি কবে প্রতিষ্ঠিত ৫ নভেম্বর ১৯৭৬ অধ্যাদেশ",
+  "shishu academy kobe protisthito 5 november 1976 oddhadesh",
+  "শিশু একাডেমি কোথায়",
+  "shishu academy kothay",
+  "বাংলাদেশ শিশু একাডেমি কোথায় দোয়েল চত্বর",
+  "bangladesh shishu academy kothay doyel chattar",
+  "শিশু একাডেমি আর শিল্পকলা একাডেমি পার্থক্য",
+  "shishu academy ar shilpakala academy parthokko"
+ ],
+ "text": "- সীমা আগে: বাংলাদেশ শিশু একাডেমি কোনো স্কুল নয়, এখানে ডিগ্রি বা সনদভিত্তিক পড়াশোনা হয় না — এটি শিশুদের সাংস্কৃতিক বিকাশের স্বায়ত্তশাসিত সরকারি প্রতিষ্ঠান, নারী ও শিশু বিষয়ক মন্ত্রণালয়ের অধীন।\n- প্রধান কার্যালয় ঢাকার শাহবাগে দোয়েল চত্বরের কাছে পুরনো হাইকোর্ট এলাকায়; সারা দেশে জেলা শাখা আছে (বাংলাপিডিয়ায় ৭০টি শাখার উল্লেখ, বর্তমান সংখ্যা CHECK OFFICIAL)। কাজ: শিশুদের গান, নাচ, ছবি আঁকা, আবৃত্তি, নাটকসহ নানা বিষয়ে প্রশিক্ষণ, শিশু গ্রন্থাগার (প্রতিষ্ঠাতা পরিচালক জোবেদা খানমের নামে), শিশু জাদুঘর, প্রতিযোগিতা ও প্রকাশনা।\n- ইতিহাস: বাংলাদেশ শিশু একাডেমি অধ্যাদেশ ১৯৭৬ (৭৪ নং অধ্যাদেশ, ২২ সেপ্টেম্বর ১৯৭৬) অনুযায়ী প্রতিষ্ঠা, যাত্রা শুরু ৫ নভেম্বর ১৯৭৬; প্রথমে সেগুনবাগিচায় থাকলেও ১৯৭৭-এ পুরনো হাইকোর্ট এলাকায় সরে আসে। ১৯৮০-৮১-তে বড় ২০ জেলায় ও ১৯৯৩-৯৪-এ বাকি জেলায় শাখা খোলে।\n- গুলিয়ে ফেলবেন না: শিশুদের সাংস্কৃতিক প্রশিক্ষণ শিশু একাডেমির, বড়দের শিল্প-সংস্কৃতি শিল্পকলা একাডেমির, প্রাথমিক শিক্ষা প্রাথমিক শিক্ষা অধিদপ্তরের। ভর্তি ও কোর্সের তথ্য CHECK OFFICIAL।",
+ "source": "Banglapedia Bangladesh Shishu Academy entry (autonomous body under Ministry of Women and Children Affairs, established by presidential ordinance 1976, 70 branches, head office Old High Court area, first Segunbagicha then shifted 1977, branches in 20 districts 1980-81 and remaining 44 districts 1993-94, Jobeda Khanam Childrens Library) plus Ordinance LXXIV of 22 Sep 1976 and journey began 5 Nov 1976. Verified 2027-01-01."
+},
+{
+ "id": "money-epb-export-promotion-bureau-bd",
+ "topic": "অর্থনীতি: রপ্তানি উন্নয়ন ব্যুরো ইপিবি রপ্তানিকারক বাণিজ্য মেলা কারওয়ান বাজার ১৯৭৭",
+ "keywords": [
+  "রপ্তানি উন্নয়ন ব্যুরো ইপিবি কি কাজ করে রপ্তানি",
+  "roptani unnoyon bureau epb ki kaj kore roptani",
+  "epb export promotion bureau bangladesh exporters trade fair kawran bazar epb.gov.bd",
+  "রপ্তানি উন্নয়ন ব্যুরো কবে প্রতিষ্ঠিত অধ্যাদেশ ১৯৭৭ আইন ২০১৫",
+  "roptani unnoyon bureau kobe protisthito oddhadesh 1977 ain 2015",
+  "ইপিবি কোথায়",
+  "epb kothay",
+  "রপ্তানি উন্নয়ন ব্যুরো কোথায়",
+  "roptani unnoyon bureau kothay",
+  "রপ্তানি উন্নয়ন ব্যুরো আর টিসিবি পার্থক্য",
+  "roptani unnoyon bureau ar tcb parthokko"
+ ],
+ "text": "- রপ্তানি উন্নয়ন ব্যুরো (ইপিবি/EPB) বাণিজ্য মন্ত্রণালয়ের অধীন বিধিবদ্ধ সরকারি সংস্থা, প্রধান কার্যালয় ঢাকার কারওয়ান বাজারে টিসিবি ভবনে (১ কারওয়ান বাজার)। ওয়েবসাইট epb.gov.bd। কাজ: দেশের রপ্তানি বাড়ানো ও রপ্তানিকারকদের সহায়তা, বিদেশি বাজারের তথ্য ও ক্রেতা খোঁজায় সাহায্য, আন্তর্জাতিক বাণিজ্য মেলায় বাংলাদেশের অংশগ্রহণ, রপ্তানি সংক্রান্ত সনদ ও নিবন্ধন সেবা। চট্টগ্রাম, খুলনা ও রাজশাহীতে আঞ্চলিক কার্যালয় এবং সিলেট, কুমিল্লা ও নারায়ণগঞ্জে শাখা আছে।\n- ইতিহাস: শিকড় ১৯৬২-র রপ্তানি প্রচার সংগঠনে (তৎকালীন পূর্ব পাকিস্তান আমলে); রপ্তানি উন্নয়ন ব্যুরো অধ্যাদেশ ১৯৭৭ (৪৭ নং অধ্যাদেশ, ১০ অক্টোবর ১৯৭৭) অনুযায়ী আধা-স্বায়ত্তশাসিত সংস্থা হয়, পরে রপ্তানি উন্নয়ন ব্যুরো আইন ২০১৫ অধ্যাদেশটির জায়গা নেয়।\n- গুলিয়ে ফেলবেন না: রপ্তানি প্রচার ইপিবির, নিত্যপণ্য আমদানি ও বিক্রি টিসিবির, কাস্টমস ও শুল্ক জাতীয় রাজস্ব বোর্ডের অধীনে। সনদ ও ফি CHECK OFFICIAL epb.gov.bd।",
+ "source": "Export Promotion Bureau Ordinance 1977 text (Ordinance XLVII of 10 Oct 1977 establishing bureau for promotion of export from private and public sectors, head office at Dhaka) plus EPB history summaries (origin 1962 export promotion organisation, semi-autonomous under 1977 Ordinance, Export Promotion Bureau Act 2015 replaced ordinance, regional offices Chattogram Khulna Rajshahi and branches Sylhet Cumilla Narayanganj, HQ TCB Building 1 Kawran Bazar, epb.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "industry-tea-board-btb-chattogram-bd",
+ "topic": "শিল্প: বাংলাদেশ চা বোর্ড বিটিবি চা বাগান নিলাম নাসিরাবাদ চট্টগ্রাম ১৯৭৭ চা আইন ২০১৬",
+ "keywords": [
+  "বাংলাদেশ চা বোর্ড বিটিবি কি কাজ করে চা বাগান",
+  "bangladesh cha board btb ki kaj kore cha bagan",
+  "btb bangladesh tea board tea estates regulation nasirabad chattogram teaboard.gov.bd",
+  "চা বোর্ড কবে প্রতিষ্ঠিত অধ্যাদেশ ১৯৭৭ চা আইন ২০১৬ চট্টগ্রাম ১৯৮৪",
+  "cha board kobe protisthito oddhadesh 1977 cha ain 2016 chattogram 1984",
+  "চা বোর্ড কোথায়",
+  "cha board kothay",
+  "বাংলাদেশ চা বোর্ড কোথায় নাসিরাবাদ",
+  "bangladesh cha board kothay nasirabad",
+  "চা বোর্ড আর চা গবেষণা ইনস্টিটিউট বিটিআরআই পার্থক্য",
+  "cha board ar cha gobeshona institute btri parthokko"
+ ],
+ "text": "- বাংলাদেশ চা বোর্ড (বিটিবি/BTB) বাণিজ্য মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত বিধিবদ্ধ সংস্থা, প্রধান কার্যালয় চট্টগ্রামের নাসিরাবাদে (১৭১-১৭২ বায়েজিদ বোস্তামি রোড)। ওয়েবসাইট teaboard.gov.bd। কাজ: চা চাষ ও চা শিল্পের নিয়ন্ত্রণ, উন্নয়ন ও প্রসার, চা বাগান সংক্রান্ত লাইসেন্স ও নীতিমালা, চায়ের মান ও রপ্তানি উন্নয়নে ভূমিকা। এর অধীনে বাংলাদেশ চা গবেষণা ইনস্টিটিউট (বিটিআরআই, শ্রীমঙ্গল) ও প্রকল্প উন্নয়ন ইউনিট কাজ করে।\n- ইতিহাস: পাকিস্তান চা আইন ১৯৫০ অনুযায়ী ২২ ফেব্রুয়ারি ১৯৫১-তে পাকিস্তান চা বোর্ড গঠিত হয়। স্বাধীনতার পর চা অধ্যাদেশ ১৯৭৭ (২৯ জুলাই ১৯৭৭) অনুযায়ী বাংলাদেশ চা বোর্ড প্রতিষ্ঠিত হয়; প্রধান কার্যালয় ঢাকা থেকে ১৯৮৪-তে চট্টগ্রামে সরে আসে। ১ আগস্ট ২০১৬-র গেজেটে চা আইন ২০১৬ অধ্যাদেশটির জায়গা নেয়, এখন বোর্ড এই আইনেই চলে।\n- গুলিয়ে ফেলবেন না: চা শিল্পের নিয়ন্ত্রণ ও উন্নয়ন চা বোর্ডের, চায়ের বৈজ্ঞানিক গবেষণা বিটিআরআইয়ের, চা পাতা কেনাবেচার নিলাম বাগান-ব্রোকারদের বাণিজ্যিক বিষয়।",
+ "source": "Banglapedia Bangladesh Tea Board entry and Tea Journal of Bangladesh 2024 (Pakistan Tea Board set up 1951 under Tea Act 1950, Bangladesh Tea Board constituted under Tea Ordinance 1977, head office Dhaka transferred to Chattogram Nasirabad 1984, 171-172 Baizid Bostami Road, Tea Act 2016 gazette 1 Aug 2016 repealed 1977 Ordinance, BTRI under the Board, teaboard.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "industry-bscic-small-cottage-motijheel-bd",
+ "topic": "শিল্প: বিসিক ক্ষুদ্র ও কুটির শিল্প করপোরেশন শিল্পনগরী প্লট প্রশিক্ষণ মতিঝিল ১৯৫৭",
+ "keywords": [
+  "বিসিক কি কাজ করে ক্ষুদ্র কুটির শিল্প শিল্পনগরী",
+  "bscic ki kaj kore khudro kutir shilpo shilponogori",
+  "bscic bangladesh small cottage industries corporation industrial estates plots training motijheel bscic.gov.bd",
+  "বিসিক কবে প্রতিষ্ঠিত ১৯৫৭ আইন ২০২৩",
+  "bscic kobe protisthito 1957 ain 2023",
+  "বিসিক কোথায়",
+  "bscic kothay",
+  "ক্ষুদ্র ও কুটির শিল্প করপোরেশন কোথায় মতিঝিল",
+  "khudro o kutir shilpo corporation kothay motijheel",
+  "বিসিক আর বিসিআইসি পার্থক্য ক্ষুদ্র শিল্প রাসায়নিক",
+  "bscic ar bcic parthokko khudro shilpo rashayonik"
+ ],
+ "text": "- বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প করপোরেশন (বিসিক/BSCIC) শিল্প মন্ত্রণালয়ের অধীন সরকারি করপোরেশন, প্রধান কার্যালয় ঢাকার মতিঝিলে (১৩৭-১৩৮ মতিঝিল)। ওয়েবসাইট bscic.gov.bd। কাজ: ক্ষুদ্র, কুটির ও গ্রামীণ শিল্পের উদ্যোক্তাদের সহায়তা — সারা দেশে শিল্পনগরী (ইন্ডাস্ট্রিয়াল এস্টেট) তৈরি ও প্লট বরাদ্দ, উদ্যোক্তা প্রশিক্ষণ, প্রকল্প প্রোফাইল ও পরামর্শ, শিল্প ইউনিট নিবন্ধন, ঋণ পেতে সহায়তা। জেলা পর্যায়ে শিল্প সহায়তা কেন্দ্র আছে। শিল্পনগরীর বর্তমান সংখ্যা (২০২৩-২৪-এ ৮২টি) CHECK OFFICIAL।\n- ইতিহাস: পূর্ব পাকিস্তান ক্ষুদ্র ও কুটির শিল্প করপোরেশন আইন ১৯৫৭ অনুযায়ী প্রতিষ্ঠা (আইন পাস ১৪ মার্চ ১৯৫৭); স্বাধীনতার পর ১৯৭২-এ নাম হয় বিসিক। ১৯৭৩-এ দুই ভাগ হয়ে ১৯৭৫-এ আবার এক হয়। ১৯৫৭-র আইন বাতিল করে বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প আইন ২০২৩ এসেছে।\n- গুলিয়ে ফেলবেন না: ক্ষুদ্র ও কুটির শিল্প বিসিকের, রাসায়নিক শিল্প করপোরেশন বিসিআইসি আলাদা, ক্ষুদ্র ও মাঝারি উদ্যোগের এসএমই ফাউন্ডেশনও আলাদা। প্লট বরাদ্দ ও প্রশিক্ষণের বিজ্ঞপ্তি CHECK OFFICIAL bscic.gov.bd।",
+ "source": "Banglapedia BSCIC entry and Finance Division evaluation 2023-24 (East Pakistan Small and Cottage Industries Corporation Act 1957 passed 14 Mar 1957, renamed BSCIC by President Order 156 in 1972, bifurcated Oct 1973 and unified 1975, 1957 Act replaced by Bangladesh Small and Cottage Industries Act 2023, HQ 137-138 Motijheel Dhaka, 82 industrial estates in 2023-24, under Ministry of Industries). Verified 2027-01-01."
+},
+{
+ "id": "tech-bhtpa-hi-tech-park-authority-bd",
+ "topic": "প্রযুক্তি: বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ বিএইচটিপিএ কালিয়াকৈর আইসিটি টাওয়ার আগারগাঁও ২০১০",
+ "keywords": [
+  "বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ বিএইচটিপিএ কি কাজ করে",
+  "bangladesh hi-tech park kortripokkho bhtpa ki kaj kore",
+  "bhtpa bangladesh hi-tech park authority kaliakoir ict tower agargaon act 2010 bhtpa.gov.bd",
+  "হাই-টেক পার্ক কর্তৃপক্ষ কবে প্রতিষ্ঠিত আইন ২০১০ কালিয়াকৈর প্রথম পার্ক",
+  "hi-tech park kortripokkho kobe protisthito ain 2010 kaliakoir prothom park",
+  "বিএইচটিপিএ কোথায়",
+  "bhtpa kothay",
+  "হাই-টেক পার্ক কর্তৃপক্ষ কোথায় আইসিটি টাওয়ার",
+  "hi-tech park kortripokkho kothay ict tower",
+  "হাই-টেক পার্ক কর্তৃপক্ষ আর বেজা অর্থনৈতিক অঞ্চল পার্থক্য",
+  "hi-tech park kortripokkho ar beza orthonoitik onchol parthokko"
+ ],
+ "text": "- বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ (বিএইচটিপিএ/BHTPA) ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের আইসিটি বিভাগের অধীন সরকারি কর্তৃপক্ষ, প্রধান কার্যালয় ঢাকার আগারগাঁওয়ে আইসিটি টাওয়ারে। ওয়েবসাইট bhtpa.gov.bd। কাজ: দেশে হাই-টেক পার্ক, সফটওয়্যার টেকনোলজি পার্ক ও আইটি প্রশিক্ষণ-ইনকিউবেশন কেন্দ্র প্রতিষ্ঠা, পরিচালনা ও উন্নয়ন, তথ্যপ্রযুক্তি শিল্পে বিনিয়োগ ও কর্মসংস্থান বাড়ানো, পার্কের বিনিয়োগকারীদের ওয়ান স্টপ সেবা।\n- ইতিহাস: বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ আইন ২০১০ (২০১০ সালের ৮ নং আইন, ২০১৪-তে সংশোধিত) অনুযায়ী ২০১০-এ প্রতিষ্ঠা। গাজীপুরের কালিয়াকৈর হাই-টেক পার্ক দেশের প্রথম হাই-টেক পার্ক; যশোর সফটওয়্যার টেকনোলজি পার্ক ও সিলেট হাই-টেক পার্কও এর প্রকল্প। পার্কের বর্তমান সংখ্যা ও অবস্থা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: প্রযুক্তি পার্ক এই কর্তৃপক্ষের, অর্থনৈতিক অঞ্চল (ইকোনমিক জোন) বেজার, রপ্তানি প্রক্রিয়াকরণ অঞ্চল (ইপিজেড) বেপজার।",
+ "source": "BHTPA official about pages (apex body under ICT Division, created by Bangladesh Hi-Tech Park Authority Act 2010 amended 2014, investment friendly environment and employment through hi-tech industries, head office ICT Tower Agargaon Dhaka, one stop service rules 2019) plus ITU and World Bank reports (Kaliakoir first hi-tech park in Gazipur, Act No 8 of 2010). Verified 2027-01-01."
+},
+{
+ "id": "disaster-ddm-department-mohakhali-bd",
+ "topic": "দুর্যোগ: দুর্যোগ ব্যবস্থাপনা অধিদপ্তর ডিডিএম ত্রাণ আশ্রয়কেন্দ্র মহাখালী ২০১২ আইন",
+ "keywords": [
+  "দুর্যোগ ব্যবস্থাপনা অধিদপ্তর ডিডিএম কি কাজ করে ত্রাণ",
+  "durjog bebosthapona odhidoptor ddm ki kaj kore tran",
+  "ddm department disaster management bangladesh relief shelter mohakhali ddm.gov.bd",
+  "দুর্যোগ ব্যবস্থাপনা অধিদপ্তর কবে গঠিত নভেম্বর ২০১২ আইন ২০১২",
+  "durjog bebosthapona odhidoptor kobe gothito november 2012 ain 2012",
+  "ডিডিএম কোথায়",
+  "ddm kothay",
+  "দুর্যোগ ব্যবস্থাপনা অধিদপ্তর কোথায় মহাখালী",
+  "durjog bebosthapona odhidoptor kothay mohakhali",
+  "দুর্যোগ ব্যবস্থাপনা অধিদপ্তর আর আবহাওয়া অধিদপ্তর পার্থক্য",
+  "durjog bebosthapona odhidoptor ar abhawa odhidoptor parthokko"
+ ],
+ "text": "- দুর্যোগ ব্যবস্থাপনা অধিদপ্তর (ডিডিএম/DDM) দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকার মহাখালীতে দুর্যোগ ব্যবস্থাপনা ভবনে (বীর উত্তম এ কে খন্দকার রোড)। ওয়েবসাইট ddm.gov.bd। কাজ: দুর্যোগের ঝুঁকি কমানো, বন্যা-ঘূর্ণিঝড়ে মানবিক সহায়তা ও ত্রাণ সমন্বয়, আশ্রয়কেন্দ্র ও দুর্যোগ প্রস্তুতি, জেলা-উপজেলা দুর্যোগ ব্যবস্থাপনা কমিটির মাধ্যমে মাঠ পর্যায়ে কাজ, জাতীয় দুর্যোগ সাড়া সমন্বয়ে ভূমিকা।\n- ইতিহাস: দুর্যোগ ব্যবস্থাপনা আইন ২০১২ প্রণয়নের পর নভেম্বর ২০১২-তে অধিদপ্তরটি গঠিত হয় — আগের ত্রাণ ও পুনর্বাসন অধিদপ্তর (১৯৭৩) এবং দুর্যোগ ব্যবস্থাপনা ব্যুরো (১৯৯২) একীভূত হয়ে।\n- গুলিয়ে ফেলবেন না: ত্রাণ ও দুর্যোগ সাড়া এই অধিদপ্তরের, আবহাওয়ার পূর্বাভাস ও সংকেত আবহাওয়া অধিদপ্তরের, উপকূলে ঘূর্ণিঝড় প্রস্তুতি কর্মসূচির (সিপিপি) স্বেচ্ছাসেবীরা সতর্কবার্তা ছড়ান। জরুরি প্রয়োজনে জাতীয় জরুরি সেবা ৯৯৯।",
+ "source": "DDM institutional profile summaries (set up November 2012 following Disaster Management Act 2012, Directorate of Relief and Rehabilitation 1973 and Disaster Management Bureau 1992 merged to form DDM, mandate risk reduction humanitarian assistance and coordination, headed by Director General, Disaster Management Bhaban Bir Uttam AK Khandakar Road Mohakhali Dhaka, ddm.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "gov-dgfood-directorate-general-food-bd",
+ "topic": "সরকারি: খাদ্য অধিদপ্তর ডিজি ফুড চাল সংগ্রহ গুদাম ওএমএস আবদুল গনি রোড ১৯৪৩",
+ "keywords": [
+  "খাদ্য অধিদপ্তর ডিজি ফুড কি কাজ করে চাল সংগ্রহ গুদাম",
+  "khaddo odhidoptor dg food ki kaj kore chal songroho gudam",
+  "dgfood directorate general food bangladesh rice procurement storage oms abdul gani road dgfood.gov.bd",
+  "খাদ্য অধিদপ্তর ইতিহাস ১৯৪৩ দুর্ভিক্ষ ১৯৫৬ ১৯৭৫",
+  "khaddo odhidoptor itihas 1943 durbhikkho 1956 1975",
+  "খাদ্য অধিদপ্তর কোথায়",
+  "khaddo odhidoptor kothay",
+  "ডিজি ফুড কোথায়",
+  "dg food kothay",
+  "সরকারি চাল গুদাম ওএমএস কোন অধিদপ্তর খাদ্য অধিদপ্তর",
+  "sorkari chal gudam oms kon odhidoptor khaddo odhidoptor"
+ ],
+ "text": "- খাদ্য অধিদপ্তর (ডিজি ফুড/DG Food) খাদ্য মন্ত্রণালয়ের অধীন সরকারি অধিদপ্তর, মহাপরিচালকের নেতৃত্বে, প্রধান কার্যালয় ঢাকার আবদুল গনি রোডে। ওয়েবসাইট dgfood.gov.bd। কাজ: সরকারি খাদ্য বিতরণ ব্যবস্থার (পিএফডিএস) রক্ষণাবেক্ষণ — কৃষক ও মিলারদের কাছ থেকে সরকার নির্ধারিত দামে ধান-চাল সংগ্রহ, সারা দেশে কেন্দ্রীয় ও স্থানীয় গুদাম (সিএসডি/এলএসডি) ও সাইলোতে মজুত, খাদ্যবান্ধব কর্মসূচি ও খোলা বাজারে বিক্রি (ওএমএস) মাধ্যমে ভর্তুকি মূল্যে খাদ্যশস্য বিতরণ, দাম স্থিতিশীল রাখায় ভূমিকা। আইএফপিআরআই-এর ২০২৪-এর হিসাবে ৬৫০-এর বেশি গুদামে প্রায় ১৯ লাখ টন কার্যকর মজুত ক্ষমতা — বর্তমান সংখ্যা CHECK OFFICIAL।\n- ইতিহাস: শিকড় ব্রিটিশ আমলের সরবরাহ বিভাগে; ১৯৪৩-এর দুর্ভিক্ষের পর খাদ্য বিভাগ গঠিত হয়। পূর্ব পাকিস্তান সরকার ১৯৫৬-তে একে খাদ্য অধিদপ্তর নাম দেয়, স্বাধীনতার পর ১৯৭৫-এ আবার এই নামে ফেরে; শেষ বড় পুনর্গঠন ১৯৮৪-তে।\n- গুলিয়ে ফেলবেন না: সরকারি খাদ্যশস্য সংগ্রহ-মজুত-বিতরণ এই অধিদপ্তরের, খাদ্যের মান ও নিরাপত্তা বাংলাদেশ নিরাপদ খাদ্য কর্তৃপক্ষের, কৃষি উৎপাদন কৃষি সম্প্রসারণ অধিদপ্তরের। সংগ্রহের দাম ও ওএমএসের তথ্য CHECK OFFICIAL dgfood.gov.bd।",
+ "source": "IFPRI diagnostic study of DG Food 2024 (formed as Supply Department in undivided Bengal early 1940s, named Directorate General of Food by East Pakistan government 1956, renamed Directorate General of Food 1975, last major reorganisation 1984, custodian of Public Food Distribution System, 650-plus warehouses 1.9 million tons effective capacity) plus HQ 16 Abdul Gani Road Dhaka, CSD LSD silos, Food Friendly Programme and OMS, dgfood.gov.bd. Verified 2027-01-01."
+},
+{
+ "id": "energy-sreda-renewable-energy-authority-bd",
+ "topic": "জ্বালানি: স্রেডা টেকসই নবায়নযোগ্য জ্বালানি উন্নয়ন কর্তৃপক্ষ সৌরবিদ্যুৎ জ্বালানি সাশ্রয় ২০১২",
+ "keywords": [
+  "স্রেডা কি কাজ করে নবায়নযোগ্য জ্বালানি সৌরবিদ্যুৎ",
+  "sreda ki kaj kore nobayonjuggo jalani sourabidyut",
+  "sreda sustainable renewable energy development authority bangladesh solar energy efficiency act 2012 sreda.gov.bd",
+  "স্রেডা কবে প্রতিষ্ঠিত আইন ২০১২ কাজ শুরু ২০১৪",
+  "sreda kobe protisthito ain 2012 kaj shuru 2014",
+  "স্রেডা কোথায়",
+  "sreda kothay",
+  "নবায়নযোগ্য জ্বালানি কর্তৃপক্ষ কোথায় স্রেডা",
+  "nobayonjuggo jalani kortripokkho kothay sreda",
+  "স্রেডা আর বিইআরসি পার্থক্য নবায়নযোগ্য ট্যারিফ",
+  "sreda ar berc parthokko nobayonjuggo tariff"
+ ],
+ "text": "- সীমা আগে: টেকসই ও নবায়নযোগ্য জ্বালানি উন্নয়ন কর্তৃপক্ষ (স্রেডা/SREDA) বিদ্যুৎ বা গ্যাসের দাম (ট্যারিফ) ঠিক করে না এবং লাইসেন্সও দেয় না — সেটি জ্বালানি নিয়ন্ত্রণ কমিশনের (বিইআরসি) কাজ।\n- স্রেডা বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের অধীন সরকারি কর্তৃপক্ষ, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট sreda.gov.bd। কাজ: নবায়নযোগ্য জ্বালানি (সৌরবিদ্যুৎসহ) বাড়ানো, জ্বালানি সাশ্রয় ও দক্ষতা (এনার্জি এফিসিয়েন্সি) কর্মসূচি, যন্ত্রপাতির মান ও লেবেলিং (স্টার লেবেল), নেট মিটারিংসহ নবায়নযোগ্য খাতের পরিকল্পনা ও সমন্বয়।\n- ইতিহাস: টেকসই ও নবায়নযোগ্য জ্বালানি উন্নয়ন কর্তৃপক্ষ আইন ২০১২ (২০১২ সালের ৪৮ নং আইন, ১০ ডিসেম্বর ২০১২) অনুযায়ী প্রতিষ্ঠা; কার্যক্রম শুরু ২০১৪-তে।\n- গুলিয়ে ফেলবেন না: নবায়নযোগ্য জ্বালানি ও সাশ্রয় স্রেডার, ট্যারিফ ও লাইসেন্স বিইআরসির, বিদ্যুৎ উৎপাদন-বিতরণ পিডিবি ও বিতরণ কোম্পানিগুলোর। ছাদে সৌর প্যানেল ও নেট মিটারিংয়ের নিয়ম CHECK OFFICIAL sreda.gov.bd।",
+ "source": "SREDA Act 2012 authentic English text in Bangladesh Gazette (Act 48 of 2012 dated 10 Dec 2012 establishing Sustainable and Renewable Energy Development Authority for energy security renewable energy promotion, head office at Dhaka) plus IEA and Springer summaries (began operations 2014, promote renewable energy and energy efficiency, under Ministry of Power Energy and Mineral Resources, sreda.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "disaster-bdrcs-red-crescent-society-bd",
+ "topic": "দুর্যোগ: বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি বিডিআরসিএস রক্ত স্বেচ্ছাসেবী বড় মগবাজার ১৯৭৩",
+ "keywords": [
+  "বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি বিডিআরসিএস কি কাজ করে",
+  "bangladesh red crescent society bdrcs ki kaj kore",
+  "bdrcs bangladesh red crescent society blood volunteers disaster moghbazar bdrcs.org",
+  "রেড ক্রিসেন্ট সোসাইটি কবে গঠিত ৩১ মার্চ ১৯৭৩ নাম বদল ১৯৮৮",
+  "red crescent society kobe gothito 31 march 1973 nam bodol 1988",
+  "রেড ক্রিসেন্ট কোথায়",
+  "red crescent kothay",
+  "বিডিআরসিএস কোথায় বড় মগবাজার",
+  "bdrcs kothay boro moghbazar",
+  "রেড ক্রিসেন্ট আর দুর্যোগ ব্যবস্থাপনা অধিদপ্তর পার্থক্য",
+  "red crescent ar durjog bebosthapona odhidoptor parthokko"
+ ],
+ "text": "- সীমা আগে: বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি (বিডিআরসিএস/BDRCS) সরকারি অধিদপ্তর নয়, সাধারণ এনজিওও নয় — এটি আন্তর্জাতিক রেড ক্রস ও রেড ক্রিসেন্ট আন্দোলনের জাতীয় সোসাইটি, মানবিক কাজে সরকারের সহায়ক সংস্থা হিসেবে আইন দ্বারা স্বীকৃত।\n- জাতীয় সদর দপ্তর ঢাকার বড় মগবাজারে রেড ক্রিসেন্ট সড়কে (৬৮৪-৬৮৬)। ওয়েবসাইট bdrcs.org। সারা দেশে ৬৮টি ইউনিট (৬৪ জেলায় ও ৪টি নগর ইউনিট)। কাজ: বন্যা-ঘূর্ণিঝড়সহ দুর্যোগে ত্রাণ ও উদ্ধার সহায়তা, ঘূর্ণিঝড় প্রস্তুতি কর্মসূচির (সিপিপি) স্বেচ্ছাসেবী কার্যক্রম, রক্ত কেন্দ্র ও স্বেচ্ছা রক্তদান, হাসপাতাল ও মা-শিশু স্বাস্থ্যসেবা, প্রাথমিক চিকিৎসা প্রশিক্ষণ।\n- ইতিহাস: রাষ্ট্রপতির আদেশ ২৬ (১৯৭৩) অনুযায়ী ৩১ মার্চ ১৯৭৩-এ বাংলাদেশ রেড ক্রস সোসাইটি গঠিত হয়, ১৬ ডিসেম্বর ১৯৭১ থেকে কার্যকর ধরে। ৪ এপ্রিল ১৯৮৮-তে ২৫ নং আইনে নাম ও প্রতীক বদলে রেড ক্রিসেন্ট হয়। রাষ্ট্রপতি পদাধিকারবলে সোসাইটির সভাপতি।\n- গুলিয়ে ফেলবেন না: মানবিক সহায়তা ও স্বেচ্ছাসেবী সেবা রেড ক্রিসেন্টের, সরকারি ত্রাণ সমন্বয় দুর্যোগ ব্যবস্থাপনা অধিদপ্তরের। রক্ত কেন্দ্রের ঠিকানা ও সময় CHECK OFFICIAL bdrcs.org।",
+ "source": "BDRCS official history page (Bangladesh Red Cross Society constituted 31 Mar 1973 by President Order 26 of 1973 with retrospective effect from 16 Dec 1971, name and emblem changed to Red Crescent 4 Apr 1988 vide Act 25 of 1988, President ex-officio President, National Headquarters Red Crescent Sarak Boro Moghbazar Dhaka, 68 units, auxiliary to government in disaster management, bdrcs.org). Verified 2027-01-01."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
