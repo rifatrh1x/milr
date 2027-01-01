@@ -1,3 +1,37 @@
+## 2027-01-01 — Morning research batch (1332 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1320 -> 1332):
+  ACC anti-corruption commission (Act V of 23 Feb 2004, formed
+  21 Nov 2004, Segunbagicha, hotline 106, schedule offences
+  restriction-first), BPSC public service commission (two
+  commissions May 1972, single commission 22 Dec 1977,
+  constitutional, BCS and non-cadre, Agargaon), BKSP sports
+  institute (project 1976, ordinance name 1983, full work
+  14 Apr 1986, Jirani Savar residential), Shishu Academy
+  (Ordinance LXXIV 22 Sep 1976, journey 5 Nov 1976, Doyel
+  Chattar, not a school restriction-first), EPB export
+  promotion bureau (1962 roots, Ordinance XLVII 1977, Act
+  2015, Kawran Bazar TCB Building), Bangladesh Tea Board
+  (Pakistan Tea Board 1951, Tea Ordinance 1977, Tea Act 2016,
+  Nasirabad Chattogram since 1984, BTRI guard), BSCIC small
+  and cottage industries (Act passed 14 Mar 1957, renamed
+  1972, Act 2023, Motijheel, BCIC guard), BHTPA hi-tech park
+  authority (Act 8 of 2010, ICT Tower Agargaon, Kaliakoir
+  first park, BEZA/BEPZA guard), DDM disaster management
+  department (Nov 2012 after Disaster Management Act 2012,
+  relief 1973 and bureau 1992 merger, Mohakhali), DG Food
+  (1943 famine roots, named 1956, renamed 1975, PFDS OMS
+  godowns), SREDA renewable energy authority (Act 48 of
+  10 Dec 2012, work from 2014, no tariff or licence
+  restriction-first), BDRCS Red Crescent Society (President
+  Order 26 of 31 Mar 1973, Red Crescent name 4 Apr 1988,
+  Boro Moghbazar, 68 units, not a government department
+  restriction-first). SPARRSO and BERC drafts dropped as
+  duplicates of existing chunks. Changing fees/dates/status
+  CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2027-01-01-am/.
+
 ## 2026-12-31 — Afternoon research batch (1320 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1308 -> 1320):
