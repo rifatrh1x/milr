@@ -1,3 +1,27 @@
+## 2027-01-02 — Morning research batch (1356 chunks)
+
+- Daily research (morning, 12 uncovered gaps added 1344 -> 1356):
+  IDCOL infrastructure financing (14 May 1997, NBFI licence
+  5 Jan 1998, Kawran Bazar, SREDA guard), BAPEX petroleum
+  exploration (1989, production company 2000, Kawran Bazar),
+  GTCL gas transmission (registered 14 Dec 1993, transmission
+  1 Mar 1994, Agargaon, Titas guard), WZPDCL west zone power
+  (Nov 2002, handover 1 Apr 2005, Boyra Khulna), ICB investment
+  corporation (1 Oct 1976 Ordinance 40, Act 2014, Motijheel),
+  Sadharan Bima (14 May 1973 Act VI, general insurance,
+  monopoly to 1984), Jiban Bima (14 May 1973, life insurance,
+  Surma-Rupsa merger), Chittagong Stock Exchange (permission
+  12 Feb 1995, incorporated 1 Apr 1995, Agrabad, commodity
+  licence 2024 CHECK), BTCL telecommunications (1 Jul 2008
+  from BTTB, Eskaton, BTRC guard), BSCCL submarine cable
+  (Jul 2008, SEA-ME-WE-4 Cox's Bazar, SEA-ME-WE-5 Kuakata),
+  DPHE public health engineering (1936, safe water tubewell
+  arsenic, WASA guard), Press Institute PIB (18 Aug 1976,
+  Circuit House Road, Press Council guard). Changing
+  fees/dates/status CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2027-01-02-am/.
+
 ## 2027-01-01 — Afternoon research batch (1344 chunks)
 
 - Daily research (afternoon, 12 uncovered gaps added 1332 -> 1344):
