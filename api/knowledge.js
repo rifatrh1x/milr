@@ -21888,6 +21888,242 @@ const CHUNKS = [
  ],
  "text": "- সীমা আগে: জাতীয় নদী রক্ষা কমিশন (আইন ২০১৩, গঠন ২০১৪) নিজে উচ্ছেদ অভিযান চালানো বা জরিমানা করার সংস্থা নয় — আইন অনুযায়ী এর মূল কাজ সরকারকে সুপারিশ করা; দখল উচ্ছেদ ও দূষণ বন্ধের বাস্তবায়ন সংশ্লিষ্ট প্রশাসন ও সংস্থার হাতে। নদীকে জীবন্ত সত্তা ঘোষণা করে হাইকোর্ট এই কমিশনকেই নদীর আইনি অভিভাবক বলেছেন (রায়ের পূর্ণাঙ্গ অনুলিপি ১ জুলাই ২০১৯)।\n- বিধিবদ্ধ কমিশন, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট nrcc.gov.bd। কাজ: নদী দখল, পানি ও পরিবেশ দূষণ, শিল্পকারখানার দূষণ, অবৈধ স্থাপনা প্রতিরোধ এবং নদীর স্বাভাবিক প্রবাহ ফেরানো, নাব্যতা ও বহুমুখী ব্যবহার নিয়ে সরকারকে সুপারিশ, বার্ষিক প্রতিবেদন দেওয়া।\n- ইতিহাস: ২০০৯-এ হাইকোর্ট সরকারকে নদী রক্ষা কমিশন গঠনের নির্দেশ দেন; জাতীয় নদী রক্ষা কমিশন আইন ২০১৩ (২০১৩ সালের ২৯ নং আইন, ২২ জুলাই ২০১৩) পাসের পর কমিশন গঠিত হয় ২০১৪-তে (৫ আগস্ট ২০১৪ বলে জানা যায়)।\n- গুলিয়ে ফেলবেন না: নদী রক্ষায় সুপারিশ ও অভিভাবকত্ব এই কমিশনের, বাঁধ-সেচ-নদী শাসনের প্রকৌশল কাজ পানি উন্নয়ন বোর্ডের, নৌপথ ও ড্রেজিং বিআইডব্লিউটিএর।",
  "source": "National River Conservation Commission Act 2013 authentic English text (Act XXIX of 22 Jul 2013, commission to prevent illegal occupation pollution and ensure navigability, head office Dhaka, chairman and not more than five members) plus Daily Star law watch (High Court 2009 direction, commission established September 2014, section 12 recommendation function, Turag living entity judgment full text 1 Jul 2019 naming NRCC legal guardian) and Prothom Alo (formed 5 Aug 2014, nrcc.gov.bd). Verified 2027-01-01."
+},
+{
+ "id": "money-idcol-infrastructure-development-bd",
+ "topic": "অর্থ: আইডিকল অবকাঠামো উন্নয়ন কোম্পানি নবায়নযোগ্য জ্বালানি অর্থায়ন কাওরান বাজার ১৪ মে ১৯৯৭",
+ "keywords": [
+  "আইডিকল কি কাজ করে অবকাঠামো অর্থায়ন সোলার",
+  "idcol ki kaj kore obokatthamo orthoyon solar",
+  "idcol infrastructure development company limited bangladesh renewable energy financing nbfi kawran bazar idcol.org",
+  "আইডিকল কবে প্রতিষ্ঠিত ১৪ মে ১৯৯৭",
+  "idcol kobe protisthito 14 may 1997",
+  "আইডিকল কোথায়",
+  "idcol kothay",
+  "আইডিকল কোথায় কাওরান বাজার ইউটিসি ভবন",
+  "idcol kothay kawran bazar utc bhaban",
+  "আইডিকল আর স্রেডা পার্থক্য",
+  "idcol ar sreda parthokko",
+  "আইডিকল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- ইনফ্রাস্ট্রাকচার ডেভেলপমেন্ট কোম্পানি লিমিটেড (আইডিকল/IDCOL, প্রতিষ্ঠা ১৪ মে ১৯৯৭) সরকারি মালিকানাধীন বিশেষায়িত অ-ব্যাংক আর্থিক প্রতিষ্ঠান, প্রধান কার্যালয় ঢাকার কাওরান বাজারে ইউটিসি ভবনে (৮ পান্থপথ)। ওয়েবসাইট idcol.org। কাজ: অবকাঠামো ও নবায়নযোগ্য জ্বালানি প্রকল্পে অর্থায়ন — রুফটপ সোলার, বায়োগ্যাসসহ নবায়নযোগ্য জ্বালানি কর্মসূচি, বড় অবকাঠামো প্রকল্পে ঋণ ও সহায়তা।\n- ইতিহাস: সরকার ১৪ মে ১৯৯৭-এ কোম্পানি আইন ১৯৯৪-এর অধীনে প্রতিষ্ঠা করে, বিশ্বব্যাংকের সহায়তায় বেসরকারি খাতের অবকাঠামো প্রকল্পের আওতায়; বাংলাদেশ ব্যাংক থেকে অ-ব্যাংক আর্থিক প্রতিষ্ঠানের লাইসেন্স ৫ জানুয়ারি ১৯৯৮-এ।\n- গুলিয়ে ফেলবেন না: অর্থায়ন ও কর্মসূচি বাস্তবায়ন আইডিকলের, নবায়নযোগ্য জ্বালানির নীতি-মান-সচেতনতা স্রেডার, বিদ্যুতের দাম নির্ধারণ বিইআরসির। ঋণের শর্ত ও কর্মসূচির বর্তমান অবস্থা CHECK OFFICIAL idcol.org।",
+ "source": "IDCOL official site and audited financial statements (incorporated 14 May 1997 as government-owned public limited company under Companies Act 1994, licensed by Bangladesh Bank as NBFI 5 Jan 1998, registered office UTC Building Level-16 8 Panthapath Kawran Bazar Dhaka-1215, idcol.org, rooftop solar financing). Verified 2027-01-02."
+},
+{
+ "id": "energy-bapex-petroleum-exploration-bd",
+ "topic": "জ্বালানি: বাপেক্স তেল গ্যাস অনুসন্ধান উৎপাদন পেট্রোবাংলা কাওরান বাজার ১৯৮৯",
+ "keywords": [
+  "বাপেক্স কি কাজ করে তেল গ্যাস অনুসন্ধান",
+  "bapex ki kaj kore tel gas onusondhan",
+  "bapex bangladesh petroleum exploration production company petrobangla gas field drilling kawran bazar bapex.com.bd",
+  "বাপেক্স কবে প্রতিষ্ঠিত ১৯৮৯",
+  "bapex kobe protisthito 1989",
+  "বাপেক্স কোথায়",
+  "bapex kothay",
+  "বাপেক্স ভবন কোথায় কাওরান বাজার",
+  "bapex bhaban kothay kawran bazar",
+  "বাপেক্স আর পেট্রোবাংলা পার্থক্য",
+  "bapex ar petrobangla parthokko",
+  "বাপেক্স কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ পেট্রোলিয়াম এক্সপ্লোরেশন অ্যান্ড প্রোডাকশন কোম্পানি লিমিটেড (বাপেক্স/BAPEX, প্রতিষ্ঠা ১৯৮৯) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত কোম্পানি, প্রধান কার্যালয় ঢাকার কাওরান বাজারে বাপেক্স ভবনে (৪ কাওরান বাজার)। ওয়েবসাইট bapex.com.bd। কাজ: দেশের একমাত্র জাতীয় অনুসন্ধান কোম্পানি হিসেবে ভূতাত্ত্বিক ও ভূ-পদার্থিক জরিপ, তেল-গ্যাস অনুসন্ধানে খনন, গ্যাসক্ষেত্র উন্নয়ন ও উৎপাদন, পেট্রোবাংলার অন্য কোম্পানির জন্যও খনন ও ওয়ার্কওভার কাজ।\n- ইতিহাস: পেট্রোবাংলার অনুসন্ধান পরিদপ্তর বিলুপ্ত করে ১৯৮৯-এ জাতীয় অনুসন্ধান কোম্পানি হিসেবে গঠন (নিবন্ধন ৩ এপ্রিল ১৯৮৯); ২০০০-এ অনুসন্ধান ও উৎপাদন দুটোই করে এমন কোম্পানিতে রূপান্তর, নামের বর্তমান রূপ তখন থেকে।\n- গুলিয়ে ফেলবেন না: মাটির নিচে গ্যাস খোঁজা ও তোলা বাপেক্সের, সারা দেশে উচ্চচাপ পাইপলাইনে গ্যাস পৌঁছে দেওয়া জিটিসিএলের, বাসা-শিল্পে গ্যাস বিতরণ তিতাসসহ বিতরণ কোম্পানির, সবার মূল করপোরেশন পেট্রোবাংলা। বর্তমান উৎপাদন ও প্রকল্প CHECK OFFICIAL bapex.com.bd।",
+ "source": "BAPEX emergence history and audited statements (established 1989 by abolishing Exploration Directorate of Petrobangla, incorporated 3 Apr 1989, transformed into exploration and production company in 2000, registered office BAPEX Bhaban 4 Kawran Bazar Dhaka-1215, geological geophysical survey drilling exploration development production, bapex.com.bd). Verified 2027-01-02."
+},
+{
+ "id": "energy-gtcl-gas-transmission-bd",
+ "topic": "জ্বালানি: জিটিসিএল গ্যাস সঞ্চালন জাতীয় পাইপলাইন গ্রিড পেট্রোবাংলা আগারগাঁও ১৪ ডিসেম্বর ১৯৯৩",
+ "keywords": [
+  "জিটিসিএল কি কাজ করে গ্যাস সঞ্চালন পাইপলাইন",
+  "gtcl ki kaj kore gas sonchalon pipeline",
+  "gtcl gas transmission company limited bangladesh national gas grid petrobangla agargaon gtcl.gov.bd",
+  "জিটিসিএল কবে প্রতিষ্ঠিত ১৪ ডিসেম্বর ১৯৯৩",
+  "gtcl kobe protisthito 14 december 1993",
+  "জিটিসিএল কোথায়",
+  "gtcl kothay",
+  "গ্যাস ট্রান্সমিশন কোম্পানি কোথায় আগারগাঁও",
+  "gas transmission company kothay agargaon",
+  "জিটিসিএল আর তিতাস গ্যাস পার্থক্য",
+  "gtcl ar titas gas parthokko",
+  "জিটিসিএল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- গ্যাস ট্রান্সমিশন কোম্পানি লিমিটেড (জিটিসিএল/GTCL, নিবন্ধন ১৪ ডিসেম্বর ১৯৯৩) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত কোম্পানি, নিবন্ধিত কার্যালয় ঢাকার আগারগাঁওয়ে শেরেবাংলা নগরে। ওয়েবসাইট gtcl.gov.bd। কাজ: সারা দেশের উচ্চচাপ জাতীয় গ্যাস সঞ্চালন পাইপলাইন গ্রিড পরিচালনা — উৎপাদন কোম্পানি ও এলএনজি টার্মিনাল থেকে গ্যাস নিয়ে বিতরণ কোম্পানি, বিদ্যুৎকেন্দ্র ও বড় শিল্পের দোরগোড়া পর্যন্ত পৌঁছে দেওয়া, সঞ্চালন চার্জই এর আয়ের উৎস।\n- ইতিহাস: ১৪ ডিসেম্বর ১৯৯৩-এ পাবলিক লিমিটেড কোম্পানি হিসেবে নিবন্ধন, প্রথম বোর্ড সভা ২৩ জানুয়ারি ১৯৯৪, গ্যাস সঞ্চালন শুরু ১ মার্চ ১৯৯৪ থেকে।\n- সীমা আগে: বাসার গ্যাস সংযোগ বা বিল জিটিসিএলের কাজ নয় — সেটি এলাকার বিতরণ কোম্পানির (ঢাকায় তিতাস)। গুলিয়ে ফেলবেন না: সঞ্চালন জিটিসিএলের, বিতরণ তিতাস-জালালাবাদসহ বিতরণ কোম্পানির, অনুসন্ধান-উৎপাদন বাপেক্সসহ উৎপাদন কোম্পানির।",
+ "source": "GTCL annual report 2023-2024 corporate information (registration C-25142(976)/93 dated 14 Dec 1993, commencement of gas transmission 1 Mar 1994, registered office Plot F-18/A Sher-e-Bangla Nagar Agargaon Dhaka-1207, company of Petrobangla, transmission charge revenue, gtcl.gov.bd) plus AIIB project document (established Dec 1993, commercial operation Mar 1994). Verified 2027-01-02."
+},
+{
+ "id": "energy-wzpdcl-west-zone-power-khulna-bd",
+ "topic": "বিদ্যুৎ: ওজোপাডিকো পশ্চিমাঞ্চল বিদ্যুৎ বিতরণ খুলনা বরিশাল ফরিদপুর নভেম্বর ২০০২",
+ "keywords": [
+  "ওজোপাডিকো কি কাজ করে বিদ্যুৎ বিতরণ খুলনা",
+  "wzpdcl ki kaj kore bidyut bitoron khulna",
+  "wzpdcl west zone power distribution company khulna barishal faridpur electricity wzpdcl.gov.bd",
+  "ওজোপাডিকো কবে প্রতিষ্ঠিত নভেম্বর ২০০২",
+  "wzpdcl kobe protisthito november 2002",
+  "ওজোপাডিকো কোথায়",
+  "wzpdcl kothay",
+  "পশ্চিমাঞ্চল বিদ্যুৎ বিতরণ কোম্পানি কোথায় বয়রা খুলনা",
+  "poschimanchal bidyut bitoron company kothay boyra khulna",
+  "ওজোপাডিকো আর পল্লী বিদ্যুৎ পার্থক্য",
+  "wzpdcl ar palli bidyut parthokko",
+  "ওজোপাডিকো কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড (ওজোপাডিকো/WZPDCL, গঠন নভেম্বর ২০০২) রাষ্ট্রায়ত্ত বিদ্যুৎ বিতরণ কোম্পানি, সদর দপ্তর খুলনার বয়রা মেইন রোডে বিদ্যুৎ ভবনে। ওয়েবসাইট wzpdcl.gov.bd। কাজ: দেশের দক্ষিণ-পশ্চিমাঞ্চলে বিদ্যুৎ বিতরণ — খুলনা ও বরিশাল বিভাগ এবং বৃহত্তর ফরিদপুর এলাকার জেলাগুলোতে (পল্লী বিদ্যুতের এলাকা বাদে) সংযোগ, বিল ও লাইন রক্ষণাবেক্ষণ।\n- ইতিহাস: বিদ্যুৎ খাত সংস্কারে বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) বিতরণ পশ্চিমাঞ্চল আলাদা করে নভেম্বর ২০০২-এ কোম্পানি আইন ১৯৯৪-এর অধীনে পাবলিক লিমিটেড কোম্পানি গঠন; বিপিডিবির সঙ্গে চুক্তির পর কার্যক্রম হস্তান্তর হয় ১ এপ্রিল ২০০৫-এ।\n- গুলিয়ে ফেলবেন না: শহরাঞ্চলের বিতরণ ওজোপাডিকোর, গ্রামাঞ্চলের বেশিরভাগ পল্লী বিদ্যুৎ সমিতির, ঢাকায় ডেসকো-ডিপিডিসির, উত্তরে নেসকোর। সংযোগ ও বিলের নিয়ম CHECK OFFICIAL wzpdcl.gov.bd।",
+ "source": "WZPDCL annual report historical background (constituted November 2002 under Companies Act 1994 as public limited company in power sector unbundling, distribution western zone of BPDB covering Khulna Barishal and greater Faridpur 21 districts excluding REB area, operational activities commenced 1 Apr 2005 after vendor and power sales agreements, headquarters Bidyut Bhaban Boyra Khulna, wzpdcl.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "money-icb-investment-corporation-bd",
+ "topic": "অর্থ: আইসিবি বাংলাদেশ বিনিয়োগ সংস্থা পুঁজিবাজার মিউচুয়াল ফান্ড মতিঝিল ১ অক্টোবর ১৯৭৬",
+ "keywords": [
+  "আইসিবি কি কাজ করে বিনিয়োগ সংস্থা পুঁজিবাজার",
+  "icb ki kaj kore biniyog songstha pujibazar",
+  "icb investment corporation bangladesh capital market mutual fund motijheel icb.gov.bd",
+  "আইসিবি কবে প্রতিষ্ঠিত ১ অক্টোবর ১৯৭৬",
+  "icb kobe protisthito 1 october 1976",
+  "আইসিবি কোথায়",
+  "icb kothay",
+  "বাংলাদেশ বিনিয়োগ সংস্থা কোথায় রাজউক অ্যাভিনিউ মতিঝিল",
+  "bangladesh biniyog songstha kothay rajuk avenue motijheel",
+  "আইসিবি আর ঢাকা স্টক এক্সচেঞ্জ পার্থক্য",
+  "icb ar dhaka stock exchange parthokko",
+  "আইসিবি কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ বিনিয়োগ সংস্থা (আইসিবি/ICB, প্রতিষ্ঠা ১ অক্টোবর ১৯৭৬) সরকারের বিধিবদ্ধ করপোরেশন, প্রধান কার্যালয় ঢাকার মতিঝিলে বিডিবিএল ভবনে (৮ রাজউক অ্যাভিনিউ)। ওয়েবসাইট icb.gov.bd। কাজ: বিনিয়োগের ভিত্তি বাড়ানো, পুঁজিবাজার উন্নয়ন, সঞ্চয় সংগ্রহ, মিউচুয়াল ফান্ড পরিচালনা, শেয়ার কেনাবেচা ও পোর্টফোলিও ব্যবস্থাপনা, সহযোগী কোম্পানির মাধ্যমে বিনিয়োগ ব্যাংকিং সেবা।\n- ইতিহাস: ইনভেস্টমেন্ট করপোরেশন অব বাংলাদেশ অধ্যাদেশ ১৯৭৬ (১৯৭৬ সালের ৪০ নং অধ্যাদেশ) অনুযায়ী ১ অক্টোবর ১৯৭৬-এ প্রতিষ্ঠা; বর্তমানে পরিচালিত হয় বাংলাদেশ বিনিয়োগ সংস্থা আইন ২০১৪ অনুযায়ী।\n- সীমা আগে: শেয়ারে বিনিয়োগে লাভের নিশ্চয়তা আইসিবি দেয় না, ঝুঁকি বিনিয়োগকারীর। গুলিয়ে ফেলবেন না: বিনিয়োগ ও ফান্ড পরিচালনা আইসিবির, শেয়ার লেনদেনের বাজার ডিএসই-সিএসইর, বাজারের নিয়ন্ত্রক বিএসইসির। ফান্ড ও ফি CHECK OFFICIAL icb.gov.bd।",
+ "source": "Banglapedia Investment Corporation of Bangladesh entry (established 1 Oct 1976 under ICB Ordinance No 40 of 1976, headquarters Dhaka, branches in Chattogram Rajshahi Khulna Barishal Sylhet Bogura) plus ICB profile (now operated under ICB Act 2014, BDBL Bhaban 8 Rajuk Avenue Motijheel Dhaka, icb.gov.bd, capital market development savings mobilisation mutual funds). Verified 2027-01-02."
+},
+{
+ "id": "money-sadharan-bima-corporation-bd",
+ "topic": "বীমা: সাধারণ বীমা করপোরেশন সরকারি অ-জীবন বীমা পুনঃবীমা ঢাকা ১৪ মে ১৯৭৩",
+ "keywords": [
+  "সাধারণ বীমা করপোরেশন কি কাজ করে সরকারি বীমা",
+  "sadharan bima corporation ki kaj kore sarkari bima",
+  "sbc sadharan bima corporation state owned non life general insurance reinsurance dhaka sbc.gov.bd",
+  "সাধারণ বীমা করপোরেশন কবে প্রতিষ্ঠিত ১৪ মে ১৯৭৩",
+  "sadharan bima corporation kobe protisthito 14 may 1973",
+  "সাধারণ বীমা করপোরেশন কোথায়",
+  "sadharan bima corporation kothay",
+  "সাধারণ বীমা আর জীবন বীমা পার্থক্য",
+  "sadharan bima ar jiban bima parthokko",
+  "সাধারণ বীমা করপোরেশন কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- সাধারণ বীমা করপোরেশন (এসবিসি/SBC, প্রতিষ্ঠা ১৪ মে ১৯৭৩) দেশের একমাত্র রাষ্ট্রায়ত্ত অ-জীবন (সাধারণ) বীমা প্রতিষ্ঠান ও পুনঃবীমাকারী, অর্থ মন্ত্রণালয়ের অধীন, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট sbc.gov.bd। কাজ: অগ্নি, নৌ-কার্গো, জাহাজ, বিমান, প্রকৌশল, মোটরসহ জীবন বীমা ছাড়া সব ধরনের সাধারণ বীমা; সরকারি সম্পত্তির বীমায় এর বিশেষ ভূমিকা আইনে নির্ধারিত, বেসরকারি সাধারণ বীমা কোম্পানির ঝুঁকির পুনঃবীমাও করে।\n- ইতিহাস: বীমা করপোরেশন আইন ১৯৭৩ (১৯৭৩ সালের ৬ নং আইন, কার্যকর ১৪ মে ১৯৭৩) অনুযায়ী কর্ণফুলি ও তিস্তা বীমা করপোরেশন একীভূত করে গঠন; ১৯৮৪ পর্যন্ত দেশে সাধারণ বীমার একমাত্র প্রতিষ্ঠান ছিল, তারপর বেসরকারি কোম্পানি আসে। ১৯৭৩-এর আইন পরে বীমা করপোরেশন আইন ২০১৯ দ্বারা প্রতিস্থাপিত হয়েছে।\n- গুলিয়ে ফেলবেন না: সম্পদ-যানবাহন-কার্গোর বীমা সাধারণ বীমার, মানুষের জীবন বীমা জীবন বীমা করপোরেশনের, সব বীমা কোম্পানির নিয়ন্ত্রক আইডিআরএর। প্রিমিয়াম ও দাবির নিয়ম CHECK OFFICIAL sbc.gov.bd।",
+ "source": "Insurance Corporations Act VI of 23 Jun 1973 authentic text (deemed effective 14 May 1973, Sadharan Bima to carry on all kinds of general insurance and reinsurance, Karnaphuli and Teesta undertakings transferred, repealed by Insurance Corporations Act 8 of 2019) plus Banglapedia Sadharan Bima Corporation (established 14 May 1973, monopoly to 1984, headquarters Dhaka, fire cargo marine aviation engineering motor risks, sbc.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "money-jiban-bima-corporation-bd",
+ "topic": "বীমা: জীবন বীমা করপোরেশন সরকারি জীবন বীমা ঢাকা ১৪ মে ১৯৭৩",
+ "keywords": [
+  "জীবন বীমা করপোরেশন কি কাজ করে সরকারি জীবন বীমা",
+  "jiban bima corporation ki kaj kore sarkari jiban bima",
+  "jbc jiban bima corporation state owned life insurance bangladesh dhaka",
+  "জীবন বীমা করপোরেশন কবে প্রতিষ্ঠিত ১৪ মে ১৯৭৩",
+  "jiban bima corporation kobe protisthito 14 may 1973",
+  "জীবন বীমা করপোরেশন কোথায়",
+  "jiban bima corporation kothay",
+  "জীবন বীমা আর সাধারণ বীমা পার্থক্য",
+  "jiban bima ar sadharan bima parthokko",
+  "জীবন বীমা করপোরেশন কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- জীবন বীমা করপোরেশন (জেবিসি/JBC, প্রতিষ্ঠা ১৪ মে ১৯৭৩) রাষ্ট্রায়ত্ত জীবন বীমা প্রতিষ্ঠান, প্রধান কার্যালয় ঢাকায়, সারা দেশে জোনাল ও আঞ্চলিক অফিস আছে। কাজ: ব্যক্তিগত ও গ্রুপ জীবন বীমা — মেয়াদি, আজীবন, শিশু সুরক্ষা, পেনশন, গ্রামীণ বীমাসহ নানা স্কিমে পলিসি বিক্রি, প্রিমিয়াম সংগ্রহ ও দাবি পরিশোধ।\n- ইতিহাস: বীমা করপোরেশন আইন ১৯৭৩ (১৯৭৩ সালের ৬ নং আইন, কার্যকর ১৪ মে ১৯৭৩) অনুযায়ী সুরমা ও রূপসা জীবন বীমা করপোরেশন একীভূত করে গঠন, বিলুপ্ত ৩৭টি জীবন বীমা কোম্পানির সম্পদ-দায় নিয়ে যাত্রা শুরু; প্রথম ব্যবস্থাপনা পরিচালক খুদা বখশ। ১৯৭৩-এর আইন পরে বীমা করপোরেশন আইন ২০১৯ দ্বারা প্রতিস্থাপিত হয়েছে।\n- সীমা আগে: পলিসি কেনার আগে মেয়াদ, প্রিমিয়াম, সারেন্ডার মূল্য ও বোনাসের শর্ত লিখিতভাবে বুঝে নিন, কারও মুখের লাভের প্রতিশ্রুতিতে কিনবেন না। গুলিয়ে ফেলবেন না: জীবন বীমা এই করপোরেশনের, সম্পদ-যানবাহনের বীমা সাধারণ বীমা করপোরেশনের, নিয়ন্ত্রক আইডিআরএর। বর্তমান স্কিম CHECK OFFICIAL সরকারি ওয়েবসাইট।",
+ "source": "Insurance Corporations Act VI of 23 Jun 1973 authentic text (deemed effective 14 May 1973, Jiban Bima to carry on all kinds of life insurance and reinsurance, Surma and Rupsa undertakings transferred) plus Banglapedia Jiban Bima Corporation (established 14 May 1973, head office Dhaka with zonal regional offices, whole life endowment child protection pension grameen schemes, first managing director Khuda Buksh in institutional histories). Verified 2027-01-02."
+},
+{
+ "id": "money-chittagong-stock-exchange-cse-bd",
+ "topic": "অর্থ: চট্টগ্রাম স্টক এক্সচেঞ্জ সিএসই দ্বিতীয় পুঁজিবাজার আগ্রাবাদ অনুমতি ১২ ফেব্রুয়ারি ১৯৯৫",
+ "keywords": [
+  "চট্টগ্রাম স্টক এক্সচেঞ্জ সিএসই কি কাজ করে শেয়ার বাজার",
+  "chattogram stock exchange cse ki kaj kore share bazar",
+  "cse chittagong stock exchange second bourse agrabad chattogram cse.com.bd",
+  "চট্টগ্রাম স্টক এক্সচেঞ্জ কবে প্রতিষ্ঠিত ১২ ফেব্রুয়ারি ১৯৯৫",
+  "chattogram stock exchange kobe protisthito 12 february 1995",
+  "সিএসই কোথায়",
+  "cse kothay",
+  "চট্টগ্রাম স্টক এক্সচেঞ্জ কোথায় আগ্রাবাদ",
+  "chattogram stock exchange kothay agrabad",
+  "সিএসই আর ডিএসই পার্থক্য",
+  "cse ar dse parthokko",
+  "চট্টগ্রাম স্টক এক্সচেঞ্জ কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- চট্টগ্রাম স্টক এক্সচেঞ্জ পিএলসি (সিএসই/CSE, অনুমতি ১২ ফেব্রুয়ারি ১৯৯৫) দেশের দ্বিতীয় শেয়ার বাজার, প্রধান কার্যালয় চট্টগ্রামের আগ্রাবাদে সিএসই ভবনে (১০৮০ শেখ মুজিব রোড), ঢাকায়ও অফিস আছে। ওয়েবসাইট cse.com.bd। কাজ: তালিকাভুক্ত কোম্পানির শেয়ার ও সিকিউরিটিজ লেনদেনের বাজার পরিচালনা, সূচক প্রকাশ; দেশের প্রথম সম্পূর্ণ স্বয়ংক্রিয় অনলাইন লেনদেন ব্যবস্থা চালু করে ১৯৯৮-এ। ২০২৪-এ দেশের প্রথম কমোডিটি এক্সচেঞ্জ প্রতিষ্ঠার লাইসেন্স পেয়েছে বিএসইসি থেকে — চালুর বর্তমান অবস্থা CHECK OFFICIAL।\n- ইতিহাস: সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন অনুমতি দেয় ১২ ফেব্রুয়ারি ১৯৯৫-এ, কোম্পানি হিসেবে নিবন্ধন ১ এপ্রিল ১৯৯৫, লেনদেন শুরু ১০ অক্টোবর ১৯৯৫, আনুষ্ঠানিক উদ্বোধন ৪ নভেম্বর ১৯৯৫। ২০১৩-তে ডিমিউচুয়ালাইজেশন আইনে পাবলিক লিমিটেড কোম্পানিতে রূপান্তর।\n- সীমা আগে: শেয়ার বাজারে লাভের নিশ্চয়তা নেই, দাম ওঠানামা করে। গুলিয়ে ফেলবেন না: বড় ও পুরনো বাজার ঢাকার ডিএসই, দ্বিতীয়টি চট্টগ্রামের সিএসই, দুটোরই নিয়ন্ত্রক বিএসইসি। লেনদেনের সময় CHECK OFFICIAL cse.com.bd।",
+ "source": "CSE official notice (established 1 Apr 1995, first fully automated online trading system 1998, BSEC licence 19 Mar 2024 for first commodity exchange, CSE Building 1080 Sk Mujib Road Agrabad Chattogram-4100, cse.com.bd) plus Banglapedia Chittagong Stock Exchange (established 12 Feb 1995 as second stock exchange, demutualisation 2013) and trading commencement 10 Oct 1995 formal inauguration 4 Nov 1995. Verified 2027-01-02."
+},
+{
+ "id": "tech-btcl-telecommunications-company-bd",
+ "topic": "প্রযুক্তি: বিটিসিএল ল্যান্ডলাইন ব্রডব্যান্ড ইন্টারনেট সরকারি টেলিফোন এসকাটন ১ জুলাই ২০০৮",
+ "keywords": [
+  "বিটিসিএল কি কাজ করে ল্যান্ডলাইন ব্রডব্যান্ড",
+  "btcl ki kaj kore landline broadband",
+  "btcl bangladesh telecommunications company landline broadband gpon eskaton btcl.gov.bd",
+  "বিটিসিএল কবে প্রতিষ্ঠিত ১ জুলাই ২০০৮ বিটিটিবি",
+  "btcl kobe protisthito 1 july 2008 bttb",
+  "বিটিসিএল কোথায়",
+  "btcl kothay",
+  "বিটিসিএল প্রধান কার্যালয় কোথায় এসকাটন গার্ডেন",
+  "btcl prodhan karjaloy kothay eskaton garden",
+  "বিটিসিএল আর বিটিআরসি পার্থক্য",
+  "btcl ar btrc parthokko",
+  "বিটিসিএল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানি লিমিটেড (বিটিসিএল/BTCL, যাত্রা শুরু ১ জুলাই ২০০৮) শতভাগ সরকারি মালিকানাধীন পাবলিক লিমিটেড কোম্পানি, প্রধান কার্যালয় ঢাকার এসকাটন গার্ডেনে টেলিযোগাযোগ ভবনে (৩৭/ই এসকাটন গার্ডেন)। ওয়েবসাইট btcl.gov.bd। কাজ: ল্যান্ডলাইন টেলিফোন, ব্রডব্যান্ড ইন্টারনেট (জিপনসহ), দেশব্যাপী নেটওয়ার্ক ও আন্তর্জাতিক গেটওয়ে সেবা — একাধিক টেলিযোগাযোগ লাইসেন্সের আওতায়।\n- ইতিহাস: শিকড় ১৮৫৩-র ডাক ও তার বিভাগে; স্বাধীনতার পর বাংলাদেশ তার ও টেলিফোন বোর্ড (বিটিটিবি) ছিল সরকারি বোর্ড। বিটিটিবি (সংশোধন) অধ্যাদেশ ২০০৮ অনুযায়ী বিটিটিবির সব সম্পদ-দায় নিয়ে ১ জুলাই ২০০৮ থেকে বিটিসিএল কোম্পানি হিসেবে যাত্রা শুরু করে।\n- গুলিয়ে ফেলবেন না: সেবা দেওয়া বিটিসিএলের, টেলিযোগাযোগ খাতের লাইসেন্স ও নিয়ন্ত্রণ বিটিআরসির, মোবাইল সেবা গ্রামীণফোন-বাংলালিংক-রবি-টেলিটকের, সমুদ্রের নিচের কেবল বিএসসিসিএলের। প্যাকেজ ও ফি CHECK OFFICIAL btcl.gov.bd।",
+ "source": "BTCL annual report directors report background (telegraph branch 1853, BTTB Amendment Ordinance 1 Jun 2008 later Act 2009, BTCL incorporated under Companies Act 1994, entire BTTB undertaking transferred by deed 30 Jun 2008, started journey 1 Jul 2008 as state-owned company, head office 37/E Eskaton Garden Dhaka, multiple telecom licences, btcl.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "tech-bsccl-submarine-cable-bd",
+ "topic": "প্রযুক্তি: বিএসসিসিএল সাবমেরিন কেবল সিমিউই-৪ সিমিউই-৫ কক্সবাজার কুয়াকাটা জুলাই ২০০৮",
+ "keywords": [
+  "বিএসসিসিএল কি কাজ করে সাবমেরিন কেবল ইন্টারনেট",
+  "bsccl ki kaj kore submarine cable internet",
+  "bsccl bangladesh submarine cable company sea-me-we 4 5 coxs bazar kuakata bsccl.com",
+  "সাবমেরিন কেবল কোম্পানি কবে প্রতিষ্ঠিত জুলাই ২০০৮",
+  "submarine cable company kobe protisthito july 2008",
+  "বিএসসিসিএল কোথায়",
+  "bsccl kothay",
+  "সাবমেরিন কেবল ল্যান্ডিং স্টেশন কোথায় কক্সবাজার কুয়াকাটা",
+  "submarine cable landing station kothay coxs bazar kuakata",
+  "বিএসসিসিএল আর বিটিসিএল পার্থক্য",
+  "bsccl ar btcl parthokko",
+  "বিএসসিসিএল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ সাবমেরিন কেবল কোম্পানি লিমিটেড (বিএসসিসিএল/BSCCL, যাত্রা জুলাই ২০০৮) সরকারের সংখ্যাগরিষ্ঠ মালিকানাধীন পাবলিক লিমিটেড কোম্পানি, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট bsccl.com। কাজ: সমুদ্রের নিচের অপটিক্যাল ফাইবার কেবল দিয়ে দেশকে আন্তর্জাতিক ইন্টারনেটের সঙ্গে যুক্ত রাখা — সিমিউই-৪ (SEA-ME-WE 4) কেবলের ল্যান্ডিং স্টেশন কক্সবাজারের ঝিলংজায়, সিমিউই-৫-এর ল্যান্ডিং স্টেশন পটুয়াখালীর কুয়াকাটায়; আন্তর্জাতিক ইন্টারনেট গেটওয়ে (আইআইজি) সেবাও দেয়।\n- ইতিহাস: বিটিটিবি বিলুপ্তির পর জুন ২০০৮-এ কক্সবাজার ল্যান্ডিং স্টেশনের সম্পদ নিয়ে কোম্পানি গঠন, সরকারের সঙ্গে চুক্তি ৩০ জুন ২০০৮, কার্যক্রম শুরু জুলাই ২০০৮ থেকে। বাংলাদেশ প্রথম সাবমেরিন কেবলে যুক্ত হয় ২০০৬-এ (সিমিউই-৪), দ্বিতীয় কেবল সিমিউই-৫-এর বাণিজ্যিক কার্যক্রম শুরু ২০১৭-তে; তৃতীয় কেবল সিমিউই-৬-এ যোগ দেওয়ার প্রক্রিয়া চলমান — বর্তমান অবস্থা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: আন্তর্জাতিক ব্যান্ডউইথ আনা বিএসসিসিএলের, বাসায় ইন্টারনেট পৌঁছে দেওয়া আইএসপি ও মোবাইল অপারেটরের, ল্যান্ডলাইন-ব্রডব্যান্ড বিটিসিএলের।",
+ "source": "BSCCL annual report 2020-2021 background (incorporated as public limited company after abolition of BTTB in June 2008 with Jhilongjha Coxs Bazar landing station assets of SEA-ME-WE-4, vendors agreement 30 Jun 2008, IIG licence 2012, joined SEA-ME-WE-5 consortium 2014) plus landing stations Coxs Bazar and Kuakata Patuakhali, second cable commercial operation 17 Sep 2017, government majority shareholding, bsccl.com. Verified 2027-01-02."
+},
+{
+ "id": "gov-dphe-public-health-engineering-bd",
+ "topic": "সরকারি: জনস্বাস্থ্য প্রকৌশল অধিদপ্তর ডিপিএইচই নিরাপদ পানি টিউবওয়েল স্যানিটেশন ১৯৩৬",
+ "keywords": [
+  "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর ডিপিএইচই কি কাজ করে পানি",
+  "jonosastho prokoushol odhidoptor dphe ki kaj kore pani",
+  "dphe department public health engineering safe drinking water tubewell sanitation arsenic dphe.gov.bd",
+  "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর কবে প্রতিষ্ঠিত ১৯৩৬",
+  "jonosastho prokoushol odhidoptor kobe protisthito 1936",
+  "ডিপিএইচই কোথায়",
+  "dphe kothay",
+  "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর কোথায় ঢাকা",
+  "jonosastho prokoushol odhidoptor kothay dhaka",
+  "ডিপিএইচই আর ওয়াসা পার্থক্য",
+  "dphe ar wasa parthokko",
+  "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (ডিপিএইচই/DPHE, প্রতিষ্ঠা ১৯৩৬) স্থানীয় সরকার বিভাগের অধীন সরকারি অধিদপ্তর, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dphe.gov.bd। কাজ: সারা দেশে নিরাপদ খাবার পানি ও স্যানিটেশনের প্রধান সংস্থা — গ্রাম ও ছোট শহরে টিউবওয়েল, পানি সরবরাহ প্রকল্প, স্যানিটেশন ও স্বাস্থ্যশিক্ষা; ১৯৯৩-এ আর্সেনিক ধরা পড়ার পর থেকে খাবার পানিতে আর্সেনিক পর্যবেক্ষণও এর দায়িত্ব।\n- ইতিহাস: ১৯৩৬-এ তৎকালীন পূর্ববঙ্গে প্রতিষ্ঠা, স্বাধীন বাংলাদেশে স্থানীয় সরকার মন্ত্রণালয়ের অধীনে চলতে থাকে; ১৯৫৪-তে ডব্লিউএইচওর সঙ্গে কলেরা নিয়ে গবেষণা কর্মসূচি, ১৯৭৯-তে বুয়েটের সঙ্গে স্লাব ল্যাট্রিন উদ্ভাবন এর উল্লেখযোগ্য কাজ।\n- গুলিয়ে ফেলবেন না: ওয়াসা এলাকার বাইরে (বিশেষ করে গ্রামে) পানি-স্যানিটেশন ডিপিএইচইর, ঢাকা-চট্টগ্রাম-খুলনা-রাজশাহীসহ বড় শহরে পাইপের পানি সংশ্লিষ্ট ওয়াসার, টাঙ্গাইলের মতো জেলা শহরে পৌরসভা ও ডিপিএইচই দুটোরই ভূমিকা থাকতে পারে — এলাকাভেদে CHECK OFFICIAL dphe.gov.bd।",
+ "source": "DPHE official about (national lead agency for drinking water supply and waste management excepting Dhaka Narayanganj and Chittagong cities where WASAs operate, arsenic first detected 1993, DPHE established 1936, dphe.gov.bd) plus institutional history (1954 WHO cholera action research, 1979 BUET slab latrine). Verified 2027-01-02."
+},
+{
+ "id": "media-press-institute-bangladesh-pib-bd",
+ "topic": "মিডিয়া: প্রেস ইনস্টিটিউট বাংলাদেশ পিআইবি সাংবাদিক প্রশিক্ষণ গবেষণা সার্কিট হাউস রোড ১৮ আগস্ট ১৯৭৬",
+ "keywords": [
+  "প্রেস ইনস্টিটিউট বাংলাদেশ পিআইবি কি কাজ করে সাংবাদিক প্রশিক্ষণ",
+  "press institute bangladesh pib ki kaj kore sangbadik proshikkhon",
+  "pib press institute bangladesh journalist training media research circuit house road pib.gov.bd",
+  "প্রেস ইনস্টিটিউট কবে প্রতিষ্ঠিত ১৮ আগস্ট ১৯৭৬",
+  "press institute kobe protisthito 18 august 1976",
+  "পিআইবি কোথায়",
+  "pib kothay",
+  "প্রেস ইনস্টিটিউট কোথায় সার্কিট হাউস রোড ঢাকা",
+  "press institute kothay circuit house road dhaka",
+  "পিআইবি আর প্রেস কাউন্সিল পার্থক্য",
+  "pib ar press council parthokko",
+  "প্রেস ইনস্টিটিউট কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- প্রেস ইনস্টিটিউট বাংলাদেশ (পিআইবি/PIB, প্রতিষ্ঠা ১৮ আগস্ট ১৯৭৬) তথ্য ও সম্প্রচার মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত জাতীয় প্রতিষ্ঠান, কার্যালয় ঢাকার সার্কিট হাউস রোডে (৩ সার্কিট হাউস রোড)। ওয়েবসাইট pib.gov.bd। কাজ: কর্মরত সাংবাদিক ও গণমাধ্যমকর্মীদের প্রশিক্ষণ, গণমাধ্যম নিয়ে গবেষণা ও প্রকাশনা, ফিচার সেবা — প্রশিক্ষণ, গবেষণা এবং ফিচার ও প্রকাশনা এই তিন বিভাগে কাজ চলে।\n- ইতিহাস: ১৯৭৪-এ ধারণা, সরকারি গেজেট প্রজ্ঞাপনে প্রতিষ্ঠা ১৮ আগস্ট ১৯৭৬-এ; দীর্ঘদিন প্রজ্ঞাপন দিয়েই চলেছে, পূর্ণাঙ্গ আইনি কাঠামোর জন্য খসড়া আইন নিয়ে কাজ হয়েছে — বর্তমান আইনি অবস্থা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: সাংবাদিকদের প্রশিক্ষণ-গবেষণা পিআইবির, খবরের নীতিমালা নিয়ে অভিযোগ প্রেস কাউন্সিলের, সরকারি তথ্য প্রচার তথ্য অধিদপ্তরের (পিআইডি)। কোর্সে ভর্তির নিয়ম CHECK OFFICIAL pib.gov.bd।",
+ "source": "Banglapedia Press Institute of Bangladesh entry (established at Dhaka in 1976 through Gazette notification for in-service training to journalists and research publication on mass media, three divisions training research features publications) plus Daily Star cabinet report (inception 18 Aug 1976 operating through resolution, draft law approved in principle 2016) and address 3 Circuit House Road Dhaka pib.gov.bd. Verified 2027-01-02."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
