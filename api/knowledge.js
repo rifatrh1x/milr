@@ -22124,6 +22124,246 @@ const CHUNKS = [
  ],
  "text": "- প্রেস ইনস্টিটিউট বাংলাদেশ (পিআইবি/PIB, প্রতিষ্ঠা ১৮ আগস্ট ১৯৭৬) তথ্য ও সম্প্রচার মন্ত্রণালয়ের অধীন স্বায়ত্তশাসিত জাতীয় প্রতিষ্ঠান, কার্যালয় ঢাকার সার্কিট হাউস রোডে (৩ সার্কিট হাউস রোড)। ওয়েবসাইট pib.gov.bd। কাজ: কর্মরত সাংবাদিক ও গণমাধ্যমকর্মীদের প্রশিক্ষণ, গণমাধ্যম নিয়ে গবেষণা ও প্রকাশনা, ফিচার সেবা — প্রশিক্ষণ, গবেষণা এবং ফিচার ও প্রকাশনা এই তিন বিভাগে কাজ চলে।\n- ইতিহাস: ১৯৭৪-এ ধারণা, সরকারি গেজেট প্রজ্ঞাপনে প্রতিষ্ঠা ১৮ আগস্ট ১৯৭৬-এ; দীর্ঘদিন প্রজ্ঞাপন দিয়েই চলেছে, পূর্ণাঙ্গ আইনি কাঠামোর জন্য খসড়া আইন নিয়ে কাজ হয়েছে — বর্তমান আইনি অবস্থা CHECK OFFICIAL।\n- গুলিয়ে ফেলবেন না: সাংবাদিকদের প্রশিক্ষণ-গবেষণা পিআইবির, খবরের নীতিমালা নিয়ে অভিযোগ প্রেস কাউন্সিলের, সরকারি তথ্য প্রচার তথ্য অধিদপ্তরের (পিআইডি)। কোর্সে ভর্তির নিয়ম CHECK OFFICIAL pib.gov.bd।",
  "source": "Banglapedia Press Institute of Bangladesh entry (established at Dhaka in 1976 through Gazette notification for in-service training to journalists and research publication on mass media, three divisions training research features publications) plus Daily Star cabinet report (inception 18 Aug 1976 operating through resolution, draft law approved in principle 2016) and address 3 Circuit House Road Dhaka pib.gov.bd. Verified 2027-01-02."
+},
+{
+ "id": "energy-pgcb-power-grid-bangladesh-bd",
+ "topic": "বিদ্যুৎ: পাওয়ার গ্রিড বাংলাদেশ পিজিসিবি জাতীয় গ্রিড সঞ্চালন আফতাবনগর ২১ নভেম্বর ১৯৯৬",
+ "keywords": [
+  "পাওয়ার গ্রিড বাংলাদেশ পিজিসিবি কি কাজ করে জাতীয় গ্রিড",
+  "power grid bangladesh pgcb ki kaj kore jatiyo grid",
+  "pgcb power grid bangladesh plc national grid transmission substation aftabnagar powergrid.gov.bd",
+  "পিজিসিবি কবে প্রতিষ্ঠিত ২১ নভেম্বর ১৯৯৬",
+  "pgcb kobe protisthito 21 november 1996",
+  "পিজিসিবি কোথায়",
+  "pgcb kothay",
+  "পাওয়ার গ্রিড কোম্পানি কোথায় আফতাবনগর ঢাকা",
+  "power grid company kothay aftabnagar dhaka",
+  "পিজিসিবি আর বিপিডিবি পার্থক্য",
+  "pgcb ar bpdb parthokko",
+  "পিজিসিবি কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- পাওয়ার গ্রিড বাংলাদেশ পিএলসি (আগের নাম পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ লিমিটেড, পিজিসিবি/PGCB, নিবন্ধন ২১ নভেম্বর ১৯৯৬) রাষ্ট্রায়ত্ত পাবলিক লিমিটেড কোম্পানি, প্রধান কার্যালয় ঢাকার আফতাবনগরে। ওয়েবসাইট powergrid.gov.bd। কাজ: সারা দেশের উচ্চভোল্টেজ জাতীয় বিদ্যুৎ গ্রিড পরিচালনা — বিদ্যুৎকেন্দ্র থেকে গ্রিড সাবস্টেশন পর্যন্ত সঞ্চালন লাইন নির্মাণ, রক্ষণাবেক্ষণ ও সম্প্রসারণ, বিতরণ কোম্পানিগুলোর কাছে বিদ্যুৎ পৌঁছে দেওয়া।\n- ইতিহাস: বিদ্যুৎ খাত সংস্কারে ২১ নভেম্বর ১৯৯৬-এ কোম্পানি নিবন্ধন; বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড (বিপিডিবি) ও ঢাকা বিদ্যুৎ সরবরাহ কর্তৃপক্ষের (ডেসা) সব সঞ্চালন সম্পদ হস্তান্তর শেষ হয় ৩১ ডিসেম্বর ২০০২-এ, তখন থেকে জাতীয় গ্রিডের পূর্ণ দায়িত্ব এই কোম্পানির।\n- সীমা আগে: বাসার বিদ্যুৎ সংযোগ বা বিল পিজিসিবির কাজ নয় — সেটি এলাকার বিতরণ কোম্পানির (ঢাকায় ডেসকো-ডিপিডিসি, গ্রামে পল্লী বিদ্যুৎ)। গুলিয়ে ফেলবেন না: সঞ্চালন পিজিসিবির, উৎপাদন বিপিডিবি ও উৎপাদন কোম্পানির, বিতরণ বিতরণ কোম্পানির, দাম নির্ধারণ বিইআরসির।",
+ "source": "PGCB quality manual and company profile (created 21 Nov 1996 under Power Sector Reforms Programme, public limited company, transmission assets from BPDB and DESA fully taken over 31 Dec 2002, head office Avenue-03 Jahurul Islam City Aftabnagar Badda Dhaka-1212, powergrid.gov.bd, renamed Power Grid Bangladesh PLC). Verified 2027-01-02."
+},
+{
+ "id": "energy-apscl-ashuganj-power-station-bd",
+ "topic": "বিদ্যুৎ: আশুগঞ্জ পাওয়ার স্টেশন কোম্পানি এপিএসসিএল গ্যাস বিদ্যুৎকেন্দ্র ব্রাহ্মণবাড়িয়া ২৮ জুন ২০০০",
+ "keywords": [
+  "আশুগঞ্জ পাওয়ার স্টেশন কোম্পানি এপিএসসিএল কি কাজ করে",
+  "ashuganj power station company apscl ki kaj kore",
+  "apscl ashuganj power station company limited gas power plant brahmanbaria meghna apscl.gov.bd",
+  "আশুগঞ্জ পাওয়ার স্টেশন কোম্পানি কবে প্রতিষ্ঠিত ২৮ জুন ২০০০",
+  "ashuganj power station company kobe protisthito 28 june 2000",
+  "এপিএসসিএল কোথায়",
+  "apscl kothay",
+  "আশুগঞ্জ বিদ্যুৎকেন্দ্র কোথায় ব্রাহ্মণবাড়িয়া মেঘনা",
+  "ashuganj bidyutkendra kothay brahmanbaria meghna",
+  "এপিএসসিএল আর বিপিডিবি পার্থক্য",
+  "apscl ar bpdb parthokko",
+  "আশুগঞ্জ পাওয়ার স্টেশন কোম্পানি কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- আশুগঞ্জ পাওয়ার স্টেশন কোম্পানি লিমিটেড (এপিএসসিএল/APSCL, নিবন্ধন ২৮ জুন ২০০০) রাষ্ট্রায়ত্ত বিদ্যুৎ উৎপাদন কোম্পানি, বিদ্যুৎকেন্দ্র ও প্রধান কার্যালয় ব্রাহ্মণবাড়িয়ার আশুগঞ্জে মেঘনা নদীর তীরে। ওয়েবসাইট apscl.gov.bd। কাজ: আশুগঞ্জ কমপ্লেক্সের গ্যাসভিত্তিক ইউনিটগুলোতে বিদ্যুৎ উৎপাদন করে জাতীয় গ্রিডে দেওয়া; দেশের বড় উৎপাদন কোম্পানিগুলোর একটি, বর্তমান স্থাপিত ক্ষমতা CHECK OFFICIAL apscl.gov.bd।\n- ইতিহাস: আশুগঞ্জ তাপবিদ্যুৎ কেন্দ্রের নির্মাণ শুরু ১৯৬৬-তে জার্মান সহায়তায়, প্রথম দুই ইউনিট চালু ১৯৭০-এ। বিদ্যুৎ খাত সংস্কারে ২৮ জুন ২০০০-এ কোম্পানি নিবন্ধন, ১ মার্চ ২০০৩-এ পাবলিক লিমিটেড কোম্পানিতে রূপান্তর, বিপিডিবির সঙ্গে চুক্তির পর কেন্দ্র হস্তান্তর ও আনুষ্ঠানিক কার্যক্রম শুরু ১ জুন ২০০৩-এ।\n- গুলিয়ে ফেলবেন না: আশুগঞ্জে উৎপাদন এপিএসসিএলের, সারা দেশের গ্রিডে সঞ্চালন পাওয়ার গ্রিড বাংলাদেশের, বাসায় বিতরণ বিতরণ কোম্পানির, মূল বোর্ড বিপিডিবি।",
+ "source": "APSCL company history (registered as private limited company under Companies Act 1994 on 28 Jun 2000 under Power Sector Development and Reform Program, transformed into public limited company 1 Mar 2003, Ashuganj complex handed over through Provisional Vendor Agreement with BPDB 22 May 2003, activities formally started 1 Jun 2003, head office Ashuganj Brahmanbaria, apscl.gov.bd; plant construction 1966, first units commissioned 1970). Verified 2027-01-02."
+},
+{
+ "id": "energy-nwpgcl-north-west-power-generation-bd",
+ "topic": "বিদ্যুৎ: নর্থ-ওয়েস্ট পাওয়ার জেনারেশন এনডব্লিউপিজিসিএল সিরাজগঞ্জ খুলনা ভেড়ামারা পায়রা ২৮ আগস্ট ২০০৭",
+ "keywords": [
+  "নর্থ ওয়েস্ট পাওয়ার জেনারেশন এনডব্লিউপিজিসিএল কি কাজ করে",
+  "north west power generation nwpgcl ki kaj kore",
+  "nwpgcl north west power generation company sirajganj khulna bheramara payra utc building nwpgcl.gov.bd",
+  "এনডব্লিউপিজিসিএল কবে প্রতিষ্ঠিত ২৮ আগস্ট ২০০৭",
+  "nwpgcl kobe protisthito 28 august 2007",
+  "এনডব্লিউপিজিসিএল কোথায়",
+  "nwpgcl kothay",
+  "নর্থ ওয়েস্ট পাওয়ার জেনারেশন কোথায় ইউটিসি ভবন কাওরান বাজার",
+  "north west power generation kothay utc bhaban kawran bazar",
+  "এনডব্লিউপিজিসিএল আর এপিএসসিএল পার্থক্য",
+  "nwpgcl ar apscl parthokko",
+  "এনডব্লিউপিজিসিএল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- নর্থ-ওয়েস্ট পাওয়ার জেনারেশন কোম্পানি লিমিটেড (এনডব্লিউপিজিসিএল/NWPGCL, নিবন্ধন ২৮ আগস্ট ২০০৭) রাষ্ট্রায়ত্ত বিদ্যুৎ উৎপাদন কোম্পানি, করপোরেট কার্যালয় ঢাকার কাওরান বাজারে ইউটিসি ভবনে (৮ পান্থপথ)। ওয়েবসাইট nwpgcl.gov.bd। কাজ: বিদ্যুৎকেন্দ্র নির্মাণ ও পরিচালনা — সিরাজগঞ্জ, খুলনা ও কুষ্টিয়ার ভেড়ামারাসহ নিজস্ব কেন্দ্র, যৌথ উদ্যোগে পটুয়াখালীর পায়রায় বাংলাদেশ-চায়না পাওয়ার কোম্পানির কয়লাভিত্তিক কেন্দ্র; বর্তমান মোট ক্ষমতা CHECK OFFICIAL nwpgcl.gov.bd।\n- ইতিহাস: বিদ্যুৎ খাত সংস্কারে কোম্পানি আইন ১৯৯৪-এর অধীনে ২৮ আগস্ট ২০০৭-এ পাবলিক লিমিটেড কোম্পানি হিসেবে নিবন্ধন, বিপিডিবির প্রতিষ্ঠান হিসেবে যাত্রা; প্রথম বিদ্যুৎ উৎপাদন শুরু নভেম্বর ২০১২-তে।\n- গুলিয়ে ফেলবেন না: উৎপাদন এই কোম্পানির, সঞ্চালন পাওয়ার গ্রিড বাংলাদেশের, উত্তরাঞ্চলে বাসায় বিতরণ নেসকো ও পল্লী বিদ্যুতের — নামে নর্থ-ওয়েস্ট হলেও এটি বিতরণ কোম্পানি নয়।",
+ "source": "NWPGCL profile and Finance Division performance evaluation (incorporated 28 Aug 2007 under Companies Act 1994 as public limited company, enterprise of BPDB, corporate office UTC Building 8 Panthapath Kawran Bazar Dhaka, plants at Sirajganj Khulna Bheramara, Bangladesh-China Power Company joint venture formed 2014 for 1320 MW Payra plant, first generation Nov 2012, nwpgcl.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "energy-jalalabad-gas-sylhet-bd",
+ "topic": "জ্বালানি: জালালাবাদ গ্যাস সিলেট বিভাগ বিতরণ পেট্রোবাংলা মেন্দিবাগ ১ ডিসেম্বর ১৯৮৬",
+ "keywords": [
+  "জালালাবাদ গ্যাস কি কাজ করে সিলেট গ্যাস বিতরণ",
+  "jalalabad gas ki kaj kore sylhet gas bitoron",
+  "jgtdsl jalalabad gas transmission distribution system sylhet division petrobangla mendibagh jgtdsl.gov.bd",
+  "জালালাবাদ গ্যাস কবে প্রতিষ্ঠিত ১ ডিসেম্বর ১৯৮৬",
+  "jalalabad gas kobe protisthito 1 december 1986",
+  "জালালাবাদ গ্যাস কোথায়",
+  "jalalabad gas kothay",
+  "জালালাবাদ গ্যাস প্রধান কার্যালয় কোথায় মেন্দিবাগ সিলেট",
+  "jalalabad gas prodhan karjaloy kothay mendibagh sylhet",
+  "জালালাবাদ গ্যাস আর তিতাস গ্যাস পার্থক্য",
+  "jalalabad gas ar titas gas parthokko",
+  "জালালাবাদ গ্যাস কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- জালালাবাদ গ্যাস ট্রান্সমিশন অ্যান্ড ডিস্ট্রিবিউশন সিস্টেম লিমিটেড (জেজিটিডিএসএল/JGTDSL, গঠন ১ ডিসেম্বর ১৯৮৬) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত গ্যাস কোম্পানি, প্রধান কার্যালয় সিলেটের মেন্দিবাগে গ্যাস ভবনে। ওয়েবসাইট jgtdsl.gov.bd। কাজ: সিলেট বিভাগে প্রাকৃতিক গ্যাস সঞ্চালন ও বিতরণ — বাসা, শিল্প, চা-বাগান, বিদ্যুৎকেন্দ্রসহ সব শ্রেণির গ্রাহকের সংযোগ, বিল ও লাইন রক্ষণাবেক্ষণ।\n- ইতিহাস: সিলেট শহরে আনুষ্ঠানিক গ্যাস বিতরণ শুরু ১৯৭৮-এ পেট্রোবাংলার প্রকল্পে; চাহিদা বাড়ায় ১ ডিসেম্বর ১৯৮৬-এ কোম্পানি আইনে জালালাবাদ গ্যাস গঠন হয়।\n- গুলিয়ে ফেলবেন না: সিলেট বিভাগে বিতরণ জালালাবাদের, ঢাকা-ময়মনসিংহ অঞ্চলে তিতাসের, সারা দেশের উচ্চচাপ সঞ্চালন জিটিসিএলের, গ্যাসক্ষেত্র থেকে উৎপাদন বিএফজিসিএল-এসজিএফএলসহ উৎপাদন কোম্পানির। সংযোগ ও বিলের নিয়ম CHECK OFFICIAL jgtdsl.gov.bd।",
+ "source": "JGTDSL company history (formed 1 Dec 1986 under Companies Act with authorised capital Tk150 crore to serve Sylhet region, formal gas distribution in Sylhet town started 1978 after merger of projects in 1977, company of Petrobangla under Ministry of Power Energy and Mineral Resources, head office Gas Bhaban Mendibagh Sylhet, jgtdsl.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "energy-bakhrabad-gas-cumilla-bd",
+ "topic": "জ্বালানি: বাখরাবাদ গ্যাস কুমিল্লা চাঁদপুর ব্রাহ্মণবাড়িয়া বিতরণ পেট্রোবাংলা চাপাপুর ৭ জুন ১৯৮০",
+ "keywords": [
+  "বাখরাবাদ গ্যাস কি কাজ করে কুমিল্লা গ্যাস বিতরণ",
+  "bakhrabad gas ki kaj kore cumilla gas bitoron",
+  "bgdcl bakhrabad gas distribution company cumilla chandpur brahmanbaria noakhali petrobangla chapapur bgdcl.gov.bd",
+  "বাখরাবাদ গ্যাস কবে প্রতিষ্ঠিত ৭ জুন ১৯৮০",
+  "bakhrabad gas kobe protisthito 7 june 1980",
+  "বাখরাবাদ গ্যাস কোথায়",
+  "bakhrabad gas kothay",
+  "বাখরাবাদ গ্যাস প্রধান কার্যালয় কোথায় চাপাপুর কুমিল্লা",
+  "bakhrabad gas prodhan karjaloy kothay chapapur cumilla",
+  "বাখরাবাদ গ্যাস আর কর্ণফুলী গ্যাস পার্থক্য",
+  "bakhrabad gas ar karnaphuli gas parthokko",
+  "বাখরাবাদ গ্যাস কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড (বিজিডিসিএল/BGDCL, নিবন্ধন ৭ জুন ১৯৮০) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত গ্যাস বিতরণ কোম্পানি, নিবন্ধিত কার্যালয় কুমিল্লার চাপাপুরে। ওয়েবসাইট bgdcl.gov.bd। কাজ: কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া ও বৃহত্তর নোয়াখালী অঞ্চলে প্রাকৃতিক গ্যাস বিতরণ ও বিপণন — বাসা, শিল্প, সিএনজি, বিদ্যুৎকেন্দ্রসহ সব শ্রেণির গ্রাহক; বাণিজ্যিক গ্যাস সরবরাহ শুরু ২০ মে ১৯৮৪-এ।\n- ইতিহাস: ৭ জুন ১৯৮০-এ বাখরাবাদ গ্যাস সিস্টেমস লিমিটেড নামে উৎপাদন, সঞ্চালন ও বিতরণ — তিন দায়িত্ব নিয়ে যাত্রা। বাখরাবাদ গ্যাসক্ষেত্র ৩১ মে ১৯৮৯-এ বিএফজিসিএলের কাছে, প্রধান সঞ্চালন পাইপলাইন ২০০৪-এ জিটিসিএলের কাছে যায়; বৃহত্তর চট্টগ্রামের এলাকা আলাদা হয়ে কর্ণফুলী গ্যাস হয়, বর্তমান নামে রূপান্তর ৩০ জুন ২০১১-এ।\n- গুলিয়ে ফেলবেন না: কুমিল্লা অঞ্চলে বিতরণ বাখরাবাদের, চট্টগ্রামে কর্ণফুলী গ্যাসের, বাখরাবাদ গ্যাসক্ষেত্র থেকে উৎপাদন এখন বিএফজিসিএলের। সংযোগ ও বিলের নিয়ম CHECK OFFICIAL bgdcl.gov.bd।",
+ "source": "BGDCL annual report 2020 corporate information (incorporation 7 Jun 1980, registered office Chapapur Cumilla-3500, company of Petrobangla, franchise Cumilla Chandpur Brahmanbaria and greater Noakhali, first commercial gas supply 20 May 1984, bgdcl.gov.bd) plus company history (Bakhrabad field to BGFCL 31 May 1989, transmission pipelines to GTCL Sep and Oct 2004, name changed 30 Jun 2011). Verified 2027-01-02."
+},
+{
+ "id": "energy-karnaphuli-gas-chattogram-bd",
+ "topic": "জ্বালানি: কর্ণফুলী গ্যাস চট্টগ্রাম কক্সবাজার পার্বত্য চট্টগ্রাম বিতরণ পেট্রোবাংলা শোলশহর ৮ ফেব্রুয়ারি ২০১০",
+ "keywords": [
+  "কর্ণফুলী গ্যাস কি কাজ করে চট্টগ্রাম গ্যাস বিতরণ",
+  "karnaphuli gas ki kaj kore chattogram gas bitoron",
+  "kgdcl karnaphuli gas distribution company chattogram coxs bazar hill tracts petrobangla sholashahar",
+  "কর্ণফুলী গ্যাস কবে প্রতিষ্ঠিত ৮ ফেব্রুয়ারি ২০১০",
+  "karnaphuli gas kobe protisthito 8 february 2010",
+  "কর্ণফুলী গ্যাস কোথায়",
+  "karnaphuli gas kothay",
+  "কর্ণফুলী গ্যাস প্রধান কার্যালয় কোথায় শোলশহর চট্টগ্রাম",
+  "karnaphuli gas prodhan karjaloy kothay sholashahar chattogram",
+  "কর্ণফুলী গ্যাস আর বাখরাবাদ গ্যাস পার্থক্য",
+  "karnaphuli gas ar bakhrabad gas parthokko",
+  "কর্ণফুলী গ্যাস কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- কর্ণফুলী গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড (কেজিডিসিএল/KGDCL, নিবন্ধন ৮ ফেব্রুয়ারি ২০১০) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত গ্যাস বিতরণ কোম্পানি, প্রধান কার্যালয় চট্টগ্রামের শোলশহরে সিডিএ অ্যাভিনিউতে। কাজ: চট্টগ্রাম, কক্সবাজার, রাঙামাটি, বান্দরবান ও খাগড়াছড়ি — এই পাঁচ জেলায় প্রাকৃতিক গ্যাস বিতরণ, সংযোগ, বিল ও লাইন রক্ষণাবেক্ষণ।\n- ইতিহাস: আগে এই এলাকায় গ্যাস দিত বাখরাবাদ গ্যাস সিস্টেমস। পুনর্গঠনের সরকারি প্রজ্ঞাপন নভেম্বর ২০০৮-এ, কোম্পানি আইন ১৯৯৪-এর অধীনে পাবলিক লিমিটেড কোম্পানি হিসেবে নিবন্ধন ৮ ফেব্রুয়ারি ২০১০-এ, বাণিজ্যিক কার্যক্রম ও রাজস্ব সংগ্রহ শুরু জুলাই ২০১০ থেকে।\n- গুলিয়ে ফেলবেন না: চট্টগ্রাম অঞ্চলে বিতরণ কর্ণফুলী গ্যাসের, কুমিল্লা অঞ্চলে বাখরাবাদের, সিলেটে জালালাবাদের, উচ্চচাপ সঞ্চালন জিটিসিএলের। সংযোগ ও বিলের নিয়ম CHECK OFFICIAL সরকারি ওয়েবসাইট।",
+ "source": "Finance Division performance evaluation of KGDCL (Energy and Mineral Resources Division notification Nov 2008 to reorganise Bakhrabad Gas System Ltd, KGDCL incorporated as public limited company 8 Feb 2010 under Companies Act 1994) plus company profile (headquarters 137/A CDA Avenue Sholashahar Chattogram, serves Chattogram Coxs Bazar Rangamati Bandarban Khagrachhari, revenue collection from Jul 2010). Verified 2027-01-02."
+},
+{
+ "id": "transport-brtc-road-transport-corporation-bd",
+ "topic": "পরিবহন: বিআরটিসি সরকারি বাস ট্রাক আন্তর্জাতিক রুট কলকাতা আগরতলা শিলিগুড়ি ৪ ফেব্রুয়ারি ১৯৬১",
+ "keywords": [
+  "বিআরটিসি কি কাজ করে সরকারি বাস",
+  "brtc ki kaj kore sarkari bus",
+  "brtc bangladesh road transport corporation government bus truck dhaka kolkata agartala siliguri brtc.gov.bd",
+  "বিআরটিসি কবে প্রতিষ্ঠিত ৪ ফেব্রুয়ারি ১৯৬১",
+  "brtc kobe protisthito 4 february 1961",
+  "বিআরটিসি কোথায়",
+  "brtc kothay",
+  "বিআরটিসি প্রধান কার্যালয় কোথায় পরিবহণ ভবন ঢাকা",
+  "brtc prodhan karjaloy kothay poribahan bhaban dhaka",
+  "বিআরটিসি আর বিআরটিএ পার্থক্য",
+  "brtc ar brta parthokko",
+  "বিআরটিসি কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ সড়ক পরিবহণ কর্পোরেশন (বিআরটিসি/BRTC, প্রতিষ্ঠা ৪ ফেব্রুয়ারি ১৯৬১) সড়ক পরিবহন ও মহাসড়ক বিভাগের অধীন রাষ্ট্রায়ত্ত পরিবহন করপোরেশন, প্রধান কার্যালয় ঢাকায় পরিবহণ ভবনে। ওয়েবসাইট brtc.gov.bd। কাজ: সারা দেশে যাত্রী বাস ও পণ্য পরিবহন সেবা, ঢাকা-কলকাতা, ঢাকা-আগরতলা ও ঢাকা-শিলিগুড়ি আন্তর্জাতিক বাস সেবা, প্রশিক্ষণ ইনস্টিটিউটে চালক প্রশিক্ষণ; বর্তমান বহর, রুট ও ভাড়া CHECK OFFICIAL brtc.gov.bd।\n- ইতিহাস: ১৯৬১ সালের ৭ নং অধ্যাদেশে (৪ ফেব্রুয়ারি ১৯৬১) তৎকালীন পূর্ব পাকিস্তানে প্রতিষ্ঠা, স্বাধীনতার পর ১৯৭১-এ বর্তমান নাম; ১৯৬১-এর অধ্যাদেশ পরে বাংলাদেশ সড়ক পরিবহণ কর্পোরেশন আইন ২০২০ দ্বারা প্রতিস্থাপিত হয়েছে।\n- গুলিয়ে ফেলবেন না: বাস চালানো বিআরটিসির, যানবাহনের নিবন্ধন ও ড্রাইভিং লাইসেন্স বিআরটিএর, সড়ক নির্মাণ-রক্ষণাবেক্ষণ সড়ক ও জনপথ অধিদপ্তরের (আরএইচডি)।",
+ "source": "Banglapedia Bangladesh Road Transport Corporation entry (established under Government Ordinance No 7 of 1961 on 4 Feb 1961, assumed current name after independence in 1971, semi-autonomous corporation, three international bus lines Dhaka to Kolkata Agartala and Siliguri) plus bdlaws note (1961 ordinance repealed by Bangladesh Road Transport Corporation Act 5 of 2020), brtc.gov.bd. Verified 2027-01-02."
+},
+{
+ "id": "transport-dtca-dhaka-transport-coordination-bd",
+ "topic": "পরিবহন: ডিটিসিএ ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ মেট্রোরেল বিআরটি পরিকল্পনা ২ সেপ্টেম্বর ২০১২",
+ "keywords": [
+  "ডিটিসিএ ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ কি কাজ করে",
+  "dtca dhaka poribahan somonnoy kortripokkho ki kaj kore",
+  "dtca dhaka transport coordination authority strategic transport plan metro rail brt gazipur narayanganj dtca.gov.bd",
+  "ডিটিসিএ কবে প্রতিষ্ঠিত ২ সেপ্টেম্বর ২০১২",
+  "dtca kobe protisthito 2 september 2012",
+  "ডিটিসিএ কোথায়",
+  "dtca kothay",
+  "ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ কোথায় ঢাকা",
+  "dhaka poribahan somonnoy kortripokkho kothay dhaka",
+  "ডিটিসিএ আর ডিএমটিসিএল মেট্রোরেল পার্থক্য",
+  "dtca ar dmtcl metrorail parthokko",
+  "ডিটিসিএ কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ (ডিটিসিএ/DTCA, প্রতিষ্ঠা ২ সেপ্টেম্বর ২০১২) সড়ক পরিবহন ও সেতু মন্ত্রণালয়ের অধীন সরকারি কর্তৃপক্ষ, প্রধান কার্যালয় ঢাকায়। ওয়েবসাইট dtca.gov.bd। কাজ: বৃহত্তর ঢাকার পরিবহন ব্যবস্থার পরিকল্পনা ও সমন্বয় — কৌশলগত পরিবহন পরিকল্পনা তৈরি, মেট্রোরেল ও বাস র‌্যাপিড ট্রানজিটসহ গণপরিবহন প্রকল্পের তদারকি-সমন্বয়, বাস রুট নেটওয়ার্ক পরিকল্পনা, ভবন প্রকল্পের যানজট প্রভাব যাচাই। আওতা: ঢাকা, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, গাজীপুর ও নরসিংদী জেলা।\n- ইতিহাস: শিকড় ১৯৯৮-এর ঢাকা পরিবহন সমন্বয় বোর্ডে; ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ আইন ২০১২ (২০১২ সালের ৮ নং আইন, ৮ মার্চ ২০১২) অনুযায়ী ২ সেপ্টেম্বর ২০১২-এ কর্তৃপক্ষ হিসেবে প্রতিষ্ঠা, পুরনো বোর্ড বিলুপ্ত হয়।\n- গুলিয়ে ফেলবেন না: পরিকল্পনা-সমন্বয় ডিটিসিএর, মেট্রোরেল চালানো ডিএমটিসিএলের, বাস চালানো বিআরটিসিসহ অপারেটরের, যানবাহন নিবন্ধন-লাইসেন্স বিআরটিএর।",
+ "source": "Dhaka Transport Coordination Authority Act VIII of 8 Mar 2012 authentic text (authority for Dhaka Narayanganj Munshiganj Manikganj Gazipur and Narsingdi districts, abolition of Dhaka Transport Coordination Board, repeal of 2001 board act) plus authority profile (established 2 Sep 2012, origins in 1998 board, jurisdiction 7400 sq km, strategic transport plan, dtca.gov.bd). Verified 2027-01-02."
+},
+{
+ "id": "money-karmasangsthan-bank-employment-bd",
+ "topic": "অর্থ: কর্মসংস্থান ব্যাংক বেকার যুবক আত্মকর্মসংস্থান ঋণ বিশেষায়িত ব্যাংক ৩০ জুন ১৯৯৮",
+ "keywords": [
+  "কর্মসংস্থান ব্যাংক কি কাজ করে বেকার যুবক ঋণ",
+  "karmasangsthan bank ki kaj kore bekar jubok rin",
+  "karmasangsthan bank employment bank unemployed youth self employment loan specialised bank kb.gov.bd",
+  "কর্মসংস্থান ব্যাংক কবে প্রতিষ্ঠিত ৩০ জুন ১৯৯৮",
+  "karmasangsthan bank kobe protisthito 30 june 1998",
+  "কর্মসংস্থান ব্যাংক কোথায়",
+  "karmasangsthan bank kothay",
+  "কর্মসংস্থান ব্যাংক প্রধান কার্যালয় কোথায় ঢাকা",
+  "karmasangsthan bank prodhan karjaloy kothay dhaka",
+  "কর্মসংস্থান ব্যাংক আর যুব উন্নয়ন অধিদপ্তর পার্থক্য",
+  "karmasangsthan bank ar jubo unnayan odhidoptor parthokko",
+  "কর্মসংস্থান ব্যাংক কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- কর্মসংস্থান ব্যাংক (প্রতিষ্ঠা ১৯৯৮, চালু ৩০ জুন ১৯৯৮) সরকারি বিশেষায়িত ব্যাংক, প্রধান কার্যালয় ঢাকায়, সারা দেশে শাখা আছে। ওয়েবসাইট kb.gov.bd। কাজ: বেকার যুবকদের আত্মকর্মসংস্থানের জন্য ঋণ দেওয়া — ছোট ব্যবসা, হস্তশিল্প, পোল্ট্রি, দর্জি, মৎস্য-পশুপালনসহ নানা খাতে ঋণ দিয়ে দারিদ্র্য কমানো ও কর্মসংস্থান তৈরি করা এর মূল উদ্দেশ্য। ঋণের বয়সসীমা, পরিমাণ ও শর্ত CHECK OFFICIAL kb.gov.bd বা নিকটস্থ শাখা।\n- ইতিহাস: কর্মসংস্থান ব্যাংক আইন ১৯৯৮ (১৯৯৮ সালের ৭ নং আইন) অনুযায়ী প্রতিষ্ঠা, আইন কার্যকর ৩০ জুন ১৯৯৮, ঢাকার প্রধান শাখা থেকে ঋণ বিতরণ শুরু ২২ সেপ্টেম্বর ১৯৯৮-এ। এটি অ-তফসিলি বিশেষায়িত ব্যাংক।\n- সীমা আগে: ঋণ নেওয়ার আগে সুদের হার, কিস্তি ও জামানতের শর্ত লিখিতভাবে বুঝে নিন, ঋণ পাইয়ে দেওয়ার নামে কাউকে টাকা দেবেন না। গুলিয়ে ফেলবেন না: ঋণ দেওয়া এই ব্যাংকের, প্রশিক্ষণ যুব উন্নয়ন অধিদপ্তরের, সাধারণ ব্যাংকিং সোনালীসহ তফসিলি ব্যাংকের।",
+ "source": "Banglapedia Karmasangsthan Bank entry (founded as public sector specialised bank in 1998, launched 30 Jun under Karmasangsthan Bank Act with approved capital Tk3000 million, head office Dhaka) plus Financial Express history (Act 7 of 1998 enforced 30 Jun 1998, functioning from 22 Sep 1998 with loan disbursement from main branch Dhaka, loans to unemployed youth for small enterprises) and Bangladesh Bank non-scheduled specialised bank list, kb.gov.bd. Verified 2027-01-02."
+},
+{
+ "id": "money-ansar-vdp-unnayan-bank-bd",
+ "topic": "অর্থ: আনসার ভিডিপি উন্নয়ন ব্যাংক সদস্য ক্ষুদ্রঋণ বিশেষায়িত ব্যাংক রাজারবাগ ১৯৯৫",
+ "keywords": [
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক কি কাজ করে সদস্য ঋণ",
+  "ansar vdp unnayan bank ki kaj kore sodossyo rin",
+  "ansar vdp unnayan bank specialised bank ansar village defence party members microcredit rajarbag ansarvdpbank.gov.bd",
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক কবে প্রতিষ্ঠিত ১৯৯৫",
+  "ansar vdp unnayan bank kobe protisthito 1995",
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক কোথায়",
+  "ansar vdp unnayan bank kothay",
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক প্রধান কার্যালয় কোথায় রাজারবাগ ঢাকা",
+  "ansar vdp unnayan bank prodhan karjaloy kothay rajarbag dhaka",
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক আর কর্মসংস্থান ব্যাংক পার্থক্য",
+  "ansar vdp unnayan bank ar karmasangsthan bank parthokko",
+  "আনসার ভিডিপি উন্নয়ন ব্যাংক কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- আনসার-ভিডিপি উন্নয়ন ব্যাংক (প্রতিষ্ঠা ১৯৯৫, কার্যক্রম শুরু নভেম্বর ১৯৯৬) রাষ্ট্রায়ত্ত বিশেষায়িত ব্যাংক, প্রধান কার্যালয় ঢাকার রাজারবাগে আউটার সার্কুলার রোডে। ওয়েবসাইট ansarvdpbank.gov.bd। কাজ: বাংলাদেশ আনসার ও গ্রাম প্রতিরক্ষা বাহিনীর (ভিডিপি) সদস্যদের অর্থনৈতিক উন্নয়নে আর্থিক সেবা — বাড়ি নির্মাণ, কৃষি, দুগ্ধ, ক্ষুদ্র ও মাঝারি উদ্যোগসহ আয়বর্ধক কাজে জামানতসহ ও জামানত ছাড়া ক্ষুদ্রঋণ, নারী ক্ষমতায়ন ও দারিদ্র্য বিমোচন এর উদ্দেশ্য। ঋণের শর্ত CHECK OFFICIAL ansarvdpbank.gov.bd।\n- ইতিহাস: আনসার ভিডিপি উন্নয়ন ব্যাংক অধ্যাদেশ ১৯৯৫ অনুযায়ী প্রতিষ্ঠা, ঢাকায় স্থানীয় কার্যালয় খুলে কার্যক্রম শুরু নভেম্বর ১৯৯৬-এ; শুরুর মালিকানায় সরকারের অংশ ২৫ শতাংশ, বাকি ৭৫ শতাংশ আনসার-ভিডিপি সদস্যদের জন্য। এটি অ-তফসিলি বিশেষায়িত ব্যাংক।\n- গুলিয়ে ফেলবেন না: এই ব্যাংক মূলত আনসার-ভিডিপি সদস্যদের জন্য, বেকার যুবকদের ঋণ কর্মসংস্থান ব্যাংকের, সাধারণ ব্যাংকিং তফসিলি ব্যাংকের।",
+ "source": "Banglapedia Ansar-VDP Unnayan Bank entry (state owned specialised bank established under Ansar VDP Unnayan Bank Ordinance 1995, commenced activities November 1996 through local office in Dhaka, microcredit to Ansar-VDP members for house building and economic activities, head office Dhaka) plus bank profile (head office Outer Circular Road Rajarbag Ramna Dhaka, government 25 percent and members 75 percent initial stake, ansarvdpbank.gov.bd) and Bangladesh Bank non-scheduled specialised list. Verified 2027-01-02."
+},
+{
+ "id": "energy-bgfcl-bangladesh-gas-fields-bd",
+ "topic": "জ্বালানি: বিএফজিসিএল বাংলাদেশ গ্যাস ফিল্ডস তিতাস হবিগঞ্জ বাখরাবাদ উৎপাদন পেট্রোবাংলা ১২ সেপ্টেম্বর ১৯৭৫",
+ "keywords": [
+  "বিএফজিসিএল বাংলাদেশ গ্যাস ফিল্ডস কি কাজ করে গ্যাস উৎপাদন",
+  "bgfcl bangladesh gas fields ki kaj kore gas utpadon",
+  "bgfcl bangladesh gas fields company titas habiganj bakhrabad narsingdi meghna kamta petrobangla shell 1975",
+  "বিএফজিসিএল কবে প্রতিষ্ঠিত ১২ সেপ্টেম্বর ১৯৭৫",
+  "bgfcl kobe protisthito 12 september 1975",
+  "বিএফজিসিএল কোথায়",
+  "bgfcl kothay",
+  "তিতাস গ্যাসক্ষেত্র কোন কোম্পানির বিএফজিসিএল",
+  "titas gaskkhetro kon companyr bgfcl",
+  "বিএফজিসিএল আর এসজিএফএল পার্থক্য",
+  "bgfcl ar sgfl parthokko",
+  "বিএফজিসিএল কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- বাংলাদেশ গ্যাস ফিল্ডস কোম্পানী লিমিটেড (বিএফজিসিএল/BGFCL, নামকরণ ১২ সেপ্টেম্বর ১৯৭৫) পেট্রোবাংলার অধীন দেশের বৃহত্তম রাষ্ট্রায়ত্ত গ্যাস উৎপাদন কোম্পানি। কাজ: তিতাস, হবিগঞ্জ, বাখরাবাদ, নরসিংদী, মেঘনা ও কামতা — এই গ্যাসক্ষেত্রগুলো পরিচালনা করে প্রাকৃতিক গ্যাস উৎপাদন ও জাতীয় গ্রিডে সরবরাহ করা; বর্তমান উৎপাদন CHECK OFFICIAL সরকারি ওয়েবসাইট।\n- ইতিহাস: শিকড় পাকিস্তান শেল অয়েল কোম্পানিতে (১৯৫৬, করাচি)। পেট্রোলিয়াম আইন ১৯৭৪-এর পর সরকার ৯ আগস্ট ১৯৭৫-এ শেলের সব শেয়ার কিনে তিতাস, হবিগঞ্জ, বাখরাবাদ, রশিদপুর ও কৈলাশটিলা — পাঁচটি গ্যাসক্ষেত্র রাষ্ট্রীয় মালিকানায় আনে, ১২ সেপ্টেম্বর ১৯৭৫-এ কোম্পানির নাম হয় বিএফজিসিএল। কামতা ১৯৮৫-তে, বাখরাবাদ ১৯৮৯-এ, নরসিংদী-মেঘনা ১৯৯২-তে এর অধীনে আসে।\n- গুলিয়ে ফেলবেন না: গ্যাসক্ষেত্র থেকে উৎপাদন বিএফজিসিএল ও সিলেট গ্যাস ফিল্ডসের, অনুসন্ধান-খনন বাপেক্সের, বাসায় বিতরণ তিতাসসহ বিতরণ কোম্পানির — তিতাস গ্যাসক্ষেত্র আর তিতাস গ্যাস বিতরণ কোম্পানি এক নয়।",
+ "source": "BGFCL company history (origin Pakistan Shell Oil Company formed 30 May 1956 Karachi, government bought all shares with effect from 9 Aug 1975 under Petroleum Act 1974, renamed Bangladesh Gas Fields Company Limited 12 Sep 1975, company of Petrobangla, operates Titas Habiganj Bakhrabad Narsingdi Meghna Kamta fields, Kamta 1985 Bakhrabad and Feni 1989 Narsingdi and Meghna 1992) plus Financial Express profile (largest state owned gas producing company). Verified 2027-01-02."
+},
+{
+ "id": "energy-sgfl-sylhet-gas-fields-bd",
+ "topic": "জ্বালানি: সিলেট গ্যাস ফিল্ডস এসজিএফএল হরিপুর কৈলাশটিলা রশিদপুর বিয়ানীবাজার পেট্রোবাংলা ৮ মে ১৯৮২",
+ "keywords": [
+  "সিলেট গ্যাস ফিল্ডস এসজিএফএল কি কাজ করে গ্যাস উৎপাদন",
+  "sylhet gas fields sgfl ki kaj kore gas utpadon",
+  "sgfl sylhet gas fields limited haripur kailashtilla rashidpur beanibazar chhatak petrobangla jaintapur",
+  "সিলেট গ্যাস ফিল্ডস কবে প্রতিষ্ঠিত ৮ মে ১৯৮২",
+  "sylhet gas fields kobe protisthito 8 may 1982",
+  "এসজিএফএল কোথায়",
+  "sgfl kothay",
+  "সিলেট গ্যাস ফিল্ডস প্রধান কার্যালয় কোথায় হরিপুর জৈন্তাপুর",
+  "sylhet gas fields prodhan karjaloy kothay haripur jaintapur",
+  "এসজিএফএল আর বিএফজিসিএল পার্থক্য",
+  "sgfl ar bgfcl parthokko",
+  "সিলেট গ্যাস ফিল্ডস কবে প্রতিষ্ঠিত"
+ ],
+ "text": "- সিলেট গ্যাস ফিল্ডস লিমিটেড (এসজিএফএল/SGFL, নিবন্ধন ৮ মে ১৯৮২) পেট্রোবাংলার অধীন রাষ্ট্রায়ত্ত গ্যাস উৎপাদন কোম্পানি, প্রধান কার্যালয় সিলেটের জৈন্তাপুর উপজেলার হরিপুরে। কাজ: সিলেট (হরিপুর), কৈলাশটিলা, রশিদপুর, বিয়ানীবাজার ও ছাতক গ্যাসক্ষেত্র পরিচালনা করে গ্যাস উৎপাদন ও জাতীয় গ্রিডে সরবরাহ, রশিদপুরে কনডেনসেট পরিশোধন প্ল্যান্টও চালায়; বর্তমান উৎপাদন CHECK OFFICIAL সরকারি ওয়েবসাইট।\n- ইতিহাস: দেশের প্রথম গ্যাস আবিষ্কার ১৯৫৫-তে হরিপুরে পাকিস্তান পেট্রোলিয়ামের হাতে, বাণিজ্যিক সরবরাহ শুরু ১৯৬০-এ ছাতক সিমেন্ট কারখানায়। স্বাধীনতার পর সরকারি মালিকানায় এসে ৮ মে ১৯৮২-এ সিলেট গ্যাস ফিল্ডস লিমিটেড হিসেবে নিবন্ধন; ২৩ ডিসেম্বর ১৯৮৬-এ হরিপুরের ৭ নং কূপে দেশের প্রথম তেল আবিষ্কার হয়।\n- গুলিয়ে ফেলবেন না: সিলেট অঞ্চলের গ্যাসক্ষেত্রে উৎপাদন এসজিএফএলের, তিতাস-হবিগঞ্জসহ বড় ক্ষেত্রে বিএফজিসিএলের, সিলেটে বাসায় গ্যাস বিতরণ জালালাবাদ গ্যাসের।",
+ "source": "SGFL directors report and company profile (incorporated 8 May 1982, predecessor Pakistan Petroleum discovered gas at Haripur Sylhet in 1955 first gas field of the country, commercial production began 1960 supplying Chhatak Cement Factory, fields Sylhet Haripur Kailashtilla Rashidpur Beanibazar and Chhatak, first oil find 23 Dec 1986 at Haripur well 7, headquarters Haripur Jaintapur Sylhet, company of Petrobangla, Rashidpur condensate fractionation plant from 1 Aug 2009). Verified 2027-01-02."
 }
 ];
 function norm(s){return String(s||'').toLowerCase().replace(/[\u200c\u200d]/g,'')
