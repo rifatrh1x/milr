@@ -1,3 +1,28 @@
+## 2027-01-02 — Afternoon research batch (1368 chunks)
+
+- Daily research (afternoon, 12 uncovered gaps added 1356 -> 1368):
+  Power Grid Bangladesh PGCB (21 Nov 1996, assets 31 Dec 2002,
+  Aftabnagar, distribution guard), APSCL Ashuganj (28 Jun 2000,
+  public 1 Mar 2003, operations 1 Jun 2003, Brahmanbaria),
+  NWPGCL (28 Aug 2007, UTC Building Kawran Bazar, Sirajganj
+  Khulna Bheramara Payra JV, not distribution), Jalalabad Gas
+  JGTDSL (1 Dec 1986, Mendibagh Sylhet, Sylhet division),
+  Bakhrabad Gas BGDCL (7 Jun 1980, Chapapur Cumilla, franchise
+  Cumilla Chandpur Brahmanbaria greater Noakhali), Karnaphuli
+  Gas KGDCL (8 Feb 2010, Sholashahar Chattogram, five districts),
+  BRTC (4 Feb 1961 Ordinance VII, Act 2020, Kolkata Agartala
+  Siliguri routes, BRTA guard), DTCA (2 Sep 2012, Act VIII 2012,
+  six districts, DMTCL guard), Karmasangsthan Bank (Act 7 of 1998,
+  launched 30 Jun 1998, unemployed youth loans), Ansar-VDP
+  Unnayan Bank (Ordinance 1995, operations Nov 1996, Rajarbag,
+  members microcredit), BGFCL (renamed 12 Sep 1975 after Shell
+  purchase 9 Aug 1975, Titas Habiganj Bakhrabad fields, Titas
+  distribution guard), SGFL Sylhet Gas Fields (8 May 1982,
+  Haripur Jaintapur, first gas 1955, first oil 23 Dec 1986).
+  Changing fees/dates/status CHECK OFFICIAL in chunks.
+- Retrieval tested twice (see research log); syntax OK, duplicate ids 0.
+  Staged ~/workspace/milr-research-2027-01-02-pm/.
+
 ## 2027-01-02 — Morning research batch (1356 chunks)
 
 - Daily research (morning, 12 uncovered gaps added 1344 -> 1356):
